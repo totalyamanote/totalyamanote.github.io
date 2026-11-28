@@ -1,0 +1,51 @@
+{
+ "at": "2026/11/28 23:11",
+ "items": {
+  "beta": {
+   "r": {
+    "state": "ok",
+    "price": 68200
+   },
+   "y": {
+    "state": "ok",
+    "price": 68200
+   }
+  },
+  "atom": {
+   "r": {
+    "state": "ok",
+    "price": 49500
+   },
+   "y": {
+    "state": "ok",
+    "price": 47025
+   }
+  },
+  "cerium": {
+   "r": {
+    "state": "ok",
+    "price": 68200
+   }
+  },
+  "proton": {
+   "r": {
+    "state": "ok",
+    "price": 47520
+   },
+   "y": {
+    "state": "ok",
+    "price": 55000
+   }
+  },
+  "squamish": {
+   "r": {
+    "state": "ok",
+    "price": 33000
+   },
+   "y": {
+    "state": "ok",
+    "price": 33000
+   }
+  }
+ }
+}

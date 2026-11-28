@@ -77,7 +77,7 @@ def fetch(api, yh, item):
 
 def stars(res):
     """楽天とYahoo!の星を、件数で重みをつけて合わせる。"""
-    got = [d for s, d in res.values() if s == "ok" and d["rv"]]
+    got = [d for s, d in res.values() if s == "ok" and d["rv"] and d["avg"]]   # 点数のない件数は数えない（★0.0と出ていた・2026-11-28）
     n = sum(d["rv"] for d in got)
     if not n:
         return "レビューはまだありません"
