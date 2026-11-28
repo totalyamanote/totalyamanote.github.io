@@ -55,7 +55,7 @@ def yahoo_get(yh, code, queries):
         return "error", None
     for q in queries:
         try:
-            hits = yh.search(q, results=50)
+            hits = yh.search(q, results=50, seller_id="zozo" if code.startswith("zozo_") else None)
         except Exception as e:  # noqa: BLE001
             print("Yahoo!API失敗", code, e)
             return "error", None
@@ -84,6 +84,11 @@ def stars(res):
     return f"★{sum(d['avg'] * d['rv'] for d in got) / n:.1f}（{n:,}件・楽天とYahoo!の合計）"
 
 
+def button_label(item, key, shop_label):
+    """ZOZOTOWNのYahoo!店の商品は、行き先が分かる名前にする。"""
+    return "ZOZOTOWN（Yahoo!店）" if key == "y" and item["yahoo"]["code"].startswith("zozo_") else shop_label
+
+
 def block(item, res, stamp):
     off = item.get("official")
     if off and not res:  # 正規のネット店が確認できない商品は、公式サイトへのふつうのリンクと公式の価格（毎朝は変えない・2026-11-29）
@@ -100,7 +105,7 @@ def block(item, res, stamp):
             rows += f"<div class=bsrow><p class=bsout>{shop_label}（{esc(shop)}）：在庫を確認できません</p></div>"
             continue
         rows += (f"<div class=bsrow><a class='bsbtn {cls}' href='{esc(d['url'])}' rel='sponsored nofollow noopener' target=_blank>"
-                 f"<span>{shop_label}で見る</span><b>{yen(d['price'])}</b></a>"
+                 f"<span>{button_label(item, key, shop_label)}で見る</span><b>{yen(d['price'])}</b></a>"
                  f"<p class=bssub>{esc(shop)}｜実質<b>{yen(d['price'] - d['pt'])}</b>（{d['pt']:,}pt・{d['note']}）｜{d['ship']}</p></div>")
     if len(res) == 1:
         rows += f"<p class=bssub>この商品は{'楽天' if 'r' in res else 'Yahoo!ショッピング'}のみの掲載です。</p>"
@@ -117,7 +122,7 @@ def cell(item, res):
         return "<span class=bsout>在庫を確認できません</span>"
     eff, d, k = min(ok, key=lambda x: x[0])
     links = " ".join(f"<a href='{esc(res[k2][1]['url'])}' rel='sponsored nofollow noopener' target=_blank>{lab}</a>"
-                     for k2, lab in (("r", "楽天"), ("y", "Yahoo!")) if k2 in res and res[k2][0] == "ok")
+                     for k2, lab in (("r", "楽天"), ("y", "ZOZO" if (item.get("yahoo") or {}).get("code", "").startswith("zozo_") else "Yahoo!")) if k2 in res and res[k2][0] == "ok")
     return f"<b class=bseff>{yen(eff)}</b><span class=bsl>{links}</span>"
 
 

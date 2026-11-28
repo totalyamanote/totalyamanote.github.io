@@ -24,7 +24,7 @@ class Yahoo:
     def ready(self):
         return bool(self.appid and self.sid and self.pid)
 
-    def search(self, query, price_from=None, price_to=None, results=20, sort="-score"):
+    def search(self, query, price_from=None, price_to=None, results=20, sort="-score", seller_id=None):
         if not self.ready:
             return []
         wait = 1.0 - (time.time() - self._last)
@@ -33,6 +33,8 @@ class Yahoo:
         vc = f"https://ck.jp.ap.valuecommerce.com/servlet/referral?sid={self.sid}&pid={self.pid}&vc_url="
         q = {"appid": self.appid, "query": query, "results": results, "sort": sort, "in_stock": "true",
              "affiliate_type": "vc", "affiliate_id": vc}
+        if seller_id:   # 1つの店の中だけを探す（ZOZOTOWNの商品など・2026-11-29）
+            q["seller_id"] = seller_id
         if price_from:
             q["price_from"] = price_from
         if price_to and price_to < 99999999:   # 上限なし（999999999）は送らない

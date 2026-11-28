@@ -1,72 +1,62 @@
 [
  {
-  "key": "nupse",
-  "rakuten": {
-   "code": "lbreath:31396950",
-   "shop": "エルブレス 楽天市場店"
-  },
+  "key": "olun",
   "yahoo": {
-   "code": "lbreath_10891334601",
-   "shop": "エルブレス Yahoo!店",
+   "code": "zozo_106998066",
+   "shop": "ZOZOTOWN Yahoo!店",
    "queries": [
-    "ノースフェイス レディース ショートヌプシ NDW92555",
-    "ショートヌプシ ジャケット NDW92555 K"
+    "OLUN 2way リアルダウンジャケット",
+    "OLUN 2way Real Down Jacket"
    ]
   },
-  "note": "色とサイズごとの在庫は、お店のページで確認してください。"
+  "note": "色とサイズごとの在庫とお届け日は、商品ページで確認してください。"
  },
  {
-  "key": "moncler",
-  "official": {
-   "yen": 326700,
-   "url": "https://www.moncler.com/ja-jp/women/outerwear/short-down-jackets/maire-hooded-short-down-jacket-off-white-L20931A0014268950032.html",
-   "label": "モンクレール公式で見る",
-   "date": "11/29"
-  },
-  "note": "色とサイズごとの在庫は、お店のページで確認してください。"
- },
- {
-  "key": "descente",
+  "key": "todayful",
   "yahoo": {
-   "code": "zozo_102626017",
-   "shop": "ZOZOTOWN Yahoo!店（BEAVER）",
+   "code": "zozo_107420878",
+   "shop": "ZOZOTOWN Yahoo!店",
    "queries": [
-    "DESCENTE ALLTERRAIN OVERSIZED MOUNTAINEER 水沢ダウン オーバーサイズマウンテニア",
-    "デサント オーバーサイズマウンテニア メンズ レディース"
+    "TODAYFUL Monster Down Jacket",
+    "トゥデイフル モンスターダウンジャケット"
    ]
   },
-  "note": "色とサイズごとの在庫は、お店のページで確認してください。"
+  "note": "色とサイズごとの在庫とお届け日は、商品ページで確認してください。"
  },
  {
-  "key": "nanga",
-  "rakuten": {
-   "code": "nanga-onlineshop:10000286",
-   "shop": "ナンガ公式 楽天市場店"
-  },
+  "key": "commeca",
   "yahoo": {
-   "code": "naturum-od_4052152",
-   "shop": "ナチュラム Yahoo!店",
+   "code": "zozo_108804924",
+   "shop": "ZOZOTOWN Yahoo!店",
    "queries": [
-    "ジャケット レディース AURORA TEX DOWN JACKET W WM S.BEG",
-    "ナンガ AURORA TEX DOWN JACKET W ナチュラム"
+    "COMME CA ISM フーデッドショートダウン",
+    "コムサイズム フーデッドショートダウン 撥水 洗濯機"
    ]
   },
-  "note": "色とサイズごとの在庫は、お店のページで確認してください。"
+  "note": "色とサイズごとの在庫とお届け日は、商品ページで確認してください。"
  },
  {
-  "key": "mammut",
-  "rakuten": {
-   "code": "mammut:10000996",
-   "shop": "マムート公式通販 楽天市場店"
-  },
+  "key": "sakishima",
   "yahoo": {
-   "code": "kojitusanso_121477",
-   "shop": "好日山荘 Yahoo!店",
+   "code": "zozo_97945954",
+   "shop": "ZOZOTOWN Yahoo!店",
    "queries": [
-    "マムート ロゼグ 2.0 インサレーション フーデッド ジャケット AF レディース",
-    "MAMMUT ロゼグ 1013-02992"
+    "sakishimatokyo 配色使いバイカラー キルティングダウンコート",
+    "サキシマトーキョー バイカラー ダウンコート"
    ]
   },
-  "note": "色とサイズごとの在庫は、お店のページで確認してください。"
+  "note": "色とサイズごとの在庫とお届け日は、商品ページで確認してください。"
+ },
+ {
+  "key": "taion",
+  "yahoo": {
+   "code": "zozo_109674524",
+   "shop": "ZOZOTOWN Yahoo!店",
+   "queries": [
+    "TAION CITEN ショートダウン レディース",
+    "タイオン シテン 別注 ショートダウン"
+   ]
+  },
+  "note": "色とサイズごとの在庫とお届け日は、商品ページで確認してください。"
  }
 ]

@@ -1,6 +1,6 @@
 # やまのて
 
-> 楽天市場・Yahoo!ショッピング・Amazonの「価格−ポイント＝実質価格」を毎朝比較するサイトと、マンガ情報サイト「やまのてマンガ」（無料で読める期限・新刊の発売日・電子書籍ストア比較）。運営：やまのて管理人（個人運営）。
+> 楽天市場・Yahoo!ショッピング・Amazonの「価格−ポイント＝実質価格」を比較するサイトと、マンガ情報サイト「やまのてマンガ」（無料で読める期限・新刊の発売日・電子書籍ストア比較）。運営：やまのて管理人（個人運営）。
 
 情報の出どころ：各ストアの公開データ（楽天ウェブサービス・Yahoo!ショッピングAPI・楽天ブックス）と各社の公式ページ。確認日を各ページに記載。使っていない商品の体験談は書かない。
 
@@ -27,7 +27,7 @@
 - [加湿器比較](https://totalyamanote.jp/articles/humidifier.html)
 - [家電量販店比較｜やまのて](https://totalyamanote.jp/articles/kaden-ryohanten-compare-2026.html)
 - [ズワイガニ比較](https://totalyamanote.jp/articles/kani.html)
-- [レディース ダウンジャケット メーカー代表モデル比較｜やまのて](https://totalyamanote.jp/articles/ladies-down-jackets.html)
+- [レディース ダウンジャケット ZOZOTOWN人気5着比較｜やまのて](https://totalyamanote.jp/articles/ladies-down-jackets.html)
 - [自動投入の洗剤・柔軟剤のおすすめ4選｜洗濯機の自動投入で使える商品を比較【2026年】](https://totalyamanote.jp/articles/laundry-auto-dosing.html)
 - [ミラーレス一眼 メーカー比較｜やまのて](https://totalyamanote.jp/articles/mirrorless-makers-compare-2026.html)
 - [格安スマホ比較｜やまのて](https://totalyamanote.jp/articles/mobile-ymobile-linemo-uq.html)
