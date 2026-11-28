@@ -1,0 +1,69 @@
+[
+ {
+  "key": "beta",
+  "rakuten": {
+   "code": "basecamponlineshop:10005387",
+   "shop": "BaseCamp OnlineShop"
+  },
+  "yahoo": {
+   "code": "wild1_v0623555909507",
+   "shop": "WILD-1",
+   "queries": [
+    "アークテリクス ベータ ジャケット X000010878",
+    "アークテリクス ベータ ジャケット メンズ"
+   ]
+  }
+ },
+ {
+  "key": "atom",
+  "rakuten": {
+   "code": "shugakuso:10018344",
+   "shop": "秀岳荘"
+  },
+  "yahoo": {
+   "code": "kamoshika-sports_7127",
+   "shop": "カモシカオンラインショップ",
+   "queries": [
+    "アークテリクス アトム フーディ メンズ X000009556",
+    "アークテリクス アトム フーディ メンズ"
+   ]
+  }
+ },
+ {
+  "key": "cerium",
+  "rakuten": {
+   "code": "shugakuso:10018345",
+   "shop": "秀岳荘"
+  }
+ },
+ {
+  "key": "proton",
+  "rakuten": {
+   "code": "shugakuso:10018429",
+   "shop": "秀岳荘"
+  },
+  "yahoo": {
+   "code": "wild1_v0623555546924",
+   "shop": "WILD-1",
+   "queries": [
+    "アークテリクス プロトン フーディ メンズ X000008436",
+    "アークテリクス プロトン フーディ メンズ"
+   ]
+  }
+ },
+ {
+  "key": "squamish",
+  "rakuten": {
+   "code": "shugakuso:10018040",
+   "shop": "秀岳荘"
+  },
+  "yahoo": {
+   "code": "shugakuso_x000010276",
+   "shop": "秀岳荘",
+   "queries": [
+    "アークテリクス スコーミッシュ フーディ X000010276",
+    "アークテリクス スコーミッシュ フーディ メンズ"
+   ]
+  }
+ }
+]

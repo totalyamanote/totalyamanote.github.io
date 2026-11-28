@@ -116,17 +116,30 @@ def replace(t, tag, key, body):
     return re.sub(rf"<!--{tag}:{key}-->.*?<!--/{tag}-->", lambda m: f"<!--{tag}:{key}-->{body}<!--/{tag}-->", t, flags=re.S)
 
 
+# 同じ形のシリーズ比較（記事・商品の表・記録のファイル）。2026-11-28 にアークテリクスを追加
+SERIES = [("basketball-shoes", "basket_items.json", "basket_prices_last.json", "バッシュ比較"),
+          ("arcteryx-jackets", "arcteryx_items.json", "arcteryx_prices_last.json", "アークテリクス比較")]
+
+
 def main():
-    if not ART.exists():
-        print("記事がありません")
+    for slug, items_name, log_name, label in SERIES:
+        try:
+            update(SITE / "articles" / f"{slug}.html", BASE / "data" / items_name, log_name, label)
+        except Exception as e:  # noqa: BLE001
+            print(label, "の更新に失敗（前の価格のまま）", e)
+
+
+def update(art, items_file, log_name, label):
+    if not art.exists():
+        print(label, "：記事がありません")
         return
     cfg = load_config(BASE) or load_config(BASE.parent.parent)
     if not cfg:
         print("APIキーが無いので更新しません")
         return
     api, yh = Rakuten(cfg), Yahoo(cfg)
-    items = json.loads(ITEMS.read_text(encoding="utf-8"))
-    t = orig = ART.read_text(encoding="utf-8")
+    items = json.loads(items_file.read_text(encoding="utf-8"))
+    t = orig = art.read_text(encoding="utf-8")
     now = datetime.now(JST)
     stamp = f"{now.year}/{now.month}/{now.day} {now:%H:%M}"
     log, fresh = {"at": stamp, "items": {}}, 0
@@ -144,11 +157,11 @@ def main():
         t = re.sub(r"(<!--upd--><p[^>]*>更新日：)\d{4}-\d{2}-\d{2}", rf"\g<1>{now:%Y-%m-%d}", t)
         t = re.sub(r'("dateModified": ?")\d{4}-\d{2}-\d{2}', rf"\g<1>{now:%Y-%m-%d}", t)
     if t != orig:
-        ART.write_text(t, encoding="utf-8")
+        art.write_text(t, encoding="utf-8")
     DATA.mkdir(parents=True, exist_ok=True)
-    (DATA / "basket_prices_last.json").write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
+    (DATA / log_name).write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
     none = [f"{k}:{s}" for k, v in log["items"].items() for s, x in v.items() if x["state"] != "ok"]
-    print(f"バッシュ比較：{fresh}/{len(items)}商品を更新" + (f"・取れず/在庫なし {none}" if none else ""))
+    print(f"{label}：{fresh}/{len(items)}商品を更新" + (f"・取れず/在庫なし {none}" if none else ""))
 
 
 if __name__ == "__main__":
