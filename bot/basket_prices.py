@@ -85,6 +85,11 @@ def stars(res):
 
 
 def block(item, res, stamp):
+    off = item.get("official")
+    if off and not res:  # 正規のネット店が確認できない商品は、公式サイトへのふつうのリンクと公式の価格（毎朝は変えない・2026-11-29）
+        return (f"<div class=bsrow><a class=bsbtn style='background:#1c1917' href='{esc(off['url'])}' rel='noopener' target=_blank>"
+                f"<span>{esc(off['label'])}</span><b>{yen(off['yen'])}</b></a></div>"
+                f"<p class=bstime>公式の価格は{esc(off['date'])}に確認したものです。{esc(item.get('note', ''))}</p>")
     rows = ""
     for key, shop_label, cls in (("r", "楽天市場", "br"), ("y", "Yahoo!ショッピング", "by")):
         if key not in res:
@@ -98,11 +103,15 @@ def block(item, res, stamp):
                  f"<span>{shop_label}で見る</span><b>{yen(d['price'])}</b></a>"
                  f"<p class=bssub>{esc(shop)}｜実質<b>{yen(d['price'] - d['pt'])}</b>（{d['pt']:,}pt・{d['note']}）｜{d['ship']}</p></div>")
     if len(res) == 1:
-        rows += "<p class=bssub>この商品は楽天のみの掲載です。</p>"
+        rows += f"<p class=bssub>この商品は{'楽天' if 'r' in res else 'Yahoo!ショッピング'}のみの掲載です。</p>"
     return f"{rows}<p class=bstime>{stars(res)}<br>価格・ポイントは{stamp}時点。{esc(item.get('note', 'サイズごとの在庫はお店のページで確認してください。'))}</p>"
 
 
 def cell(item, res):
+    off = item.get("official")
+    if off and not res:
+        return (f"<b class=bseff>{yen(off['yen'])}</b><span class=note style='font-size:11px'>公式の価格</span><br>"
+                f"<span class=bsl><a href='{esc(off['url'])}' rel='noopener' target=_blank>公式</a></span>")
     ok = [(d["price"] - d["pt"], d, k) for k, (s, d) in res.items() if s == "ok"]
     if not ok:
         return "<span class=bsout>在庫を確認できません</span>"

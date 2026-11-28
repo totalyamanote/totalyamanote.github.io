@@ -16,18 +16,40 @@
   "note": "色とサイズごとの在庫は、お店のページで確認してください。"
  },
  {
+  "key": "moncler",
+  "official": {
+   "yen": 326700,
+   "url": "https://www.moncler.com/ja-jp/men/outerwear/short-down-jackets/moncler-maya-hooded-short-down-jacket-black-L20911A5360068950999.html",
+   "label": "モンクレール公式で見る",
+   "date": "11/29"
+  },
+  "note": "色とサイズごとの在庫は、お店のページで確認してください。"
+ },
+ {
+  "key": "descente",
+  "yahoo": {
+   "code": "zozo_88141400",
+   "shop": "ZOZOTOWN Yahoo!店（ジャーナルスタンダード）",
+   "queries": [
+    "デサント マウンテニア ダウンジャケット メンズ",
+    "DESCENTE ALLTERRAIN オーバーサイズ マウンテニア"
+   ]
+  },
+  "note": "色とサイズごとの在庫は、お店のページで確認してください。"
+ },
+ {
   "key": "nanga",
   "rakuten": {
    "code": "nanga-onlineshop:10000275",
    "shop": "ナンガ公式 楽天市場店"
   },
-  "note": "色とサイズごとの在庫は、お店のページで確認してください。"
- },
- {
-  "key": "columbia",
-  "rakuten": {
-   "code": "columbia-sorel:10002845",
-   "shop": "コロンビア公式通販 楽天市場店"
+  "yahoo": {
+   "code": "zozo_111923377",
+   "shop": "ZOZOTOWN Yahoo!店（フリークスストア）",
+   "queries": [
+    "ナンガ オーロラテックス ダウンジャケット メンズ",
+    "NANGA FREAK'S STORE オーロラテックス ダウンジャケット"
+   ]
   },
   "note": "色とサイズごとの在庫は、お店のページで確認してください。"
  },
@@ -37,20 +59,12 @@
    "code": "mammut:10000995",
    "shop": "マムート公式通販 楽天市場店"
   },
-  "note": "色とサイズごとの在庫は、お店のページで確認してください。"
- },
- {
-  "key": "marmot",
-  "rakuten": {
-   "code": "lbreath:31414411",
-   "shop": "エルブレス 楽天市場店"
-  },
   "yahoo": {
-   "code": "lbreath_10933840801",
-   "shop": "エルブレス Yahoo!店",
+   "code": "kojitusanso_121474",
+   "shop": "好日山荘 Yahoo!店",
    "queries": [
-    "マーモット ランス ダウンフーディー MTFW26MDW009",
-    "Marmot ランス ダウン エルブレス"
+    "マムート ロゼグ 2.0 インサレーション フーデッド ジャケット 1013-02982",
+    "MAMMUT ロゼグ 2.0 好日山荘"
    ]
   },
   "note": "色とサイズごとの在庫は、お店のページで確認してください。"
