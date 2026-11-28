@@ -208,5 +208,110 @@
   "source": "Kindle",
   "volume_used": "別の巻（14巻）",
   "date": "2026-11-27"
+ },
+ "9784537174502": {
+  "rating": 4.5,
+  "count": 28,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-28"
+ },
+ "9784592167297": {
+  "rating": 4.9,
+  "count": 18,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-28"
+ },
+ "9784801991330": {
+  "rating": 4.8,
+  "count": 47,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-28"
+ },
+ "9784049525144": {
+  "rating": 4.9,
+  "count": 241,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-28"
+ },
+ "9784592162384": {
+  "rating": 4.9,
+  "count": 14,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-28"
+ },
+ "9784845872527": {
+  "rating": 4.7,
+  "count": 8,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-28"
+ },
+ "9784592161486": {
+  "rating": 5.0,
+  "count": 3,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-28"
+ },
+ "9784301009061": {
+  "rating": 4.7,
+  "count": 156,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-28"
+ },
+ "9784253020954": {
+  "rating": 4.8,
+  "count": 75,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-28"
+ },
+ "9784845871582": {
+  "rating": 5.0,
+  "count": 16,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-28"
+ },
+ "9784592167327": {
+  "rating": 5.0,
+  "count": 7,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-28"
+ },
+ "9784813767022": {
+  "rating": 4.8,
+  "count": 179,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-28"
+ },
+ "9784253020992": {
+  "rating": 4.9,
+  "count": 46,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-28"
+ },
+ "9784049525618": {
+  "rating": 5.0,
+  "count": 6,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-28"
+ },
+ "9784845871599": {
+  "rating": 4.8,
+  "count": 48,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-28"
  }
 }
