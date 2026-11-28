@@ -1,6 +1,6 @@
 # やまのて
 
-> 楽天市場・Yahoo!ショッピング・Amazonの「価格−ポイント＝実質価格」を比較するサイトと、マンガ情報サイト「やまのてマンガ」（無料で読める期限・新刊の発売日・電子書籍ストア比較）。運営：やまのて管理人（個人運営）。
+> 楽天市場・Yahoo!ショッピング・Amazonの「価格−ポイント＝実質価格」を毎朝比較するサイトと、マンガ情報サイト「やまのてマンガ」（無料で読める期限・新刊の発売日・電子書籍ストア比較）。運営：やまのて管理人（個人運営）。
 
 情報の出どころ：各ストアの公開データ（楽天ウェブサービス・Yahoo!ショッピングAPI・楽天ブックス）と各社の公式ページ。確認日を各ページに記載。使っていない商品の体験談は書かない。
 
@@ -101,11 +101,11 @@
 - [Instagramで紹介した商品｜ファッション・年末の食品・ゲーム・マンガ・動画｜やまのて](https://totalyamanote.jp/instagram/index.html)
 - [マンガを無料で読むには？期限・全巻無料・安全な読み方のよくある質問](https://totalyamanote.jp/manga/faq.html)
 - [無料で読めるマンガ・期限つき｜あらすじ・登場人物・読者の声｜やまのてマンガ](https://totalyamanote.jp/manga/index.html)
-- [マンガ新刊の発売日カレンダー｜今週発売の新刊（11月28日更新）](https://totalyamanote.jp/manga/new-releases.html)
+- [マンガ新刊の発売日カレンダー｜今週発売の新刊（11月29日更新）](https://totalyamanote.jp/manga/new-releases.html)
 - [電子書籍の初回クーポン・ポイント還元を比較【2026年11月】マンガアプリ7社](https://totalyamanote.jp/manga/store-compare.html)
-- [アニメ化・ドラマ化されたマンガ24作品｜原作を無料で読める期限・あらすじ](https://totalyamanote.jp/manga/theme/adapted.html)
+- [アニメ化・ドラマ化されたマンガ26作品｜原作を無料で読める期限・あらすじ](https://totalyamanote.jp/manga/theme/adapted.html)
 - [いつでも無料で読めるマンガ｜人気作11作品の1巻を試し読み（Kindle）](https://totalyamanote.jp/manga/theme/always-free.html)
-- [いま無料で読めるマンガ25作品【11/28更新】1巻無料の期限つき](https://totalyamanote.jp/manga/theme/free-now.html)
+- [いま無料で読めるマンガ26作品【11/29更新】1巻無料の期限つき](https://totalyamanote.jp/manga/theme/free-now.html)
 - [『SPY×FAMILY』漫画を無料で読む方法｜あらすじ・登場人物・連載期間](https://totalyamanote.jp/manga/w/20206940.html)
 - [『SAKAMOTO DAYS』漫画を無料で読む方法｜あらすじ・登場人物・連載期間](https://totalyamanote.jp/manga/w/20206948.html)
 - [『波うららかに、めおと日和』漫画を無料で読む方法｜あらすじ・登場人物・連載期間](https://totalyamanote.jp/manga/w/2504807.html)
@@ -138,6 +138,8 @@
 - [『ラジエーションハウス』1〜3巻無料（楽天Kobo）｜漫画を無料で読む方法・あらすじ](https://totalyamanote.jp/manga/w/kobo153fa5036946361290bf7b7e58fed3b5.html)
 - [『これは経費で落ちません！』1〜3巻無料（楽天Kobo）｜漫画を無料で読む方法・あらすじ](https://totalyamanote.jp/manga/w/kobo1e66bc136efa3aafa944dfc854a9f2b0.html)
 - [『ハイキュー!!』1〜2巻（16話）無料（楽天Kobo）｜漫画を無料で読む方法・あらすじ](https://totalyamanote.jp/manga/w/koboa07e80a4008139bebd5748703259b8b3.html)
+- [『うちの弟どもがすみません』1〜3巻無料（楽天Kobo）｜漫画を無料で読む方法・あらすじ](https://totalyamanote.jp/manga/w/koboab33d6a89ae83d628803404787f16d66.html)
+- [『アオハライド』1巻まるごと無料（楽天Kobo）｜漫画を無料で読む方法・あらすじ](https://totalyamanote.jp/manga/w/kobod64fc9d99be330ff89d98c01b0dac9f1.html)
 - [『俺物語!!』1〜3巻無料（楽天Kobo）｜漫画を無料で読む方法・あらすじ](https://totalyamanote.jp/manga/w/kobod798a108acfd35e7abea5f8665176298.html)
 - [『キングダム』1巻まるごと無料（楽天Kobo）｜漫画を無料で読む方法・あらすじ](https://totalyamanote.jp/manga/w/kobodcf484ebabcb385ca9f45621f968b76b.html)
 - [プライバシーポリシー・免責事項｜やまのて](https://totalyamanote.jp/privacy.html)
