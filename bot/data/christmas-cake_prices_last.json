@@ -1,0 +1,55 @@
+{
+ "at": "2026/11/29 07:22",
+ "items": {
+  "letao": {
+   "r": {
+    "state": "ok",
+    "price": 6380
+   },
+   "y": {
+    "state": "ok",
+    "price": 6380
+   }
+  },
+  "lamaison": {
+   "r": {
+    "state": "ok",
+    "price": 4960
+   },
+   "y": {
+    "state": "ok",
+    "price": 4960
+   }
+  },
+  "lafamille": {
+   "r": {
+    "state": "ok",
+    "price": 4680
+   },
+   "y": {
+    "state": "ok",
+    "price": 4680
+   }
+  },
+  "tenshi": {
+   "r": {
+    "state": "ok",
+    "price": 4980
+   },
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  },
+  "cozy": {
+   "r": {
+    "state": "ok",
+    "price": 4212
+   },
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  }
+ }
+}

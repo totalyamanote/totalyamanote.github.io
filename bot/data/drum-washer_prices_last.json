@@ -1,0 +1,51 @@
+{
+ "at": "2026/11/29 07:22",
+ "items": {
+  "panasonic": {
+   "r": {
+    "state": "ok",
+    "price": 382648
+   },
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  },
+  "hitachi": {
+   "r": {
+    "state": "ok",
+    "price": 361486
+   },
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  },
+  "toshiba": {
+   "r": {
+    "state": "ok",
+    "price": 284800
+   },
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  },
+  "sharp": {
+   "r": {
+    "state": "ok",
+    "price": 358000
+   }
+  },
+  "aqua": {
+   "r": {
+    "state": "ok",
+    "price": 294800
+   },
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  }
+ }
+}

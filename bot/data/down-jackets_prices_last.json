@@ -1,0 +1,42 @@
+{
+ "at": "2026/11/29 07:22",
+ "items": {
+  "nupse": {
+   "r": {
+    "state": "ok",
+    "price": 31999
+   },
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  },
+  "moncler": {},
+  "descente": {
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  },
+  "nanga": {
+   "r": {
+    "state": "ok",
+    "price": 49500
+   },
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  },
+  "mammut": {
+   "r": {
+    "state": "ok",
+    "price": 62700
+   },
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  }
+ }
+}

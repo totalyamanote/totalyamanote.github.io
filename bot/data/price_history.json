@@ -3151,6 +3151,11 @@
    "date": "2026-11-26",
    "min_effective": 2352,
    "min_price": 2376
+  },
+  {
+   "date": "2026-11-29",
+   "min_effective": 2533,
+   "min_price": 2598
   }
  ],
  "海鮮セット": [
@@ -3158,6 +3163,11 @@
    "date": "2026-11-26",
    "min_effective": 4336,
    "min_price": 4380
+  },
+  {
+   "date": "2026-11-29",
+   "min_effective": 5920,
+   "min_price": 5980
   }
  ],
  "すき焼き・焼肉（和牛）": [
@@ -3165,6 +3175,11 @@
    "date": "2026-11-26",
    "min_effective": 3325,
    "min_price": 3447
+  },
+  {
+   "date": "2026-11-29",
+   "min_effective": 3499,
+   "min_price": 3888
   }
  ],
  "年越しそば": [
@@ -3193,6 +3208,13 @@
    "date": "2026-11-28",
    "min_effective": 2490,
    "min_price": 2621
+  }
+ ],
+ "カニ": [
+  {
+   "date": "2026-11-29",
+   "min_effective": 4406,
+   "min_price": 4450
   }
  ]
 }

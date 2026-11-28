@@ -1,0 +1,51 @@
+{
+ "at": "2026/11/29 07:22",
+ "items": {
+  "sony": {
+   "r": {
+    "state": "ok",
+    "price": 299780
+   },
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  },
+  "panasonic": {
+   "r": {
+    "state": "ok",
+    "price": 419614
+   },
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  },
+  "regza": {
+   "r": {
+    "state": "ok",
+    "price": 442424
+   },
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  },
+  "sharp": {
+   "r": {
+    "state": "ok",
+    "price": 363000
+   }
+  },
+  "hisense": {
+   "r": {
+    "state": "ok",
+    "price": 242000
+   },
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  }
+ }
+}
