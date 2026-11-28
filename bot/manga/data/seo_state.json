@@ -14,9 +14,9 @@
   "articles/wearable-blanket.html": "be0ff2bc76c16225a7ad89ccb5dd2353",
   "booklive-free.html": "7b2d4587c65c806c3e8c532337d7a8c0",
   "index.html": "246d1a266444594f39ddd59c2a1b6d2d",
-  "manga/index.html": "e580699b4dad87d1b419fd0a884f01ec",
-  "manga/theme/adapted.html": "14893b1b0d798c2377219c6f1e831788",
-  "manga/theme/free-now.html": "e6b3428f1f2f0a5e8ed02367b8abddf7",
+  "manga/index.html": "36fbc23e9c886d5a2d3da9fe1ebb817d",
+  "manga/theme/adapted.html": "eb29e708772eca95719e3330004cfae1",
+  "manga/theme/free-now.html": "032d77371df4c3a7794d1ae990225b86",
   "manga/w/20206940.html": "319a96bf32d440c581a7856bc4d20b2e",
   "manga/w/20206948.html": "441ebb5c965473cdaf927534c8dd1714",
   "manga/w/2504807.html": "28138ba002a21f2ee1e0f702b02ecfe7",
@@ -59,7 +59,7 @@
   "manga/w/kobo1e66bc136efa3aafa944dfc854a9f2b0.html": "36a9f3d9dad10235d4085e89d93c5c00",
   "manga/w/koboa07e80a4008139bebd5748703259b8b3.html": "32b6f2ab265baa53cf37cf17d7eecc4e",
   "manga/w/kB00AA6MPWU.html": "6ce88e03340b866c09acda90d3401196",
-  "manga/w/ebj769663.html": "8cea0083fd8b3f0d8fc02c10b7125509",
+  "manga/w/ebj769663.html": "2e889ef089fd330efb064485233a560d",
   "manga/w/kobo153fa5036946361290bf7b7e58fed3b5.html": "34ff19adcacaaeb244583acbe409affa",
   "manga/w/kobodcf484ebabcb385ca9f45621f968b76b.html": "df623fbe171182ab726db6839e398c07",
   "articles/humidifier.html": "f260ef8fd8aed10d59f45dd20c116087",
@@ -243,5 +243,5 @@
   "video/w/a-0282788.html": "815ed4f95d96765d1cb85179d4ae4f00",
   "articles/basketball-shoes.html": "8e6e196b7952edfb437a3e7f2e9f61f1"
  },
- "last_ping": "2026-11-28T20:42:12"
+ "last_ping": "2026-11-28T20:52:13"
 }
