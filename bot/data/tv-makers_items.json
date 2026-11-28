@@ -1,0 +1,74 @@
+[
+ {
+  "key": "sony",
+  "rakuten": {
+   "code": "a-price:11415505",
+   "shop": "XPRICE 楽天市場店"
+  },
+  "yahoo": {
+   "code": "aprice_4548736177338",
+   "shop": "XPRICE Yahoo!店",
+   "queries": [
+    "K-55XR70M2",
+    "SONY K-55XR70M2"
+   ]
+  },
+  "note": "配送・設置の費用と条件、保証は、お店のページで確認してください。"
+ },
+ {
+  "key": "panasonic",
+  "rakuten": {
+   "code": "yamada-denki:10690434",
+   "shop": "ヤマダ 楽天市場店"
+  },
+  "yahoo": {
+   "code": "yamada-denki_104309016",
+   "shop": "ヤマダ Yahoo!店",
+   "queries": [
+    "TV-55Z95C",
+    "TV-55Z95C ヤマダ"
+   ]
+  },
+  "note": "配送・設置の費用と条件、保証は、お店のページで確認してください。"
+ },
+ {
+  "key": "regza",
+  "rakuten": {
+   "code": "yamada-denki:10715059",
+   "shop": "ヤマダ 楽天市場店"
+  },
+  "yahoo": {
+   "code": "yamada-denki_104695010",
+   "shop": "ヤマダ Yahoo!店",
+   "queries": [
+    "55X990S",
+    "REGZA 55X990S ヤマダ"
+   ]
+  },
+  "note": "配送・設置の費用と条件、保証は、お店のページで確認してください。"
+ },
+ {
+  "key": "sharp",
+  "rakuten": {
+   "code": "biccamera:15490292",
+   "shop": "楽天ビック"
+  },
+  "note": "配送・設置の費用と条件、保証は、お店のページで確認してください。"
+ },
+ {
+  "key": "hisense",
+  "rakuten": {
+   "code": "yamada-denki:10707270",
+   "shop": "ヤマダ 楽天市場店"
+  },
+  "yahoo": {
+   "code": "yamada-denki_104535019",
+   "shop": "ヤマダ Yahoo!店",
+   "queries": [
+    "55U9S",
+    "ハイセンス RGB 55U9S ヤマダ"
+   ]
+  },
+  "note": "配送・設置の費用と条件、保証は、お店のページで確認してください。"
+ }
+]

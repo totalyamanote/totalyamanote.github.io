@@ -1,0 +1,74 @@
+[
+ {
+  "key": "panasonic",
+  "rakuten": {
+   "code": "yamada-denki:10707365",
+   "shop": "ヤマダ 楽天市場店"
+  },
+  "yahoo": {
+   "code": "yamada-denki_405003026",
+   "shop": "ヤマダ Yahoo!店",
+   "queries": [
+    "NA-LX129FL-W",
+    "NA-LX129FL ヤマダ"
+   ]
+  },
+  "note": "配送・設置の費用と条件は、お店のページで確認してください。"
+ },
+ {
+  "key": "hitachi",
+  "rakuten": {
+   "code": "yamada-denki:10699961",
+   "shop": "ヤマダ 楽天市場店"
+  },
+  "yahoo": {
+   "code": "yamada-denki_404989024",
+   "shop": "ヤマダ Yahoo!店",
+   "queries": [
+    "BD-STX130PL",
+    "BD-STX130PL ヤマダ"
+   ]
+  },
+  "note": "配送・設置の費用と条件は、お店のページで確認してください。"
+ },
+ {
+  "key": "toshiba",
+  "rakuten": {
+   "code": "a-price:11438186",
+   "shop": "XPRICE 楽天市場店"
+  },
+  "yahoo": {
+   "code": "aprice_4904530144042",
+   "shop": "XPRICE Yahoo!店",
+   "queries": [
+    "TW-137XP6L",
+    "東芝 TW-137XP6L(H)"
+   ]
+  },
+  "note": "配送・設置の費用と条件は、お店のページで確認してください。"
+ },
+ {
+  "key": "sharp",
+  "rakuten": {
+   "code": "biccamera:15631829",
+   "shop": "楽天ビック"
+  },
+  "note": "配送・設置の費用と条件は、お店のページで確認してください。"
+ },
+ {
+  "key": "aqua",
+  "rakuten": {
+   "code": "yamada-denki:10715760",
+   "shop": "ヤマダ 楽天市場店"
+  },
+  "yahoo": {
+   "code": "yamada-denki_405032026",
+   "shop": "ヤマダ Yahoo!店",
+   "queries": [
+    "AQW-DX12B",
+    "AQW-DX12B ヤマダ"
+   ]
+  },
+  "note": "配送・設置の費用と条件は、お店のページで確認してください。"
+ }
+]

@@ -99,7 +99,7 @@ def block(item, res, stamp):
                  f"<p class=bssub>{esc(shop)}｜実質<b>{yen(d['price'] - d['pt'])}</b>（{d['pt']:,}pt・{d['note']}）｜{d['ship']}</p></div>")
     if len(res) == 1:
         rows += "<p class=bssub>この商品は楽天のみの掲載です。</p>"
-    return f"{rows}<p class=bstime>{stars(res)}<br>価格・ポイントは{stamp}時点。サイズごとの在庫はお店のページで確認してください。</p>"
+    return f"{rows}<p class=bstime>{stars(res)}<br>価格・ポイントは{stamp}時点。{esc(item.get('note', 'サイズごとの在庫はお店のページで確認してください。'))}</p>"
 
 
 def cell(item, res):
@@ -119,6 +119,10 @@ def replace(t, tag, key, body):
 # 同じ形のシリーズ比較（記事・商品の表・記録のファイル）。2026-11-28 にアークテリクスを追加
 SERIES = [("basketball-shoes", "basket_items.json", "basket_prices_last.json", "バッシュ比較"),
           ("arcteryx-jackets", "arcteryx_items.json", "arcteryx_prices_last.json", "アークテリクス比較")]
+# gen_series.py で作る記事（商品の表は bot/data/<記事名>_items.json）。2026-11-28 に追加
+SERIES += [(n, f"{n}_items.json", f"{n}_prices_last.json", lab) for n, lab in (
+    ("christmas-cake", "クリスマスケーキ比較"), ("drum-washer", "ドラム式洗濯機比較"), ("tv-makers", "テレビ比較"),
+    ("down-jackets", "ダウンジャケット比較"), ("asics-onitsuka", "アシックス・オニツカ比較"))]
 
 
 def main():

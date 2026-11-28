@@ -1,0 +1,82 @@
+[
+ {
+  "key": "letao",
+  "rakuten": {
+   "code": "letao:10001103",
+   "shop": "ルタオ 楽天市場店"
+  },
+  "yahoo": {
+   "code": "letao_n437",
+   "shop": "ルタオ公式 Yahoo!店",
+   "queries": [
+    "ルタオ ドゥーブルフロマージュと選べるクリスマスケーキ 2個",
+    "ルタオ クリスマスケーキ 2026"
+   ]
+  },
+  "note": "お届け日・予約の締め切りは、お店のページで確認してください。"
+ },
+ {
+  "key": "lamaison",
+  "rakuten": {
+   "code": "la-maison-online:10000031",
+   "shop": "ラ・メゾン 楽天市場店"
+  },
+  "yahoo": {
+   "code": "la-maison-online_m000852",
+   "shop": "ラ・メゾン Yahoo!店",
+   "queries": [
+    "ラ・メゾン フルーツタルト 直径14cm",
+    "ラ・メゾン フルーツタルト ケーキ タルト 14cm"
+   ]
+  },
+  "note": "お届け日・予約の締め切りは、お店のページで確認してください。"
+ },
+ {
+  "key": "lafamille",
+  "rakuten": {
+   "code": "lafamille:10000383",
+   "shop": "ラ・ファミーユ 楽天市場店"
+  },
+  "yahoo": {
+   "code": "lafamille_xmas-montblanc5",
+   "shop": "ラ・ファミーユ Yahoo!店",
+   "queries": [
+    "ラ・ファミーユ クリスマスケーキ モンブラン 5号",
+    "ラ・ファミーユ モンブラン 5号 渋皮 栗"
+   ]
+  },
+  "note": "お届け日・予約の締め切りは、お店のページで確認してください。"
+ },
+ {
+  "key": "tenshi",
+  "rakuten": {
+   "code": "tenshi-okurimono:10001315",
+   "shop": "天使のおくりもの 楽天市場店"
+  },
+  "yahoo": {
+   "code": "tenshi-okurimono_te036",
+   "shop": "天使のおくりもの Yahoo!店",
+   "queries": [
+    "天使のおくりもの クリスマスケーキ 生チョコ トルテ 5号",
+    "天使のおくりもの クリスマスケーキ チョコ ケーキ"
+   ]
+  },
+  "note": "お届け日・予約の締め切りは、お店のページで確認してください。"
+ },
+ {
+  "key": "cozy",
+  "rakuten": {
+   "code": "cozycorner:10002408",
+   "shop": "銀座コージーコーナー 楽天市場店"
+  },
+  "yahoo": {
+   "code": "cozycorner_xas5",
+   "shop": "銀座コージーコーナー Yahoo!店",
+   "queries": [
+    "銀座コージーコーナー 6つのクリスマスアソート",
+    "銀座コージーコーナー クリスマスケーキ 2026"
+   ]
+  },
+  "note": "お届け日・予約の締め切りは、お店のページで確認してください。"
+ }
+]
