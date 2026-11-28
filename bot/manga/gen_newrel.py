@@ -278,9 +278,16 @@ VC_Y = "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=8927
 
 def series_kw(title):
     """巻数・特装版などを除いたシリーズ名（ストアの検索用）。"""
-    t = re.sub(r"【.*?】|\[.*?\]|特装版.*$|限定版.*$|小冊子付き.*$|[（(]\s*\d+\s*[）)]|[\s　]+\d+\s*$|\d+\s*巻\s*$", "", title).strip()
+    t = title
+    for _ in range(3):   # 「35巻 特装版」のように重なる場合があるので、変わらなくなるまで（2026-11-29 全ボタン点検）
+        n = re.sub(r"【.*?】|\[.*?\]|特装版.*$|限定版.*$|小冊子付き.*$|[（(]\s*\d+\s*巻?\s*[）)]|[\s　]+\d+\s*$|\d+\s*巻\s*$", "", t).strip()
+        if n == t:
+            break
+        t = n
     t = re.sub(r"愛蔵版|新装版|完全版|文庫版", "", t).strip()   # 版の名前を入れると検索が0件になる（2026-11-28 全ボタン点検）
-    t = re.split(r"[〜～]", t)[0].strip(" 　")
+    m = re.search(r"[〜～]([^〜～]*)", t)
+    if m and len(m[1].strip()) >= 3:   # 副題だけを落とす。「ぬ～べ～」のような名前の中の短い波線は残す
+        t = t[:m.start()].strip(" 　") or t
     return t or title
 
 
