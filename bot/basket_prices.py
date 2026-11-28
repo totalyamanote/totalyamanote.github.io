@@ -86,7 +86,7 @@ def stars(res):
 
 def button_label(item, key, shop_label):
     """ZOZOTOWNのYahoo!店の商品は、行き先が分かる名前にする。"""
-    return "ZOZOTOWN（Yahoo!店）" if key == "y" and item["yahoo"]["code"].startswith("zozo_") else shop_label
+    return "ZOZOTOWN" if key == "y" and item["yahoo"]["code"].startswith("zozo_") else shop_label
 
 
 def block(item, res, stamp):
