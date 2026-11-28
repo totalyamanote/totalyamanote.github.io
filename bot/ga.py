@@ -4,6 +4,7 @@
 - 手元：gen_hub.run_all() の最後
 - クラウド：daily.yml・manga.yml の SEO点検の前
 広告リンク（rel に sponsored を含むリンク）のクリックを `affiliate_click` イベント（店・リンク先・ページ）として送る。
+サイト内の検索は `search` イベント（検索した言葉）として送る。
 使い方：python bot/ga.py [サイトのフォルダ（省略時はリポジトリ直下）]
 """
 import glob
@@ -28,7 +29,10 @@ SNIPPET = (
     "s=/rakuten/.test(h)?'楽天':/amazon\\.co\\.jp/.test(h)?'Amazon':/pid=892746726/.test(h)?'ブックライブ':/valuecommerce/.test(h)?'Yahoo!':/a8mat=4BGK83\\+E39C6Q\\+4J34/.test(h)?'ゲオ':/a8\\.net/.test(h)?'A8':/linksynergy/.test(h)?'リンクシェア':'その他';"
     "var hs=document.querySelectorAll('h2,h3'),hd='',hid='';for(var i=0;i<hs.length;i++){if(hs[i].compareDocumentPosition(a)&4){hd=hs[i].textContent.trim().slice(0,40);if(hs[i].id)hid=hs[i].id}}"
     "var nm=a.querySelector('.zn,.nm,.pn'),br=a.querySelector('.zb'),rk=a.querySelector('.zrk,.rkn,.rkb'),it=(nm?nm.textContent:'').trim().slice(0,60);"
-    "gtag('event','affiliate_click',{store:s,link_url:h.slice(0,100),page_path:location.pathname,section:sec&&sec.id?sec.id:hid,heading:hd,content_group:cg,item_title:it||document.title.split('｜')[0].slice(0,60),item_brand:br?br.textContent.trim().slice(0,40):'',rank:rk?rk.textContent.trim().slice(0,3):''})},true);</script><!--/ga4-->"
+    "gtag('event','affiliate_click',{store:s,link_url:h.slice(0,100),page_path:location.pathname,section:sec&&sec.id?sec.id:hid,heading:hd,content_group:cg,item_title:it||document.title.split('｜')[0].slice(0,60),item_brand:br?br.textContent.trim().slice(0,40):'',rank:rk?rk.textContent.trim().slice(0,3):''})},true);"
+    # サイト内の検索（打ち終わって1.5秒後に、検索した言葉を送る。2026-11-29 坂田さん「全部計測できるように」）
+    "document.addEventListener('input',function(e){var i=e.target;if(!i||i.type!=='search')return;clearTimeout(window.__sq);window.__sq=setTimeout(function(){var v=(i.value||'').trim().slice(0,60);"
+    "if(v.length>=2&&v!==window.__lq){window.__lq=v;gtag('event','search',{search_term:v,page_path:location.pathname})}},1500)},true);</script><!--/ga4-->"
 )
 # 上のメニュー：スマホで「メニュー」の文字が縦につぶれないように（2026-11-27）
 HDRFIX = ("<style id=hdrfix>header.hbar .hdrop{flex:none}header.hbar .hdrop>summary{white-space:nowrap}header.hbar .hsecbtn{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}"
