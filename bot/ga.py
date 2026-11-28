@@ -39,6 +39,9 @@ HDRFIX = ("<style id=hdrfix>header.hbar .hdrop{flex:none}header.hbar .hdrop>summ
           "@media (max-width:420px){header.hbar{gap:5px;flex-wrap:nowrap}header.hbar .hlogo{font-size:16px;gap:5px}header.hbar .hlogo img{width:32px;height:32px}"
           "header.hbar .hsecbtn{margin-left:0;padding:5px 6px}header.hbar .hdrop>summary{padding:8px 9px;gap:4px}}</style>")
 FIXPAT = re.compile(r"<style id=hdrfix>.*?</style>", re.S)
+# 小さい元画像を引き伸ばさない（登場人物の画像・小さいロゴ。2026-11-29 坂田さん「画像サイズ 粗さ 全部対応」）
+IMGFIX = ("<style id=imgfix>.vcast img,.ch img.cp,.relg img[src*='img/stores/']{object-fit:scale-down!important}</style>")
+IMGPAT = re.compile(r"<style id=imgfix>.*?</style>", re.S)
 LOGOALT = re.compile(r"(img/brand/logo_v\d+\.png'[^>]*?)alt=''")   # ロゴ画像の説明文（検索と読み上げ向け）
 PAT = re.compile(r"<!--ga4-->.*?<!--/ga4-->", re.S)
 
@@ -61,7 +64,7 @@ def apply(root=".", only=None):
         t = Path(p).read_text(encoding="utf-8")
         if "</head>" not in t:
             continue
-        t2 = og.swap(root, p, FIXPAT.sub("", PAT.sub("", LOGOALT.sub(r"\1alt='やまのて'", t))).replace("</head>", HDRFIX + SNIPPET + "</head>", 1))
+        t2 = og.swap(root, p, IMGPAT.sub("", FIXPAT.sub("", PAT.sub("", LOGOALT.sub(r"\1alt='やまのて'", t)))).replace("</head>", HDRFIX + IMGFIX + SNIPPET + "</head>", 1))
         if t2 != t:
             Path(p).write_text(t2, encoding="utf-8")
             n += 1
