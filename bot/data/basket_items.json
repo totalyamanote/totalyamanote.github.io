@@ -102,5 +102,72 @@
     "ナイキ ジャ 4 EP"
    ]
   }
+ },
+ {
+  "key": "af1",
+  "yahoo": {
+   "code": "locondo-shopping_ni1757bm081313",
+   "shop": "LOCOMALL（ロコモール）",
+   "queries": [
+    "ナイキ NIKE Air Force 1 Low '07 エアフォース1 '07 メンズ スニーカー",
+    "ナイキ エアフォース1 07 ロコモール"
+   ]
+  }
+ },
+ {
+  "key": "dunk",
+  "yahoo": {
+   "code": "zozo_94945147",
+   "shop": "ZOZOTOWN（ABC-MART GRAND STAGE）",
+   "queries": [
+    "ナイキ DUNK LOW RETRO ダンク LOW レトロ MHF5441",
+    "ダンク LOW レトロ"
+   ]
+  }
+ },
+ {
+  "key": "forum",
+  "rakuten": {
+   "code": "abc-mart:10145487",
+   "shop": "ABC-MART"
+  },
+  "yahoo": {
+   "code": "abc-martnet_6982740001044",
+   "shop": "ABC-MART",
+   "queries": [
+    "ADIDAS FORUM LOW CL KJ3481",
+    "アディダス FORUM LOW CL フォーラム ロー"
+   ]
+  }
+ },
+ {
+  "key": "allstar",
+  "rakuten": {
+   "code": "abc-mart:10145790",
+   "shop": "ABC-MART"
+  },
+  "yahoo": {
+   "code": "abc-martnet_7041590001011",
+   "shop": "ABC-MART",
+   "queries": [
+    "コンバース ALL STAR HI 31316881",
+    "コンバース ALL STAR HI オールスター HI"
+   ]
+  }
+ },
+ {
+  "key": "bb550",
+  "rakuten": {
+   "code": "supersportsxebio:21173001",
+   "shop": "スーパースポーツゼビオ"
+  },
+  "yahoo": {
+   "code": "supersportsxebio_10765183701",
+   "shop": "スーパースポーツゼビオ",
+   "queries": [
+    "BB550PB1",
+    "ニューバランス BB550 PB1"
+   ]
+  }
  }
 ]
