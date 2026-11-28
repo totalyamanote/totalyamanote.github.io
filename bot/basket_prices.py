@@ -136,7 +136,7 @@ SERIES = [("basketball-shoes", "basket_items.json", "basket_prices_last.json", "
 # gen_series.py で作る記事（商品の表は bot/data/<記事名>_items.json）。2026-11-28 に追加
 SERIES += [(n, f"{n}_items.json", f"{n}_prices_last.json", lab) for n, lab in (
     ("christmas-cake", "クリスマスケーキ比較"), ("drum-washer", "ドラム式洗濯機比較"), ("tv-makers", "テレビ比較"),
-    ("down-jackets", "ダウンジャケット比較"), ("ladies-down-jackets", "レディースダウン比較"), ("asics-onitsuka", "アシックス・オニツカ比較"))]
+    ("down-jackets", "ダウンジャケット比較"), ("ladies-down-jackets", "レディースダウン比較"), ("ladies-sneakers", "レディーススニーカー比較"), ("asics-onitsuka", "アシックス・オニツカ比較"))]
 
 
 def main():
