@@ -1,5 +1,5 @@
 {
- "at": "2026/11/29 07:22",
+ "at": "2026/11/29 07:53",
  "items": {
   "letao": {
    "r": {
@@ -37,8 +37,8 @@
     "price": 4980
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 4980
    }
   },
   "cozy": {
@@ -47,8 +47,8 @@
     "price": 4212
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 4212
    }
   }
  }
