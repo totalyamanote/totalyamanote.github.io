@@ -52,25 +52,25 @@
   }
  },
  {
-  "key": "lebron",
-  "rakuten": {
-   "code": "washinsp:10011943",
-   "shop": "和信スポーツ"
-  },
-  "yahoo": {
-   "code": "washinsp_iq9845-100",
-   "shop": "和信スポーツ",
-   "queries": [
-    "IQ9845-100",
-    "ナイキ レブロン ウィットネス 10"
-   ]
-  }
- },
- {
   "key": "lebron24",
   "rakuten": {
    "code": "shoesnuts:10046122",
    "shop": "シューズナッツ"
+  }
+ },
+ {
+  "key": "luka",
+  "rakuten": {
+   "code": "washinsp:10011891",
+   "shop": "和信スポーツ"
+  },
+  "yahoo": {
+   "code": "washinsp_hv8087-600",
+   "shop": "和信スポーツ",
+   "queries": [
+    "ジョーダン ルカ 5 PF レーザーフューシャ HV8087-600",
+    "HV8087-600"
+   ]
   }
  },
  {
