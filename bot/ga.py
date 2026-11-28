@@ -47,11 +47,11 @@ def _ogcard():
     return m
 
 
-def apply(root="."):
+def apply(root=".", only=None):
     n = 0
     og = _ogcard()
     files = glob.glob(os.path.join(root, "*.html")) + glob.glob(os.path.join(root, "articles", "*.html")) + glob.glob(os.path.join(root, "compare", "*.html")) + glob.glob(os.path.join(root, "video", "**", "*.html"), recursive=True) + glob.glob(os.path.join(root, "manga", "**", "*.html"), recursive=True) + glob.glob(os.path.join(root, "game", "**", "*.html"), recursive=True) + glob.glob(os.path.join(root, "fashion", "*.html")) + glob.glob(os.path.join(root, "furusato", "*.html")) + glob.glob(os.path.join(root, "instagram", "*.html"))
-    for p in files:
+    for p in (only or files):
         if os.path.basename(p).startswith("google"):
             continue
         t = Path(p).read_text(encoding="utf-8")
