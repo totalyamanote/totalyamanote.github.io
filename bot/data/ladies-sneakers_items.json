@@ -40,25 +40,29 @@
   "note": "色とサイズごとの在庫は、お店のページで確認してください。"
  },
  {
-  "key": "af1",
+  "key": "revolution8",
   "rakuten": {
-   "code": "stylife:15992238",
-   "shop": "Rakuten Fashion（アーバンリサーチ）"
+   "code": "abc-mart:10148315",
+   "shop": "ABC-MART楽天市場店"
+  },
+  "yahoo": {
+   "code": "zozo_107744959",
+   "shop": "ZOZOTOWN Yahoo!店",
+   "queries": [
+    "レボリューション 8 プリント WIR0208",
+    "NIKE W REVOLUTION 8 PRINT"
+   ]
   },
   "note": "色とサイズごとの在庫は、お店のページで確認してください。"
  },
  {
-  "key": "maryquant",
-  "rakuten": {
-   "code": "stylife:15061268",
-   "shop": "Rakuten Fashion（フリークス ストア）"
-  },
+  "key": "xtwhisper",
   "yahoo": {
-   "code": "zozo_92626695",
+   "code": "zozo_102544890",
    "shop": "ZOZOTOWN Yahoo!店",
    "queries": [
-    "マリークワント クロスコード バレエ スニーカー",
-    "MARY QUANT PUBLUX スニーカー"
+    "サロモン XT-WHISPER「23.5cm〜24.5cm展開」",
+    "SALOMON XT-WHISPER レディース"
    ]
   },
   "note": "色とサイズごとの在庫は、お店のページで確認してください。"

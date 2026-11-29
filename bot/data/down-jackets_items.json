@@ -16,12 +16,18 @@
   "note": "色とサイズごとの在庫は、お店のページで確認してください。"
  },
  {
-  "key": "moncler",
-  "official": {
-   "yen": 326700,
-   "url": "https://www.moncler.com/ja-jp/men/outerwear/short-down-jackets/moncler-maya-hooded-short-down-jacket-black-L20911A5360068950999.html",
-   "label": "モンクレール公式で見る",
-   "date": "11/29"
+  "key": "taion",
+  "rakuten": {
+   "code": "stylifemen:11252602",
+   "shop": "Rakuten Fashion（サニーレーベル）"
+  },
+  "yahoo": {
+   "code": "zozo_109760120",
+   "shop": "ZOZOTOWN Yahoo!店",
+   "queries": [
+    "TAION Sonny Label STAND DOWNJACKET",
+    "タイオン サニーレーベル スタンドダウン"
+   ]
   },
   "note": "色とサイズごとの在庫は、お店のページで確認してください。"
  },
