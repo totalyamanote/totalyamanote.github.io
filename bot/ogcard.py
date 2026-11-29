@@ -129,7 +129,27 @@ def _first_photos(t, rows):
 # 一覧ページの2段目より下は、画面に近づくまで描かない・写真も読まない
 LISTCSS = ("<style id=listcss>main>div.pg~div.pg,main>div.zg~div.zg,main>div.gg~div.gg,main>div.ngrid~div.ngrid,main>div.ngrid~div.grid"
            "{content-visibility:auto;contain-intrinsic-size:auto 800px}</style>")
-PC = re.compile(r"<link rel=preconnect data-pc href='[^']*'>")
+PC = re.compile(r"<link rel=preconnect data-pc href='[^']*'>|<link rel=preload data-pc as=image [^>]*>")
+
+
+def _hero_only(t):
+    """比較記事：上の大きい画像だけを先に取りに行き、ほかの写真はあとで読む。返り値は (ページ, 先読みの指定)。"""
+    hero = next((m.group(0) for m in IMG.finditer(t) if "mhero" in m.group(0) and "srcset=" in m.group(0)), None)
+    if not hero:
+        return None, ""
+
+    def fix(m):
+        tag = m.group(0)
+        if "mhero" in tag:
+            tag = re.sub(r""" loading=(['"]?)lazy\1""", "", tag)
+            return tag if "fetchpriority" in tag else tag[:-1].rstrip("/") + " fetchpriority=high>"
+        if "brand/logo" in tag:
+            return tag
+        tag = tag.replace(" fetchpriority=high", "")
+        return tag if "loading=" in tag else tag[:-1].rstrip("/") + " loading=lazy>"
+    ss = re.search(r"srcset='([^']*)' sizes='([^']*)'", hero)
+    pre = f"<link rel=preload data-pc as=image imagesrcset='{ss.group(1)}' imagesizes='{ss.group(2)}' fetchpriority=high>" if ss else ""
+    return IMG.sub(fix, t), pre
 
 
 def light(t, rel, root):
@@ -151,7 +171,12 @@ def light(t, rel, root):
         t = re.sub(r"(background-image:url\('https://item-shopping\.c\.yimg\.jp/i)/n/", r"\1/l/", t)
         css = LTCSS + READ
     else:
-        t = _first_photos(t, 3 if rel.startswith("fashion/") else 2)   # 最初の1段分
+        pre = ""
+        art = _hero_only(t) if rel.startswith("articles/") else (None, "")
+        if art[0] is not None:
+            t, pre = art
+        else:
+            t = _first_photos(t, 3 if rel.startswith("fashion/") else 2)   # 最初の1段分
         if not rel.startswith("articles/"):
             css = LISTCSS + READ
         hosts = []   # 最初の写真がほかのサーバーにあるときは、先につないでおく
@@ -159,7 +184,7 @@ def light(t, rel, root):
             m = re.search(r"""src=['"](https://(?:item-shopping\.c\.yimg\.jp|thumbnail\.image\.rakuten\.co\.jp))/""", tag)
             if m and m.group(1) not in hosts:
                 hosts.append(m.group(1))
-        css = "".join(f"<link rel=preconnect data-pc href='{h}'>" for h in hosts) + css
+        css = pre + "".join(f"<link rel=preconnect data-pc href='{h}'>" for h in hosts) + css
     return t.replace("</head>", css + "</head>", 1)
 
 
