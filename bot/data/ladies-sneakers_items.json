@@ -16,61 +16,49 @@
   "note": "色とサイズごとの在庫は、お店のページで確認してください。"
  },
  {
-  "key": "ozgaia",
+  "key": "grandmule",
   "rakuten": {
-   "code": "adidas:10194632",
+   "code": "adidas:10239418",
    "shop": "アディダス公式 楽天市場店"
   },
   "yahoo": {
-   "code": "zozo_108960722",
+   "code": "zozo_111010773",
    "shop": "ZOZOTOWN Yahoo!店",
    "queries": [
-    "adidas オズガイア 厚底スニーカー",
-    "アディダス オズガイア IG6045"
+    "グランドコート ミュール JS4997",
+    "アディダス グランドコート ミュール"
    ]
   },
   "note": "色とサイズごとの在庫は、お店のページで確認してください。"
  },
  {
-  "key": "excee",
+  "key": "mexico66",
   "rakuten": {
-   "code": "supersportsxebio:10667345",
-   "shop": "スーパースポーツゼビオ 楽天市場店"
-  },
-  "yahoo": {
-   "code": "supersportsxebio_10727116001",
-   "shop": "SuperSportsXEBIO Yahoo!店",
-   "queries": [
-    "CD5432-003",
-    "ナイキ レディース エアマックス エクシー ブラック CD5432-003"
-   ]
+   "code": "onitsukatiger:10000343",
+   "shop": "オニツカタイガー公式ショップ（Rakuten Fashion）"
   },
   "note": "色とサイズごとの在庫は、お店のページで確認してください。"
  },
  {
-  "key": "skyhand",
+  "key": "af1",
   "rakuten": {
-   "code": "asicsonline:10007390",
-   "shop": "アシックス公式ストア楽天市場店"
-  },
-  "yahoo": {
-   "code": "zozo_108211611",
-   "shop": "ZOZOTOWN Yahoo!店",
-   "queries": [
-    "アシックス スニーカー SKYHAND OG スカイハンド オージー レディース メンズ",
-    "ASICS SKYHAND OG"
-   ]
+   "code": "stylife:15992238",
+   "shop": "Rakuten Fashion（アーバンリサーチ）"
   },
   "note": "色とサイズごとの在庫は、お店のページで確認してください。"
  },
  {
-  "key": "todayful",
+  "key": "maryquant",
+  "rakuten": {
+   "code": "stylife:15061268",
+   "shop": "Rakuten Fashion（フリークス ストア）"
+  },
   "yahoo": {
-   "code": "zozo_84061136",
+   "code": "zozo_92626695",
    "shop": "ZOZOTOWN Yahoo!店",
    "queries": [
-    "TODAYFUL Vibramsole Drawstring Sneakers",
-    "トゥデイフル スニーカー ビブラムソール"
+    "マリークワント クロスコード バレエ スニーカー",
+    "MARY QUANT PUBLUX スニーカー"
    ]
   },
   "note": "色とサイズごとの在庫は、お店のページで確認してください。"
