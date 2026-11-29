@@ -1,31 +1,43 @@
 {
- "at": "2026/11/29 10:23",
+ "at": "2026/11/30 07:23",
  "items": {
   "nb530": {
+   "r": {
+    "state": "none",
+    "price": null
+   },
    "y": {
     "state": "error",
     "price": null
    }
   },
-  "nb740": {
+  "grandmule": {
+   "r": {
+    "state": "none",
+    "price": null
+   },
    "y": {
     "state": "error",
     "price": null
    }
   },
-  "u204l": {
+  "mexico66": {
+   "r": {
+    "state": "ok",
+    "price": 16500
+   }
+  },
+  "revolution8": {
+   "r": {
+    "state": "ok",
+    "price": 5489
+   },
    "y": {
     "state": "error",
     "price": null
    }
   },
-  "nb9060": {
-   "y": {
-    "state": "error",
-    "price": null
-   }
-  },
-  "nb574": {
+  "xtwhisper": {
    "y": {
     "state": "error",
     "price": null

@@ -1,0 +1,35 @@
+{
+ "at": "2026/11/30 07:23",
+ "items": {
+  "nomine": {
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  },
+  "etoll": {
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  },
+  "java": {
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  },
+  "monomart": {
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  },
+  "emma": {
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  }
+ }
+}

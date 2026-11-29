@@ -1,5 +1,5 @@
 {
- "at": "2026/11/29 10:23",
+ "at": "2026/11/30 07:23",
  "items": {
   "sony": {
    "r": {
@@ -21,20 +21,24 @@
     "price": null
    }
   },
-  "regza": {
+  "z870n": {
    "r": {
     "state": "ok",
-    "price": 442424
+    "price": 155500
    },
    "y": {
     "state": "error",
     "price": null
    }
   },
-  "sharp": {
+  "fn2": {
    "r": {
     "state": "ok",
-    "price": 363000
+    "price": 127800
+   },
+   "y": {
+    "state": "error",
+    "price": null
    }
   },
   "hisense": {

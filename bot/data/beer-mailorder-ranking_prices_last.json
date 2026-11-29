@@ -1,0 +1,55 @@
+{
+ "at": "2026/11/30 07:23",
+ "items": {
+  "superdry": {
+   "r": {
+    "state": "ok",
+    "price": 4708
+   },
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  },
+  "premol": {
+   "r": {
+    "state": "ok",
+    "price": 4779
+   },
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  },
+  "kuro": {
+   "r": {
+    "state": "ok",
+    "price": 4748
+   },
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  },
+  "yebisu": {
+   "r": {
+    "state": "ok",
+    "price": 5003
+   },
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  },
+  "ichiban": {
+   "r": {
+    "state": "ok",
+    "price": 5007
+   },
+   "y": {
+    "state": "error",
+    "price": null
+   }
+  }
+ }
+}
