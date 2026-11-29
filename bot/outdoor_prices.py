@@ -1,9 +1,9 @@
-"""アウトドアブランド比較（articles/outdoor-brands-2026.html）の上着の価格を毎朝更新する（2026-11-16 坂田さんOK）。
+"""アウトドアブランド比較（articles/outdoor-brands-2026.html）のアウターの価格を毎朝更新する（2026-11-16 坂田さんOK）。
 
 - 記事の <div class=item>（1ブランド1着）ごとに、楽天ボタンの商品（店:番号）と Yahoo!ボタンの商品（店_商品コード）を API で引き直す。
   同じ型番の商品だけを扱う（リンク先の商品そのものを見るので、別の商品に入れ替わらない）。
-- 書き換える所：実質価格・価格−ポイント・レビュー数、楽天/Yahoo!ボタンの価格、比較表の「2万円以内の上着」の欄（<!--op:店:番号-->〜<!--/op-->）。
-- この記事だけ上限2万円（OPERATING_RULES.md 1章の例外）。楽天の販売価格が2万円を超えた日は、目立たせず「2万円超」と出す。
+- 書き換える所：実質価格・価格−ポイント・レビュー数、楽天/Yahoo!ボタンの価格、比較表の「アウター」の欄（<!--op:店:番号-->〜<!--/op-->）。
+- 価格の上限はない（2026-11-29 坂田さん「2万以内はずそう」）。
 - 見つからない（売り切れ・削除）日は前の表示のまま残し、bot/data/outdoor_prices_last.json に記録する。
 - Amazon ボタンは付けない（同じ型番か確かめられないため）。
 使い方：python3 bot/outdoor_prices.py（クラウドでは daily.yml から。手元では ~/rakuten-affiliate/config.json を読む）
@@ -24,7 +24,6 @@ from yahoo import Yahoo  # noqa: E402
 SITE = Path(os.environ.get("SITE_DIR") or BASE.parent).resolve()
 DATA = Path(os.environ.get("DATA_DIR") or BASE / "data").resolve()
 ART = SITE / "articles" / "outdoor-brands-2026.html"
-CAP = 20000
 esc = html.escape
 
 
@@ -91,10 +90,7 @@ def main():
                 price, rate = int(it["itemPrice"]), int(it.get("pointRate") or 1)
                 pts = price * rate // 100
                 rec["rakuten"] = price
-                over = price > CAP
-                eff = (f"<span class=eff>2万円超（{md}時点）</span>" if over
-                       else f"<span class=eff>✅実質{yen(price - pts)}</span>")
-                b = re.sub(r"<span class=eff>.*?</span>", eff, b, count=1)
+                b = re.sub(r"<span class=eff>.*?</span>", f"<span class=eff>✅実質{yen(price - pts)}</span>", b, count=1)
                 b = re.sub(r"<span class=calc>.*?</span>",
                            f"<span class=calc>価格{yen(price)} − {pts:,}pt（楽天・ポイント{rate}倍）</span>", b, count=1)
                 if it.get("reviewCount"):
@@ -111,10 +107,10 @@ def main():
         log["items"].append(rec)
         return b
 
-    t = re.sub(r"<div class=item>.*?</div></div></div>", fix_item, t, flags=re.S)
+    t = re.sub(r"<div class=item>.*?</p></div></div>", fix_item, t, flags=re.S)
     table_fix = []
     # 比較表の欄：直した商品ブロックの楽天の販売価格を写す
-    for rec_m in re.finditer(r"<div class=item>.*?</div></div></div>", t, re.S):
+    for rec_m in re.finditer(r"<div class=item>.*?</p></div></div>", t, re.S):
         b = rec_m.group(0)
         r = re.search(r"rakuten\.co\.jp%2F([^%]+)%2Fi%2F(\d+)", b)
         e = re.search(r"<span class=eff>(.*?)</span>", b)
@@ -123,19 +119,18 @@ def main():
             continue
         key = f"{r.group(1)}:{r.group(2)}"
         price = int(c.group(1).replace(",", ""))
-        cell = "<span class=c>2万円超</span>" if price > CAP else f"<b>{yen(price)}</b>〜"
+        cell = f"<b>{yen(price)}</b>〜"
         table_fix.append(key)
         t = re.sub(rf"<!--op:{re.escape(key)}-->.*?<!--/op-->", f"<!--op:{key}-->{cell}<!--/op-->", t, count=1, flags=re.S)
-    t = re.sub(r"上着の価格は楽天の販売価格（\d{1,2}/\d{1,2}時点）", f"上着の価格は楽天の販売価格（{md}時点・毎朝更新）", t)
-    t = re.sub(r"上着の価格は楽天の販売価格（\d{1,2}/\d{1,2}時点・毎朝更新）", f"上着の価格は楽天の販売価格（{md}時点・毎朝更新）", t)
+    t = re.sub(r"アウターの価格は楽天の販売価格（\d{1,2}/\d{1,2}時点）", f"アウターの価格は楽天の販売価格（{md}時点・毎朝更新）", t)
+    t = re.sub(r"アウターの価格は楽天の販売価格（\d{1,2}/\d{1,2}時点・毎朝更新）", f"アウターの価格は楽天の販売価格（{md}時点・毎朝更新）", t)
     if t != orig:
         ART.write_text(t, encoding="utf-8")
     DATA.mkdir(parents=True, exist_ok=True)
     (DATA / "outdoor_prices_last.json").write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
     miss = [x["name"] for x in log["items"] if not x["rakuten"]]
-    over = [x["name"] for x in log["items"] if (x["rakuten"] or 0) > CAP]
     print(f"アウトドア比較：{len(log['items'])}着を確認・表{len(table_fix)}欄"
-          + (f"・楽天で見つからない {len(miss)}" if miss else "") + (f"・2万円超 {len(over)}" if over else ""))
+          + (f"・楽天で見つからない {len(miss)}" if miss else ""))
 
 
 if __name__ == "__main__":
