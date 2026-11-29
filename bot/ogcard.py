@@ -206,9 +206,34 @@ def photos(t):
     return IMG.sub(lambda m: sharp_src(m.group(0)), TABLES.apply(t))
 
 
+# ダークモードは使わない（2026-11-29 坂田さん「ダークモード不要」）。携帯が暗い画面の設定でも、同じ明るい画面で出す。
+DARK = re.compile(r"@media\s*\(\s*prefers-color-scheme\s*:\s*dark\s*\)\s*\{")
+LIGHTMETA = '<meta name=color-scheme content="only light">'
+
+
+def nodark(t):
+    """暗い画面向けの指定を外し、ブラウザにも自動で暗くしないよう伝える。何度実行しても同じ。"""
+    while True:
+        m = DARK.search(t)
+        if not m:
+            break
+        depth, i = 1, m.end()
+        while i < len(t) and depth:
+            depth += {"{": 1, "}": -1}.get(t[i], 0)
+            i += 1
+        if depth:   # 閉じかっこが合わないときは触らない
+            break
+        t = t[:m.start()] + t[i:]
+    if LIGHTMETA not in t:
+        head = re.search(r"<head(?:\s[^>]*)?>", t)
+        at = head.end() if head else t.index("</head>")
+        t = t[:at] + LIGHTMETA + t[at:]
+    return t
+
+
 def swap(root, path, t):
     rel = Path(path).resolve().relative_to(Path(root).resolve()).as_posix()
-    t = light(photos(LT.sub("", t)), rel, root)
+    t = nodark(light(photos(LT.sub("", t)), rel, root))
     card = Path(root) / "img" / "og" / (rel[:-5].replace("/", "__") + ".jpg")
     t = SIZE.sub("", t)
     m = OG.search(t)
