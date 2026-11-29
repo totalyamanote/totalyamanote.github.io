@@ -49,7 +49,7 @@ TABLES = _tables()
 # ---- トップページを携帯で速く（2026-11-29 坂田さん「携帯の速さ ひゃくてんにして」） ----
 # 写真は画面の大きさに合う軽い版をブラウザが選ぶ（小さい画面300・きれいな画面500・大きい画面800）。引き伸ばしはしない。
 LT = re.compile(r" data-lt srcset='[^']*' sizes='[^']*'")
-LTCSS = "<style id=ltcss>main>section{content-visibility:auto;contain-intrinsic-size:auto 900px}</style>"
+LTCSS = "<style id=ltcss>main>section{content-visibility:auto;contain-intrinsic-size:auto 900px}#daily,#articles,#fashion{scroll-margin-top:64px}</style>"
 RAKU = re.compile(r"""src=(['"])(https://thumbnail\.image\.rakuten\.co\.jp/[^'" >?]+)\?_ex=\d+x\d+\1""")
 YAHOO = re.compile(r"""src=(['"])(https://item-shopping\.c\.yimg\.jp/i)/n/([^'" >?]+)\1""")
 
@@ -76,8 +76,8 @@ def light(t):
     # 特集の小さい写真（背景。表示は横100〜134）
     t = re.sub(r"(background-image:url\('https://thumbnail\.image\.rakuten\.co\.jp/[^'?]+\?_ex=)\d+x\d+", r"\g<1>400x400", t)
     t = re.sub(r"(background-image:url\('https://item-shopping\.c\.yimg\.jp/i)/n/", r"\1/l/", t)
-    if "id=ltcss" not in t:
-        t = t.replace("</head>", LTCSS + "</head>", 1)
+    t = re.sub(r"<style id=ltcss>.*?</style>", "", t)   # 中身を直したときに入れ替える
+    t = t.replace("</head>", LTCSS + "</head>", 1)
     return t
 
 
