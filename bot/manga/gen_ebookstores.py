@@ -105,7 +105,7 @@ def build():
             f"<h2>ストアごとの特徴</h2>{secs}"
             f"<h2>どこで読むか迷ったら</h2><p>読みたい作品が決まっているなら、まずその作品が「無料で読めるストア」から試すのがおすすめです。"
             f"いま1巻が無料の作品は「<a href='theme/free-now.html'>いま無料で読めるマンガ</a>」、これから出る新刊は「<a href='new-releases.html'>新刊の発売日カレンダー</a>」にまとめています。</p>")
-    ld = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc, "dateModified": d["checked"],
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc, "datePublished": "2026-11-14", "image": ["https://totalyamanote.jp/img/og/manga__store-compare.jpg"], "dateModified": d["checked"],
           "url": "https://totalyamanote.jp/manga/store-compare.html", "inLanguage": "ja",
           "author": {"@type": "Person", "name": "やまのて管理人", "url": "https://totalyamanote.jp/about.html"},
           "publisher": {"@type": "Organization", "name": "やまのて", "logo": {"@type": "ImageObject", "url": "https://totalyamanote.jp/img/brand/logo_400.png"}},

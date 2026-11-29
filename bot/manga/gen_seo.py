@@ -30,6 +30,22 @@ def pages():
         yield rel, f
 
 
+def content_hash(t):
+    """見た目の指定や計測のタグを除いた、題名と本文の中身。"""
+    title = "".join(re.findall(r"<title>.*?</title>", t, re.S))
+    body = t[t.find("<body"):] if "<body" in t else t[t.find("</head>"):]
+    body = re.sub(r"<(script|style)\b.*?</\1>|<!--.*?-->", " ", body, flags=re.S)
+    links = " ".join(re.findall(r"""<a\b[^>]*?href=["']?([^"' >]+)""", body))
+    text = " ".join(re.sub(r"<[^>]+>", " ", body).split())
+    return hashlib.md5((title + text + links).encode()).hexdigest()
+
+
+def page_date(t, today):
+    """はじめて記録するページは、ページに書いてある更新日を使う。"""
+    d = re.findall(r'"date(?:Modified|Published)": ?"(\d{4}-\d\d-\d\d)', t) + re.findall(r"更新日：(\d{4}-\d\d-\d\d)", t)
+    return max((x for x in d if x <= today), default=today)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-ping", action="store_true")
@@ -39,10 +55,18 @@ def main():
     st["indexnow_key"] = key
     (SITE / f"{key}.txt").write_text(key, encoding="utf-8")
     hashes = st.get("hashes", {})
+    mods = st.setdefault("lastmod", {})   # ページ → [中身の印, 中身が変わった日]（2026-11-29。毎回ぜんぶ今日の日付にしない）
     urls, changed = [], []
     for rel, f in pages():
         loc = BASE + ("" if rel == "index.html" else rel)
-        lastmod = datetime.date.fromtimestamp(f.stat().st_mtime).isoformat()
+        t = f.read_text(encoding="utf-8")
+        ch, today = content_hash(t), datetime.date.today().isoformat()
+        old = mods.get(rel)
+        if not old:
+            mods[rel] = [ch, page_date(t, today)]
+        elif old[0] != ch:
+            mods[rel] = [ch, today]
+        lastmod = mods[rel][1]
         pri = "1.0" if rel == "index.html" else ("0.8" if rel.startswith(("articles/", "manga/index", "sale")) else "0.6")
         urls.append(f"<url><loc>{loc}</loc><lastmod>{lastmod}</lastmod><priority>{pri}</priority></url>")
         h = hashlib.md5(f.read_bytes()).hexdigest()

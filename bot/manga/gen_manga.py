@@ -554,12 +554,13 @@ def work_page(w, works=None):
     rt = f"★{w['rating']}（{w['reviews']}件）。" if w.get("rating") else ""
     hk = re.sub(r"[\U0001F000-\U0001FFFF\u2600-\u27BF\uFE0F]", "", w.get("hook") or "").strip().rstrip("。")
     if w.get("free_ongoing"):
-        ptitle = f"『{title}』{w.get('free_label', '')}" + ("" if (w.get('free_store_name', '') in w.get('free_label', '')) else f"（{w.get('free_store_name', '')}）") + "｜漫画を無料で読む方法・あらすじ"
-        pdesc = f"『{title}』{al}は{w.get('free_store_name', '')}で{w.get('free_label', '')}（キャンペーン中）。{rt}{hk + ('' if hk[-1:] in '？！?!' else '。') if hk else ''}続きの巻を読めるストア、あらすじ・登場人物・読者の声もまとめています。"
+        ptitle = f"『{title}』{w.get('free_label', '')}" + ("" if (w.get('free_store_name', '') in w.get('free_label', '')) else f"（{w.get('free_store_name', '')}）") + "｜漫画の無料試し読み・あらすじ"
+        lab = w.get('free_label', '').replace(f"（{w.get('free_store_name', '')}）", "")   # 店の名前を2回書かない
+        pdesc = f"『{title}』{al}は{w.get('free_store_name', '')}で{lab}（キャンペーン中・無料で試し読み）。{rt}{hk + ('' if hk[-1:] in '？！?!' else '。') if hk else ''}続きの巻を読めるストア、あらすじ・登場人物・読者の声もまとめています。"
     elif dl is not None:
         dd = datetime.date.fromisoformat(w["free_until"])
         # 検索結果（スマホは30字前後で切れる）で、期限が先に見えるように：作品名→期限→内容
-        ptitle = f"『{title}』1巻無料は{dd.month}/{dd.day}まで｜漫画を無料で読む方法・あらすじ"
+        ptitle = f"『{title}』1巻無料は{dd.month}/{dd.day}まで｜漫画の無料試し読み・あらすじ"
         pdesc = f"『{title}』{al}は1巻が{dd.month}/{dd.day}（{'月火水木金土日'[dd.weekday()]}）まで無料。{rt}{hk + ('' if hk[-1:] in '？！?!' else '。') if hk else ''}あらすじ・登場人物・連載期間・読者の声もまとめています。"
     else:
         ptitle = f"『{title}』漫画を無料で読む方法｜あらすじ・登場人物・連載期間"

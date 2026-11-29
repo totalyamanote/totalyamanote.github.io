@@ -231,9 +231,20 @@ def nodark(t):
     return t
 
 
+# 検索結果やおすすめ欄で、写真を大きく出してよいとGoogleに伝える（2026-11-29 坂田さん「SEO対策ばっちりしといて」）。
+BIGIMG = '<meta name=robots content="max-image-preview:large">'
+
+
+def big_preview(t):
+    """検索に出さない指定などがすでにあるページはそのまま。何度実行しても同じ。"""
+    if re.search(r"""<meta[^>]*name=["']?robots\b""", t) or LIGHTMETA not in t:
+        return t
+    return t.replace(LIGHTMETA, LIGHTMETA + BIGIMG, 1)
+
+
 def swap(root, path, t):
     rel = Path(path).resolve().relative_to(Path(root).resolve()).as_posix()
-    t = nodark(light(photos(LT.sub("", t)), rel, root))
+    t = big_preview(nodark(light(photos(LT.sub("", t)), rel, root)))
     card = Path(root) / "img" / "og" / (rel[:-5].replace("/", "__") + ".jpg")
     t = SIZE.sub("", t)
     m = OG.search(t)
