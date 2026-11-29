@@ -126,6 +126,12 @@ def _first_photos(t, rows):
     return "".join(out) + t[last:]
 
 
+# 一覧ページの2段目より下は、画面に近づくまで描かない・写真も読まない
+LISTCSS = ("<style id=listcss>main>div.pg~div.pg,main>div.zg~div.zg,main>div.gg~div.gg,main>div.ngrid~div.ngrid,main>div.ngrid~div.grid"
+           "{content-visibility:auto;contain-intrinsic-size:auto 800px}</style>")
+PC = re.compile(r"<link rel=preconnect data-pc href='[^']*'>")
+
+
 def light(t, rel, root):
     def one(m):
         tag = m.group(0)
@@ -137,7 +143,7 @@ def light(t, rel, root):
         end, ss, sizes = got
         return tag[:end] + f" data-lt srcset='{ss}' sizes='{sizes}'" + tag[end:]
     t = IMG.sub(one, t)
-    t = re.sub(r"<style id=(?:ltcss|readfix)>.*?</style>", "", t)   # 中身を直したときに入れ替える
+    t = PC.sub("", re.sub(r"<style id=(?:ltcss|readfix|listcss)>.*?</style>", "", t))   # 中身を直したときに入れ替える
     css = READ
     if rel == "index.html":
         # 特集の小さい写真（背景。表示は横100〜134）
@@ -146,6 +152,14 @@ def light(t, rel, root):
         css = LTCSS + READ
     else:
         t = _first_photos(t, 3 if rel.startswith("fashion/") else 2)   # 最初の1段分
+        if not rel.startswith("articles/"):
+            css = LISTCSS + READ
+        hosts = []   # 最初の写真がほかのサーバーにあるときは、先につないでおく
+        for tag in re.findall(r"<img\b[^>]*fetchpriority=high[^>]*>", t):
+            m = re.search(r"""src=['"](https://(?:item-shopping\.c\.yimg\.jp|thumbnail\.image\.rakuten\.co\.jp))/""", tag)
+            if m and m.group(1) not in hosts:
+                hosts.append(m.group(1))
+        css = "".join(f"<link rel=preconnect data-pc href='{h}'>" for h in hosts) + css
     return t.replace("</head>", css + "</head>", 1)
 
 
