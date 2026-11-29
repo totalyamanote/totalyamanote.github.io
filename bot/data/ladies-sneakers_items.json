@@ -1,6 +1,10 @@
 [
  {
   "key": "nb530",
+  "rakuten": {
+   "code": "stylife:15988582",
+   "shop": "Rakuten Fashion（グリーンレーベル リラクシング）"
+  },
   "yahoo": {
    "code": "zozo_112711552",
    "shop": "ZOZOTOWN Yahoo!店",
@@ -9,54 +13,66 @@
     "ニューバランス 530 スニーカー レディース"
    ]
   },
-  "note": "色とサイズごとの在庫は、商品ページで確認してください。"
+  "note": "色とサイズごとの在庫は、お店のページで確認してください。"
  },
  {
-  "key": "nb740",
+  "key": "ozgaia",
+  "rakuten": {
+   "code": "adidas:10194632",
+   "shop": "アディダス公式 楽天市場店"
+  },
   "yahoo": {
-   "code": "zozo_94382073",
+   "code": "zozo_108960722",
    "shop": "ZOZOTOWN Yahoo!店",
    "queries": [
-    "New Balance 740",
-    "ニューバランス 740 スニーカー レディース メンズ"
+    "adidas オズガイア 厚底スニーカー",
+    "アディダス オズガイア IG6045"
    ]
   },
-  "note": "色とサイズごとの在庫は、商品ページで確認してください。"
+  "note": "色とサイズごとの在庫は、お店のページで確認してください。"
  },
  {
-  "key": "u204l",
+  "key": "excee",
+  "rakuten": {
+   "code": "supersportsxebio:10667345",
+   "shop": "スーパースポーツゼビオ 楽天市場店"
+  },
   "yahoo": {
-   "code": "zozo_109634178",
-   "shop": "ZOZOTOWN Yahoo!店",
+   "code": "supersportsxebio_10727116001",
+   "shop": "SuperSportsXEBIO Yahoo!店",
    "queries": [
-    "New Balance U204L スニーカー",
-    "ニューバランス U204L スニーカー BEAUTY"
+    "CD5432-003",
+    "ナイキ レディース エアマックス エクシー ブラック CD5432-003"
    ]
   },
-  "note": "色とサイズごとの在庫は、商品ページで確認してください。"
+  "note": "色とサイズごとの在庫は、お店のページで確認してください。"
  },
  {
-  "key": "nb9060",
+  "key": "skyhand",
+  "rakuten": {
+   "code": "asicsonline:10007390",
+   "shop": "アシックス公式ストア楽天市場店"
+  },
   "yahoo": {
-   "code": "zozo_109914927",
+   "code": "zozo_108211611",
    "shop": "ZOZOTOWN Yahoo!店",
    "queries": [
-    "New Balance 9060",
-    "ニューバランス 9060 スニーカー レディース メンズ"
+    "アシックス スニーカー SKYHAND OG スカイハンド オージー レディース メンズ",
+    "ASICS SKYHAND OG"
    ]
   },
-  "note": "色とサイズごとの在庫は、商品ページで確認してください。"
+  "note": "色とサイズごとの在庫は、お店のページで確認してください。"
  },
  {
-  "key": "nb574",
+  "key": "todayful",
   "yahoo": {
-   "code": "zozo_109914214",
+   "code": "zozo_84061136",
    "shop": "ZOZOTOWN Yahoo!店",
    "queries": [
-    "New Balance 574 スニーカー",
-    "ニューバランス 574 レディース WL574"
+    "TODAYFUL Vibramsole Drawstring Sneakers",
+    "トゥデイフル スニーカー ビブラムソール"
    ]
   },
-  "note": "色とサイズごとの在庫は、商品ページで確認してください。"
+  "note": "色とサイズごとの在庫は、お店のページで確認してください。"
  }
 ]
