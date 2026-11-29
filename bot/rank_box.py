@@ -15,7 +15,7 @@ esc = html.escape
 N = 5
 # 記事名：(楽天のジャンルID, 見出しの言葉, 外す商品)
 PAGES = {
-    "humidifier": (204549, "加湿器", r"フィルター|カートリッジ|交換用|アロマオイル|洗浄剤|クエン酸|湿度計|精製水|詰め?替"),
+    "humidifier": (204549, "加湿器", r"交換用|用フィルター|フィルターカートリッジ|アロマオイル|洗浄剤|クエン酸|温湿度計|精製水|詰め?替え?用"),
     "osechi": (410890, "おせち", r"重箱|お重のみ|祝箸"),
     "kani": (110411, "カニ", r"かにみそ缶|カニカマ|かまぼこ"),
     "shinmai": (201184, "お米", r"米びつ|米袋"),
@@ -48,7 +48,7 @@ def box(items, word, now):
                  f"<img src='{esc(it['image'])}' alt='{esc(nm)}' width=76 height=76 loading=lazy>"
                  f"<span><strong>{esc(nm)}</strong><em>¥{it['price']:,}</em>　{rv}</span></a></li>")
     return (f"<!--rank-->{CSS}<h2 id=rank>今日の楽天 {word}ランキング（{day}時点）</h2>"
-            f"<p class=note>楽天市場の{word}ジャンルのランキング上位{len(items)}件を、順位のまま載せています（毎朝更新）。"
+            f"<p class=note>楽天市場の{word}ジャンルのランキング上位{len(items)}件を、順位のまま載せています（毎朝更新。付属品や別の種類の商品は除くため、順位が飛ぶことがあります）。"
             "価格・順位・レビューは取得した時点のものです。タップすると楽天市場の商品ページが開きます。</p>"
             f"<ol class=rkb>{rows}</ol><!--/rank-->")
 
