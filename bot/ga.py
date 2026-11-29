@@ -68,6 +68,10 @@ def apply(root=".", only=None):
         except Exception as e:  # noqa: BLE001
             print("画像の軽量化に失敗（そのまま進める）", e)
     n = 0
+    if only is None:   # 比較記事のいらない説明書きは、毎回ここで外す（2026-11-30）
+        spec = importlib.util.spec_from_file_location("declutter", Path(__file__).resolve().parent / "declutter.py")
+        m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+        print("いらない説明書きを外した", m.apply(root), "ページ")
     og = _ogcard()
     files = glob.glob(os.path.join(root, "*.html")) + glob.glob(os.path.join(root, "articles", "*.html")) + glob.glob(os.path.join(root, "compare", "*.html")) + glob.glob(os.path.join(root, "video", "**", "*.html"), recursive=True) + glob.glob(os.path.join(root, "manga", "**", "*.html"), recursive=True) + glob.glob(os.path.join(root, "game", "**", "*.html"), recursive=True) + glob.glob(os.path.join(root, "fashion", "*.html")) + glob.glob(os.path.join(root, "furusato", "*.html")) + glob.glob(os.path.join(root, "instagram", "*.html"))
     for p in (only or files):
