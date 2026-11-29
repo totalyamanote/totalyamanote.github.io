@@ -43,9 +43,10 @@ def box(items, word, now):
     rows = ""
     for it in items:
         nm = clean(it["name"])
+        img = re.sub(r"_ex=\d+x\d+", "_ex=300x300", it["image"])   # 76ドットで表示するので軽い画像
         rv = f"レビュー{it['review_count']:,}件 ★{it['review_avg']}" if it["review_count"] else "レビューはまだありません"
         rows += (f"<li><a class=rk href='{esc(it['url'])}' rel='sponsored nofollow noopener' target=_blank><b class=no>{it['rank']}位</b>"
-                 f"<img src='{esc(it['image'])}' alt='{esc(nm)}' width=76 height=76 loading=lazy>"
+                 f"<img class=rkimg src='{esc(img)}' alt='{esc(nm)}' width=76 height=76 loading=lazy>"
                  f"<span><strong>{esc(nm)}</strong><em>¥{it['price']:,}</em>　{rv}</span></a></li>")
     return (f"<!--rank-->{CSS}<h2 id=rank>今日の楽天 {word}ランキング（{day}時点）</h2>"
             f"<p class=note>楽天市場の{word}ジャンルのランキング上位{len(items)}件を、順位のまま載せています（毎朝更新。付属品や別の種類の商品は除くため、順位が飛ぶことがあります）。"

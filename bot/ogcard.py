@@ -23,7 +23,7 @@ BIGGER = (("kanidokoro/cabinet/428/428_r_26thum_1125_3.jpg", "kanidokoro/cabinet
 
 def sharp_src(tag):
     """写真の小さい指定を大きくする。楽天は600（記事の中の写真は800）、Yahoo!は大きい版。"""
-    want = 800 if re.search(r"class=['\"]?(?:pki|cth)\b", tag) is None else 400
+    want = 800 if re.search(r"class=['\"]?(?:pki|cth|rkimg)\b", tag) is None else 400
     def up(m):
         return "_ex=%dx%d" % (want, want) if max(int(m.group(1)), int(m.group(2))) < want else m.group(0)
     if "thumbnail.image.rakuten.co.jp" in tag:
