@@ -208,5 +208,110 @@
   "source": "Kindle",
   "volume_used": "別の巻（14巻）",
   "date": "2026-11-27"
+ },
+ "9784537174502": {
+  "rating": 4.6,
+  "count": 65,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-29"
+ },
+ "9784098641932": {
+  "rating": 4.2,
+  "count": 109,
+  "source": "Kindle",
+  "volume_used": "別の巻（80巻）",
+  "date": "2026-11-29"
+ },
+ "9784098641697": {
+  "rating": 4.8,
+  "count": 248,
+  "source": "Kindle",
+  "volume_used": "別の巻（20巻）",
+  "date": "2026-11-29"
+ },
+ "9784199510014": {
+  "rating": 4.7,
+  "count": 64,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-29"
+ },
+ "9784592167297": {
+  "rating": 4.9,
+  "count": 24,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-29"
+ },
+ "9784801991330": {
+  "rating": 4.8,
+  "count": 70,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-29"
+ },
+ "9784049525618": {
+  "rating": 4.8,
+  "count": 8,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-29"
+ },
+ "9784845871599": {
+  "rating": 4.8,
+  "count": 71,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-29"
+ },
+ "9784825102231": {
+  "rating": 4.6,
+  "count": 63,
+  "source": "Kindle",
+  "volume_used": "別の巻（34巻）",
+  "date": "2026-11-29"
+ },
+ "9784098641758": {
+  "rating": 4.9,
+  "count": 117,
+  "source": "Kindle",
+  "volume_used": "別の巻（13巻）",
+  "date": "2026-11-29"
+ },
+ "9784098641666": {
+  "rating": 4.5,
+  "count": 48,
+  "source": "Kindle",
+  "volume_used": "別の巻（17巻）",
+  "date": "2026-11-29"
+ },
+ "9784065454473": {
+  "rating": 4.8,
+  "count": 454,
+  "source": "Kindle",
+  "volume_used": "別の巻（13巻）",
+  "date": "2026-11-29"
+ },
+ "9784592161486": {
+  "rating": 4.7,
+  "count": 4,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-29"
+ },
+ "9784301009061": {
+  "rating": 4.7,
+  "count": 190,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-29"
+ },
+ "9784049525144": {
+  "rating": 4.9,
+  "count": 314,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-29"
  }
 }
