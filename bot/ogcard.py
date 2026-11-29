@@ -54,7 +54,7 @@ LTCSS = "<style id=ltcss>main>section{content-visibility:auto;contain-intrinsic-
 # 薄い色の文字を濃くする（明るい画面のときだけ）・下の案内のリンクを押しやすくする
 READ = ("<style id=readfix>@media (prefers-color-scheme:light){a.redtxt,.redtxt{color:#be123c!important}.pb.ok{background:#15803d!important}"
         ".pc .pst2,.pst2,.cr b,.st i,.rvs .stars,.gstar2 .s{color:#b45309!important}.zrv small,h2 small,.igs0{color:#666!important}}"
-        "footer a,p:has(+footer) a{display:inline-block;padding:6px 0}</style>")
+        "footer a,p:has(+footer) a{display:inline-block;padding:6px 0}.btns a small.pt{background:rgba(0,0,0,.3)!important}</style>")
 RAKU = re.compile(r"""src=(['"])(https://thumbnail\.image\.rakuten\.co\.jp/[^'" >?]+)\?_ex=\d+x\d+\1""")
 YAHOO = re.compile(r"""src=(['"])(https://item-shopping\.c\.yimg\.jp/i)/([ln])/([^'" >?]+)\1""")
 POSTER = re.compile(r"""src=(['"])((?:\.\./)*(?:/|https://totalyamanote\.jp/)?img/posters/)([\w.-]+\.webp)\1""")
@@ -71,6 +71,8 @@ def _sizes(tag, before, rel):
         return "(max-width:700px) 95vw, 360px"
     if re.search(r"class=['\"]?(?:pki|cth|rkimg)\b", tag) or re.search(r"""class=['"]?(?:price|tyrow)['"]?[^>]*>\s*$""", before):
         return "160px"
+    if rel.startswith("fashion/"):   # 3列の一覧（横130〜140）
+        return "(max-width:700px) 34vw, 280px"
     return "(max-width:700px) 50vw, 300px"
 
 
@@ -89,7 +91,7 @@ def _srcset(tag, before, rel, root):
         w = json.loads(f.read_text(encoding="utf-8")).get(q.group(3)) if f.exists() else None
         if not w:
             return None
-        return q.end(), f"{q.group(2)}s/{q.group(3)} 480w, {q.group(2)}{q.group(3)} {w}w", "(max-width:700px) 50vw, 240px"
+        return q.end(), f"{q.group(2)}s/{q.group(3)} 400w, {q.group(2)}{q.group(3)} {w}w", "(max-width:700px) 46vw, 240px"
     sizes = _sizes(tag, before, rel)
     if not sizes:
         return None
@@ -104,7 +106,7 @@ def _srcset(tag, before, rel, root):
     return None
 
 
-def _first_photos(t):
+def _first_photos(t, rows):
     """画面の上に出る最初の写真は、後回しにしないで先に読み込む。"""
     start = max(t.find("</header>"), t.find("<main"), 0)
     n = 0
@@ -115,11 +117,11 @@ def _first_photos(t):
         if re.search(r"brand/logo|img/stores/|img/logos/", tag) or (w and int(w.group(1)) < 60):
             continue
         new = re.sub(r""" loading=(['"]?)lazy\1""", "", tag)
-        if n == 0 and "fetchpriority" not in new:
+        if "fetchpriority" not in new:
             new = new[:-1].rstrip("/") + " fetchpriority=high>"
         out.append(t[last:m.start()] + new); last = m.end()
         n += 1
-        if n == 2:
+        if n == rows:
             break
     return "".join(out) + t[last:]
 
@@ -143,7 +145,7 @@ def light(t, rel, root):
         t = re.sub(r"(background-image:url\('https://item-shopping\.c\.yimg\.jp/i)/n/", r"\1/l/", t)
         css = LTCSS + READ
     else:
-        t = _first_photos(t)
+        t = _first_photos(t, 3 if rel.startswith("fashion/") else 2)   # 最初の1段分
     return t.replace("</head>", css + "</head>", 1)
 
 
