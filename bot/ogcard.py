@@ -63,8 +63,8 @@ HERO = re.compile(r"""src=(['"])((?:https://totalyamanote\.jp/|(?:\.\./)+)?img/a
 
 def _sizes(tag, before, rel):
     """この写真が画面に出る横幅（広めに見積もる）。None なら何もしない。"""
-    if "gcrop" in tag or re.search(r"gcrop[^<]{0,80}>\s*$", before):
-        return None
+    if "gcrop" in tag or re.search(r"gcrop[^<]{0,80}>\s*$", before):   # 切り抜いて見せるパッケージ（写真は枠の123〜142%の幅。携帯で横262まで）
+        return "(max-width:700px) 66vw, 380px"
     if rel == "index.html":
         return "(max-width:700px) 32vw, 280px"
     if "bsimg" in tag or re.search(r"""<a class=['"]?item[ '"][^>]*>\s*$""", before):
