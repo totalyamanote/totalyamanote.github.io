@@ -296,7 +296,75 @@ def stamp_html():
             "最新はお店のページでご確認ください。</p>")
 
 
-def build_hub(rank5, gen, yh=None, cfg=None, ys=None):
+LOCO_NG = re.compile(r"ナース|メディカル|学生|通学|上履き|上靴|スクール|白運動靴|作業靴|インソール|中敷き|靴紐|靴ひも|シューケア|防水スプレー|靴べら|ジュニア|JR |\bJR\b|ジャージ")
+
+
+def locondo_items(api, n=6):
+    """ロコンドの楽天市場公式店（shopCode=locondo）の、レディースの靴と服。レビューが多い順（2026-11-29 坂田さん「ロコンドも使ってな 売れサイトだから」）。
+    靴の店なので靴を中心に、同じ種類は2点まで・同じブランドは1点まで。"""
+    kinds = [("スニーカー", r"スニーカー"), ("ブーツ", r"ブーツ"), ("パンプス", r"パンプス"), ("ローファー", r"ローファー|革靴"), ("コート・アウター", r"コート|ダウン|ジャケット|アウター"), ("ニット", r"ニット|セーター"), ("バッグ", r"バッグ|リュック")]
+    out, seen_b, count = [], set(), {}
+    pool = []
+    for kw in ("レディース スニーカー", "レディース ブーツ", "レディース パンプス", "レディース コート"):
+        try:
+            d = api._get(SEARCH_URL, {"shopCode": "locondo", "keyword": kw, "sort": "-reviewCount", "hits": 30, "availability": 1})
+        except Exception:
+            continue
+        pool += [x.get("Item", x) for x in d.get("Items", [])]
+    for x in sorted(pool, key=lambda i: -int(i.get("reviewCount") or 0)):
+        nm = x["itemName"]
+        if BAD.search(nm) or SUMMER_NG.search(nm) or USED_NG.search(nm) or LOCO_NG.search(nm) or re.search(r"キッズ|ベビー|メンズ|MEN'S", nm):
+            continue
+        if int(x.get("reviewCount") or 0) < 5 or float(x.get("reviewAverage") or 0) < 4.2 or not img_of(x):
+            continue
+        kind = next((k for k, rx in kinds if re.search(rx, nm)), "")
+        if not kind or count.get(kind, 0) >= 2:
+            continue
+        c = item(x)
+        c["img"] = re.sub(r"_ex=\d+x\d+", "_ex=500x500", c["img"])
+        c["brand"], c["name"] = loco_name(nm)
+        if c["brand"].lower() in seen_b:
+            continue
+        seen_b.add(c["brand"].lower()); count[kind] = count.get(kind, 0) + 1
+        out.append(c)
+        if len(out) >= n:
+            break
+    return out
+
+
+def loco_name(raw):
+    """ロコンドの商品名（「ブランドのかな ブランドの英字 商品名 （色）」）を、ブランドと商品名に分ける。"""
+    s = re.sub(r"\[[^\]]*\]|【[^】]*】|＜[^＞]*＞", " ", raw)
+    s = re.sub(r"（[^）]*）|\([^)]*\)", " ", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    m = re.match(r"(?:[ァ-ヶー・]+\s)+([A-Za-z][A-Za-z0-9.&'\- ]*?[A-Za-z])\s+(?=[ぁ-んァ-ヶ一-龠]|[A-Za-z]*\d)", s)   # かな → 英字の順
+    tail = re.search(r"\s([A-Za-z]{4,})$", s)
+    if m:
+        b, rest = m.group(1).strip(), s[m.end():].strip()
+    elif tail and not re.match(r"[A-Za-z]", s):   # ブランド名が最後にある形
+        b, rest = tail.group(1), s[:tail.start()].strip()
+    else:
+        parts = s.split(" ", 1)
+        b, rest = parts[0], (parts[1] if len(parts) > 1 else parts[0])
+    rest = rest or s
+    return b, rest[:30] + ("…" if len(rest) > 30 else "")
+
+
+def locondo_block(cfg, items):
+    if len(items) < 3:
+        return ""
+    y = (cfg or {}).get("yahoo", {})
+    aff = os.environ.get("RAKUTEN_AFFILIATE_ID") or (cfg or {}).get("affiliate_id", "")
+    top = f"https://hb.afl.rakuten.co.jp/hgc/{aff}/?pc=" + urllib.parse.quote("https://www.rakuten.co.jp/locondo/", safe="")
+    more = f"<a class=zmore href='{esc(top)}' rel='sponsored nofollow noopener' target=_blank>ロコンドのアイテムをもっと見る（楽天市場） ›</a>"
+    sid, pid = str(y.get("vc_sid", "")), str(y.get("vc_pid", ""))
+    if sid and pid:
+        u = f"https://ck.jp.ap.valuecommerce.com/servlet/referral?sid={sid}&pid={pid}&vc_url=" + urllib.parse.quote("https://store.shopping.yahoo.co.jp/locondo-shopping/", safe="")
+        more += f"<a class=zmore href='{esc(u)}' rel='sponsored nofollow noopener' target=_blank>Yahoo!のロコモール（ロコンド）を見る ›</a>"
+    return (f"<h2 id=locondo>ロコンドの靴・ファッション<small>楽天市場の公式店・レビューが多い順</small></h2><div class=zg>{''.join(ztile(c) for c in items)}</div>{more}")
+
+
+def build_hub(rank5, gen, yh=None, cfg=None, ys=None, loco=""):
     """並び（2026-11-25 坂田さん）：人気ランキング → ZOZOTOWN（Yahoo!）→［楽天ファッション（インフルエンサー発）＝fashion.pyの段］→ マルイ（Yahoo!）→ ジャンル別・ほかのお店。
     前半を <!--fhub-->、後半を <!--fhub2--> に出す。"""
     by = {lab: (tag, top, items) for lab, tag, top, items in (ys or [])}
@@ -319,7 +387,7 @@ def build_hub(rank5, gen, yh=None, cfg=None, ys=None):
         if rk:
             first += f"<h2 id=ranking>人気ランキング</h2><div class=zg>{rk}</div>"
         first += sect("zozo", "ZOZOTOWN（Yahoo!ショッピング）", "ZOZOTOWN")
-    first += "<!--/fhub-->"
+    first += loco + "<!--/fhub-->"
     chips = "".join(f"<a href='{g[1]}.html'>{esc(g[0])}</a>" for g in GENRES if len(gen.get(g[1]) or []) >= 6)
     second = "<!--fhub2-->" + sect("marui", "マルイ（Yahoo!ショッピング）", "マルイ（丸井）") + sect("takashimaya", "高島屋 ファッションスクエア（Yahoo!ショッピング）", "高島屋 ファッションスクエア")
     second += f"<h2 id=genres>ジャンル別ランキング</h2><div class=fgchips>{chips}</div>"
@@ -383,7 +451,13 @@ def main():
     t = p.read_text(encoding="utf-8")
     yh = None
     ys = yahoo_store_sections(cfg)
-    blk, blk2 = build_hub(rank5, gen, yh, cfg, ys)
+    loco = locondo_block(cfg, locondo_items(api))
+    if not loco:   # 取れなかった朝は、前の段をそのまま残す
+        m = re.search(r"<h2 id=locondo>.*?(?=<!--/fhub-->)", t, re.S)
+        loco = m.group(0) if m else ""
+    if loco and "href='#locondo'" not in t:
+        t = t.replace("<a href='#fashion'>楽天ファッション</a>", "<a href='#locondo'>ロコンド</a><a href='#fashion'>楽天ファッション</a>", 1)
+    blk, blk2 = build_hub(rank5, gen, yh, cfg, ys, loco)
     if "<!--fhub-->" in t:
         t = re.sub(r"<!--fhub-->.*?<!--/fhub-->", lambda m: blk, t, 1, re.S)
     if "<!--fhub2-->" in t:
