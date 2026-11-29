@@ -72,6 +72,9 @@ def apply(root=".", only=None):
         spec = importlib.util.spec_from_file_location("declutter", Path(__file__).resolve().parent / "declutter.py")
         m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
         print("いらない説明書きを外した", m.apply(root), "ページ")
+        spec = importlib.util.spec_from_file_location("source_links", Path(__file__).resolve().parent / "source_links.py")   # 出典の欄の素のお店リンクを広告リンクに
+        m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+        print("お店への素のリンクを広告リンクにした", m.apply(root), "ページ")
     og = _ogcard()
     files = glob.glob(os.path.join(root, "*.html")) + glob.glob(os.path.join(root, "articles", "*.html")) + glob.glob(os.path.join(root, "compare", "*.html")) + glob.glob(os.path.join(root, "video", "**", "*.html"), recursive=True) + glob.glob(os.path.join(root, "manga", "**", "*.html"), recursive=True) + glob.glob(os.path.join(root, "game", "**", "*.html"), recursive=True) + glob.glob(os.path.join(root, "fashion", "*.html")) + glob.glob(os.path.join(root, "furusato", "*.html")) + glob.glob(os.path.join(root, "instagram", "*.html"))
     for p in (only or files):
