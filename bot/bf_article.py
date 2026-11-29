@@ -15,6 +15,8 @@ from run_daily import short_name          # noqa: E402
 
 SITE = Path(os.environ.get("SITE_DIR") or BASE.parent).resolve()
 ART = SITE / "articles" / "black-friday-2026.html"
+# 次のセールの記事も、同じ「実質価格で選ぶ」の段を毎朝入れ替える（2026-11-29）
+NEXT = [SITE / "articles" / "rakuten-supersale-202612.html"]
 MIN_PRICE, MAX_PRICE, MIN_REV, MIN_AVG, N = 1980, 999999999, 300, 4.3, 12   # 上限なし（2026-11-25 坂田さん）
 esc = html.escape
 
@@ -76,17 +78,22 @@ def main():
     if len(items) < 6:
         print("商品が少ないので、入れ替えません", len(items)); return
     day = datetime.now().strftime("%Y/%m/%d")
-    t = ART.read_text(encoding="utf-8")
-    new = render(items, day)
-    # 見出しの番号（id=s4/s5…）は上の段の増減で変わるので、番号に頼らず見出しの文で探す（2026-11-26）。価格の上限はないので「（9,800円以内）」は外す
-    t2, n = re.subn(r"(<h2[^>]*>実質価格で選ぶ[^<]*</h2>(?:(?!<h2[ >]).)*?)<div class=grid>(?:(?!<h2[ >]).)*</div>(?=\s*<h2[ >])",
-                    lambda m: m.group(1).replace("（9,800円以内）", "") + new, t, count=1, flags=re.S)
-    if n != 1:
-        print("差し替え先が見つかりません"); return
-    t2 = t2.replace("実質価格で選ぶ：楽天のおすすめ（9,800円以内）", "実質価格で選ぶ：楽天のおすすめ")   # 目次の表記もそろえる
-    if t2 != t:
-        ART.write_text(t2, encoding="utf-8")
-    print(f"ブラックフライデー記事の商品を入れ替え：{len(items)}点", [(i['point_rate'], i['review_count']) for i in items][:5])
+    done = 0
+    for art in [ART] + NEXT:
+        if not art.exists():
+            continue
+        t = art.read_text(encoding="utf-8")
+        new = render(items, day)
+        # 見出しの番号（id=s4/s5…）は上の段の増減で変わるので、番号に頼らず見出しの文で探す（2026-11-26）。価格の上限はないので「（9,800円以内）」は外す
+        t2, n = re.subn(r"(<h2[^>]*>実質価格で選ぶ[^<]*</h2>(?:(?!<h2[ >]).)*?)<div class=grid>(?:(?!<h2[ >]).)*</div>(?=\s*<h2[ >])",
+                        lambda m: m.group(1).replace("（9,800円以内）", "") + new, t, count=1, flags=re.S)
+        if n != 1:
+            print("差し替え先が見つかりません", art.name); continue
+        t2 = t2.replace("実質価格で選ぶ：楽天のおすすめ（9,800円以内）", "実質価格で選ぶ：楽天のおすすめ")   # 目次の表記もそろえる
+        if t2 != t:
+            art.write_text(t2, encoding="utf-8")
+        done += 1
+    print(f"セール記事の商品を入れ替え：{done}本・{len(items)}点", [(i['point_rate'], i['review_count']) for i in items][:5])
 
 
 if __name__ == "__main__":

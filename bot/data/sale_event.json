@@ -24,5 +24,61 @@
    "when": "11/27〜12/7（先行11/27〜29・本セール11/30〜）"
   }
  ],
- "_memo": "特集バナーはトップの一番上。全モールの end を過ぎた翌日から自動で消える（startなしのモールは無視）。Amazon の日程は 2026-11-19 に公式発表を反映済み（先行11/27〜29・本セール11/30〜12/7）。"
+ "_memo": "特集バナーはトップの一番上。全モールの end を過ぎた翌日から自動で消える（startなしのモールは無視）。Amazon の日程は 2026-11-19 に公式発表を反映済み（先行11/27〜29・本セール11/30〜12/7）。 next＝次のセール（show_from から出す。top_from 以降はブラックフライデーより上）。記事が無いものは出ない（超PayPay祭の記事は12/8に作る）。",
+ "next": [
+  {
+   "title_html": "<em>楽天スーパーSALE</em>",
+   "label": "NEXT SALE",
+   "desc": "12月の日程・買いまわりのしくみと、始まる前の準備。",
+   "url": "articles/rakuten-supersale-202612.html",
+   "show_from": "2026-11-30T00:00",
+   "top_from": "2026-12-03T00:00",
+   "malls": [
+    {
+     "short": "エントリー",
+     "color": "#ff9900",
+     "start": "2026-11-28T10:00",
+     "end": "2026-12-11T01:59",
+     "when": "11/28〜12/11 1:59"
+    },
+    {
+     "short": "先行",
+     "color": "#bf0000",
+     "start": "2026-12-03T20:00",
+     "end": "2026-12-04T19:59",
+     "when": "12/3 20:00〜（楽天モバイル）"
+    },
+    {
+     "short": "本番",
+     "color": "#bf0000",
+     "start": "2026-12-04T20:00",
+     "end": "2026-12-11T01:59",
+     "when": "12/4 20:00〜12/11 1:59"
+    }
+   ],
+   "photos": [
+    "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000636/405003026.jpg?_ex=600x600",
+    "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000635/104535019_1.jpg?_ex=600x600",
+    "https://thumbnail.image.rakuten.co.jp/@0_mall/supersportsxebio/cabinet/1/8020101_61/7271160_l.jpg?_ex=600x600",
+    "https://thumbnail.image.rakuten.co.jp/@0_mall/cozycorner/cabinet/06822384/14110570/xas5_1.jpg?_ex=600x600",
+    "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000037/457290016.jpg?_ex=600x600"
+   ]
+  },
+  {
+   "title_html": "<em>超PayPay祭</em>",
+   "label": "NEXT SALE",
+   "desc": "Yahoo!ショッピングの12月の大型セール。",
+   "url": "articles/yahoo-paypay-202612.html",
+   "show_from": "2026-12-12T00:00",
+   "malls": [
+    {
+     "short": "Yahoo!",
+     "color": "#d4002a",
+     "start": "2026-12-18T00:00",
+     "end": "2026-12-21T01:59",
+     "when": "12/18 0:00〜12/21 1:59"
+    }
+   ]
+  }
+ ]
 }

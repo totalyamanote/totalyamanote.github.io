@@ -100,10 +100,10 @@ def sale_active(now, cfg=None):
     return bool(ends) and now.date() <= max(ends).date()
 
 
-def _sale_photos(n=4):
+def _sale_photos(n=4, url=None):
     """特集記事の商品写真（楽天の商品画像）を並べる。記事から毎朝拾うので、特集と同じ商品になる。"""
     try:
-        t = (SALE_JSON.parent.parent.parent / cfg_url(_sale_cfg())).read_text(encoding="utf-8")
+        t = (SALE_JSON.parent.parent.parent / (url or cfg_url(_sale_cfg()))).read_text(encoding="utf-8")
     except Exception:
         return ""
     ims = []
@@ -112,7 +112,13 @@ def _sale_photos(n=4):
             ims.append(u)
     if len(ims) < 2:
         return ""
-    return "<div class=ph>" + "".join(f"<i style=\"background-image:url('{u}')\"></i>" for u in ims[:n]) + "</div>"
+    return _photo_row(ims[:n])
+
+
+def _photo_row(urls):
+    if len(urls) < 2:
+        return ""
+    return "<div class=ph>" + "".join(f"<i style=\"background-image:url('{u}')\"></i>" for u in urls) + "</div>"
 
 
 def _sale_photos_from_page(page, n=6):
@@ -154,12 +160,9 @@ def cfg_url(cfg):
     return (cfg or {}).get("url", "articles/black-friday-2026.html")
 
 
-def sale_banner(now, cfg=None, page=None):
-    cfg = cfg or _sale_cfg()
-    if not sale_active(now, cfg):
-        return ""
+def _cells(malls, now):
     cells = []
-    for m in cfg["malls"]:
+    for m in malls:
         if not m.get("start"):
             st, cls = "発表待ち", "wait"
         else:
@@ -172,10 +175,54 @@ def sale_banner(now, cfg=None, page=None):
             else:
                 st, cls = "終了", "wait"
         cells.append(f"<div class=m style='--mc:{m['color']}'><b>{m['short']}</b><small>{m['when']}</small><span class='st {cls}'>{st}</span></div>")
-    return ("<!--hubsale-->" + SALE_CSS +
-            f"<a class=bf href='{cfg['url']}'>{SALE_ART}<span class=k>SALE SPECIAL</span>"
-            f"<h2><em>BLACK FRIDAY</em> 2026</h2><p>楽天・Yahoo!・Amazonの日程と攻略、実質価格のおすすめをまとめました。</p>"
-            f"{(_sale_photos_from_page(page) if page else '') or _sale_photos()}<div class=ml>{''.join(cells)}</div><span class=go>日程と攻略を見る →</span></a><!--/hubsale-->")
+    return "".join(cells)
+
+
+def next_events(now, cfg=None):
+    """次のセールの特集（sale_event.json の next）。show_from から最後の終了時刻まで、記事があるものだけ（2026-11-29 坂田さん「次のセールの準備」）。"""
+    cfg = cfg or _sale_cfg() or {}
+    out = []
+    for ev in cfg.get("next", []):
+        ends = [datetime.fromisoformat(m["end"]) for m in ev["malls"] if m.get("end")]
+        if (ends and datetime.fromisoformat(ev["show_from"]) <= now <= max(ends)
+                and (SALE_JSON.parent.parent.parent / ev["url"]).exists()):
+            out.append(ev)
+    return out
+
+
+def current_sale_url(now=None):
+    """メニューの「セール」の行き先。次のセールが主役の期間（top_from 以降、または前のセールが終わった後）はそちら。"""
+    now = now or datetime.now()
+    cfg = _sale_cfg() or {}
+    ev = next_events(now, cfg)
+    main_on = sale_active(now, cfg)
+    for e in ev:
+        if not main_on or now >= datetime.fromisoformat(e.get("top_from", e["show_from"])):
+            return e["url"]
+    return cfg_url(cfg) if main_on else "sale.html"   # 開いているセールが無いときは、予定の一覧へ
+
+
+def _banner(url, title, label, desc, cta, photos, cells):
+    return (f"<a class=bf href='{url}'>{SALE_ART}<span class=k>{label}</span>"
+            f"<h2>{title}</h2><p>{desc}</p>{photos}<div class=ml>{cells}</div><span class=go>{cta}</span></a>")
+
+
+def sale_banner(now, cfg=None, page=None):
+    cfg = cfg or _sale_cfg() or {}
+    main_on = sale_active(now, cfg)
+    above, below = [], []
+    for ev in next_events(now, cfg):
+        top = not main_on or now >= datetime.fromisoformat(ev.get("top_from", ev["show_from"]))
+        html_ = _banner(ev["url"], ev["title_html"], ev.get("label", "NEXT SALE"), ev["desc"], ev.get("cta", "日程と準備を見る →"),
+                        (_photo_row(ev.get("photos", [])[:4]) or _sale_photos(url=ev["url"])) if top else "", _cells(ev["malls"], now))
+        (above if top else below).append(html_)
+    if main_on:
+        first = not above
+        below.insert(0, _banner(cfg["url"], "<em>BLACK FRIDAY</em> 2026", "SALE SPECIAL", "楽天・Yahoo!・Amazonの日程と攻略、実質価格のおすすめをまとめました。",
+                                "日程と攻略を見る →", ((_sale_photos_from_page(page) if page else "") or _sale_photos()) if first else "", _cells(cfg["malls"], now)))
+    if not above and not below:
+        return ""
+    return "<!--hubsale-->" + SALE_CSS + "".join(above + below) + "<!--/hubsale-->"
 
 
 def move_tail_sections(page):
