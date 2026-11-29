@@ -51,15 +51,8 @@ TABLES = _tables()
 # 写真は画面の大きさに合う版をブラウザが選ぶ。表示より小さい版は選ばれないように sizes を決める（引き伸ばさない）。
 LT = re.compile(r" data-lt srcset='[^']*' sizes='[^']*'")
 LTCSS = "<style id=ltcss>main>section{content-visibility:auto;contain-intrinsic-size:auto 900px}#daily,#articles,#fashion{scroll-margin-top:64px}</style>"
-# 明るい画面の色は変えない（2026-11-29 坂田さん「ページの色味変わった？」→点数のための色の変更は戻した）。
-# 暗い画面だけ、読めない組み合わせ（暗い地に黒や青の字・明るい箱に白い字）を直す。
-DARK = (":where(body){color:#f5f5f4}:where(a:link,a:visited){color:#93c5fd}"
-        ".warn,.warn li,.warn b,.quick li,.quick b,.tyrow .tyn,.tygrid a,.buybox .bbh,th,th .bn{color:#1c1917!important}"
-        ".box dt,.box small,.div small,.price small,.site h3,.site h4,.go.ygo,section .ygo,.card .ygo,.card .amz{color:#d6d3d1!important}"
-        "span.tag,.pick span,.bsw,.bseff,.item .eff,.rk em,.qcard b,.ncard b,.box summary,.hgt,.bstbl span,.author+div span{color:#f87171!important}"
-        ".ifb{color:#fbbf24!important}.gc .pr{color:#f5f5f4!important}")
-READ = ("<style id=readfix>@media (prefers-color-scheme:dark){" + DARK + "}"
-        "footer a,p:has(+footer) a{display:inline-block;padding:6px 0}</style>")
+# 写真の軽量化以外で、色は変えない（2026-11-29 坂田さん「ページの色味変わった？」→点数のための色の変更は戻した）。
+READ = "<style id=readfix>footer a,p:has(+footer) a{display:inline-block;padding:6px 0}</style>"
 RAKU = re.compile(r"""src=(['"])(https://thumbnail\.image\.rakuten\.co\.jp/[^'" >?]+)\?_ex=\d+x\d+\1""")
 YAHOO = re.compile(r"""src=(['"])(https://item-shopping\.c\.yimg\.jp/i)/([ln])/([^'" >?]+)\1""")
 POSTER = re.compile(r"""src=(['"])((?:\.\./)*(?:/|https://totalyamanote\.jp/)?img/posters/)([\w.-]+\.webp)\1""")
