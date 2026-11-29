@@ -80,7 +80,7 @@ def stars(res):
     got = [d for s, d in res.values() if s == "ok" and d["rv"] and d["avg"]]   # 点数のない件数は数えない（★0.0と出ていた・2026-11-28）
     n = sum(d["rv"] for d in got)
     if not n:
-        return "レビューはまだありません"
+        return ""   # 点数が出ないだけで声はある場合があるので「ありません」とは書かない（声の欄は別・2026-11-29）
     return f"★{sum(d['avg'] * d['rv'] for d in got) / n:.1f}（{n:,}件・楽天とYahoo!の合計）"
 
 
@@ -109,7 +109,8 @@ def block(item, res, stamp):
                  f"<p class=bssub>{esc(shop)}｜実質<b>{yen(d['price'] - d['pt'])}</b>（{d['pt']:,}pt・{d['note']}）｜{d['ship']}</p></div>")
     if len(res) == 1:
         rows += f"<p class=bssub>この商品は{'楽天' if 'r' in res else 'Yahoo!ショッピング'}のみの掲載です。</p>"
-    return f"{rows}<p class=bstime>{stars(res)}<br>価格・ポイントは{stamp}時点。{esc(item.get('note', 'サイズごとの在庫はお店のページで確認してください。'))}</p>"
+    head = stars(res)
+    return f"{rows}<p class=bstime>{head + '<br>' if head else ''}価格・ポイントは{stamp}時点。{esc(item.get('note', 'サイズごとの在庫はお店のページで確認してください。'))}</p>"
 
 
 def cell(item, res):

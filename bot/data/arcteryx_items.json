@@ -30,10 +30,18 @@
   }
  },
  {
-  "key": "cerium",
+  "key": "atomsv",
   "rakuten": {
-   "code": "shugakuso:10018345",
+   "code": "shugakuso:10018444",
    "shop": "秀岳荘"
+  },
+  "yahoo": {
+   "code": "kamoshika-sports_8527",
+   "shop": "カモシカオンラインショップ",
+   "queries": [
+    "アークテリクス アトム SV フーディ メンズ X000009902",
+    "アークテリクス アトム SV フーディ"
+   ]
   }
  },
  {

@@ -1,72 +1,72 @@
 [
  {
-  "key": "panasonic",
+  "key": "lx127f",
   "rakuten": {
-   "code": "yamada-denki:10707365",
+   "code": "yamada-denki:10707369",
    "shop": "ヤマダ 楽天市場店"
   },
   "yahoo": {
-   "code": "yamada-denki_405003026",
-   "shop": "ヤマダ Yahoo!店",
+   "code": "panasonic-store_y-na-lx127f",
+   "shop": "パナソニック公式ストア Yahoo!店",
    "queries": [
-    "NA-LX129FL-W",
-    "NA-LX129FL ヤマダ"
+    "NA-LX127F パナソニック ストア",
+    "NA-LX127F"
    ]
   },
   "note": "配送・設置の費用と条件は、お店のページで確認してください。"
  },
  {
-  "key": "hitachi",
+  "key": "sg110k",
   "rakuten": {
-   "code": "yamada-denki:10699961",
-   "shop": "ヤマダ 楽天市場店"
+   "code": "superdeal:10009005",
+   "shop": "楽天スーパーDEALSHOP（配送地域に限りあり）"
+  },
+  "note": "配送・設置の費用と条件は、お店のページで確認してください。"
+ },
+ {
+  "key": "xp5",
+  "rakuten": {
+   "code": "a-price:11327498",
+   "shop": "XPRICE 楽天市場店（ボルドーブラウン）"
   },
   "yahoo": {
-   "code": "yamada-denki_404989024",
-   "shop": "ヤマダ Yahoo!店",
+   "code": "aprice_4904530136115",
+   "shop": "XPRICE Yahoo!店（グランホワイト）",
    "queries": [
-    "BD-STX130PL",
-    "BD-STX130PL ヤマダ"
+    "TW-127XP5L XPRICE",
+    "TW-127XP5L"
    ]
   },
   "note": "配送・設置の費用と条件は、お店のページで確認してください。"
  },
  {
-  "key": "toshiba",
+  "key": "lx113d",
   "rakuten": {
-   "code": "a-price:11438186",
+   "code": "a-price:11198891",
    "shop": "XPRICE 楽天市場店"
   },
   "yahoo": {
-   "code": "aprice_4904530144042",
+   "code": "aprice_4549980852231",
    "shop": "XPRICE Yahoo!店",
    "queries": [
-    "TW-137XP6L",
-    "東芝 TW-137XP6L(H)"
+    "NA-LX113DL XPRICE",
+    "NA-LX113DL"
    ]
   },
   "note": "配送・設置の費用と条件は、お店のページで確認してください。"
  },
  {
-  "key": "sharp",
+  "key": "xp4",
   "rakuten": {
-   "code": "biccamera:15631829",
-   "shop": "楽天ビック"
-  },
-  "note": "配送・設置の費用と条件は、お店のページで確認してください。"
- },
- {
-  "key": "aqua",
-  "rakuten": {
-   "code": "yamada-denki:10715760",
-   "shop": "ヤマダ 楽天市場店"
+   "code": "premoa:11149638",
+   "shop": "PREMOA 楽天市場店"
   },
   "yahoo": {
-   "code": "yamada-denki_405032026",
-   "shop": "ヤマダ Yahoo!店",
+   "code": "aprice_4904530128790",
+   "shop": "XPRICE Yahoo!店",
    "queries": [
-    "AQW-DX12B",
-    "AQW-DX12B ヤマダ"
+    "TW-127XP4L XPRICE",
+    "TW-127XP4L"
    ]
   },
   "note": "配送・設置の費用と条件は、お店のページで確認してください。"

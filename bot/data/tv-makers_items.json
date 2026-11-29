@@ -32,26 +32,34 @@
   "note": "配送・設置の費用と条件、保証は、お店のページで確認してください。"
  },
  {
-  "key": "regza",
+  "key": "z870n",
   "rakuten": {
-   "code": "yamada-denki:10715059",
-   "shop": "ヤマダ 楽天市場店"
+   "code": "a-price:11181306",
+   "shop": "XPRICE 楽天市場店"
   },
   "yahoo": {
-   "code": "yamada-denki_104695010",
-   "shop": "ヤマダ Yahoo!店",
+   "code": "aprice_4580652113595",
+   "shop": "XPRICE Yahoo!店",
    "queries": [
-    "55X990S",
-    "REGZA 55X990S ヤマダ"
+    "55Z870N XPRICE",
+    "55Z870N"
    ]
   },
   "note": "配送・設置の費用と条件、保証は、お店のページで確認してください。"
  },
  {
-  "key": "sharp",
+  "key": "fn2",
   "rakuten": {
-   "code": "biccamera:15490292",
-   "shop": "楽天ビック"
+   "code": "a-price:11054412",
+   "shop": "XPRICE 楽天市場店"
+  },
+  "yahoo": {
+   "code": "aprice_4974019463490",
+   "shop": "XPRICE Yahoo!店",
+   "queries": [
+    "4T-C55FN2 XPRICE",
+    "4T-C55FN2"
+   ]
   },
   "note": "配送・設置の費用と条件、保証は、お店のページで確認してください。"
  },

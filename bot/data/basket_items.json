@@ -1,40 +1,35 @@
 [
  {
-  "key": "kyrie",
+  "key": "curry",
   "rakuten": {
-   "code": "lustyle-arc:10001007",
-   "shop": "LUSTYLE"
-  },
-  "yahoo": {
-   "code": "lustyle_112621102-2",
-   "shop": "LUSTYLE",
-   "queries": [
-    "ANTA KAI 3 KAI Mentality",
-    "アンタ カイ3 ANTA KAI 3"
-   ]
-  }
- },
- {
-  "key": "kobe",
-  "rakuten": {
-   "code": "skit:10079687",
-   "shop": "スニーカーショップ SKIT"
-  }
- },
- {
-  "key": "kd",
-  "rakuten": {
-   "code": "supersportsxebio:21332562",
+   "code": "supersportsxebio:21280950",
    "shop": "スーパースポーツゼビオ"
   },
   "yahoo": {
-   "code": "supersportsxebio_10933600801",
+   "code": "supersportsxebio_10894099201",
    "shop": "スーパースポーツゼビオ",
    "queries": [
-    "IO8109-600",
-    "KD19 Halloween"
+    "CURRY 12 ステフィンカリー 6000736 101",
+    "6000736 101"
    ]
-  }
+  },
+  "note": "サイズごとの在庫はお店のページで確認してください。"
+ },
+ {
+  "key": "giannis",
+  "rakuten": {
+   "code": "supersportsxebio:21273071",
+   "shop": "スーパースポーツゼビオ"
+  },
+  "yahoo": {
+   "code": "supersportsxebio_10898588901",
+   "shop": "スーパースポーツゼビオ",
+   "queries": [
+    "ヤニス イモータリティ 4 EP FQ3681-402",
+    "FQ3681-402"
+   ]
+  },
+  "note": "サイズごとの在庫はお店のページで確認してください。"
  },
  {
   "key": "book",
@@ -52,56 +47,48 @@
   }
  },
  {
-  "key": "lebron24",
+  "key": "luka77",
   "rakuten": {
-   "code": "shoesnuts:10046122",
-   "shop": "シューズナッツ"
-  }
- },
- {
-  "key": "luka",
-  "rakuten": {
-   "code": "washinsp:10011891",
-   "shop": "和信スポーツ"
+   "code": "supersportsxebio:21267290",
+   "shop": "スーパースポーツゼビオ"
   },
   "yahoo": {
-   "code": "washinsp_hv8087-600",
-   "shop": "和信スポーツ",
+   "code": "supersportsxebio_10881772801",
+   "shop": "スーパースポーツゼビオ",
    "queries": [
-    "ジョーダン ルカ 5 PF レーザーフューシャ HV8087-600",
-    "HV8087-600"
+    "ルカ .77 PF HF0819-002",
+    "HF0819-002"
    ]
-  }
+  },
+  "note": "サイズごとの在庫はお店のページで確認してください。"
  },
  {
-  "key": "harden",
-  "rakuten": {
-   "code": "kumasupo:10028754",
-   "shop": "クマガヤスポーツ"
-  },
+  "key": "harden9",
   "yahoo": {
-   "code": "alpen-group_8451152836",
-   "shop": "アルペン",
+   "code": "zozo_96665593",
+   "shop": "ZOZOTOWN Yahoo!店",
    "queries": [
-    "JQ9422",
-    "ハーデン ボリューム 10 JQ9422"
+    "ハーデン ボリューム 9 Harden Volume 9",
+    "アディダス Harden Volume 9"
    ]
-  }
+  },
+  "note": "サイズごとの在庫はお店のページで確認してください。"
  },
  {
-  "key": "ja",
+  "key": "gelhoop",
   "rakuten": {
-   "code": "kumasupo:10029545",
-   "shop": "クマガヤスポーツ"
+   "code": "supersportsxebio:21227797",
+   "shop": "スーパースポーツゼビオ"
   },
   "yahoo": {
-   "code": "washinsp_im4136-501",
-   "shop": "和信スポーツ",
+   "code": "supersportsxebio_10875126801",
+   "shop": "スーパースポーツゼビオ",
    "queries": [
-    "IM4136-501",
-    "ナイキ ジャ 4 EP"
+    "GELHOOP V17 1063A096.100",
+    "1063A096.100"
    ]
-  }
+  },
+  "note": "サイズごとの在庫はお店のページで確認してください。"
  },
  {
   "key": "af1",
