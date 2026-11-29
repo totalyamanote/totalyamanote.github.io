@@ -4,7 +4,7 @@
   "articles/cleansing-oil.html": "77749526a1de2977aa7ff6e77556b46d",
   "articles/electric-blanket.html": "53dd093d376bb0f669a6684ee83461ba",
   "articles/electric-shaver.html": "6123b988a13f0a7d0443be40e70d3170",
-  "articles/laundry-auto-dosing.html": "89ad1bd9ac68482fb4daf36dfbe9fb4c",
+  "articles/laundry-auto-dosing.html": "965852691656e46c155ba8d41ae88894",
   "articles/pet-sheet.html": "fe8f6a672a9cf8bdd5b12ee04eb02fa3",
   "articles/point-up.html": "d0eca53e25d12338628d485c46064e88",
   "articles/toilet-cleaning.html": "dff843f35174de557f8af6bb35d0ebf4",
@@ -17,12 +17,12 @@
   "manga/index.html": "9aabad3c95e2a1984e08cd4d2e8dddb4",
   "manga/theme/adapted.html": "f691770ff64d001ca1e5d622f798ceb6",
   "manga/theme/free-now.html": "a89d904e1cf38115b178ce6a6a844c2b",
-  "manga/w/20206940.html": "045e57ef794511c01cc50921b9b4bed7",
-  "manga/w/20206948.html": "a1dac4c549034a315b8db4da181161a8",
-  "manga/w/2504807.html": "1ccf9a4f85aa51ad85dfc7ba852f28ef",
-  "manga/w/2509724.html": "d9e461ea6b0fc1f9ade8cf5f441b7a80",
-  "manga/w/2509732.html": "ea8ba5005a895b25b4fe4824f26faaf1",
-  "manga/w/2509734.html": "2ac7b016d16dc88924393c5ef9aa2229",
+  "manga/w/20206940.html": "78833df90ca0de3b4be411e7d2469eb0",
+  "manga/w/20206948.html": "9a120b308fbe0eded1cb30eee2ac1f4a",
+  "manga/w/2504807.html": "a085a927f8cf91340aef7b097d24c3fc",
+  "manga/w/2509724.html": "964f379ea2e7650c719e493bbf702a9c",
+  "manga/w/2509732.html": "95d21b4e4439fb2abb23fc0305824bcb",
+  "manga/w/2509734.html": "a6a56ce92645e10ba551e28e79739500",
   "recent.html": "9aa274f96fd4e79b176831769c905e2d",
   "sabon.html": "24532636e87273bfcf95bbdf7f0a5595",
   "sale.html": "40ff58d53300e7df4213e6b30771addc",
@@ -36,38 +36,38 @@
   "manga/new-releases.html": "1e2b986a58a312648bb8ac56373ed8de",
   "manga/store-compare.html": "a9d62d157aa35943719ccfd074629244",
   "manga/theme/always-free.html": "aca2ab7b4cd24888c60a7ca1db327b7f",
-  "manga/w/ebj516901.html": "7948ac923bfb0dc5f5d43f75eca42fe1",
+  "manga/w/ebj516901.html": "95ca8ae2e8088aa07eff0f0f03bebd8a",
   "articles/dishwasher-detergent.html": "90b3668240799b74320420f0e66cca5e",
-  "manga/w/kB0819V93V9.html": "5b4a192624069e403d888e667bae7e4d",
-  "manga/w/kB09TS9FHX1.html": "b1a2cc67ddcbbd5d9e11e1fff78a8c22",
-  "manga/w/kB09YYKLTW7.html": "824286eab1bb2d88310683cbb77b4031",
-  "manga/w/kB0BKSR5555.html": "565ccac3515afd5e6ca3f77a2649d6d9",
+  "manga/w/kB0819V93V9.html": "af0f2f8f3abd0bc16eb80f0febd0db01",
+  "manga/w/kB09TS9FHX1.html": "33644cbfe856572c1611127f7e692b29",
+  "manga/w/kB09YYKLTW7.html": "28b368adb7cac42d5053dc771ec41cfa",
+  "manga/w/kB0BKSR5555.html": "7bef26c5eb73c6b008097f0929d19ddf",
   "articles/mobile-ymobile-linemo-uq.html": "0769ccf4ae06cdd2c00abf974509d8be",
   "articles/rakuten-mobile-2026.html": "5180731ae153535f491c0a6f061198c0",
-  "manga/w/kB0F3G6YCWB.html": "e7be3f88683e0694513c17887aab4ac2",
+  "manga/w/kB0F3G6YCWB.html": "ea308b211c652bcb3cea97ff19934c9a",
   "articles/ai-agent-compare-2026.html": "b1b4d6608ad91b3ed0bb1338fe2eac21",
-  "articles/black-friday-ec-compare-2026.html": "df6791df463402ea589978d2dee70605",
-  "articles/furusato-sites-2026.html": "c4d6c6f9b495a5650b6294225da0f77f",
+  "articles/black-friday-ec-compare-2026.html": "7d3f1964489c16cf3884d07a1c168205",
+  "articles/furusato-sites-2026.html": "bcb510dc9606b34852c5a1656666291f",
   "articles/outdoor-brands-2026.html": "0d4eb262abc9dce6d930931f737014c2",
-  "manga/w/kB0C9BSDSWZ.html": "70a9ae309925f4fdb8a0653e62757bd5",
-  "manga/w/kB0C13NM1ZK.html": "a3720acc16da165ac99c71981cd96009",
-  "manga/w/ebj132460.html": "765b9b35b5811c3f691fc8d2bbbc451f",
-  "manga/w/ebj390133.html": "782758ccb0d96db6942b3026c97909a1",
-  "manga/w/kB0BLMYSHY6.html": "29c0da5ecbf6e05a0b649e226f87b61a",
-  "manga/w/ebj134503.html": "67e08df75646d6293eed00575c40f622",
-  "manga/w/kB08HLGFJB3.html": "7a012a156c99c909c852a6f2f46c488f",
-  "manga/w/kobo1e66bc136efa3aafa944dfc854a9f2b0.html": "d48cad02d3e85abecdb077593592da33",
-  "manga/w/koboa07e80a4008139bebd5748703259b8b3.html": "e48f1021b6fd8a6d844cda594b7e9ac3",
-  "manga/w/kB00AA6MPWU.html": "c272fd24f7089c172a839d4b2d77dae3",
-  "manga/w/ebj769663.html": "a2391a96219e07bcbc720392e88242c5",
-  "manga/w/kobo153fa5036946361290bf7b7e58fed3b5.html": "9b8478a60e9d7a3fa133cb41d16e6928",
-  "manga/w/kobodcf484ebabcb385ca9f45621f968b76b.html": "9d3f9b2804534b2a889ba4fe8ecde63f",
+  "manga/w/kB0C9BSDSWZ.html": "b1f8851a5a5091aca2632cde6592aa3d",
+  "manga/w/kB0C13NM1ZK.html": "7bedd806bbeb18950912b5f4e6ce0ac8",
+  "manga/w/ebj132460.html": "b583a2bb52f01b172c7baecbbdddbd91",
+  "manga/w/ebj390133.html": "d7bed730689ff1756d2a70be25bf9f9b",
+  "manga/w/kB0BLMYSHY6.html": "697fc43b84e7361018bd5c5836358598",
+  "manga/w/ebj134503.html": "47b616ee3586c495cfdcc2dab5af3545",
+  "manga/w/kB08HLGFJB3.html": "dbc4091fb3d84585fb0e283dd461e00b",
+  "manga/w/kobo1e66bc136efa3aafa944dfc854a9f2b0.html": "aca7107bd4d04de3af0fc0bd4492d65d",
+  "manga/w/koboa07e80a4008139bebd5748703259b8b3.html": "85fa80ea1a9c07739b3ddd5505c739e3",
+  "manga/w/kB00AA6MPWU.html": "f144cf8b4752d2abc71bc3363753d93a",
+  "manga/w/ebj769663.html": "09bfb03c0a06a6adef8a116b261b935e",
+  "manga/w/kobo153fa5036946361290bf7b7e58fed3b5.html": "e775fb7bd04b250dc403288e76faf9b1",
+  "manga/w/kobodcf484ebabcb385ca9f45621f968b76b.html": "9a91b00aa4ebf308efd24bd0114f7e5e",
   "articles/humidifier.html": "089d42ba3e92b1c8013e46c8481eacc9",
   "articles/hair-dryer.html": "43dca71954782c4c05cd8a577298ef20",
   "articles/hair-oil.html": "b35666dab9494ead4dc11b2a54426c7e",
   "articles/protein.html": "65a11f44321e26bc98c3a32c74821134",
   "articles/toothpaste.html": "f3567e85d26ca29e09b959d739349f95",
-  "manga/w/ebj495291.html": "42035e0c8653c50b0c5cc864f37d99de",
+  "manga/w/ebj495291.html": "39e7f16e1ef9d504e20e8d7ac3817c8d",
   "compare/index.html": "f8c8ac66c6dfbbc2716c08e7a06b3355",
   "articles/travel-sites-compare-2026.html": "b9d46077144fe6c30a13d27eaf210e13",
   "articles/kaden-ryohanten-compare-2026.html": "4fd68832c4b28ee8082ccb1e37366ea8",
@@ -75,8 +75,8 @@
   "articles/watch-makers-compare-2026.html": "54fcc20d55687eff2607e0c573dd8b73",
   "articles/dslr-compare-2026.html": "5de72de3586b9ef8973aef1cb0658c5d",
   "articles/mirrorless-makers-compare-2026.html": "4d2c96e829cf392322e167b3d9f3cbc8",
-  "manga/w/ebj120481.html": "f5e9c4e24b9b472294eab9888c054eb2",
-  "manga/w/ebj424599.html": "43ecfbaa3412b396f661d918b14c471e",
+  "manga/w/ebj120481.html": "9e360035afa56d4277f124fe9a0fd1fc",
+  "manga/w/ebj424599.html": "3f2b11b76435f828ac485d800d36e24c",
   "video/index.html": "c264f036d8a9207e0ab4ad8a18da9504",
   "video/w/blue-lock.html": "e90dc8b7186a3a319f9302f812995435",
   "video/w/boku-yaba.html": "6f3f73f24fa97c04d44d174fa18f1f63",
@@ -140,7 +140,7 @@
   "video/w/d-0059447.html": "989c7281333043d9fa6aeaec7c5ed587",
   "video/w/d-0104839.html": "c02c367a94e932b618c394b7cf7c151d",
   "video/w/m-0021125.html": "202ed2f079ec543cbb55af225778a080",
-  "manga/w/ebj518550.html": "9d6d4839dd59cceea36156210fc34ac1",
+  "manga/w/ebj518550.html": "e39daa799f3643262661b9e801e7e76d",
   "video/w/d-0033828.html": "36c98ea37f174b38946ccd703c1c57ad",
   "video/w/d-0037634.html": "4329500a1bba36c87dfe772de317533a",
   "video/w/d-0077958.html": "10247c8913a49597be78053472cf210a",
@@ -220,9 +220,9 @@
   "articles/osechi.html": "e3e607303ac86a0afcb93dbebd20e57b",
   "articles/shinmai.html": "3e948021fe62616bcab272e6427a3859",
   "instagram/index.html": "1a2bed5d7e499310d92bef67fc4e1881",
-  "manga/w/kB00MQOMZGA.html": "306019d82b5331812101fb7a39b772d5",
-  "manga/w/kB00DMU8KE8.html": "ad36a7d7a7d282e4d83590aebeeab0d9",
-  "manga/w/kB098337D7X.html": "bf2413ad9b1001a1b0c5a89bee995d10",
+  "manga/w/kB00MQOMZGA.html": "409660583a0e6b25aeeb03a1048f4a4d",
+  "manga/w/kB00DMU8KE8.html": "655ea92fcde9fcb875917bb8826ca726",
+  "manga/w/kB098337D7X.html": "dfca61c5ff22de13ca6cf085767f0139",
   "video/w/a-0251558.html": "494343134b75141cb880b91b9a6e7858",
   "video/w/a-0251565.html": "830eada21610dd445923142f7ad997c6",
   "video/w/a-0284840.html": "cf595ebcdbb442ae66aee04b4d20694f",
@@ -238,8 +238,8 @@
   "video/w/a-0316402.html": "5312ddb9a7fd0157ce71373b9b50b5cc",
   "video/w/m-0261891.html": "271a66c7d1d5ae8e72e1087a737cbdcd",
   "video/w/d-0306235.html": "5e41323770878a73fd6accde38ad6cb6",
-  "manga/w/kB01EJ7AK40.html": "e2e184bdf46ab8865df8e2bea1b8cfbc",
-  "manga/w/kobod798a108acfd35e7abea5f8665176298.html": "bf48baf8c54205304c1692c4460c5984",
+  "manga/w/kB01EJ7AK40.html": "909c04d73356a51cccc5708e283f336c",
+  "manga/w/kobod798a108acfd35e7abea5f8665176298.html": "0f8c4d7cec8b93e7aa8fabb542886ab0",
   "video/w/a-0282788.html": "70db36a9676124912ef8fb3b2c37bd05",
   "articles/basketball-shoes.html": "f575c7cf6791b2035ad42defcc0f0b84",
   "articles/arcteryx-jackets.html": "610fad1235baa32d8abcce14e9685133",
@@ -249,8 +249,8 @@
   "articles/drum-washer.html": "152a28e6013bb322f498fbaf81d7f200",
   "articles/ladies-down-jackets.html": "0895de8b3ce89c9f09a3b3bcb6e1810d",
   "articles/tv-makers.html": "80c7e9f66d482b84e80f7019409dbb22",
-  "manga/w/koboab33d6a89ae83d628803404787f16d66.html": "75d929a3725ae8bd7237ad6561031845",
-  "manga/w/kobod64fc9d99be330ff89d98c01b0dac9f1.html": "58c86db0d3b02ad15ee450ea6b115cf0",
+  "manga/w/koboab33d6a89ae83d628803404787f16d66.html": "1e46b0f974297a4519b4da03be49d834",
+  "manga/w/kobod64fc9d99be330ff89d98c01b0dac9f1.html": "8fbd7c5b103c1d32b2edea49b4b0a8c5",
   "articles/ladies-sneakers.html": "353f93feed6f27ed43dd2d4d92078283",
   "video/w/a-0282460.html": "14ca23eb31d89ca31b3665d2efb2b218",
   "articles/beer-mailorder-ranking.html": "eae0e0dc4150f7c3ce7e413b97dda15f",
@@ -258,198 +258,198 @@
   "articles/rakuten-supersale-202612.html": "0a8e6389a7ab24eab736cc2fc63cead7",
   "articles/yahoo-paypay-202612.html": "7713cbf63599e11e4397a042c0576030"
  },
- "last_ping": "2026-11-29T16:10:29",
+ "last_ping": "2026-11-29T16:39:38",
  "lastmod": {
   "about.html": [
-   "e3739ac7fa2ab006ba3ac66ce27e458a",
+   "109689100fde569dceb4dbf52c6318b4",
    "2026-11-29"
   ],
   "articles/ai-agent-compare-2026.html": [
-   "5cea4185914542c4420cc791f2940c68",
-   "2026-11-25"
+   "10e3ab778e147c3e3109a7c45215dd73",
+   "2026-11-29"
   ],
   "articles/arcteryx-jackets.html": [
-   "a30ddc7b9774438b543b1914bcddf6f3",
+   "59c382dcb926ef0908ef27f603af794b",
    "2026-11-29"
   ],
   "articles/asics-onitsuka.html": [
-   "2ef853dd7625c619cd3d7d1093bdd323",
+   "76d310ac536b478b1db10d1d82acc086",
    "2026-11-29"
   ],
   "articles/basketball-shoes.html": [
-   "5c90004f3f1d23e411b8918c9e55da7d",
+   "e10e2b1e3b623db4f7ecf687dc69a489",
    "2026-11-29"
   ],
   "articles/beer-mailorder-ranking.html": [
-   "d35511c2294b91714c36cbbdad0fa778",
+   "6605688bd6d34c28ee2880f78ff5d273",
    "2026-11-29"
   ],
   "articles/black-friday-2026.html": [
-   "d5e03af8dfbc11175d2cda863b2b9ee4",
+   "21cacffd177694073304e351102fe37b",
    "2026-11-29"
   ],
   "articles/black-friday-ec-compare-2026.html": [
-   "5abf662038a7cc9fe24d8da0b00e38c8",
+   "83561e5a1c086d7171ed45f4414ffdd1",
    "2026-11-29"
   ],
   "articles/booklive-guide.html": [
-   "7fb3d13c1b4b5c7bee9ad88bdb08966d",
-   "2026-11-25"
+   "8cdf5fcfe7e47ac0ff6a8f2a6acc1d9a",
+   "2026-11-29"
   ],
   "articles/christmas-cake.html": [
-   "bd9ee91afe66dc09fcde8662c163cc69",
+   "0ef0208305d4528fcbcf616533842f2b",
    "2026-11-29"
   ],
   "articles/cleansing-oil.html": [
-   "5050e604f3717155b216afb16293e250",
-   "2026-11-25"
+   "9aaf7e2956485c3638647c7180475863",
+   "2026-11-29"
   ],
   "articles/dishwasher-detergent.html": [
-   "f9dc487de91fdb5e632b1cfb6ac4973b",
-   "2026-11-25"
+   "94baa73fdf589d6539e6a02bc7858aa5",
+   "2026-11-29"
   ],
   "articles/down-jackets.html": [
-   "576ece8f0bd5700c621148077983233c",
+   "74fad40d340206361477107dba3f54ea",
    "2026-11-29"
   ],
   "articles/drum-washer.html": [
-   "4c874ecf322bd48d343f50987e640de2",
-   "2026-11-28"
+   "1d89e884fef6f013e2c7ec4a575177a0",
+   "2026-11-29"
   ],
   "articles/dslr-compare-2026.html": [
-   "0f8aa11ddf5ddbbe8d0a621fd9df83c7",
-   "2026-11-25"
+   "be6509d269e879acb4fa99686146fb37",
+   "2026-11-29"
   ],
   "articles/electric-blanket.html": [
-   "7c7d823fd545c0397299903a7f5b44cc",
-   "2026-11-25"
+   "6947bfe401008ed30d4354d1278a296b",
+   "2026-11-29"
   ],
   "articles/electric-shaver.html": [
-   "2a205bc9b5ead162502c6d962e7026f0",
-   "2026-11-25"
+   "6afa87cb29791cd78f59b747ca15e135",
+   "2026-11-29"
   ],
   "articles/furusato-sites-2026.html": [
-   "a65c9afc4f22005de8da27c09e0277c2",
+   "819f646d5273a221426dba6fffe5f2f2",
    "2026-11-29"
   ],
   "articles/hair-dryer.html": [
-   "5955708c5f7bd385cd2d93f62b06e10c",
-   "2026-11-25"
+   "fd5cfc7d474622901e2b3800693454c2",
+   "2026-11-29"
   ],
   "articles/hair-oil.html": [
-   "94beb8bf2b5a12cef1a8f19584a31fc0",
-   "2026-11-25"
+   "5175b1f8273d1e32f6cf56bbcfa4a139",
+   "2026-11-29"
   ],
   "articles/humidifier.html": [
-   "995ddd80392dafcf5b1bacebd3fca881",
-   "2026-11-28"
+   "1702c2dab2e6eae727a62aff20b19295",
+   "2026-11-29"
   ],
   "articles/kaden-ryohanten-compare-2026.html": [
-   "6878e1ab379823b977e68e34eb077b7b",
-   "2026-11-25"
+   "608c631ee2c409779e5dbcabe40923a1",
+   "2026-11-29"
   ],
   "articles/kani.html": [
-   "0f673feb0d5054d3832f2ccd881a7e9e",
-   "2026-11-25"
+   "bd6f8f5ff323c294420fd23924a71eed",
+   "2026-11-29"
   ],
   "articles/ladies-down-jackets.html": [
-   "e8e915cc8e06c4c3726ce034768a1429",
+   "a1e1f41aaa6b0fe9f0e2d1c538167c85",
    "2026-11-29"
   ],
   "articles/ladies-nakawata-outer.html": [
-   "15cffcc8a6a770a2716325f18b70ddf9",
+   "70092e887323b2354b15e4c20db90821",
    "2026-11-29"
   ],
   "articles/ladies-sneakers.html": [
-   "258e782876d0653603113cd4a0633bc3",
+   "ae058fbc08e9ae4b5956d161ec59eb2d",
    "2026-11-29"
   ],
   "articles/laundry-auto-dosing.html": [
-   "5366e73b9b612cac329ccf6ba26ff890",
+   "1a2adb90424e63746858660ae2ad6eea",
    "2026-11-29"
   ],
   "articles/mirrorless-makers-compare-2026.html": [
-   "a759b1340f2a9602e17f1206766c2a41",
-   "2026-11-25"
+   "dacbaf53c863d3e3d91653d177a0dc19",
+   "2026-11-29"
   ],
   "articles/mobile-ymobile-linemo-uq.html": [
-   "c1f6cf96f799c1265f2719705c9f1f2f",
-   "2026-11-25"
+   "059837a59e5d3a790868b22163c730b6",
+   "2026-11-29"
   ],
   "articles/osechi.html": [
-   "1794ed23f476930592cefe60c0ef4121",
-   "2026-11-25"
+   "310c7fe7962d578123fe1b8062d29a26",
+   "2026-11-29"
   ],
   "articles/outdoor-brands-2026.html": [
-   "768a41b56c7458ddf4b4e78d3943a105",
-   "2026-11-25"
+   "da7bba7c016cd883fc682b88b0087190",
+   "2026-11-29"
   ],
   "articles/pet-sheet.html": [
-   "744e6d8df6e74983f919c8a6ed6260f5",
-   "2026-11-25"
+   "541b39fd59195221517c8444edbe4c3e",
+   "2026-11-29"
   ],
   "articles/point-up.html": [
-   "7d54b3c7525bde41f8addfd0c6567610",
-   "2026-11-25"
+   "37ab1fec9b06ddf167941b00bd77996a",
+   "2026-11-29"
   ],
   "articles/protein.html": [
-   "be604a9543e21d739bf362485fc77418",
-   "2026-11-25"
+   "1907c1285bd9487d31524698d64ff43a",
+   "2026-11-29"
   ],
   "articles/rakuten-mobile-2026.html": [
-   "66d5c842e94eb2585ff025ed2cbd8e95",
-   "2026-11-25"
+   "e0bffcd9d2451066f3ab9ca33fa95950",
+   "2026-11-29"
   ],
   "articles/rakuten-supersale-202612.html": [
-   "8fa8d2a04a0d82e6af091c41e746c411",
+   "9e790ed4a65210c0091302b22c943dc3",
    "2026-11-29"
   ],
   "articles/shinmai.html": [
-   "2b87438ec214b428da9059fe25d0c643",
-   "2026-11-25"
+   "94490dbacc2140ea427a58062b434d24",
+   "2026-11-29"
   ],
   "articles/smartphone-makers-compare-2026.html": [
-   "e11dbfea889bd1499a57b4bac333a656",
-   "2026-11-25"
+   "785f8a653bf75fa04d9b99835efa8aa0",
+   "2026-11-29"
   ],
   "articles/toilet-cleaning.html": [
-   "f12af23b19bd522b4f4563e309da7fea",
-   "2026-11-25"
+   "55771e0d3d35a8c53483ed52dded330d",
+   "2026-11-29"
   ],
   "articles/toilet-paper-bulk.html": [
-   "c13373bb79601a79543e197b7d469d03",
-   "2026-11-25"
+   "136ae3e5f9e03e3d64f7ec706a4d845e",
+   "2026-11-29"
   ],
   "articles/toothpaste.html": [
-   "03ce97f041c734eeca8116f083d666b3",
-   "2026-11-25"
+   "3526d97f92eb7869c92aacd2f1aa1cc6",
+   "2026-11-29"
   ],
   "articles/travel-sites-compare-2026.html": [
-   "5d5219be32b0f6860be2188e53279a3e",
-   "2026-11-25"
+   "6bde37bf84ccce9701547aba4433e383",
+   "2026-11-29"
   ],
   "articles/tv-makers.html": [
-   "b49345d5e1df44e44b64094e5678f2ce",
-   "2026-11-28"
+   "291390cfca04f046e247dbdddd464e68",
+   "2026-11-29"
   ],
   "articles/washer-stand.html": [
-   "2944fd8cd79e9627d19529b1e113d980",
-   "2026-11-25"
+   "090606a4d6bf9196b6bb2a4a9d56ade1",
+   "2026-11-29"
   ],
   "articles/watch-makers-compare-2026.html": [
-   "4b0f3332c702315d87d151f49e05e922",
-   "2026-11-25"
+   "500119212072ae6dbebfaec78e6b7ec9",
+   "2026-11-29"
   ],
   "articles/water-filter-cartridge.html": [
-   "508a21dd920456f90b6c36eb1e37599a",
-   "2026-11-25"
+   "fbdd283977c11bcd231792b6e69d8287",
+   "2026-11-29"
   ],
   "articles/wearable-blanket.html": [
-   "fa2b0dae6f96ea4ce99308a5c0cc7d20",
-   "2026-11-28"
+   "281d4d20ed6a93d771848f61ca2c8545",
+   "2026-11-29"
   ],
   "articles/yahoo-paypay-202612.html": [
-   "5b9f8a965a0fd03dbaf492f20aba86b2",
+   "70f73d6744be3dd2ac57d149dfc0af65",
    "2026-11-29"
   ],
   "compare/index.html": [
@@ -457,7 +457,7 @@
    "2026-11-29"
   ],
   "compare-method.html": [
-   "989c32d2773ef0ff9c785b247454f008",
+   "ccb0434e9d458c16685c7bdf04de4c6b",
    "2026-11-29"
   ],
   "fashion/cardigan.html": [
@@ -661,15 +661,15 @@
    "2026-11-29"
   ],
   "manga/index.html": [
-   "d439850087553e71cd82fa94f128fa6c",
+   "44c006e46cfe9bd27cb19565632050b0",
    "2026-11-29"
   ],
   "manga/new-releases.html": [
-   "e990e7fac27e8a07c54043579b06f56e",
+   "3fb7c4b90f08a513c0fee0e17ceb8059",
    "2026-11-29"
   ],
   "manga/store-compare.html": [
-   "dc00d4b3140d25a6c9f1aa19b50463a9",
+   "92f34cb3dad82f05e13f338e8a031653",
    "2026-11-29"
   ],
   "manga/theme/adapted.html": [
@@ -677,7 +677,7 @@
    "2026-11-29"
   ],
   "manga/theme/always-free.html": [
-   "d50a12013f86a87a63909297ab071396",
+   "bd79262687f18285e7ba8a94de35b4eb",
    "2026-11-29"
   ],
   "manga/theme/free-now.html": [
@@ -685,155 +685,155 @@
    "2026-11-29"
   ],
   "manga/w/20206940.html": [
-   "2debc4fff8bf6490d543d9d22b51b9d7",
+   "96e07dd6c7bf54d4814db641cd47a47b",
    "2026-11-29"
   ],
   "manga/w/20206948.html": [
-   "a422c67a031bf8010afa0ada920fcd91",
+   "94ab3ecd5c3811d42d44eca761fa4302",
    "2026-11-29"
   ],
   "manga/w/2504807.html": [
-   "b130ea3cb7f197613646cadb46345ec4",
+   "6a5b96100510b495365c06306d1d5d38",
    "2026-11-29"
   ],
   "manga/w/2509724.html": [
-   "cf1f46121e4e9b8126c44ce5f7391f52",
+   "d2a01514f1584bec631175456428daf9",
    "2026-11-29"
   ],
   "manga/w/2509732.html": [
-   "767358b08568673e511e086b5360278a",
+   "c86b2f939f758478809dc4ddf1b0176c",
    "2026-11-29"
   ],
   "manga/w/2509734.html": [
-   "ad8889efa614db93970878684072cbc0",
+   "a141f6063e282083bce2fe8b4a9fc145",
    "2026-11-29"
   ],
   "manga/w/ebj120481.html": [
-   "7c60f92dd27c998547dacffc323327f7",
+   "799fbc50fd1cbf51b7c864658bfa04ac",
    "2026-11-29"
   ],
   "manga/w/ebj132460.html": [
-   "f4e95a7fcbc69975187d75210d589394",
+   "15cd470b6dcb2d62b8bb02d2fd72b696",
    "2026-11-29"
   ],
   "manga/w/ebj134503.html": [
-   "31dc6972bf76926174d501c1a9c34e95",
+   "4d266dad291356e4763cfd1ca1e3d335",
    "2026-11-29"
   ],
   "manga/w/ebj390133.html": [
-   "ec98c356ddfd9604f556291414e72986",
+   "9a4d3018798aff9820d7da5aedf7c90f",
    "2026-11-29"
   ],
   "manga/w/ebj424599.html": [
-   "780627d1ec7011544d52d91b73ac4981",
+   "4448b02ee062523f54560344bcdebf97",
    "2026-11-29"
   ],
   "manga/w/ebj495291.html": [
-   "cc80a470cbb44b735c9d7699ff9ba36a",
+   "2e60d3be8333a7b4ee97add32cd36a99",
    "2026-11-29"
   ],
   "manga/w/ebj516901.html": [
-   "79875527733be84efddb2d5b877109a3",
+   "c5598ce5636850560e6bf6db4516d54f",
    "2026-11-29"
   ],
   "manga/w/ebj518550.html": [
-   "2812c289ea8db02d12833414d0916ed7",
+   "12eac14604d909d35246bdc1eb0edf12",
    "2026-11-29"
   ],
   "manga/w/ebj769663.html": [
-   "2ad6665d19e4893dab211441fce742bf",
+   "bc77ded826aa810ea533843900acb03a",
    "2026-11-29"
   ],
   "manga/w/kB00AA6MPWU.html": [
-   "e9ea1963882b2180cfbfc73a3c055670",
+   "77a596698dfcbd756622dae2d4145fed",
    "2026-11-29"
   ],
   "manga/w/kB00DMU8KE8.html": [
-   "1ef188965e1ccdeb17a8e49a6f200895",
+   "328c55105f1c189d9d4176c706a9d64e",
    "2026-11-29"
   ],
   "manga/w/kB00MQOMZGA.html": [
-   "74e877b62ff0ce50672966903240ccc0",
+   "bc1b72d8407a2d360b0c79c97f033555",
    "2026-11-29"
   ],
   "manga/w/kB01EJ7AK40.html": [
-   "6a43254909fe353137632838903eac76",
+   "7676eb965bc6549b4412eec35e40ee48",
    "2026-11-29"
   ],
   "manga/w/kB0819V93V9.html": [
-   "cc84e9535a2c0c26f811932a80d94078",
+   "d45eaa2056de7d5c1f48bc7bbd78163d",
    "2026-11-29"
   ],
   "manga/w/kB08HLGFJB3.html": [
-   "f520a6b2db3110bac8e39e731885f32b",
+   "ad89afc3250bbec39bbc6b1fe59ff2d2",
    "2026-11-29"
   ],
   "manga/w/kB098337D7X.html": [
-   "148e11cc9d887ddc8fa8fd32c364dee7",
+   "a3647fc56cdac5724fc4e33ead7771b9",
    "2026-11-29"
   ],
   "manga/w/kB09TS9FHX1.html": [
-   "a2bb07518399ecf524874817a0b476ff",
+   "9acdf747bb51a44b748034dd6540eec3",
    "2026-11-29"
   ],
   "manga/w/kB09YYKLTW7.html": [
-   "f7226721c68c72abece4f7e7c11f723c",
+   "4de903c9f2fcb698f90352c0d4611ff5",
    "2026-11-29"
   ],
   "manga/w/kB0BKSR5555.html": [
-   "629e5fe095dc15f5cfb48b10e34061c6",
+   "b215a31af98923a87b79d3d3693e25c6",
    "2026-11-29"
   ],
   "manga/w/kB0BLMYSHY6.html": [
-   "4d27b583b4108ce9ced6ab63cda7731d",
+   "e2240136b8043a06bc0c059f9f4b9aff",
    "2026-11-29"
   ],
   "manga/w/kB0C13NM1ZK.html": [
-   "b44ae83a2e76e8a1fd904b5a7e25048a",
+   "6d093a32d95b22508127feccd387c403",
    "2026-11-29"
   ],
   "manga/w/kB0C9BSDSWZ.html": [
-   "133094ff81b2a53c2130fef000a30ea8",
+   "a93989915bfe246665355b701f813773",
    "2026-11-29"
   ],
   "manga/w/kB0F3G6YCWB.html": [
-   "51bfecd2936ebaddd4d7680b9971517a",
+   "9a593fd164037f67d532e531c9b2c11f",
    "2026-11-29"
   ],
   "manga/w/kobo153fa5036946361290bf7b7e58fed3b5.html": [
-   "80e346019a68c21abdedfa4fafd2258c",
+   "98b2317a20cfd82bacf11176a000648f",
    "2026-11-29"
   ],
   "manga/w/kobo1e66bc136efa3aafa944dfc854a9f2b0.html": [
-   "a0e5798ac13a2648a32adad2c9d66a44",
+   "5f94444dc0a09fbe9fb72cc0b613a321",
    "2026-11-29"
   ],
   "manga/w/koboa07e80a4008139bebd5748703259b8b3.html": [
-   "2374fcb7faa74c9dd2aa9e8037a3b893",
+   "2d225d539a45b8f6c207ccb6b15e6efa",
    "2026-11-29"
   ],
   "manga/w/koboab33d6a89ae83d628803404787f16d66.html": [
-   "ad683ac01f937d50a340873332e98b97",
+   "f8c5a62bf0961b6dcae5810e0a1741c5",
    "2026-11-29"
   ],
   "manga/w/kobod64fc9d99be330ff89d98c01b0dac9f1.html": [
-   "2a3952b7133a5360571e94dffe9ddcd2",
+   "dff4617a07dc92cddd96f98edddcad3c",
    "2026-11-29"
   ],
   "manga/w/kobod798a108acfd35e7abea5f8665176298.html": [
-   "2f86556cab9596dd158983c69d4c0ddd",
+   "2a298f3907966eb5b0839a2d236ec7a1",
    "2026-11-29"
   ],
   "manga/w/kobodcf484ebabcb385ca9f45621f968b76b.html": [
-   "52d87d81da061a90212a724e52ccb64b",
+   "93ea11e37754afc190615d010792b409",
    "2026-11-29"
   ],
   "privacy.html": [
-   "99b194853e2d9e23ff761bfd0cb67629",
+   "a16d90eae343a518dbcf1063ae538664",
    "2026-11-29"
   ],
   "sale.html": [
-   "b1940f868110ab152a32a3d8f071ad89",
+   "1560aae3f0ddde797d36709922126012",
    "2026-11-29"
   ],
   "video/anime.html": [
