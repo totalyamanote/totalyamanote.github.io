@@ -55,6 +55,13 @@ def _ogcard():
 
 
 def apply(root=".", only=None):
+    light = Path(root).resolve().parent / "tools" / "img_light.py"   # 手元だけ：新しい写真を、絵はそのままで軽くする（2026-11-29）
+    if only is None and light.exists():
+        try:
+            spec = importlib.util.spec_from_file_location("img_light", light)
+            m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); m.main()
+        except Exception as e:  # noqa: BLE001
+            print("画像の軽量化に失敗（そのまま進める）", e)
     n = 0
     og = _ogcard()
     files = glob.glob(os.path.join(root, "*.html")) + glob.glob(os.path.join(root, "articles", "*.html")) + glob.glob(os.path.join(root, "compare", "*.html")) + glob.glob(os.path.join(root, "video", "**", "*.html"), recursive=True) + glob.glob(os.path.join(root, "manga", "**", "*.html"), recursive=True) + glob.glob(os.path.join(root, "game", "**", "*.html"), recursive=True) + glob.glob(os.path.join(root, "fashion", "*.html")) + glob.glob(os.path.join(root, "furusato", "*.html")) + glob.glob(os.path.join(root, "instagram", "*.html"))
