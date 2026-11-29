@@ -1,0 +1,82 @@
+[
+ {
+  "key": "superdry",
+  "rakuten": {
+   "code": "soukaidrink:10009211",
+   "shop": "楽天24 ドリンク館"
+  },
+  "yahoo": {
+   "code": "yytakuhaibin-2_83000002",
+   "shop": "YY卓杯便Z Yahoo!店",
+   "queries": [
+    "アサヒ スーパードライ 350ml缶 24本 YY",
+    "アサヒ スーパードライ 350ml缶 24本 1ケース 一部地域除く"
+   ]
+  },
+  "note": "在庫・お届け日・送料は、お店のページで確認してください。"
+ },
+ {
+  "key": "premol",
+  "rakuten": {
+   "code": "soukaidrink:10007381",
+   "shop": "楽天24 ドリンク館"
+  },
+  "yahoo": {
+   "code": "joshin_4901777393721-75-30002602",
+   "shop": "Joshin web Yahoo!店",
+   "queries": [
+    "ザ・プレミアム・モルツ350ml×24本(ビール) サントリー",
+    "ザ・プレミアム・モルツ 350ml×24本(ビール)"
+   ]
+  },
+  "note": "在庫・お届け日・送料は、お店のページで確認してください。"
+ },
+ {
+  "key": "kuro",
+  "rakuten": {
+   "code": "soukaidrink:10009219",
+   "shop": "楽天24 ドリンク館"
+  },
+  "yahoo": {
+   "code": "yytakuhaibin-2_83000014",
+   "shop": "YY卓杯便Z Yahoo!店",
+   "queries": [
+    "サッポロ 黒ラベル 350ml缶 24本 1ケース 一部地域除く",
+    "サッポロ 生ビール 黒ラベル 350ml缶 24本"
+   ]
+  },
+  "note": "在庫・お届け日・送料は、お店のページで確認してください。"
+ },
+ {
+  "key": "yebisu",
+  "rakuten": {
+   "code": "soukaidrink:10009221",
+   "shop": "楽天24 ドリンク館"
+  },
+  "yahoo": {
+   "code": "yytakuhaibin-2_83001012",
+   "shop": "YY卓杯便Z Yahoo!店",
+   "queries": [
+    "サッポロ エビス ヱビス ビール 350ml缶 24本 1ケース 一部地域除く",
+    "サッポロ ヱビスビール 350ml 24本 YY"
+   ]
+  },
+  "note": "在庫・お届け日・送料は、お店のページで確認してください。"
+ },
+ {
+  "key": "ichiban",
+  "rakuten": {
+   "code": "soukaidrink:10009218",
+   "shop": "楽天24 ドリンク館"
+  },
+  "yahoo": {
+   "code": "yytakuhaibin-2_83000006",
+   "shop": "YY卓杯便Z Yahoo!店",
+   "queries": [
+    "キリン 一番搾り 生ビール 350ml缶 24本 1ケース 一部地域除く",
+    "キリン 一番搾り 350ml缶 24本 YY"
+   ]
+  },
+  "note": "在庫・お届け日・送料は、お店のページで確認してください。"
+ }
+]
