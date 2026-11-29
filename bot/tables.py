@@ -25,6 +25,7 @@ def _load(name):
 
 NAMES = _load("table_names.json")
 LOGOS = _load("logos.json")   # 表の名前 → {"f": ファイル名, "w": 表示の幅, "h": 表示の高さ}
+CHIPS = _load("table_chips.json")   # お店/商品コード → 特徴の札（商品ページで確かめたことだけ。値段・順位・期限は書かない）
 TABLE = re.compile(r"""<table[^>]*class=['"]?cmp\b[^>]*>.*?</table>""", re.S)
 IMG = re.compile(r"<img\b[^>]*>")
 ROW = re.compile(r"<tr\b[^>]*>.*?</tr>", re.S)
@@ -107,11 +108,16 @@ def brand_photo(t, heads, key):
     return "", ""
 
 
-def short_name(row, name):
+def item_key(row):
+    """行の中のお店リンクから「お店/商品コード」を読む。"""
     u = urllib.parse.unquote(" ".join(re.findall(r"""href=['"]([^'"]*)""", row)))
     k = (re.search(r"item\.rakuten\.co\.jp/([^/&]+)/([^/&?]+)", u) or re.search(r"store\.shopping\.yahoo\.co\.jp/([^/&]+)/([^/&?.]+)", u))
-    if k and f"{k.group(1)}/{k.group(2)}" in NAMES:
-        return NAMES[f"{k.group(1)}/{k.group(2)}"]
+    return f"{k.group(1)}/{k.group(2)}" if k else ""
+
+
+def short_name(row, name):
+    if item_key(row) in NAMES:
+        return NAMES[item_key(row)]
     s = re.sub(r"【[^】]*】|\[[^\]]*\]|［[^］]*］|《[^》]*》|≪[^≫]*≫|＼[^／]*／|\\[^/]*/|（[^）]*）|\([^)]*\)|[★☆◎●｜|…]", " ", name)
     s = PROMO.sub(" ", re.sub(r"^.*?まで】", "", s))
     out = ""
@@ -221,6 +227,36 @@ def other_table(t, heads, tag, rows):
     return f"<table class='{cls}'>" + "".join(out) + "</table>"
 
 
+# 特徴のオレンジの札（2026-11-29 坂田さん「オレンジの特徴の札」）。足すのは札だけで、ほかの色は変えない。
+CHIP_ROW = re.compile(r"<tr class=cfr>.*?</tr>", re.S)
+CHIP_CSS = ("<style id=cfchips>"
+            ".cmpx .cf[hidden]{display:none}"
+            ".cmpx tr.cfr td{background:#fff1e2!important;padding:6px 8px 10px!important;border-top:0!important;text-align:left}"
+            ".cmpx tr.cfm td{border-bottom:0!important}"
+            ".cfr i{display:inline-block;font-style:normal;margin:3px 5px 3px 0;padding:3px 11px;border:1.5px solid #d9772b;border-radius:99px;"
+            "color:#9a3d0c;background:#ffe6cf;font-weight:700;font-size:12px;line-height:1.5}"
+            "</style>")
+
+
+def chips(tb):
+    """商品の表の特徴を、商品の下の段のオレンジの札にする。何度実行しても同じ。"""
+    tb = CHIP_ROW.sub("", tb).replace("<tr class=cfm>", "<tr>").replace("<small class=cf hidden>", "<small class=cf>")
+
+    def one(m):
+        r = m.group(0)
+        f = re.search(r"<small class=cf>(.*?)</small>", r, re.S)
+        words = CHIPS.get(item_key(r)) if "class=cn>" in r else None   # 手で確かめた特徴があれば、それを使う
+        if not words:
+            words = [w.strip() for w in re.split(r"[・、]", text(f.group(1))) if w.strip()] if f else []
+        words = list(dict.fromkeys("詰め替え" if w == "つめかえ" else w for w in words))   # 同じ意味の札は1枚に
+        if not words:
+            return r
+        r = r.replace("<small class=cf>", "<small class=cf hidden>", 1).replace("<tr>", "<tr class=cfm>", 1)
+        return r + "<tr class=cfr><td colspan=3>" + "".join(f"<i>{html.escape(w)}</i>" for w in words) + "</td></tr>"
+
+    return ROW.sub(one, tb)
+
+
 def apply(t):
     if "<table" not in t:
         return t
@@ -244,8 +280,9 @@ def apply(t):
     # 形を直し終えた表でも、写真もロゴも無い名前には、あとから足せるようになったロゴを入れる
     new = re.sub(r"<div class=bm><span class=bn>(.*?)</span></div>",
                  lambda m: "<div class=bm>%s<span class=bn>%s</span></div>" % (media(t, heads, text(m.group(1))), m.group(1)), new)
-    new = re.sub(r"<style id=cmpimg>.*?</style>", "", new, flags=re.S)
+    new = re.sub(r"<table class='cmp cmpx'>.*?</table>", lambda m: chips(m.group(0)), new, flags=re.S)
+    new = re.sub(r"<style id=(?:cmpimg|cfchips)>.*?</style>", "", new, flags=re.S)
     if re.search(r"class='cmp cmp(x|card|fit)", new):
         mark = "<!--ga4-->" if "<!--ga4-->" in new else "</head>"   # 何度実行しても同じ並びになる位置
-        new = new.replace(mark, CSS + mark, 1)
+        new = new.replace(mark, CSS + (CHIP_CSS if "<tr class=cfr>" in new else "") + mark, 1)
     return new
