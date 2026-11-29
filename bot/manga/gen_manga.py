@@ -370,6 +370,33 @@ def load_works():
     return works
 
 
+def work_faq(w, today, dl):
+    """作品ページの質問と答え。検索されている聞き方（無料の試し読み・全巻無料・完結・どのストア）に、データにある事実だけで答える（2026-11-29 坂田さん「SEO対応 がつんと」）。"""
+    title = w["title"]
+    al = "（" + "・".join(w["aliases"]) + "）" if w.get("aliases") else ""
+    nm = f"『{esc(title)}』"
+    store = w.get('free_store_name', '')
+    lab = w.get('free_label', '').replace(f"（{store}）", "").replace(f"・{store}）", "）")   # 店の名前を2回言わない
+    if w.get("free_ongoing"):
+        a1 = f"はい。{store}で{lab}のキャンペーン中です（終了日はストアの表示を確認）。"
+    elif dl is not None:
+        dd = datetime.date.fromisoformat(w["free_until"])
+        a1 = f"はい。{dd.month}月{dd.day}日（{'月火水木金土日'[dd.weekday()]}）まで、1巻が期間限定で無料です（配信ストアの表示）。期限を過ぎると有料に戻ります。"
+    else:
+        a1 = "いまは期間限定の無料キャンペーンは確認できていません。試し読み（冒頭の数ページ）は、作品ページから読めることが多いです。"
+    a2 = "全巻が無料になる公式のキャンペーンは、確認できていません。"
+    a2 += (f"いま無料で確認できているのは、{store}の{lab}です。" if w.get("free_ongoing") and store and lab else "無料の対象は、多くの場合1巻（または数話）です。")
+    qa = [(f"{nm}{esc(al)}の漫画は無料で試し読みできる？", a1), (f"{nm}は全巻無料で読める？", a2)]
+    vol, per = w.get("volumes") or "", w.get("period") or ""
+    if vol or per:
+        s = vol + per
+        state = "完結しています。" if ("完結" in s or "連載終了" in s) else ("連載中です。" if "連載中" in s else "")
+        v = vol.replace("（完結）", "").replace("（連載中）", "") if state else vol
+        a3 = state + (f"巻数は{esc(v)}です。" if v else "") + (f"連載期間：{esc(per)}。" if "年" in per else "")
+        qa.append((f"{nm}は何巻まで出ている？完結した？", a3))
+    return "<!--wfaq--><h2>よくある質問</h2>" + "".join(f"<div class=box><p style='margin:0'><b>Q. {q}</b></p><p style='margin:6px 0 0'>A. {a}</p></div>" for q, a in qa) + "<!--/wfaq-->"
+
+
 def work_page(w, works=None):
     tid, title = w["title_id"], w["title"]
     today = datetime.date.today()
@@ -465,19 +492,7 @@ def work_page(w, works=None):
                 im = f"<span class=av style='{grad(w['title_id'])}'>{esc(n[:1])}</span>"
             cs.append(f"<div class=ch>{im}<b>{esc(n)}</b>{esc(r)}</div>")
         chars = "<h2>登場人物</h2><div class=chars>" + "".join(cs) + "</div>"
-    nm = f"『{esc(title)}』"
-    if w.get("free_ongoing"):
-        a1 = f"はい。{w.get('free_store_name', '')}で{w.get('free_label', '')}で読めます（キャンペーン中・終了日はストアの表示を確認）。"
-    elif dl is not None:
-        dd = datetime.date.fromisoformat(w["free_until"])
-        a1 = f"はい。{dd.month}月{dd.day}日（{'月火水木金土日'[dd.weekday()]}）まで、1巻が期間限定で無料です（配信ストアの表示）。期限を過ぎると有料に戻ります。"
-    else:
-        a1 = "いまは期間限定の無料キャンペーンは確認できていません。試し読み（冒頭の数ページ）は、作品ページから読めることが多いです。"
-    qa = [(f"{nm}の漫画は無料で読める？", a1),
-          ("全巻無料で読める？", "全巻が無料になる公式のキャンペーンは、確認できていません。無料の対象は、多くの場合1巻（または数話）です。"),
-          ("無料で読めるサイトやアプリは安全？", "公式の電子書籍ストアの無料キャンペーンなら安心です。作品を無断で載せている違法サイトは、ウイルスなどの危険があり、作者にも収益が入らないため使わないでください。"),
-          (f"{nm}は何巻まで出ている？", f"{esc(w.get('volumes', '作品ページで確認してください。'))}")]
-    faq = "<h2>よくある質問</h2>" + "".join(f"<div class=box><p style='margin:0'><b>Q. {q}</b></p><p style='margin:6px 0 0'>A. {a}</p></div>" for q, a in qa)
+    faq = work_faq(w, today, dl)
     revh = ""
     rv = w.get("user_reviews") or {}
     top = (rv.get("top") or [])[:3]
@@ -527,6 +542,7 @@ def work_page(w, works=None):
 {chars}
 {revh}
 {vidbox}
+{faq}
 <p class=note>❓ 無料で読める仕組み・全巻無料・安全な読み方などは「<a href='../faq.html'>よくある質問</a>」にまとめています。</p><p class=note>🏪 どのストアで読むとおトク？ → 「<a href='../store-compare.html'>電子書籍ストア比較（初回クーポン・ポイント還元）</a>」</p>
 {vols}
 {"<p style='text-align:center'><a class=btn href='#read'>無料で読む・続きを読む ↑</a></p>" if w.get("store") in ("ebookjapan", "kindle", "kobo") else f"<p style='text-align:center'><a class=btn href=" + chr(34) + esc(link(tid)) + chr(34) + " rel=" + chr(34) + "nofollow sponsored" + chr(34) + ">1巻を見る" + ("（無料）" if dl is not None else "") + "</a></p>"}

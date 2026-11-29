@@ -5,6 +5,7 @@
 ga.py の apply() から呼ばれるので、手元・クラウドのどの作り直しのあとにも効く。
 """
 import hashlib
+import html
 import importlib.util
 import json
 import re
@@ -242,9 +243,54 @@ def big_preview(t):
     return t.replace(LIGHTMETA, LIGHTMETA + BIGIMG, 1)
 
 
+# 比較記事の「よくある質問」に、検索されている聞き方の質問を足す（2026-11-29 坂田さん「SEO対応 がつんと」）。
+# bot/data/faq_extra.json：ページ → [[質問, 答え]]。答えは記事に書いてある事実だけ。何度実行しても同じ。
+FAQX = re.compile(r"<!--faqx-->.*?<!--/faqx-->", re.S)
+FAQHEAD = re.compile(r"<h2[^>]*>よくある質問</h2>")
+LDJSON = re.compile(r"""(<script type=["']?application/ld\+json["']?>)(.*?)(</script>)""", re.S)
+
+
+def faq_extra(t, rel):
+    p = Path(__file__).resolve().parent / "data" / "faq_extra.json"
+    try:
+        qa = json.loads(p.read_text(encoding="utf-8")).get(rel)
+    except (FileNotFoundError, json.JSONDecodeError):
+        qa = None
+    if not qa:
+        return t
+    t = FAQX.sub("", t)
+    m = FAQHEAD.search(t)
+    if not m:
+        return t
+    box = re.match(r"\s*(?:<!--[^>]*-->\s*)*<div class=box>", t[m.end():])   # そのページの質問の形に合わせる
+    if box:
+        rows = "".join(f"<div class=box><p><b>Q. {html.escape(q)}</b></p><p>A. {html.escape(a)}</p></div>" for q, a in qa)
+    else:
+        rows = "".join(f"<h3>{html.escape(q)}</h3><p>{html.escape(a)}</p>" for q, a in qa)
+    t = t[:m.end()] + "<!--faqx-->" + rows + "<!--/faqx-->" + t[m.end():]
+
+    def ld(m2):
+        if "FAQPage" not in m2.group(2):
+            return m2.group(0)
+        data = json.loads(m2.group(2))
+        todo = [data]
+        while todo:
+            x = todo.pop()
+            if isinstance(x, list):
+                todo += x
+            elif isinstance(x, dict):
+                if x.get("@type") == "FAQPage":
+                    names = {q for q, _ in qa}
+                    x["mainEntity"] = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa] + [
+                        e for e in x.get("mainEntity", []) if e.get("name") not in names]
+                todo += list(x.values())
+        return m2.group(1) + json.dumps(data, ensure_ascii=False) + m2.group(3)
+    return LDJSON.sub(ld, t)
+
+
 def swap(root, path, t):
     rel = Path(path).resolve().relative_to(Path(root).resolve()).as_posix()
-    t = big_preview(nodark(light(photos(LT.sub("", t)), rel, root)))
+    t = big_preview(nodark(light(photos(LT.sub("", faq_extra(t, rel))), rel, root)))
     card = Path(root) / "img" / "og" / (rel[:-5].replace("/", "__") + ".jpg")
     t = SIZE.sub("", t)
     m = OG.search(t)
