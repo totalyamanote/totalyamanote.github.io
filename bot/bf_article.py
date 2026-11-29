@@ -74,6 +74,11 @@ def main():
     cfg = load_config(Path(os.environ.get("CONFIG_BASE") or BASE))
     if not cfg:
         sys.exit("設定が読めません")
+    try:   # 比較記事の「今日の楽天ランキング」の段（2026-11-29）。失敗してもセール記事の更新は続ける
+        import rank_box
+        rank_box.apply(Rakuten(cfg))
+    except Exception as e:
+        print("ランキングの段の更新に失敗", str(e)[:80])
     items = collect(Rakuten(cfg), cfg)
     if len(items) < 6:
         print("商品が少ないので、入れ替えません", len(items)); return
