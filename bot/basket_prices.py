@@ -145,6 +145,14 @@ def main():
             update(SITE / "articles" / f"{slug}.html", BASE / "data" / items_name, log_name, label)
         except Exception as e:  # noqa: BLE001
             print(label, "の更新に失敗（前の価格のまま）", e)
+    try:   # 超PayPay祭の記事の商品の段（2026-11-29）
+        import paypay_grid
+        from yahoo import Yahoo
+        cfg = load_config(BASE) or load_config(BASE.parent.parent)
+        if cfg:
+            paypay_grid.apply(Yahoo(cfg))
+    except Exception as e:  # noqa: BLE001
+        print("超PayPay祭の記事の更新に失敗（前の商品のまま）", e)
 
 
 def update(art, items_file, log_name, label):

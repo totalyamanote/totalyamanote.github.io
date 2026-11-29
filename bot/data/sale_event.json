@@ -24,7 +24,7 @@
    "when": "11/27〜12/7（先行11/27〜29・本セール11/30〜）"
   }
  ],
- "_memo": "特集バナーはトップの一番上。全モールの end を過ぎた翌日から自動で消える（startなしのモールは無視）。Amazon の日程は 2026-11-19 に公式発表を反映済み（先行11/27〜29・本セール11/30〜12/7）。 next＝次のセール（show_from から出す。top_from 以降はブラックフライデーより上）。記事が無いものは出ない（超PayPay祭の記事は12/8に作る）。",
+ "_memo": "特集バナーはトップの一番上。全モールの end を過ぎた翌日から自動で消える（startなしのモールは無視）。next＝次のセール（show_from から出す。top_from 以降はブラックフライデーより上）。記事が無いものは出ない。超PayPay祭は楽天スーパーSALE終了（12/11 2:00）から。",
  "next": [
   {
    "title_html": "<em>楽天スーパーSALE</em>",
@@ -67,9 +67,9 @@
   {
    "title_html": "<em>超PayPay祭</em>",
    "label": "NEXT SALE",
-   "desc": "Yahoo!ショッピングの12月の大型セール。",
+   "desc": "12/18からの特典の条件・クーポンと、始まる前の準備。",
    "url": "articles/yahoo-paypay-202612.html",
-   "show_from": "2026-12-12T00:00",
+   "show_from": "2026-12-11T02:00",
    "malls": [
     {
      "short": "Yahoo!",
@@ -78,7 +78,14 @@
      "end": "2026-12-21T01:59",
      "when": "12/18 0:00〜12/21 1:59"
     }
-   ]
+   ],
+   "photos": [
+    "https://item-shopping.c.yimg.jp/i/n/zozo_108211611",
+    "https://item-shopping.c.yimg.jp/i/n/zozo_106998066",
+    "https://item-shopping.c.yimg.jp/i/n/y-kojima_8710103996422",
+    "https://item-shopping.c.yimg.jp/i/n/kojitusanso_121474"
+   ],
+   "cta": "日程と準備を見る →"
   }
  ]
 }
