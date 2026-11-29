@@ -46,6 +46,41 @@ def _tables():
 TABLES = _tables()
 
 
+# ---- トップページを携帯で速く（2026-11-29 坂田さん「携帯の速さ ひゃくてんにして」） ----
+# 写真は画面の大きさに合う軽い版をブラウザが選ぶ（小さい画面300・きれいな画面500・大きい画面800）。引き伸ばしはしない。
+LT = re.compile(r" data-lt srcset='[^']*' sizes='[^']*'")
+LTCSS = "<style id=ltcss>main>section{content-visibility:auto;contain-intrinsic-size:auto 900px}</style>"
+RAKU = re.compile(r"""src=(['"])(https://thumbnail\.image\.rakuten\.co\.jp/[^'" >?]+)\?_ex=\d+x\d+\1""")
+YAHOO = re.compile(r"""src=(['"])(https://item-shopping\.c\.yimg\.jp/i)/n/([^'" >?]+)\1""")
+
+
+def _light_img(m):
+    tag = m.group(0)
+    if "srcset=" in tag:
+        return tag
+    r = RAKU.search(tag)
+    if r:
+        u = r.group(2)
+        ss = ", ".join(f"{u}?_ex={n}x{n} {n}w" for n in (300, 500, 800))
+    else:
+        y = YAHOO.search(tag)
+        if not y:
+            return tag
+        ss = ", ".join(f"{y.group(2)}/{k}/{y.group(3)} {w}w" for k, w in (("j", 300), ("l", 600), ("n", 900)))
+        r = y
+    return tag[:r.end()] + f" data-lt srcset='{ss}' sizes='(max-width:700px) 32vw, 280px'" + tag[r.end():]
+
+
+def light(t):
+    t = IMG.sub(_light_img, t)
+    # 特集の小さい写真（背景。表示は横100〜134）
+    t = re.sub(r"(background-image:url\('https://thumbnail\.image\.rakuten\.co\.jp/[^'?]+\?_ex=)\d+x\d+", r"\g<1>400x400", t)
+    t = re.sub(r"(background-image:url\('https://item-shopping\.c\.yimg\.jp/i)/n/", r"\1/l/", t)
+    if "id=ltcss" not in t:
+        t = t.replace("</head>", LTCSS + "</head>", 1)
+    return t
+
+
 def photos(t):
     t = IMG.sub(lambda m: sharp_src(m.group(0)), t)
     return IMG.sub(lambda m: sharp_src(m.group(0)), TABLES.apply(t))
@@ -53,7 +88,9 @@ def photos(t):
 
 def swap(root, path, t):
     rel = Path(path).resolve().relative_to(Path(root).resolve()).as_posix()
-    t = photos(t)
+    t = photos(LT.sub("", t))
+    if rel == "index.html":
+        t = light(t)
     card = Path(root) / "img" / "og" / (rel[:-5].replace("/", "__") + ".jpg")
     t = SIZE.sub("", t)
     m = OG.search(t)
