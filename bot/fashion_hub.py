@@ -343,7 +343,7 @@ def build_genre_page(index_html, lab, slug, its):
     head = index_html[: index_html.index("<h1")]
     tail = index_html[index_html.index("<!--/fhub2-->") + len("<!--/fhub2-->"):]
     url = BASEURL + f"fashion/{slug}.html"
-    title = f"{lab}の人気ランキング｜楽天市場のレディースファッション｜やまのて ファッション"
+    title = f"レディース {lab}の人気ランキング【{datetime.now().year}年】楽天市場｜やまのて ファッション"   # 検索される言葉を先頭に（2026-11-29）
     desc = f"楽天市場のレディースファッション「{lab}」を、レビューが多い順に{len(its)}点。価格・ポイント・実質価格（価格−ポイント）・レビューつき。{datetime.now().strftime('%m/%d')}時点。"
     head = re.sub(r"<title>.*?</title>", lambda m: f"<title>{esc(title)}</title>", head, 1, re.S)
     head = re.sub(r"<meta name=description content='[^']*'>", lambda m: f"<meta name=description content='{esc(desc)}'>", head, 1)
