@@ -70,10 +70,24 @@ def _sizes(tag, before, rel):
     if "bsimg" in tag or re.search(r"""<a class=['"]?item[ '"][^>]*>\s*$""", before):
         return "(max-width:700px) 95vw, 360px"
     if re.search(r"class=['\"]?(?:pki|cth|rkimg)\b", tag) or re.search(r"""class=['"]?(?:price|tyrow)['"]?[^>]*>\s*$""", before):
-        return "160px"
+        return "130px"
     if rel.startswith("fashion/"):   # 3列の一覧（横130〜140）
         return "(max-width:700px) 34vw, 280px"
+    if rel.startswith("game/"):   # パッケージは縦長で、横は165まで
+        return "(max-width:700px) 40vw, 260px"
+    if rel.startswith("manga/"):   # 表紙は横170まで
+        return "(max-width:700px) 42vw, 260px"
     return "(max-width:700px) 50vw, 300px"
+
+
+# 楽天の ?_ex=N×N は「N四方に収める」指定。縦長の写真は横が N より小さいので、実際の横幅で伝える（ぼやけないように・2026-11-29）
+# 値は店ごとの横÷縦の小さいほう（11/29に376枚を実測）。載っていない店は 0.82。
+TALL = {"book": 0.61, "jism": 0.62, "rakutenkobo-ebooks": 0.65, "biccamera": 0.55, "anuans": 0.75, "bluelotus": 0.75, "onitsukatiger": 0.75, "gamedarake": 1.0}
+
+
+def _ratio(url):
+    m = re.search(r"/@0_mall/([\w-]+)/", url) or re.search(r"rakuten\.co\.jp/([\w-]+)/", url)
+    return TALL.get(m.group(1), 0.82) if m else 0.82
 
 
 def _srcset(tag, before, rel, root):
@@ -98,7 +112,8 @@ def _srcset(tag, before, rel, root):
     r = RAKU.search(tag)
     if r:
         u = r.group(2)
-        return r.end(), ", ".join(f"{u}?_ex={n}x{n} {n}w" for n in (300, 500, 800)), sizes
+        k = _ratio(u)
+        return r.end(), ", ".join(f"{u}?_ex={n}x{n} {int(n * k)}w" for n in (300, 500, 800)), sizes
     y = YAHOO.search(tag)
     if y:
         steps = (("j", 300), ("l", 600), ("n", 900)) if y.group(3) == "n" else (("j", 300), ("l", 600))
