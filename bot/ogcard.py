@@ -6,6 +6,7 @@ ga.py の apply() から呼ばれるので、手元・クラウドのどの作�
 """
 import hashlib
 import importlib.util
+import json
 import re
 from pathlib import Path
 
@@ -46,39 +47,104 @@ def _tables():
 TABLES = _tables()
 
 
-# ---- トップページを携帯で速く（2026-11-29 坂田さん「携帯の速さ ひゃくてんにして」） ----
-# 写真は画面の大きさに合う軽い版をブラウザが選ぶ（小さい画面300・きれいな画面500・大きい画面800）。引き伸ばしはしない。
+# ---- 携帯で速く・読みやすく（2026-11-29 坂田さん「携帯の速さ ひゃくてん」「重たい画像は画像変えず軽量化・読み込み時間短縮」） ----
+# 写真は画面の大きさに合う版をブラウザが選ぶ。表示より小さい版は選ばれないように sizes を決める（引き伸ばさない）。
 LT = re.compile(r" data-lt srcset='[^']*' sizes='[^']*'")
 LTCSS = "<style id=ltcss>main>section{content-visibility:auto;contain-intrinsic-size:auto 900px}#daily,#articles,#fashion{scroll-margin-top:64px}</style>"
+# 薄い色の文字を濃くする（明るい画面のときだけ）・下の案内のリンクを押しやすくする
+READ = ("<style id=readfix>@media (prefers-color-scheme:light){a.redtxt,.redtxt{color:#be123c!important}.pb.ok{background:#15803d!important}"
+        ".pc .pst2,.pst2,.cr b,.st i,.rvs .stars,.gstar2 .s{color:#b45309!important}.zrv small,h2 small,.igs0{color:#666!important}}"
+        "footer a,p:has(+footer) a{display:inline-block;padding:6px 0}</style>")
 RAKU = re.compile(r"""src=(['"])(https://thumbnail\.image\.rakuten\.co\.jp/[^'" >?]+)\?_ex=\d+x\d+\1""")
-YAHOO = re.compile(r"""src=(['"])(https://item-shopping\.c\.yimg\.jp/i)/n/([^'" >?]+)\1""")
+YAHOO = re.compile(r"""src=(['"])(https://item-shopping\.c\.yimg\.jp/i)/([ln])/([^'" >?]+)\1""")
+POSTER = re.compile(r"""src=(['"])((?:\.\./)*(?:/|https://totalyamanote\.jp/)?img/posters/)([\w.-]+\.webp)\1""")
+HERO = re.compile(r"""src=(['"])((?:https://totalyamanote\.jp/|(?:\.\./)+)?img/articles/card-[\w-]+?)(?<!-s)(?<!-m)\.jpg(\?v=\w+)?\1""")
 
 
-def _light_img(m):
-    tag = m.group(0)
-    if "srcset=" in tag:
-        return tag
+def _sizes(tag, before, rel):
+    """この写真が画面に出る横幅（広めに見積もる）。None なら何もしない。"""
+    if "gcrop" in tag or re.search(r"gcrop[^<]{0,80}>\s*$", before):
+        return None
+    if rel == "index.html":
+        return "(max-width:700px) 32vw, 280px"
+    if "bsimg" in tag or re.search(r"""<a class=['"]?item[ '"][^>]*>\s*$""", before):
+        return "(max-width:700px) 95vw, 360px"
+    if re.search(r"class=['\"]?(?:pki|cth|rkimg)\b", tag) or re.search(r"""class=['"]?(?:price|tyrow)['"]?[^>]*>\s*$""", before):
+        return "160px"
+    return "(max-width:700px) 50vw, 300px"
+
+
+def _srcset(tag, before, rel, root):
+    """(src の終わりの位置, srcset, sizes)。当てはまらなければ None。"""
+    h = HERO.search(tag)
+    if h and "mhero" in tag:
+        u, v = h.group(2), h.group(3) or ""
+        name = u.rsplit("/", 1)[1]
+        if (Path(root) / "img/articles" / f"{name}-m.jpg").exists():
+            return h.end(), f"{u}-s.jpg 640w, {u}-m.jpg 800w, {u}.jpg{v} 1200w", "(max-width:760px) 93vw, 760px"
+        return None
+    q = POSTER.search(tag)
+    if q:
+        f = Path(root) / "img/posters/s/sizes.json"
+        w = json.loads(f.read_text(encoding="utf-8")).get(q.group(3)) if f.exists() else None
+        if not w:
+            return None
+        return q.end(), f"{q.group(2)}s/{q.group(3)} 480w, {q.group(2)}{q.group(3)} {w}w", "(max-width:700px) 50vw, 240px"
+    sizes = _sizes(tag, before, rel)
+    if not sizes:
+        return None
     r = RAKU.search(tag)
     if r:
         u = r.group(2)
-        ss = ", ".join(f"{u}?_ex={n}x{n} {n}w" for n in (300, 500, 800))
-    else:
-        y = YAHOO.search(tag)
-        if not y:
+        return r.end(), ", ".join(f"{u}?_ex={n}x{n} {n}w" for n in (300, 500, 800)), sizes
+    y = YAHOO.search(tag)
+    if y:
+        steps = (("j", 300), ("l", 600), ("n", 900)) if y.group(3) == "n" else (("j", 300), ("l", 600))
+        return y.end(), ", ".join(f"{y.group(2)}/{k}/{y.group(4)} {w}w" for k, w in steps), sizes
+    return None
+
+
+def _first_photos(t):
+    """画面の上に出る最初の写真は、後回しにしないで先に読み込む。"""
+    start = max(t.find("</header>"), t.find("<main"), 0)
+    n = 0
+    out, last = [], 0
+    for m in IMG.finditer(t, start):
+        tag = m.group(0)
+        w = re.search(r"width=['\"]?(\d+)", tag)
+        if re.search(r"brand/logo|img/stores/|img/logos/", tag) or (w and int(w.group(1)) < 60):
+            continue
+        new = re.sub(r""" loading=(['"]?)lazy\1""", "", tag)
+        if n == 0 and "fetchpriority" not in new:
+            new = new[:-1].rstrip("/") + " fetchpriority=high>"
+        out.append(t[last:m.start()] + new); last = m.end()
+        n += 1
+        if n == 2:
+            break
+    return "".join(out) + t[last:]
+
+
+def light(t, rel, root):
+    def one(m):
+        tag = m.group(0)
+        if "srcset=" in tag:
             return tag
-        ss = ", ".join(f"{y.group(2)}/{k}/{y.group(3)} {w}w" for k, w in (("j", 300), ("l", 600), ("n", 900)))
-        r = y
-    return tag[:r.end()] + f" data-lt srcset='{ss}' sizes='(max-width:700px) 32vw, 280px'" + tag[r.end():]
-
-
-def light(t):
-    t = IMG.sub(_light_img, t)
-    # 特集の小さい写真（背景。表示は横100〜134）
-    t = re.sub(r"(background-image:url\('https://thumbnail\.image\.rakuten\.co\.jp/[^'?]+\?_ex=)\d+x\d+", r"\g<1>400x400", t)
-    t = re.sub(r"(background-image:url\('https://item-shopping\.c\.yimg\.jp/i)/n/", r"\1/l/", t)
-    t = re.sub(r"<style id=ltcss>.*?</style>", "", t)   # 中身を直したときに入れ替える
-    t = t.replace("</head>", LTCSS + "</head>", 1)
-    return t
+        got = _srcset(tag, t[max(0, m.start() - 200):m.start()], rel, root)
+        if not got:
+            return tag
+        end, ss, sizes = got
+        return tag[:end] + f" data-lt srcset='{ss}' sizes='{sizes}'" + tag[end:]
+    t = IMG.sub(one, t)
+    t = re.sub(r"<style id=(?:ltcss|readfix)>.*?</style>", "", t)   # 中身を直したときに入れ替える
+    css = READ
+    if rel == "index.html":
+        # 特集の小さい写真（背景。表示は横100〜134）
+        t = re.sub(r"(background-image:url\('https://thumbnail\.image\.rakuten\.co\.jp/[^'?]+\?_ex=)\d+x\d+", r"\g<1>400x400", t)
+        t = re.sub(r"(background-image:url\('https://item-shopping\.c\.yimg\.jp/i)/n/", r"\1/l/", t)
+        css = LTCSS + READ
+    else:
+        t = _first_photos(t)
+    return t.replace("</head>", css + "</head>", 1)
 
 
 def photos(t):
@@ -88,9 +154,7 @@ def photos(t):
 
 def swap(root, path, t):
     rel = Path(path).resolve().relative_to(Path(root).resolve()).as_posix()
-    t = photos(LT.sub("", t))
-    if rel == "index.html":
-        t = light(t)
+    t = light(photos(LT.sub("", t)), rel, root)
     card = Path(root) / "img" / "og" / (rel[:-5].replace("/", "__") + ".jpg")
     t = SIZE.sub("", t)
     m = OG.search(t)
