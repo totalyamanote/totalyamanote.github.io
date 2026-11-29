@@ -40,33 +40,33 @@
   "note": "配送・設置の費用と条件は、お店のページで確認してください。"
  },
  {
-  "key": "lx113d",
+  "key": "aqua",
   "rakuten": {
-   "code": "a-price:11198891",
-   "shop": "XPRICE 楽天市場店"
+   "code": "all-kimuraya-jimbocho:10361103",
+   "shop": "キムラヤ楽天市場店"
   },
   "yahoo": {
-   "code": "aprice_4549980852231",
-   "shop": "XPRICE Yahoo!店",
+   "code": "yamada-denki_404853011",
+   "shop": "ヤマダデンキ Yahoo!店",
    "queries": [
-    "NA-LX113DL XPRICE",
-    "NA-LX113DL"
+    "AQW-DMS10A LW ヤマダ",
+    "AQW-DMS10A"
    ]
   },
   "note": "配送・設置の費用と条件は、お店のページで確認してください。"
  },
  {
-  "key": "xp4",
+  "key": "iris",
   "rakuten": {
-   "code": "premoa:11149638",
-   "shop": "PREMOA 楽天市場店"
+   "code": "enetroom:10182566",
+   "shop": "便利生活 マイルーム（代金引換は不可）"
   },
   "yahoo": {
-   "code": "aprice_4904530128790",
-   "shop": "XPRICE Yahoo!店",
+   "code": "irisplaza_h516579",
+   "shop": "アイリスプラザ Yahoo!店",
    "queries": [
-    "TW-127XP4L XPRICE",
-    "TW-127XP4L"
+    "アイリスオーヤマ ドラム式洗濯機 FLK842-W",
+    "FLK842"
    ]
   },
   "note": "配送・設置の費用と条件は、お店のページで確認してください。"
