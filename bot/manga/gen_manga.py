@@ -785,6 +785,11 @@ def release_from_stock():
         if w.get("free_until") and w["free_until"] < today:
             print("ストック：期限切れで外す", w["title"])
             continue
+        faces = sum(1 for c in (w.get("characters") or []) if len(c) > 3 and c[3])
+        if w.get("release_on", "9999") <= today and w["title_id"] not in works and faces < 2:   # 顔の画像が2人以上そろうまで公開しない（2026-12-01 坂田さん「ルール化」）
+            print("ストック：顔の画像が足りないので公開を待つ", w["title"], f"（{faces}人分）")
+            keep.append(w)
+            continue
         if w.get("release_on", "9999") <= today and w["title_id"] not in works:
             w = dict(w); w["added"] = w.pop("release_on")
             works[w["title_id"]] = w
