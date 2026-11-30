@@ -14,7 +14,7 @@
   "articles/wearable-blanket.html": "33a0fa024668da00a64a47f365764311",
   "booklive-free.html": "7b2d4587c65c806c3e8c532337d7a8c0",
   "index.html": "ead44c0dd13e6389b0ae1efed0dc9ca3",
-  "manga/index.html": "4d9f04703ea2b150edac0d9c25b3f3d0",
+  "manga/index.html": "63e85763bb990e0081cd1250e491cf64",
   "manga/theme/adapted.html": "5479933a1eebe61dd465438634984506",
   "manga/theme/free-now.html": "c862c2b5a30a09cd2a4f003522466e65",
   "manga/w/20206940.html": "3c88677016d12753ab64a9eb2a4bea5f",
@@ -33,7 +33,7 @@
   "articles/booklive-guide.html": "7d5e6a65e5bb7361aeda6c5c32dc67d8",
   "manga/faq.html": "99f84299600ae192a084a407531af467",
   "compare-method.html": "6b80a77429370cf9489f4a6841cb11fc",
-  "manga/new-releases.html": "cadb16616b11de2f2cab719e06a6c87e",
+  "manga/new-releases.html": "6bdcf4bd4e5768beb2a444dea1d1f986",
   "manga/store-compare.html": "07f648985ff49fd648e1918e479703b5",
   "manga/theme/always-free.html": "922e4c7140e5c7c7b334adf5192dbb97",
   "manga/w/ebj516901.html": "fc6df86b4b5b31bf7a1684e9eb67d70f",
@@ -80,18 +80,18 @@
   "video/index.html": "6e5786ffa9cb65118f8b33f2249fa916",
   "video/w/blue-lock.html": "277a44a7837cb92330d9aa274383d9c2",
   "video/w/boku-yaba.html": "bf704d8d79a0176a7915f3922a8188cc",
-  "video/w/haikyu.html": "3f085e3402c133fa6c763f3fa3b05501",
+  "video/w/haikyu.html": "28fb74bb9793ac530dfc77841329dfe9",
   "video/w/hikaru-no-go.html": "2dfb53a8667a703e780b06b6fe51f49a",
   "video/w/hotaru-no-yomeiri.html": "8e93ba16ea406bbde9915cd79aef82a8",
   "video/w/kanokari.html": "f2d52ad1bc0e19c30d8df0342fa9140d",
   "video/w/keihi.html": "115418fc516e1aa61d61f0f926382187",
-  "video/w/kingdom.html": "08dd94b3253b0f63d3d3b0044e82bcd0",
+  "video/w/kingdom.html": "05009cffacca6a5295854f51c045aa2d",
   "video/w/sakamoto-days.html": "1102274995dd4167d0e99a90d848d823",
   "video/w/shangri-la-frontier.html": "0f951ca223074bb6628de200307344ab",
   "video/w/shin-tennis.html": "dde942e2546ae6a1a1a018bde155991b",
   "video/w/spy-family.html": "79322eceeabb1a1cd0296e0f71c0cb62",
   "video/w/tengoku-daimakyo.html": "bb780939ff0f3019569162ce70a6b603",
-  "video/w/the-fable.html": "6678699817674e9110770e33314978aa",
+  "video/w/the-fable.html": "7bf27d15b4dd5820da4545bb08d551c5",
   "video/w/yakusoku-neverland.html": "aa2bce105510b1f6b2f1748a80a7688e",
   "video/drama.html": "72147a44947368cf31485a03a940cddd",
   "video/movie.html": "3fc335cf5fffa8484d9478d72990d476",
@@ -273,7 +273,7 @@
   "manga/w/kobo5c69540362643c9e96002d1400ac9f0b.html": "c24c7f6cff7c3cae4268be9a05c336d2",
   "manga/w/kobo850c1cb9ccc83837aa25bd0f80155f7e.html": "f84508da4837d41afab64a206afd3a6d"
  },
- "last_ping": "2026-12-01T01:01:59",
+ "last_ping": "2026-12-01T01:26:43",
  "lastmod": {
   "about.html": [
    "109689100fde569dceb4dbf52c6318b4",
@@ -676,11 +676,11 @@
    "2026-12-01"
   ],
   "manga/index.html": [
-   "f50e441b5f8057321729813e3b5b214b",
+   "b8b0bc7108a9582a5b291871c3388e7b",
    "2026-12-01"
   ],
   "manga/new-releases.html": [
-   "295aff0fbcbad5d6fcf2fcba47fba512",
+   "2fc2e34723a0e2afbbddbb527e102a7c",
    "2026-12-01"
   ],
   "manga/store-compare.html": [
@@ -1064,8 +1064,8 @@
    "2026-11-29"
   ],
   "video/w/haikyu.html": [
-   "87708dbaec817ae28f4808b62f38ed8e",
-   "2026-11-29"
+   "dc7734918048163568cb0c5904821472",
+   "2026-12-01"
   ],
   "video/w/hikaru-no-go.html": [
    "376c3efe8a3f99eb12baf2fbe6f0e790",
@@ -1080,8 +1080,8 @@
    "2026-11-29"
   ],
   "video/w/kingdom.html": [
-   "e3f00ee06a0baf8b25ec56c0ff102d5d",
-   "2026-11-29"
+   "28c9909f66646cf35491df75aed513da",
+   "2026-12-01"
   ],
   "video/w/m-0002808.html": [
    "64dc220d53f954ed7f2cdae1ac701d79",
@@ -1256,8 +1256,8 @@
    "2026-11-29"
   ],
   "video/w/the-fable.html": [
-   "44a5f0f5737213f27e0b349a35e3c731",
-   "2026-11-29"
+   "2d455d70aef6a1d35e3f6741b67b1418",
+   "2026-12-01"
   ],
   "video/w/yakusoku-neverland.html": [
    "ddedd6871cc192e830c0954ac2e0b3cd",
