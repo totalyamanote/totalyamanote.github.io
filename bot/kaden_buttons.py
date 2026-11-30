@@ -1,6 +1,7 @@
 """家電の比較記事の各商品に「家電量販店で見る」ボタンを付ける（2026-12-01 坂田さん「家電は、家電量販店と提携できてるところは、そのボタンつけていいよ」）。
 元データ：bot/data/kaden_stores.json（手元の tools/kaden_stores.py が型番で調べて作る）。ga.py の仕上げで毎回付け直す（何度実行しても同じ）。
-調べた日から7日を過ぎたデータは出さない（在庫が分からないため）。ボタンに値段は書かない。お店のロゴは使わない。
+調べた日から7日を過ぎたデータは出さない（在庫が分からないため）。お店のロゴは使わない。
+   値段（税込・安い順）はAPIで調べた日と一緒に出す。調べた日から2日を過ぎたら値段だけ隠す（2026-12-01 坂田さん「家電量販店のボタンにも価格見えるようにしといて」）。Amazonの値段は規約で書けないので出さない。
 Amazon（2026-12-01 坂田さん「アマゾンもあればボタンつけて」）：bot/data/kaden_amazon.json（型番→商品番号。Chromeで商品ページを開き、型番・在庫・新品を確かめたものだけ。45日で出さなくなるので毎週確かめ直す）。
 その商品の欄にもうAmazonのボタンがあれば足さない。足したページは、広告の表示にAmazonを入れる。"""
 import datetime
@@ -11,9 +12,11 @@ import unicodedata
 from pathlib import Path
 
 BLOCK = re.compile(r"<!--kdn-->.*?<!--/kdn-->", re.S)
-CSS = ("<style>.kdn{margin:10px 0 4px}.kdn p{margin:0 0 6px;font-size:13px;font-weight:800}.kdn div{display:flex;flex-wrap:wrap;gap:8px}"
-       ".kdn a{display:inline-flex;align-items:baseline;gap:5px;border:2px solid #1d4ed8;border-radius:99px;padding:7px 14px;font-size:14px;font-weight:900;line-height:1.3;text-decoration:none;color:#1d4ed8;background:#fff}"
-       ".kdn small{font-size:11px;font-weight:700;color:#555}.kdn a.az{border-color:#b45309;color:#92400e}</style>")
+CSS = ("<style>.kdn{margin:10px 0 4px}.kdn p{margin:0 0 6px;font-size:13px;font-weight:800}.kdn p small{display:block}"
+       ".kdn div{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}"
+       ".kdn a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-width:0;border:2px solid #1d4ed8;border-radius:14px;padding:7px 6px;line-height:1.35;text-align:center;text-decoration:none;color:#1d4ed8;background:#fff}"
+       ".kdn a span{font-size:13px;font-weight:900}.kdn a b{font-size:19px;font-weight:900;color:#111}.kdn small{font-size:11px;font-weight:700;color:#555}.kdn a span small{margin-left:4px}"
+       ".kdn a.az{border-color:#b45309;color:#92400e}</style>")
 
 
 def norm(s):
@@ -23,11 +26,30 @@ def norm(s):
 AZ_NOTE = "Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。"
 
 
+def priced(s):
+    return bool(s.get("show") and s.get("price"))
+
+
+def label(s):
+    """店の名前の下に出す値段（税込）と、送料が別などの一言。"""
+    if not priced(s):
+        return ""
+    note = f"<small>{html.escape(s['postage'])}</small>" if s.get("postage") else ""
+    return f"<b>¥{s['price']:,}{'〜' if s.get('from') else ''}</b>{note}"
+
+
 def block(p, az=None):
-    links = (f"<a class=az href='{html.escape(az, quote=True)}' rel='sponsored nofollow noopener' target=_blank aria-label='{html.escape(p['model'])}をAmazonで見る'>Amazon</a>" if az else "") + "".join(f"<a href='{html.escape(s['url'], quote=True)}' rel='sponsored nofollow noopener' target=_blank "
-                    f"aria-label='{html.escape(p['model'])}を{html.escape(s['store'])}（{s['mall']}）で見る'>{html.escape(s['store'])}<small>{s['mall']}</small></a>" for s in p["stores"])
-    head = ("Amazon・家電量販店で見る" if p["stores"] else "Amazonで見る") if az else "家電量販店で見る"
-    return f"<!--kdn-->{CSS}<div class=kdn><p>{head}（同じ型番）</p><div>{links}</div></div><!--/kdn-->"
+    stores = sorted(p["stores"], key=lambda s: s["price"] if priced(s) else 0)   # 安い順
+    links = (f"<a class=az href='{html.escape(az, quote=True)}' rel='sponsored nofollow noopener' target=_blank aria-label='{html.escape(p['model'])}をAmazonで見る'>"
+             "<span>Amazon</span><small>価格はAmazonで確認</small></a>") if az else ""
+    links += "".join(f"<a href='{html.escape(s['url'], quote=True)}' rel='sponsored nofollow noopener' target=_blank "
+                     f"aria-label='{html.escape(p['model'])}を{html.escape(s['store'])}（{s['mall']}）で見る'><span>{html.escape(s['store'])}<small>{s['mall']}</small></span>{label(s)}</a>" for s in stores)
+    head = ("Amazon・家電量販店で見る" if stores else "Amazonで見る") if az else "家電量販店で見る"
+    when = ""
+    if any(priced(s) for s in stores):
+        d = datetime.date.fromisoformat(p["checked"])
+        when = f"<small>価格は税込・{d.month}/{d.day}時点</small>"
+    return f"<!--kdn-->{CSS}<div class=kdn><p>{head}（同じ型番）{when}</p><div>{links}</div></div><!--/kdn-->"
 
 
 def place(t, p, az=None):
@@ -99,7 +121,8 @@ def apply(root="."):
         tag = own.group(1) if own else "shogo450e-22"
         for p in prods:
             fresh = p.get("checked", "") >= limit
-            q = dict(p, stores=p.get("stores", []) if fresh else [])
+            show = p.get("checked", "") >= (datetime.date.today() - datetime.timedelta(days=2)).isoformat()   # 値段は2日以内に調べたものだけ
+            q = dict(p, stores=[dict(s, show=show) for s in p.get("stores", [])] if fresh else [])
             a = amazon.get(p["model"]) or {}
             az = f"https://www.amazon.co.jp/dp/{a['asin']}?tag={tag}" if a.get("checked", "") >= az_limit else None
             if q["stores"] or az:
