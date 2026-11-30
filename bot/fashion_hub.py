@@ -19,6 +19,11 @@ MAX_PRICE = 0   # 人気ランキングなので価格の上限なし（2026-11-
 GENRES = [("ワンピース", "onepiece", "ワンピース", "ワンピース"), ("ニット・セーター", "knit", "ニット", "ニット"), ("コート・アウター", "outer", "コート", "コート・アウター"),
           ("カーディガン", "cardigan", "カーディガン", "カーディガン"), ("スカート", "skirt", "スカート", "スカート"), ("パンツ", "pants", "パンツ", "パンツ"),
           ("ブラウス・トップス", "tops", "ブラウス", "ブラウス・トップス")]
+GENRE_N = 24   # ジャンルごとのページに並べる数（2026-11-30 坂田さん「サイトも商品増やしながら」。12→24）
+# 靴とバッグは、写真がきれいな ZOZOTOWN（Yahoo!ショッピング）の人気順（2026-11-30 に追加）：(名前, ページ名, 検索の言葉, 商品名にあるべき言葉, 外す言葉)
+ZGENRES = [("ブーツ", "boots", ["ブーツ", "ショートブーツ", "ロングブーツ"], r"ブーツ", r"ブーツカット|ブーツキーパー|シューキーパー|インソール|中敷|靴下|ソックス|レイン"),
+           ("スニーカー", "sneaker", ["スニーカー", "厚底スニーカー"], r"スニーカー", r"ソックス|靴下|靴紐|靴ひも|インソール|中敷|洗剤|クリーナー|ローファー|パンプス|ブーツ"),
+           ("バッグ", "bag", ["ショルダーバッグ", "トートバッグ", "ハンドバッグ", "リュック"], r"バッグ|リュック", r"インナーバッグ|バッグインバッグ|チャーム|キーホルダー|ハンガー|ストラップのみ|エコバッグ|保冷|レジャー|スーツケース|財布|ポーチ|パソコン|PCバッグ|ゴルフ")]
 BAD = re.compile(r"福袋|HAPPY BOX|福箱|ラッキーバッグ|訳あり|訳アリ|ベビー|キッズ|子供|マタニティ|ペット|犬|レギンス|ペチコート|腹巻|ナイトブラ|喪服|礼服|下着|インナー|ヒートテック|パジャマ|ルームウェア|スパッツ|タイツ|ショーツ|ブラ付|エプロン|白衣|スクラブ|コスプレ|着る毛布")
 
 
@@ -105,24 +110,27 @@ def ranking(api):
     return dedup(out, 5)
 
 
-def genre_items(api, kw, label, n, th=(30, 4.2)):
-    out = []
-    for pg in (1, 2, 3):
+def genre_items(api, kw, label, n):
+    """ジャンル1つ分。まずレビュー30件・★4.2以上、足りないぶんは10件・★4.0以上で足す。"""
+    found = []
+    for pg in range(1, 7):
         try:
             d = api._get(SEARCH_URL, {"keyword": kw + " レディース", "genreId": "100371", "sort": "-reviewCount", "hits": 30, "page": pg, "availability": 1, "NGKeyword": "中古 メンズ キッズ 福袋"})
         except Exception:
             continue
-        for x in d.get("Items", []):
-            x = x.get("Item", x)
-            if not ok(x, th[0], th[1]):
+        found += [x.get("Item", x) for x in d.get("Items", [])]
+    out = []
+    for min_rev, min_avg in ((30, 4.2), (10, 4.0)):
+        for x in found:
+            if not ok(x, min_rev, min_avg):
                 continue
             c = item(x)
             if kind_of(clean(x["itemName"])[0]) != label and label not in c["name"]:
                 continue
             out.append(c)
-    out = dedup(out, n)
-    if len(out) < 8 and th[0] > 10:
-        return genre_items(api, kw, label, n, (10, 4.0))
+        out = dedup(out, n)
+        if len(out) >= n:
+            break
     return out
 
 
@@ -218,6 +226,73 @@ def _yget(appid, vc, q):
     return d
 
 
+def yhit(h):
+    """Yahoo!ショッピングの1件を表示用にする。出さないもの（条件に合わない・評価が低い）は None。"""
+    if not str(h.get("url", "")).startswith("https://ck.jp.ap.valuecommerce.com/"):
+        return None
+    nm0 = h.get("name", "")
+    rv = h.get("review") or {}
+    if BAD.search(nm0) or BAG_NG.search(nm0) or SUMMER_NG.search(nm0) or OTHER_NG.search(nm0) or USED_NG.search(nm0):
+        return None
+    if int(rv.get("count") or 0) and float(rv.get("rate") or 0) < 3.8:
+        return None
+    nm, _ = clean(nm0)
+    nm = tidy(re.sub(r"\s+", " ", re.sub(r"\d+/\d+\([^)]*\)\d+:\d+[迄まで]*|メール便不可|メール便OK|送料無料|\d+\s*[%％]\s*OFF[!！]*|[!！]+", " ", nm)).strip())
+    img = ((h.get("image") or {}).get("medium") or "").replace("/i/g/", "/i/l/")
+    price = int(h.get("price") or 0)
+    if len(nm) < 9:
+        nm = tidy(re.sub(r"\s+", " ", nm0)).strip()
+    nm = re.sub(r"[ /／]+$", "", nm).strip()
+    if not img or price <= 0 or len(nm) < 4:
+        return None
+    po = h.get("point") or {}
+    pt = int(po.get("amount") or 0) + int(po.get("bonusAmount") or 0) + int(po.get("lyLimitedBonusAmount") or 0)
+    return {"brand": ((h.get("brand") or {}).get("name") or "").strip(), "orig": (h.get("priceLabel") or {}).get("defaultPrice") or 0, "off": off_pct(price, (h.get("priceLabel") or {}).get("defaultPrice")), "name": nm[:30] + ("…" if len(nm) > 30 else ""), "full": nm0, "price": price, "pt": pt, "rc": int(rv.get("count") or 0), "av": float(rv.get("rate") or 0), "img": img, "url": h["url"]}
+
+
+def zname(c):
+    """ZOZOTOWNの商品名の重なり（「ショルダーバッグ バッグ バック …」）と、後ろに残る記号を外す。"""
+    if c["brand"] == "ブランド登録なし":
+        c["brand"] = ""
+    nm = re.sub(r"^(\S*(?:バッグ|リュック|パック))((?:\s+(?:バッグ|バック|リュック))+)(?=\s|…|$)", r"\1", c["name"])
+    c["name"] = re.sub(r"[\s×✕/／・|｜,、\-]+$", "", nm).strip() or c["name"]
+    return c
+
+
+def zozo_genres(cfg, n=GENRE_N):
+    """ZOZOTOWN（Yahoo!ショッピングの公式店）の、靴・バッグの人気順。1ブランドは3点まで、検索の言葉ごとに順番に取って偏らせない。"""
+    y = (cfg or {}).get("yahoo", {})
+    appid = os.environ.get("YAHOO_APP_ID") or y.get("app_id", "")
+    sid, pid = str(y.get("vc_sid", "")), str(y.get("vc_pid", ""))
+    if not (appid and sid and pid):
+        return {}
+    vc = f"https://ck.jp.ap.valuecommerce.com/servlet/referral?sid={sid}&pid={pid}&vc_url="
+    out = {}
+    for lab, slug, queries, need_rx, ng_rx in ZGENRES:
+        lists = []
+        for q in queries:
+            try:
+                d = _yget(appid, vc, {"seller_id": "zozo", "genre_category_id": "2494", "query": q, "results": 50, "sort": "-score"})
+            except Exception as e:
+                print("ZOZO検索失敗", q, str(e)[:60]); continue
+            xs = [c for c in (yhit(h) for h in d.get("hits", [])) if c]
+            lists.append([c for c in xs if re.search(need_rx, c["full"]) and not re.search(ng_rx, c["full"])])
+        picked, seen, per = [], set(), {}
+        for i in range(max((len(x) for x in lists), default=0)):
+            for xs in lists:
+                if i >= len(xs) or len(picked) >= n:
+                    continue
+                c = xs[i]
+                key, b = c["img"], c["brand"].lower()
+                nkey = b + re.sub(r"\s+", "", c["name"])[:16]
+                if key in seen or nkey in seen or (b and per.get(b, 0) >= 3):
+                    continue
+                seen.update((key, nkey)); per[b] = per.get(b, 0) + 1
+                picked.append(zname(c))
+        out[slug] = picked
+    return out
+
+
 def yahoo_store_sections(cfg, n=6, big=("ZOZOTOWN", "マルイ（丸井）", "高島屋 ファッションスクエア")):
     """Yahoo!ショッピングに出店している百貨店・ファッション通販（マルイ・高島屋・ZOZOTOWN・Pierrot）の人気商品。リンクはバリューコマース。"""
     y = (cfg or {}).get("yahoo", {})
@@ -237,28 +312,7 @@ def yahoo_store_sections(cfg, n=6, big=("ZOZOTOWN", "マルイ（丸井）", "�
             d = _yget(appid, vc, {"seller_id": sidn, "genre_category_id": "2494", "results": 50, "sort": "-score"})
         except Exception:
             continue
-        items = []
-        for h in d.get("hits", []):
-            if not str(h.get("url", "")).startswith("https://ck.jp.ap.valuecommerce.com/"):
-                continue
-            nm0 = h.get("name", "")
-            rv = h.get("review") or {}
-            if BAD.search(nm0) or BAG_NG.search(nm0) or SUMMER_NG.search(nm0) or OTHER_NG.search(nm0) or USED_NG.search(nm0):
-                continue
-            if int(rv.get("count") or 0) and float(rv.get("rate") or 0) < 3.8:
-                continue
-            nm, _ = clean(nm0)
-            nm = tidy(re.sub(r"\s+", " ", re.sub(r"\d+/\d+\([^)]*\)\d+:\d+[迄まで]*|メール便不可|メール便OK|送料無料|\d+\s*[%％]\s*OFF[!！]*|[!！]+", " ", nm)).strip())
-            img = ((h.get("image") or {}).get("medium") or "").replace("/i/g/", "/i/l/")
-            price = int(h.get("price") or 0)
-            if len(nm) < 9:
-                nm = tidy(re.sub(r"\s+", " ", nm0)).strip()
-            nm = re.sub(r"[ /／]+$", "", nm).strip()
-            if not img or price <= 0 or len(nm) < 4:
-                continue
-            po = h.get("point") or {}
-            pt = int(po.get("amount") or 0) + int(po.get("bonusAmount") or 0) + int(po.get("lyLimitedBonusAmount") or 0)
-            items.append({"brand": ((h.get("brand") or {}).get("name") or "").strip(), "orig": (h.get("priceLabel") or {}).get("defaultPrice") or 0, "av": 0, "off": off_pct(price, (h.get("priceLabel") or {}).get("defaultPrice")), "name": nm[:30] + ("…" if len(nm) > 30 else ""), "price": price, "pt": pt, "rc": int(rv.get("count") or 0), "av": float(rv.get("rate") or 0), "img": img, "url": h["url"]})
+        items = [c for c in (yhit(h) for h in d.get("hits", [])) if c]
         items = dedup(items, 12 if label == "ZOZOTOWN" else (6 if label in big else n))
         if items:
             top = vc + urllib.parse.quote(f"https://store.shopping.yahoo.co.jp/{sidn}/", safe="")
@@ -364,6 +418,11 @@ def locondo_block(cfg, items):
     return (f"<h2 id=locondo>ロコンドの靴・ファッション<small>楽天市場の公式店・レビューが多い順</small></h2><div class=zg>{''.join(ztile(c) for c in items)}</div>{more}")
 
 
+def all_genres():
+    """画面に出すジャンル：(名前, ページ名, 取り先)。服は楽天市場、靴とバッグは ZOZOTOWN。"""
+    return [(g[0], g[1], "rakuten") for g in GENRES] + [(g[0], g[1], "zozo") for g in ZGENRES]
+
+
 def build_hub(rank5, gen, yh=None, cfg=None, ys=None, loco=""):
     """並び（2026-11-25 坂田さん）：人気ランキング → ZOZOTOWN（Yahoo!）→［楽天ファッション（インフルエンサー発）＝fashion.pyの段］→ マルイ（Yahoo!）→ ジャンル別・ほかのお店。
     前半を <!--fhub-->、後半を <!--fhub2--> に出す。"""
@@ -388,10 +447,10 @@ def build_hub(rank5, gen, yh=None, cfg=None, ys=None, loco=""):
             first += f"<h2 id=ranking>人気ランキング</h2><div class=zg>{rk}</div>"
         first += sect("zozo", "ZOZOTOWN（Yahoo!ショッピング）", "ZOZOTOWN")
     first += loco + "<!--/fhub-->"
-    chips = "".join(f"<a href='{g[1]}.html'>{esc(g[0])}</a>" for g in GENRES if len(gen.get(g[1]) or []) >= 6)
+    chips = "".join(f"<a href='{s}.html'>{esc(l)}</a>" for l, s, _ in all_genres() if len(gen.get(s) or []) >= 6)
     second = "<!--fhub2-->" + sect("marui", "マルイ（Yahoo!ショッピング）", "マルイ（丸井）") + sect("takashimaya", "高島屋 ファッションスクエア（Yahoo!ショッピング）", "高島屋 ファッションスクエア")
     second += f"<h2 id=genres>ジャンル別ランキング</h2><div class=fgchips>{chips}</div>"
-    for lab, slug, kw, _ in GENRES:
+    for lab, slug, src in all_genres():
         its = gen.get(slug) or []
         if not its:
             continue
@@ -406,13 +465,17 @@ def build_hub(rank5, gen, yh=None, cfg=None, ys=None, loco=""):
     return first, second + "<!--/fhub2-->"
 
 
-def build_genre_page(index_html, lab, slug, its):
+def build_genre_page(index_html, lab, slug, its, src="rakuten"):
     """index.html の外枠（head・ヘッダー・フッター）を使って、ジャンルごとのページを作る。"""
     head = index_html[: index_html.index("<h1")]
     tail = index_html[index_html.index("<!--/fhub2-->") + len("<!--/fhub2-->"):]
     url = BASEURL + f"fashion/{slug}.html"
-    title = f"レディース {lab}の人気ランキング【{datetime.now().year}年】楽天市場｜やまのて ファッション"   # 検索される言葉を先頭に（2026-11-29）
-    desc = f"楽天市場のレディースファッション「{lab}」を、レビューが多い順に{len(its)}点。価格・ポイント・実質価格（価格−ポイント）・レビューつき。{datetime.now().strftime('%m/%d')}時点。"
+    mall = "楽天市場" if src == "rakuten" else "ZOZOTOWN"
+    title = f"レディース {lab}の人気ランキング【{datetime.now().year}年】{mall}｜やまのて ファッション"   # 検索される言葉を先頭に（2026-11-29）
+    if src == "rakuten":
+        desc = f"楽天市場のレディースファッション「{lab}」を、レビューが多い順に{len(its)}点。価格・ポイント・レビューつき。{datetime.now().strftime('%m/%d')}時点。"
+    else:
+        desc = f"ZOZOTOWN（Yahoo!ショッピング）のレディース{lab}を、人気順に{len(its)}点。ブランド・価格・割引・ポイントつき。{datetime.now().strftime('%m/%d')}時点。"
     head = re.sub(r"<title>.*?</title>", lambda m: f"<title>{esc(title)}</title>", head, 1, re.S)
     head = re.sub(r"<meta name=description content='[^']*'>", lambda m: f"<meta name=description content='{esc(desc)}'>", head, 1)
     head = re.sub(r"<link rel=canonical href='[^']*'>", f"<link rel=canonical href='{url}'>", head, 1)
@@ -427,14 +490,16 @@ def build_genre_page(index_html, lab, slug, its):
         {"@type": "ListItem", "position": i, "name": c["name"], "url": c["url"]} for i, c in enumerate(its, 1)]}
     ld = "".join(f"<script type=application/ld+json>{json.dumps(o, ensure_ascii=False)}</script>" for o in (bc, il))
     head = head.replace("</head>", ld + "</head>", 1) if "</head>" in head else head
-    chips = "".join(f"<a href='{g[1]}.html'>{esc(g[0])}</a>" for g in GENRES)
+    chips = "".join(f"<a href='{s}.html'>{esc(l)}</a>" for l, s, _ in all_genres() if s == slug or (SITE / "fashion" / f"{s}.html").exists())
     cards = "".join(card(c, f"<span class=rkn>{i}</span>") for i, c in enumerate(its, 1))
     nav = (f"<nav class=bc aria-label='パンくず' style='font-size:12px;color:#665d55;margin:6px 0 4px'><a href='../index.html'>トップ</a> › <a href='index.html'>レディースファッション</a> › {esc(lab)}</nav>")
     head = re.sub(r"<nav class=bc.*?</nav>", lambda m: nav, head, 1, re.S)
-    body = (f"<h1 style='font-size:20px;margin:10px 0 6px'>{esc(lab)}の人気ランキング（楽天市場）</h1>"
+    shop = "楽天市場" if src == "rakuten" else "ZOZOTOWN・Yahoo!ショッピング"
+    link_mall = "楽天市場" if src == "rakuten" else "Yahoo!ショッピング"
+    body = (f"<h1 style='font-size:20px;margin:10px 0 6px'>{esc(lab)}の人気ランキング（{shop}）</h1>"
             f"{CSS}{SOFT}<div class=fgchips><a href='index.html'>ファッショントップ</a>{chips}</div>{stamp_html()}"
             f"<section><div class=zg>{cards}</div>"
-            "<p class=meta style='font-size:12px'>PR｜楽天市場へのリンクはアフィリエイト広告です。商品ページで最新の価格・ポイントをご確認ください。</p></section>")
+            f"<p class=meta style='font-size:12px'>PR｜{link_mall}へのリンクはアフィリエイト広告です。商品ページで最新の価格・ポイントをご確認ください。</p></section>")
     (SITE / "fashion" / f"{slug}.html").write_text(head + body + tail, encoding="utf-8")
 
 
@@ -447,7 +512,8 @@ def main():
     if not p.exists():
         sys.exit("fashion/index.html がありません")
     rank5 = ranking(api)
-    gen = {slug: genre_items(api, kw, lab2, 12) for lab, slug, kw, lab2 in GENRES}
+    gen = {slug: genre_items(api, kw, lab2, GENRE_N) for lab, slug, kw, lab2 in GENRES}
+    gen.update(zozo_genres(cfg))
     t = p.read_text(encoding="utf-8")
     yh = None
     ys = yahoo_store_sections(cfg)
@@ -463,9 +529,10 @@ def main():
     if "<!--fhub2-->" in t:
         t = re.sub(r"<!--fhub2-->.*?<!--/fhub2-->", lambda m: blk2, t, 1, re.S)
     p.write_text(t, encoding="utf-8")
-    for lab, slug, kw, _ in GENRES:
-        if len(gen[slug]) >= 6:
-            build_genre_page(t, lab, slug, gen[slug])
+    for _ in (1, 2):   # 2回目で、どのページにもすべてのジャンルへの行き先がそろう
+        for lab, slug, src in all_genres():
+            if len(gen.get(slug) or []) >= 6:   # 取れなかったジャンルは、前の日のページを残す
+                build_genre_page(t, lab, slug, gen[slug], src)
     print("ランキング", len(rank5), "／", {s: len(v) for s, v in gen.items()})
 
 
