@@ -20,10 +20,16 @@ GENRES = [("ワンピース", "onepiece", "ワンピース", "ワンピース"),
           ("カーディガン", "cardigan", "カーディガン", "カーディガン"), ("スカート", "skirt", "スカート", "スカート"), ("パンツ", "pants", "パンツ", "パンツ"),
           ("ブラウス・トップス", "tops", "ブラウス", "ブラウス・トップス")]
 GENRE_N = 24   # ジャンルごとのページに並べる数（2026-11-30 坂田さん「サイトも商品増やしながら」。12→24）
-# 靴とバッグは、写真がきれいな ZOZOTOWN（Yahoo!ショッピング）の人気順（2026-11-30 に追加）：(名前, ページ名, 検索の言葉, 商品名にあるべき言葉, 外す言葉)
+# 靴・バッグ・小物は、写真がきれいな ZOZOTOWN（Yahoo!ショッピング）の人気順（2026-11-30 に追加）：(名前, ページ名, 検索の言葉, 商品名にあるべき言葉, 外す言葉)
 ZGENRES = [("ブーツ", "boots", ["ブーツ", "ショートブーツ", "ロングブーツ"], r"ブーツ", r"ブーツカット|ブーツキーパー|シューキーパー|インソール|中敷|靴下|ソックス|レイン"),
            ("スニーカー", "sneaker", ["スニーカー", "厚底スニーカー"], r"スニーカー", r"ソックス|靴下|靴紐|靴ひも|インソール|中敷|洗剤|クリーナー|ローファー|パンプス|ブーツ"),
-           ("バッグ", "bag", ["ショルダーバッグ", "トートバッグ", "ハンドバッグ", "リュック"], r"バッグ|リュック", r"インナーバッグ|バッグインバッグ|チャーム|キーホルダー|ハンガー|ストラップのみ|エコバッグ|保冷|レジャー|スーツケース|財布|ポーチ|パソコン|PCバッグ|ゴルフ")]
+           ("バッグ", "bag", ["ショルダーバッグ", "トートバッグ", "ハンドバッグ", "リュック"], r"バッグ|リュック", r"インナーバッグ|バッグインバッグ|チャーム|キーホルダー|ハンガー|ストラップのみ|エコバッグ|保冷|レジャー|スーツケース|財布|ポーチ|パソコン|PCバッグ|ゴルフ"),
+           # 2026-11-30 坂田さん「商品もどんどん追加して」：冬の小物と靴
+           ("マフラー・ストール", "muffler", ["マフラー", "ストール"], r"マフラー|ストール", r"手袋|帽子|イヤーマフ|バッグ|コート|ジャケット|ブルゾン|アウター|カーディガン|ケープ|クリップ|ホルダー|ワンピース|ニット帽|ベスト"),
+           ("手袋", "gloves", ["手袋", "ミトン"], r"手袋|グローブ|ミトン", r"ゴルフ|野球|バイク|ボクシング|キッチン|鍋つかみ|スキー|スノボ|軍手|マフラー|ブーツ"),
+           ("ローファー", "loafer", ["ローファー", "厚底ローファー"], r"ローファー", r"^\s*(?:スニーカー|パンプス|バレエ)|ソックス|靴下|インソール|中敷|通学|学生|スクール"),
+           ("パンプス", "pumps", ["パンプス", "ポインテッドパンプス"], r"パンプス", r"^\s*スニーカー|ローファー|ソックス|靴下|インソール|中敷|ストッキング|通学|バンド単品|ブーツ"),
+           ("財布", "wallet", ["二つ折り財布", "ミニ財布", "長財布"], r"財布|ウォレット", r"ウォレットチェーン|キーケース|スマホ|バッグ|ポシェット")]
 BAD = re.compile(r"福袋|HAPPY BOX|福箱|ラッキーバッグ|訳あり|訳アリ|ベビー|キッズ|子供|マタニティ|ペット|犬|レギンス|ペチコート|腹巻|ナイトブラ|喪服|礼服|下着|インナー|ヒートテック|パジャマ|ルームウェア|スパッツ|タイツ|ショーツ|ブラ付|エプロン|白衣|スクラブ|コスプレ|着る毛布")
 
 
@@ -110,8 +116,27 @@ def ranking(api):
     return dedup(out, 5)
 
 
-def genre_items(api, kw, label, n):
+def pkeys(c):
+    """同じ商品かを見分ける手がかり（写真と、ブランド＋商品名の頭）。"""
+    return {re.sub(r"\?.*", "", c["img"]).rsplit("/", 1)[-1], re.sub(r"[\s…・/／]", "", (c.get("brand") or "") + c["name"]).lower()[:24]}
+
+
+def unique(xs, n, seen):
+    """ほかの段・ほかのジャンルに出した商品を除いて、上から n 点。選んだ商品は seen に足す（2026-11-30 坂田さん「重複紹介はさけて」）。"""
+    out = []
+    for c in xs:
+        k = pkeys(c)
+        if k & seen:
+            continue
+        seen |= k; out.append(c)
+        if len(out) >= n:
+            break
+    return out
+
+
+def genre_items(api, kw, label, n, seen=None):
     """ジャンル1つ分。まずレビュー30件・★4.2以上、足りないぶんは10件・★4.0以上で足す。"""
+    seen = set() if seen is None else seen
     found = []
     for pg in range(1, 7):
         try:
@@ -128,10 +153,9 @@ def genre_items(api, kw, label, n):
             if kind_of(clean(x["itemName"])[0]) != label and label not in c["name"]:
                 continue
             out.append(c)
-        out = dedup(out, n)
-        if len(out) >= n:
+        if len(unique(dedup(out, 999), n, set(seen))) >= n:
             break
-    return out
+    return unique(dedup(out, 999), n, seen)
 
 
 def card(c, badge=""):
@@ -255,18 +279,22 @@ def zname(c):
     if c["brand"] == "ブランド登録なし":
         c["brand"] = ""
     nm = re.sub(r"^(\S*(?:バッグ|リュック|パック))((?:\s+(?:バッグ|バック|リュック))+)(?=\s|…|$)", r"\1", c["name"])
+    nm = re.sub(r"^ミニ\s+二つ折り\s+二つ折り財布\s+財布", "ミニ二つ折り財布", nm)
+    nm = re.sub(r"^(?:二つ折り\s+)?(二つ折り財布|三つ折り財布|長財布)\s+財布", r"\1", nm)
+    nm = re.sub(r"^ミニ\s+財布", "ミニ財布", nm)
     c["name"] = re.sub(r"[\s×✕/／・|｜,、\-]+$", "", nm).strip() or c["name"]
     return c
 
 
-def zozo_genres(cfg, n=GENRE_N):
-    """ZOZOTOWN（Yahoo!ショッピングの公式店）の、靴・バッグの人気順。1ブランドは3点まで、検索の言葉ごとに順番に取って偏らせない。"""
+def zozo_genres(cfg, n=GENRE_N, seen=None):
+    """ZOZOTOWN（Yahoo!ショッピングの公式店）の、靴・バッグ・小物の人気順。1ブランドは3点まで、検索の言葉ごとに順番に取って偏らせない。"""
     y = (cfg or {}).get("yahoo", {})
     appid = os.environ.get("YAHOO_APP_ID") or y.get("app_id", "")
     sid, pid = str(y.get("vc_sid", "")), str(y.get("vc_pid", ""))
     if not (appid and sid and pid):
         return {}
     vc = f"https://ck.jp.ap.valuecommerce.com/servlet/referral?sid={sid}&pid={pid}&vc_url="
+    seen = set() if seen is None else seen
     out = {}
     for lab, slug, queries, need_rx, ng_rx in ZGENRES:
         lists = []
@@ -277,7 +305,7 @@ def zozo_genres(cfg, n=GENRE_N):
                 print("ZOZO検索失敗", q, str(e)[:60]); continue
             xs = [c for c in (yhit(h) for h in d.get("hits", [])) if c]
             lists.append([c for c in xs if re.search(need_rx, c["full"]) and not re.search(ng_rx, c["full"])])
-        picked, seen, per = [], set(), {}
+        picked, mine, per = [], set(), {}
         for i in range(max((len(x) for x in lists), default=0)):
             for xs in lists:
                 if i >= len(xs) or len(picked) >= n:
@@ -285,10 +313,10 @@ def zozo_genres(cfg, n=GENRE_N):
                 c = xs[i]
                 key, b = c["img"], c["brand"].lower()
                 nkey = b + re.sub(r"\s+", "", c["name"])[:16]
-                if key in seen or nkey in seen or (b and per.get(b, 0) >= 3):
+                if key in mine or nkey in mine or (b and per.get(b, 0) >= 3) or pkeys(c) & seen:
                     continue
-                seen.update((key, nkey)); per[b] = per.get(b, 0) + 1
-                picked.append(zname(c))
+                mine.update((key, nkey)); per[b] = per.get(b, 0) + 1
+                c = zname(c); seen |= pkeys(c); picked.append(c)
         out[slug] = picked
     return out
 
@@ -419,7 +447,7 @@ def locondo_block(cfg, items):
 
 
 def all_genres():
-    """画面に出すジャンル：(名前, ページ名, 取り先)。服は楽天市場、靴とバッグは ZOZOTOWN。"""
+    """画面に出すジャンル：(名前, ページ名, 取り先)。服は楽天市場、靴・バッグ・小物は ZOZOTOWN。"""
     return [(g[0], g[1], "rakuten") for g in GENRES] + [(g[0], g[1], "zozo") for g in ZGENRES]
 
 
@@ -512,11 +540,17 @@ def main():
     if not p.exists():
         sys.exit("fashion/index.html がありません")
     rank5 = ranking(api)
-    gen = {slug: genre_items(api, kw, lab2, GENRE_N) for lab, slug, kw, lab2 in GENRES}
-    gen.update(zozo_genres(cfg))
+    gen = {}
     t = p.read_text(encoding="utf-8")
     yh = None
     ys = yahoo_store_sections(cfg)
+    seen = set()   # 上の段（お店ごと）に出した商品は、ジャンルの欄に重ねて出さない
+    for _l, _t, _u, its_ in ys:
+        for c in its_:
+            seen |= pkeys(c)
+    for lab, slug, kw, lab2 in GENRES:
+        gen[slug] = genre_items(api, kw, lab2, GENRE_N, seen)
+    gen.update(zozo_genres(cfg, seen=seen))
     loco = locondo_block(cfg, locondo_items(api))
     if not loco:   # 取れなかった朝は、前の段をそのまま残す
         m = re.search(r"<h2 id=locondo>.*?(?=<!--/fhub-->)", t, re.S)
