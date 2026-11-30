@@ -1444,5 +1444,388 @@
   "reviews": "106",
   "rating_src": "sum",
   "rating_date": "2026-11-29"
+ },
+ {
+  "title_id": "kB0DCGH3MMR",
+  "title": "ありす、宇宙までも",
+  "store": "kindle",
+  "aliases": [
+   "ありす、どこまでも"
+  ],
+  "author": "売野機子",
+  "magazine": "小学館（週刊ビッグコミックスピリッツ）",
+  "period": "2024年〜（連載中）",
+  "volumes": "既刊8巻",
+  "fact": "マンガ大賞2025大賞受賞・累計80万部突破（2026年11月時点）",
+  "hook": "「君を賢くする」から、宇宙への挑戦が始まる🚀 1〜2巻が無料",
+  "synopsis": "容姿に恵まれて人気者の朝日田ありすは、幼いころに両親を亡くし、どの言葉もうまく身につかないまま授業についていけずにいます。知能指数の高い同級生・犬星類との出会いをきっかけに、日本人初の女性宇宙飛行士コマンダーをめざして学び始める物語です。",
+  "characters": [
+   [
+    "朝日田ありす",
+    "宇宙飛行士コマンダーをめざす、容姿端麗な少女",
+    "001",
+    "",
+    ""
+   ],
+   [
+    "犬星類",
+    "ありすの同級生で、知能指数の高い少年",
+    "003",
+    "",
+    ""
+   ]
+  ],
+  "tags": [
+   "青年マンガ",
+   "宇宙",
+   "成長物語",
+   "学園",
+   "マンガ大賞"
+  ],
+  "free_until": "2026-12-13",
+  "free_label": "1〜2巻無料（Kindle）",
+  "free_note": "Kindleの商品ページで1・2巻に「期間限定無料 2026/12/13 23:59まで」の表示（3巻は表示なし）（11/30確認）。",
+  "note": "採用理由：マンガ大賞2025大賞・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと2巻無料・公開日から期限まで5日以上。",
+  "release_on": "2026-12-08",
+  "user_reviews": {
+   "tags": [
+    "胸が熱くなる",
+    "清々しい読後感",
+    "心温まる",
+    "疾走感",
+    "展開が早い"
+   ],
+   "top": [
+    [
+     "学ぶことのテーマが大きい",
+     "自分が苦手を一からやり直した日々を思い出すほど、子どもが変わる可能性を描くテーマが大きい。",
+     9
+    ],
+    [
+     "気づけば引き込まれる",
+     "絵柄の好みを超えて早い段階で先が気になり、小さな節目ごとの達成感があって読後が清々しい。",
+     2
+    ],
+    [
+     "勉強の意味が伝わる",
+     "気持ちを言葉にするためにこそ学びが必要だと、主人公の姿を通して感じさせてくれる。",
+     1
+    ]
+   ],
+   "source": "ebookjapan",
+   "url": "https://ebookjapan.yahoo.co.jp/books/848313/",
+   "checked": "2026-11-30"
+  },
+  "free_store_name": "Kindle",
+  "free_url": "https://www.amazon.co.jp/dp/B0DCGH3MMR?tag=shogo450e-22",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0205/2000015780205.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6171/2000016616171.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5978/2000017175978.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7545/2000017947545.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3623/2000018823623.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1697/2000019711697.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4975/2000020864975.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8519/2000022448519.jpg"
+  },
+  "buy": {
+   "vol": 3,
+   "kindle": "https://www.amazon.co.jp/dp/B0DZMWVCGY?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fac75b58f893a3928872f675d179aa748%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00165825471.html"
+  },
+  "free_ongoing": true,
+  "rating": "4.6",
+  "reviews": "49",
+  "rating_src": "sum",
+  "rating_date": "2026-11-30"
+ },
+ {
+  "title_id": "kB00CTEUGG8",
+  "title": "帰宅部活動記録",
+  "store": "kindle",
+  "aliases": [],
+  "author": "くろは",
+  "magazine": "スクウェア・エニックス（ガンガンONLINE）",
+  "period": "2011年〜2014年（連載終了）",
+  "volumes": "全5巻",
+  "fact": "テレビアニメ化（2013年・全12話）",
+  "hook": "帰るだけのはずが、放課後は大騒ぎに🏫 1巻が無料",
+  "synopsis": "部活の上下関係が面倒で帰宅部でいいと考えていた新入生の安藤夏希は、学校に「帰宅部」という名の部活があると知り、流されるまま入部します。放課後を楽しく過ごすことに全力な少女たちの、勢いのある学園ギャグです。",
+  "characters": [
+   [
+    "安藤夏希",
+    "流されて帰宅部に入る1年生。ツッコミ担当",
+    "002",
+    "",
+    ""
+   ],
+   [
+    "道明寺桜",
+    "帰宅部を作った部長の2年生",
+    "001",
+    "",
+    ""
+   ],
+   [
+    "大萩牡丹",
+    "古武術の継承者で、ゲームが大好きな2年生",
+    "003",
+    "",
+    ""
+   ]
+  ],
+  "tags": [
+   "ギャグ",
+   "学園",
+   "日常",
+   "部活",
+   "アニメ化"
+  ],
+  "free_until": "2026-12-17",
+  "free_label": "1巻無料（Kindle）",
+  "free_note": "Kindleの商品ページで1巻に「期間限定無料 2026/12/17 23:59まで」の表示（2巻は表示なし）（11/30確認）。",
+  "note": "採用理由：テレビアニメ化・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "release_on": "2026-12-09",
+  "user_reviews": {
+   "tags": [
+    "とことん笑える",
+    "ハイテンション",
+    "キャラが個性的",
+    "かわいい",
+    "学園コメディ"
+   ],
+   "top": [
+    [
+     "思いきり笑いたいときに",
+     "悩みがあってもなくても、とことん笑いたいときに読みたくなる質の高い学園コメディ。",
+     0
+    ],
+    [
+     "勢いがあるのに読みやすい",
+     "テンションは高いのに読み手を置いていかず、部員の個性が強くてかわいいのも魅力。",
+     0
+    ],
+    [
+     "青春らしいノリ",
+     "女子高生らしいハイテンションが最初から最後まで続き、絵の味わいも面白さにつながっている。",
+     0
+    ]
+   ],
+   "source": "ebookjapan",
+   "url": "https://ebookjapan.yahoo.co.jp/books/167445/",
+   "checked": "2026-11-30"
+  },
+  "free_store_name": "Kindle",
+  "free_url": "https://www.amazon.co.jp/dp/B00CTEUGG8?tag=shogo450e-22",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8601/2000006728601.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9780/2000006729780.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8856/2000006728856.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0462/2000006730462.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0455/2000006730455.jpg"
+  },
+  "buy": {
+   "vol": 2,
+   "kindle": "https://www.amazon.co.jp/dp/B00CTEUGHC?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F1b6210a0056a3f4e96f8366176bb1258%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060137656.html"
+  },
+  "free_ongoing": true,
+  "rating": "4.1",
+  "reviews": "11",
+  "rating_src": "booklive",
+  "rating_date": "2026-11-30"
+ },
+ {
+  "title_id": "kB07BSZLR4X",
+  "title": "デッドマウント・デスプレイ",
+  "store": "kindle",
+  "aliases": [
+   "デッドマウントデスプレイ",
+   "DMDP"
+  ],
+  "author": "成田良悟（原作）・藤本新太（作画）",
+  "magazine": "スクウェア・エニックス（ヤングガンガン）",
+  "period": "2017年〜（連載中）",
+  "volumes": "既刊18巻",
+  "fact": "テレビアニメ化（2023年・全2クール）・原作は『デュラララ!!』の成田良悟",
+  "hook": "異世界の死霊使いが、目覚めた先は新宿でした💀 1巻が無料",
+  "synopsis": "異世界で英雄と戦った希代の死霊使いは、現代の新宿で少年・四乃山ポルカの体に宿って目を覚まします。平穏を求める彼の前に、殺し屋や、ただの人間とは思えない力を持つ裏社会の面々が現れる、転生ノワール・ファンタジーです。",
+  "characters": [
+   [
+    "四乃山ポルカ",
+    "新宿で目覚めた少年。異世界の死霊使いが宿っている",
+    "001",
+    "",
+    ""
+   ],
+   [
+    "崎宮ミサキ",
+    "ポルカを執拗に追い詰める、眼鏡の少女",
+    "002",
+    "",
+    ""
+   ]
+  ],
+  "tags": [
+   "青年マンガ",
+   "転生",
+   "ダークファンタジー",
+   "アクション",
+   "アニメ化"
+  ],
+  "free_until": "2026-12-24",
+  "free_label": "1巻無料（Kindle）",
+  "free_note": "Kindleの商品ページで1巻は「期間限定無料 2026/12/24 23:59まで」、2・3巻は「2026/12/10 23:59まで」の表示（11/30確認）。",
+  "note": "採用理由：テレビアニメ化・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "release_on": "2026-12-09",
+  "user_reviews": {
+   "tags": [
+    "高い画力",
+    "ストーリーが面白い",
+    "魅力的なキャラ",
+    "絵がきれい",
+    "伏線が多い"
+   ],
+   "top": [
+    [
+     "よくある転生ものと違う",
+     "切り口が新しく、伏線が多くて考察が楽しい。画力が高く、たくさんの登場人物の描き分けも丁寧。",
+     5
+    ],
+    [
+     "出だしのつかみが抜群",
+     "試し読みで物語に引き込まれて続きを買った。かわいくきれいな絵で読みやすい。",
+     0
+    ],
+    [
+     "続きをそろえたくなる",
+     "人に借りて読み進め、待ちきれずに自分で集めると決めた異色の異世界もの。",
+     0
+    ]
+   ],
+   "source": "ebookjapan",
+   "url": "https://ebookjapan.yahoo.co.jp/books/454057/",
+   "checked": "2026-11-30"
+  },
+  "free_store_name": "Kindle",
+  "free_url": "https://www.amazon.co.jp/dp/B07BSZLR4X?tag=shogo450e-22",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1242/2000006731242.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9271/2000006929271.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9788/2000007329788.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8315/2000007928315.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8572/2000008418572.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8518/2000009088518.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4410/2000009594410.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8224/2000010548224.jpg"
+  },
+  "buy": {
+   "vol": 2,
+   "kindle": "https://www.amazon.co.jp/dp/B07K16ST89?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F568198db8b25338db14aff3e009801b0%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00162070941.html"
+  },
+  "free_ongoing": true,
+  "rating": "4.6",
+  "reviews": "52",
+  "rating_src": "booklive",
+  "rating_date": "2026-11-30"
+ },
+ {
+  "title_id": "kB074N5517Y",
+  "title": "マロニエ王国の七人の騎士",
+  "store": "kindle",
+  "aliases": [
+   "マロニエ王国"
+  ],
+  "author": "岩本ナオ",
+  "magazine": "小学館（月刊flowers）",
+  "period": "2016年〜（連載中）",
+  "volumes": "既刊11巻",
+  "fact": "テレビアニメ化（2026年10月からNHK Eテレで放送開始）・『このマンガがすごい！2018』オンナ編第1位",
+  "hook": "七人の騎士が、周辺の国々へ旅立ちます⚔️ 1巻が無料",
+  "synopsis": "マロニエ王国の女将軍バリバラには、七人の息子がいます。息子たちはそれぞれ騎士となり、友好のために周辺の国々へ向かうことに。最初に旅立つのは長男の「眠くない」。国ごとに違う不思議と恋が描かれる、中世騎士の物語です。",
+  "characters": [
+   [
+    "眠くない",
+    "七人兄弟の長男。「夜の長い国」へ向かう",
+    "002",
+    "",
+    ""
+   ],
+   [
+    "獣使い",
+    "七人兄弟の五男。動物と話すことができ、「生き物の国」を訪れる",
+    "004",
+    "",
+    ""
+   ]
+  ],
+  "tags": [
+   "少女マンガ",
+   "ファンタジー",
+   "騎士",
+   "恋愛",
+   "アニメ化"
+  ],
+  "free_until": "2027-02-11",
+  "free_label": "1巻無料（Kindle）",
+  "free_note": "Kindleの商品ページで1巻は「期間限定無料 2027/2/11 23:59まで」（2巻は表示なし）（11/30確認）。",
+  "note": "採用理由：テレビアニメ化（2026年10月放送開始）・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "release_on": "2026-12-10",
+  "user_reviews": {
+   "tags": [
+    "魅力的なキャラ",
+    "絵が素敵",
+    "続きが気になる",
+    "ユーモアたっぷり",
+    "読みやすい"
+   ],
+   "top": [
+    [
+     "読み返すほど面白い",
+     "巻を重ねるほど面白くなり、前の巻を読み返すたびに新しい発見がある。",
+     14
+    ],
+    [
+     "ほかにないファンタジー",
+     "魔法に頼らない独特の不思議が物語にしっかり組み込まれ、兄弟それぞれの話もテンポよく進む。",
+     12
+    ],
+    [
+     "考えさせられる世界",
+     "同じものを見ても人の数だけ見え方が違う、ということをしみじみ考えさせてくれる。",
+     2
+    ]
+   ],
+   "source": "ebookjapan",
+   "url": "https://ebookjapan.yahoo.co.jp/books/418949/",
+   "checked": "2026-11-30"
+  },
+  "free_store_name": "Kindle",
+  "free_url": "https://www.amazon.co.jp/dp/B074N5517Y?tag=shogo450e-22",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9313/2000005409313.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1305/2000006461305.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4782/2000007254782.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9928/2000008119928.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5803/2000009385803.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6725/2000010586725.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1371/2000012191371.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2613/2000013322613.jpg"
+  },
+  "buy": {
+   "vol": 2,
+   "kindle": "https://www.amazon.co.jp/dp/B07D7RZQRB?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F84b1723953ec33ddb2bb0dfb88376e0c%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00160890084.html"
+  },
+  "free_ongoing": true,
+  "rating": "4.2",
+  "reviews": "32",
+  "rating_src": "sum",
+  "rating_date": "2026-11-30"
  }
 ]
