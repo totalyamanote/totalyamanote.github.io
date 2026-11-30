@@ -117,7 +117,7 @@ def apply(root="."):
             continue
         t0 = page.read_text(encoding="utf-8")
         t = BLOCK.sub("", t0)
-        own = re.search(r"amazon\.co\.jp/[^'\"]*[?&]tag=(ymnote-[a-z]+-22)", t)   # 記事ごとの計測の番号があれば使う
+        own = re.search(r"amazon\.co\.jp/[^'\"]*[?&]tag=(ymnote-[a-z]+-22)", t0)   # 記事ごとの計測の番号があれば使う（前に付けたボタンの番号も引き継ぐ）
         tag = own.group(1) if own else "shogo450e-22"
         for p in prods:
             fresh = p.get("checked", "") >= limit

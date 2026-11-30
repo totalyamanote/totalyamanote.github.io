@@ -1159,6 +1159,11 @@ def main():
     bottom = ""
     if not args.mock:
         update_articles(api, stamp)
+        try:  # 比較記事の「買えるストア」ボタンの値段も毎朝取り直す（2026-12-01）
+            import buybox_prices
+            buybox_prices.update(SITE, api, yh)
+        except Exception as e:
+            print("ストアボタンの値段の更新に失敗", e)
     render_site(cfg, results, stamp, picks, kobo_section(api, cfg, today), bottom, yahoo=yh)
     try:  # トップをハブ（セール→マンガ→比較記事→毎朝の最安）にする後処理
         sys.path.insert(0, str(SITE.parent))
