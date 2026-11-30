@@ -75,6 +75,9 @@ def apply(root=".", only=None):
         spec = importlib.util.spec_from_file_location("source_links", Path(__file__).resolve().parent / "source_links.py")   # 出典の欄の素のお店リンクを広告リンクに
         m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
         print("お店への素のリンクを広告リンクにした", m.apply(root), "ページ")
+        spec = importlib.util.spec_from_file_location("kaden_buttons", Path(__file__).resolve().parent / "kaden_buttons.py")   # 家電の商品に、家電量販店のボタン（2026-12-01）
+        m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+        print("家電量販店のボタン", m.apply(root), "ページ")
     og = _ogcard()
     files = glob.glob(os.path.join(root, "*.html")) + glob.glob(os.path.join(root, "articles", "*.html")) + glob.glob(os.path.join(root, "compare", "*.html")) + glob.glob(os.path.join(root, "video", "**", "*.html"), recursive=True) + glob.glob(os.path.join(root, "manga", "**", "*.html"), recursive=True) + glob.glob(os.path.join(root, "game", "**", "*.html"), recursive=True) + glob.glob(os.path.join(root, "fashion", "*.html")) + glob.glob(os.path.join(root, "furusato", "*.html")) + glob.glob(os.path.join(root, "instagram", "*.html"))
     for p in (only or files):
