@@ -1,5 +1,5 @@
 {
- "at": "2026/11/30 11:03",
+ "at": "2026/12/1 07:24",
  "items": {
   "curry": {
    "r": {
@@ -23,8 +23,8 @@
   },
   "book": {
    "r": {
-    "state": "none",
-    "price": null
+    "state": "ok",
+    "price": 11600
    },
    "y": {
     "state": "ok",

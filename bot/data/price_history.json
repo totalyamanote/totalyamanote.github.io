@@ -1145,6 +1145,11 @@
    "date": "2026-11-30",
    "min_effective": 2279,
    "min_price": 2399
+  },
+  {
+   "date": "2026-12-01",
+   "min_effective": 2831,
+   "min_price": 2980
   }
  ],
  "プロテイン": [
@@ -1510,6 +1515,11 @@
    "date": "2026-11-28",
    "min_effective": 3315,
    "min_price": 3348
+  },
+  {
+   "date": "2026-12-01",
+   "min_effective": 4059,
+   "min_price": 4100
   }
  ],
  "緑茶ティーバッグ": [
@@ -3221,6 +3231,11 @@
    "date": "2026-11-28",
    "min_effective": 8712,
    "min_price": 8800
+  },
+  {
+   "date": "2026-12-01",
+   "min_effective": 14208,
+   "min_price": 8800
   }
  ],
  "米（新米）": [
@@ -3228,6 +3243,11 @@
    "date": "2026-11-28",
    "min_effective": 2490,
    "min_price": 2621
+  },
+  {
+   "date": "2026-12-01",
+   "min_effective": 2849,
+   "min_price": 2999
   }
  ],
  "カニ": [
