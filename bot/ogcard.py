@@ -98,13 +98,24 @@ def _srcset(tag, before, rel, root):
         if (Path(root) / "img/articles" / f"{name}-m.jpg").exists():
             return h.end(), f"{u}-s.jpg 640w, {u}-m.jpg 800w, {u}.jpg{v} 1200w", "(max-width:760px) 93vw, 760px"
         return None
+    if h and rel == "index.html":   # トップの記事の小さい写真（携帯で横166）は軽い版を選べるようにする（2026-12-01）
+        u, v = h.group(2), h.group(3) or ""
+        if (Path(root) / "img/articles" / f"{u.rsplit('/', 1)[1]}-s.jpg").exists():
+            return h.end(), f"{u}-s.jpg 640w, {u}.jpg{v} 1200w", "(max-width:700px) 46vw, 380px"
     q = POSTER.search(tag)
     if q:
         f = Path(root) / "img/posters/s/sizes.json"
         w = json.loads(f.read_text(encoding="utf-8")).get(q.group(3)) if f.exists() else None
         if not w:
             return None
-        return q.end(), f"{q.group(2)}s/{q.group(3)} 400w, {q.group(2)}{q.group(3)} {w}w", "(max-width:700px) 46vw, 240px"
+        mf = Path(root) / "img/posters/m/sizes.json"
+        mw = json.loads(mf.read_text(encoding="utf-8")).get(q.group(3)) if mf.exists() else None
+        ss = [f"{q.group(2)}s/{q.group(3)} 400w"]
+        if mw and mw > 400:
+            ss.append(f"{q.group(2)}m/{q.group(3)} {mw}w")   # 高精細の携帯はこれを選ぶ（大きい元の画像を読ませない・2026-12-01）
+        if not mw or w > mw:
+            ss.append(f"{q.group(2)}{q.group(3)} {w}w")
+        return q.end(), ", ".join(ss), "(max-width:700px) 46vw, 240px"
     sizes = _sizes(tag, before, rel)
     if not sizes:
         return None
