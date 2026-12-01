@@ -3181,6 +3181,11 @@
    "date": "2026-11-29",
    "min_effective": 2533,
    "min_price": 2598
+  },
+  {
+   "date": "2026-12-02",
+   "min_effective": 2708,
+   "min_price": 2850
   }
  ],
  "海鮮セット": [
@@ -3193,6 +3198,11 @@
    "date": "2026-11-29",
    "min_effective": 5920,
    "min_price": 5980
+  },
+  {
+   "date": "2026-12-02",
+   "min_effective": 8330,
+   "min_price": 8500
   }
  ],
  "すき焼き・焼肉（和牛）": [
@@ -3248,6 +3258,11 @@
    "date": "2026-12-01",
    "min_effective": 2849,
    "min_price": 2999
+  },
+  {
+   "date": "2026-12-02",
+   "min_effective": 2944,
+   "min_price": 3099
   }
  ],
  "カニ": [
@@ -3255,6 +3270,11 @@
    "date": "2026-11-29",
    "min_effective": 4406,
    "min_price": 4450
+  },
+  {
+   "date": "2026-12-02",
+   "min_effective": 5939,
+   "min_price": 5999
   }
  ]
 }

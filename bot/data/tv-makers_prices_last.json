@@ -1,5 +1,5 @@
 {
- "at": "2026/12/1 18:33",
+ "at": "2026/12/2 07:24",
  "items": {
   "sony": {
    "r": {
@@ -23,8 +23,8 @@
   },
   "z870n": {
    "r": {
-    "state": "ok",
-    "price": 153800
+    "state": "none",
+    "price": null
    },
    "y": {
     "state": "error",
@@ -44,7 +44,7 @@
   "hisense": {
    "r": {
     "state": "ok",
-    "price": 242000
+    "price": 233706
    },
    "y": {
     "state": "error",
