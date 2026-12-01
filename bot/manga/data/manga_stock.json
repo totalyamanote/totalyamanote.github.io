@@ -1615,5 +1615,564 @@
   "reviews": "32",
   "rating_src": "sum",
   "rating_date": "2026-11-30"
+ },
+ {
+  "title_id": "kB009T8RYF8",
+  "title": "鋼の錬金術師",
+  "store": "kindle",
+  "aliases": [
+   "ハガレン"
+  ],
+  "author": "荒川弘",
+  "magazine": "スクウェア・エニックス（月刊少年ガンガン）",
+  "period": "2001年〜2010年（連載終了）",
+  "volumes": "全27巻",
+  "fact": "TVアニメ化・実写映画化。第49回小学館漫画賞受賞。累計発行8,000万部超（ストアの作品紹介より）",
+  "hook": "失った体と弟を取り戻す、兄弟の旅⚙️ 1巻が無料",
+  "synopsis": "幼い兄弟エドワードとアルフォンスは、亡くした母を取り戻そうと、禁じられた人体錬成に手を出します。その代償で兄は左足と右腕を失い、弟は魂を鎧につなぎとめた姿に。失ったものすべてを取り戻すため、二人の若き錬金術師が長い旅に出るダークファンタジーです。",
+  "characters": [
+   [
+    "エドワード・エルリック",
+    "若くして錬金術の才能をもつ兄",
+    "001",
+    "img/chars/kB009T8RYF8_f1.webp",
+    "『鋼の錬金術師×黄泉のツガイ展』プレスリリース（スクウェア・エニックス）"
+   ],
+   [
+    "アルフォンス・エルリック",
+    "魂を鎧に定着させた弟",
+    "002",
+    "img/chars/kB009T8RYF8_f2.webp",
+    "『鋼の錬金術師×黄泉のツガイ展』プレスリリース（スクウェア・エニックス）"
+   ]
+  ],
+  "tags": [
+   "少年マンガ",
+   "ダークファンタジー",
+   "バトル",
+   "錬金術",
+   "アニメ化"
+  ],
+  "free_until": "2026-12-27",
+  "free_label": "1巻無料（Kindle）",
+  "free_note": "Kindleの商品ページで1巻に「期間限定無料 2026/12/27 23:59まで」の表示（2巻は表示なし）。楽天Koboでも1巻の無料版が2026/12/27まで（12/1確認）。採用理由：アニメ化・映画化・累計100万部以上・Amazonレビュー500件以上・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：アニメ化・映画化・累計100万部以上・Amazonレビュー500件以上・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "release_on": "2026-12-10",
+  "user_reviews": {
+   "tags": [
+    "ドキドキハラハラ",
+    "カッコいい",
+    "アツい"
+   ],
+   "top": [
+    [
+     "人生の手本にしたい名作",
+     "漫画の中でも最高傑作と感じ、生き方の教科書にしてもいいと思えるほど。",
+     3
+    ],
+    [
+     "発想がユニーク",
+     "ありがちな設定や展開が多いなかで、独自の発想があって飽きずに読み続けられる。",
+     2
+    ],
+    [
+     "何度も読み返したくなる",
+     "これを超えるダークファンタジーにまだ出会えないと感じ、定期的に読み返してしまう。",
+     1
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/144902/vol_no/001",
+   "checked": "2026-12-01"
+  },
+  "free_store_name": "Kindle",
+  "free_url": "https://www.amazon.co.jp/dp/B009T8RYF8?tag=shogo450e-22",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9782/2000006729782.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8683/2000006728683.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0207/2000006730207.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9664/2000006729664.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1190/2000006731190.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9967/2000006729967.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9750/2000006729750.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9895/2000006729895.jpg"
+  },
+  "buy": {
+   "vol": 2,
+   "kindle": "https://www.amazon.co.jp/dp/B009T8RYBM?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F650327c51e953635aae57d396062bff9%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060114896.html"
+  },
+  "free_ongoing": true,
+  "rating": "4.6",
+  "reviews": "575",
+  "rating_src": "sum",
+  "rating_date": "2026-12-01"
+ },
+ {
+  "title_id": "koboec9c43cb2bd73d9688637f427885b192",
+  "title": "ゴールデンカムイ",
+  "store": "kobo",
+  "aliases": [
+   "金カム"
+  ],
+  "author": "野田サトル",
+  "magazine": "集英社（週刊ヤングジャンプ）",
+  "period": "2014年〜2022年（連載終了）",
+  "volumes": "全31巻",
+  "fact": "マンガ大賞2016受賞・TVアニメ化・実写映画化",
+  "hook": "北の大地で、金塊をめぐる争奪戦が始まる❄️ 1〜4巻が無料",
+  "synopsis": "日露戦争を生き抜き「不死身の杉元」と呼ばれた元兵士・杉元佐一は、大金を求めて北海道へ。アイヌが隠したという莫大な埋蔵金の手がかりをつかみ、アイヌの少女アシㇼパと出会います。厳しい自然や手ごわい囚人たちを相手に、冒険・狩りの食事・歴史が詰まった金塊争奪の旅が始まります。",
+  "characters": [
+   [
+    "杉元佐一",
+    "「不死身の杉元」と呼ばれる元陸軍兵",
+    "001",
+    "img/chars/koboec9c43cb2bd73d9688637f427885b192_f1.webp",
+    "TVアニメ『ゴールデンカムイ』公式サイト"
+   ],
+   [
+    "アシㇼパ",
+    "北海道の自然を知り尽くしたアイヌの少女",
+    "002",
+    "img/chars/koboec9c43cb2bd73d9688637f427885b192_f2.webp",
+    "TVアニメ『ゴールデンカムイ』公式サイト"
+   ]
+  ],
+  "tags": [
+   "青年マンガ",
+   "冒険",
+   "グルメ",
+   "歴史",
+   "アニメ化"
+  ],
+  "free_until": "2026-12-31",
+  "free_label": "1〜4巻無料（楽天Kobo）",
+  "free_note": "楽天Koboの【期間限定無料】1〜4巻の商品ページで「2026/12/31」までの表示。Kindleの1巻は期間限定無料の表示なし（Kindle+の対象）（12/1確認）。採用理由：アニメ化・映画化・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと4巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：アニメ化・映画化・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと4巻無料・公開日から期限まで5日以上。",
+  "release_on": "2026-12-11",
+  "user_reviews": {
+   "tags": [
+    "ドキドキハラハラ",
+    "笑える",
+    "アツい"
+   ],
+   "top": [
+    [
+     "小技が光るグルメ回",
+     "小動物とアシㇼパが並ぶ回の食事の場面など、作者の細かな仕掛けが楽しい。",
+     8
+    ],
+    [
+     "二人のやりとりが魅力",
+     "大人顔負けの狩りの腕をもつ少女が主人公に自然の知恵を教える掛け合いに、久しぶりに胸が高鳴る。",
+     4
+    ],
+    [
+     "文化の描写が細かい",
+     "アイヌの文化がていねいに描かれ、ときどき笑いもあって続きが気になる。",
+     3
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/301031/vol_no/001",
+   "checked": "2026-12-01"
+  },
+  "free_store_name": "楽天Kobo",
+  "free_url": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fec9c43cb2bd73d9688637f427885b192%2F",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4220/2000002804220.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2374/2000002912374.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6303/2000003176303.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1200/2000003521200.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1567/2000003941567.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2105/2000004052105.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9113/2000004159113.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0021/2000004540021.jpg"
+  },
+  "buy": {
+   "vol": 5,
+   "kindle": "https://www.amazon.co.jp/dp/B01ABUE0UE?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F4cda2ccca8d8367c89d7b8c78849b9d0%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00160603787.html"
+  },
+  "free_ongoing": true,
+  "rating": "4.4",
+  "reviews": "192",
+  "rating_src": "sum",
+  "rating_date": "2026-12-01"
+ },
+ {
+  "title_id": "kB01FU3MY2S",
+  "title": "ワンパンマン",
+  "store": "kindle",
+  "aliases": [
+   "ONE PUNCH MAN"
+  ],
+  "author": "原作：ONE／漫画：村田雄介",
+  "magazine": "集英社（となりのヤングジャンプ）",
+  "period": "2012年〜（連載中）",
+  "volumes": "既刊37巻",
+  "fact": "TVアニメ化（2015年に第1期、2019年に第2期）",
+  "hook": "どんな敵も一撃。強すぎるヒーローの日常👊 1〜3巻が無料",
+  "synopsis": "趣味でヒーローを始めたサイタマは、特訓の末、どんな怪人もワンパンチで倒せる強さを手に入れました。ところが強くなりすぎて、戦いに手応えを感じられなくなっています。弟子入りを望むサイボーグの青年ジェノスらと出会いながら進む、肩の力が抜けたヒーローアクションです。",
+  "characters": [
+   [
+    "サイタマ",
+    "趣味でヒーローをしている、一撃必殺の男",
+    "001",
+    "img/chars/kB01FU3MY2S_f1.webp",
+    "TVアニメ『ワンパンマン』公式サイト"
+   ],
+   [
+    "ジェノス",
+    "サイタマの強さに憧れて弟子入りするサイボーグの青年",
+    "002",
+    "img/chars/kB01FU3MY2S_f2.webp",
+    "TVアニメ『ワンパンマン』公式サイト"
+   ]
+  ],
+  "tags": [
+   "青年マンガ",
+   "ヒーロー",
+   "アクション",
+   "ギャグ",
+   "アニメ化"
+  ],
+  "free_until": "2026-12-31",
+  "free_label": "1〜3巻無料（Kindle）",
+  "free_note": "Kindleの商品ページで3巻などに「期間限定無料 2026/12/31 23:59まで」の表示（1〜3巻を確認・4巻は表示なし）。楽天Koboでも1〜3巻の無料版が2026/12/31まで（12/1確認）。採用理由：アニメ化・Amazonレビュー500件以上・5巻以上・まるごと3巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：アニメ化・Amazonレビュー500件以上・5巻以上・まるごと3巻無料・公開日から期限まで5日以上。",
+  "release_on": "2026-12-11",
+  "user_reviews": {
+   "tags": [
+    "笑える",
+    "カッコいい",
+    "アツい"
+   ],
+   "top": [
+    [
+     "最後は一撃でスカッと",
+     "どんな強敵やピンチでも最後は一撃で片づく爽快さがよく、ヒーローらしくない主人公の姿もいい。",
+     2
+    ],
+    [
+     "迫力と笑いで飽きない",
+     "主人公の突き抜けた強さが面白く、迫力のある場面と思わず笑う場面の両方があって、絵も見やすい。",
+     2
+    ],
+    [
+     "単純明快で引き込まれる",
+     "話がわかりやすく構図に迫力があり、読み進めるうちに続きが待ちきれなくなる。",
+     2
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/377003/vol_no/001",
+   "checked": "2026-12-01"
+  },
+  "free_store_name": "Kindle",
+  "free_url": "https://www.amazon.co.jp/dp/B01FU3MY2S?tag=shogo450e-22",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5466/2000004345466.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5429/2000004345429.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5457/2000004345457.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5484/2000004345484.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5417/2000004345417.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5412/2000004345412.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5514/2000004345514.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5434/2000004345434.jpg"
+  },
+  "buy": {
+   "vol": 4,
+   "kindle": "https://www.amazon.co.jp/dp/B01FU3MY1E?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F684a3b79da3c3df0938063c19696fdd2%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00160645513.html"
+  },
+  "free_ongoing": true,
+  "rating": "4.3",
+  "reviews": "135",
+  "rating_src": "sum",
+  "rating_date": "2026-12-01"
+ },
+ {
+  "title_id": "kB00E5T9RLU",
+  "title": "東京喰種トーキョーグール",
+  "store": "kindle",
+  "aliases": [
+   "東京喰種",
+   "トーキョーグール"
+  ],
+  "author": "石田スイ",
+  "magazine": "集英社（週刊ヤングジャンプ）",
+  "period": "2011年〜2014年（連載終了）",
+  "volumes": "全14巻（続編に「東京喰種:re」）",
+  "fact": "TVアニメ化・実写映画化",
+  "hook": "人と喰種、二つの世界のはざまで🎭 1〜3巻が無料",
+  "synopsis": "人の姿で群衆にまぎれ、人を喰らう怪人「喰種」がひそむ東京。読書好きの大学生・金木研は、ある出来事をきっかけに喰種の体になり、喰種の世界で生きることになります。喫茶店「あんていく」の仲間とふれあいながら、二つの世界のはざまで悩み、変わっていくダークファンタジーです。",
+  "characters": [
+   [
+    "金木研",
+    "読書好きの大学生。喰種の体を持つことになる",
+    "001",
+    "img/chars/kB00E5T9RLU_f1.webp",
+    "TVアニメ『東京喰種トーキョーグール』公式サイト"
+   ],
+   [
+    "霧嶋董香",
+    "喫茶店「あんていく」で働く喰種の少女",
+    "002",
+    "img/chars/kB00E5T9RLU_f2.webp",
+    "TVアニメ『東京喰種トーキョーグール』公式サイト"
+   ]
+  ],
+  "tags": [
+   "青年マンガ",
+   "ダークファンタジー",
+   "バトル",
+   "アニメ化",
+   "映画化"
+  ],
+  "free_until": "2026-12-31",
+  "free_label": "1〜3巻無料（Kindle）",
+  "free_note": "Kindleの商品ページで1〜3巻に「期間限定無料 2026/12/31 23:59まで」の表示（4巻は表示なし）。楽天Koboでも1〜3巻の無料版が2026/12/31まで（12/1確認）。採用理由：アニメ化・映画化・Amazonレビュー500件以上・5巻以上・まるごと3巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：アニメ化・映画化・Amazonレビュー500件以上・5巻以上・まるごと3巻無料・公開日から期限まで5日以上。",
+  "release_on": "2026-12-12",
+  "user_reviews": {
+   "tags": [
+    "ドキドキハラハラ",
+    "ダーク",
+    "深い"
+   ],
+   "top": [
+    [
+     "巻を追うほど深くなる",
+     "4巻、5巻と進むほど絵の迫力も心の描写も深まり、伏線を見つけながら何度読んでも楽しい。",
+     1
+    ],
+    [
+     "主人公の生き方が胸に残る",
+     "二つの立場のあいだで揺れ、自分の存在意義を問い続ける主人公がはかなく、水彩のような画風も美しい。",
+     0
+    ],
+    [
+     "考えさせられる",
+     "人間と喰種は、食べる側と食べられる側という点のほかは変わらないと思わされ、続きも読みたくなる。",
+     0
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/216282/vol_no/001",
+   "checked": "2026-12-01"
+  },
+  "free_store_name": "Kindle",
+  "free_url": "https://www.amazon.co.jp/dp/B00E5T9RLU?tag=shogo450e-22",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9927/2000000189927.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4846/2000000184846.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4231/2000000154231.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4673/2000000104673.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5641/2000000225641.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2756/2000000162756.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0698/2000000130698.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7432/2000000247432.jpg"
+  },
+  "buy": {
+   "vol": 4,
+   "kindle": "https://www.amazon.co.jp/dp/B00E5T9RTM?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fdb0a8de898fc3725ba1077ff6a43d3d8%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060152858.html"
+  },
+  "free_ongoing": true,
+  "rating": "4.0",
+  "reviews": "138",
+  "rating_src": "sum",
+  "rating_date": "2026-12-01"
+ },
+ {
+  "title_id": "kobo9da6551c7b2b3e8786ef4f52075cd3c7",
+  "title": "Dr.STONE",
+  "store": "kobo",
+  "aliases": [
+   "ドクターストーン"
+  ],
+  "author": "原作：稲垣理一郎／作画：Boichi",
+  "magazine": "集英社（週刊少年ジャンプ）",
+  "period": "2017年〜2022年（連載終了）",
+  "volumes": "全27巻",
+  "fact": "TVアニメ化（2019年〜）",
+  "hook": "石になった世界で、科学を武器に文明を作り直す🧪 1巻が無料",
+  "synopsis": "世界中の人間が一瞬で石になる、謎の現象が起こります。数千年後に目覚めた高校生の大樹は、友人の千空とともに、何もなくなった世界でゼロから文明を作り直すことを決意します。科学の知識で一つずつ道具を生み出していく、サバイバル冒険の物語です。",
+  "characters": [
+   [
+    "石神千空",
+    "科学の知識で文明の復活をめざす高校生",
+    "001",
+    "img/chars/kobo9da6551c7b2b3e8786ef4f52075cd3c7_f1.webp",
+    "『Dr.STONE』展プレスリリース（小学館集英社プロダクション）"
+   ],
+   [
+    "コハク",
+    "千空が石の世界で出会う、身体能力の高い少女",
+    "002",
+    "img/chars/kobo9da6551c7b2b3e8786ef4f52075cd3c7_f2.webp",
+    "TVアニメ『Dr.STONE』キービジュアル（コミックナタリー掲載）"
+   ]
+  ],
+  "tags": [
+   "少年マンガ",
+   "科学",
+   "サバイバル",
+   "冒険",
+   "アニメ化"
+  ],
+  "free_until": "2026-12-31",
+  "free_label": "1巻無料（楽天Kobo）",
+  "free_note": "楽天Koboの【期間限定無料】1巻の商品ページで「2026/12/31」までの表示。Kindleの1巻は484円で無料の表示なし（12/1確認）。採用理由：アニメ化・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：アニメ化・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "release_on": "2026-12-12",
+  "user_reviews": {
+   "tags": [
+    "アツい",
+    "タメになる",
+    "ドキドキハラハラ"
+   ],
+   "top": [
+    [
+     "すぐに引き込まれる",
+     "読み始めてすぐ、印象の強いキャラクターと力強い物語に引き込まれる。",
+     8
+    ],
+    [
+     "科学の知識も楽しめる",
+     "面白いうえに科学の勉強にもなり、アニメから入っても原作を楽しめる。",
+     3
+    ],
+    [
+     "発見のわくわくを一緒に",
+     "主人公が教える科学に周りが目を輝かせて喜ぶ姿に、読む側も一緒にわくわくできる。",
+     3
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/442758/vol_no/001",
+   "checked": "2026-12-01"
+  },
+  "free_store_name": "楽天Kobo",
+  "free_url": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F9da6551c7b2b3e8786ef4f52075cd3c7%2F",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2888/2000005162888.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3834/2000005393834.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7879/2000005607879.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3118/2000005803118.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4558/2000006084558.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5604/2000006455604.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6864/2000006606864.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6924/2000006856924.jpg"
+  },
+  "buy": {
+   "vol": 2,
+   "kindle": "https://www.amazon.co.jp/dp/B07431ZQLM?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F591ce55a2df731cc9120b318f82ba54b%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00160780624.html"
+  },
+  "free_ongoing": true,
+  "rating": "4.5",
+  "reviews": "107",
+  "rating_src": "sum",
+  "rating_date": "2026-12-01"
+ },
+ {
+  "title_id": "koboaae96468e59f352b9b4404340712e64b",
+  "title": "あかね噺",
+  "store": "kobo",
+  "aliases": [
+   "あかねばなし"
+  ],
+  "author": "原作：末永裕樹／作画：馬上鷹将",
+  "magazine": "集英社（週刊少年ジャンプ）",
+  "period": "2022年〜（連載中）",
+  "volumes": "既刊25巻",
+  "fact": "TVアニメ化（2026年）・マンガ大賞2023の2位・「このマンガがすごい！2023」オトコ編4位",
+  "hook": "父の落語を胸に、高座の頂点へ🪭 1巻が無料",
+  "synopsis": "幼いころ、父の魔法のような落語に魅せられた朱音。父のある一席をきっかけに、自分も噺家の道を歩み始めます。17歳になった朱音がめざすのは、落語界の最高位「真打」。一流の技を身につけるため、さまざまな試練に挑む成長物語です。",
+  "characters": [
+   [
+    "阿良川あかね",
+    "父の落語に魅せられ、噺家をめざす少女",
+    "001",
+    "img/chars/koboaae96468e59f352b9b4404340712e64b_f1.webp",
+    "TVアニメ『あかね噺』公式サイト"
+   ],
+   [
+    "阿良川志ん太",
+    "朱音の父。真打をめざす落語家",
+    "002",
+    "img/chars/koboaae96468e59f352b9b4404340712e64b_f2.webp",
+    "TVアニメ『あかね噺』公式サイト"
+   ]
+  ],
+  "tags": [
+   "少年マンガ",
+   "落語",
+   "成長物語",
+   "アニメ化",
+   "漫画賞受賞"
+  ],
+  "free_until": "2026-12-31",
+  "free_label": "1巻無料（楽天Kobo）",
+  "free_note": "楽天Koboの【期間限定無料】1巻の商品ページで「2026/12/31」までの表示。Kindleの1巻は484円で無料の表示なし（12/1確認）。採用理由：アニメ化・漫画賞・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：アニメ化・漫画賞・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "release_on": "2026-12-13",
+  "user_reviews": {
+   "tags": [
+    "アツい",
+    "ドキドキハラハラ",
+    "深い"
+   ],
+   "top": [
+    [
+     "落語を知らなくても面白い",
+     "噺家の所作が美しく描かれ、落語に詳しくなくても勉強になりながら楽しめる。",
+     3
+    ],
+    [
+     "見せ方にのめり込む",
+     "知っている演目がどう描かれるのかとわくわくし、どんどん引き込まれる。",
+     1
+    ],
+    [
+     "王道の成長物語",
+     "少年マンガの王道をいく成長の物語で、家族への思いに胸が熱くなる。",
+     1
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/1133116/vol_no/001",
+   "checked": "2026-12-01"
+  },
+  "free_store_name": "楽天Kobo",
+  "free_url": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Faae96468e59f352b9b4404340712e64b%2F",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7429/2000011117429.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0246/2000011360246.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1602/2000011741602.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9639/2000012089639.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1641/2000012391641.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6500/2000012896500.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9987/2000013209987.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5611/2000013635611.jpg"
+  },
+  "buy": {
+   "vol": 2,
+   "kindle": "https://www.amazon.co.jp/dp/B0B55Y7D7Y?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F2070fa0b7e263bd6a93f826683511a46%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00163224453.html"
+  },
+  "free_ongoing": true,
+  "rating": "4.4",
+  "reviews": "40",
+  "rating_src": "sum",
+  "rating_date": "2026-12-01"
  }
 ]
