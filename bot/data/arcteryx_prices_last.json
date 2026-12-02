@@ -1,5 +1,5 @@
 {
- "at": "2026/12/2 07:24",
+ "at": "2026/12/3 01:22",
  "items": {
   "beta": {
    "r": {
@@ -7,8 +7,8 @@
     "price": 68200
    },
    "y": {
-    "state": "ok",
-    "price": 68200
+    "state": "error",
+    "price": null
    }
   },
   "atom": {
@@ -17,8 +17,8 @@
     "price": 49500
    },
    "y": {
-    "state": "ok",
-    "price": 47025
+    "state": "error",
+    "price": null
    }
   },
   "atomsv": {
@@ -27,8 +27,8 @@
     "price": 59400
    },
    "y": {
-    "state": "ok",
-    "price": 56430
+    "state": "error",
+    "price": null
    }
   },
   "proton": {
@@ -37,8 +37,8 @@
     "price": 47520
    },
    "y": {
-    "state": "ok",
-    "price": 55000
+    "state": "error",
+    "price": null
    }
   },
   "squamish": {
@@ -47,8 +47,8 @@
     "price": 33000
    },
    "y": {
-    "state": "ok",
-    "price": 33000
+    "state": "error",
+    "price": null
    }
   }
  }
