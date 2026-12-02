@@ -2,7 +2,7 @@
  "tv-makers": [
   {
    "model": "K-55XR70M2",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -39,7 +39,7 @@
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r9svo.dmbdndbd.g00r9svo.dmbdo596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4548736177338%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10910880%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
      "price": 329181,
-     "title": "SONY 55型 RGB LED搭載 4K液晶テレビ BRAVIA 7II AK-55XR70M2 [AK55XR70M2]【RNH】【NEOP】",
+     "title": "SONY 55型 RGB LED搭載 4K液晶テレビ BRAVIA 7II AK-55XR70M2 [AK55XR70M2]【RNH】",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -48,7 +48,7 @@
      "store": "ケーズデンキ",
      "mall": "Yahoo!",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4548736177338.html",
-     "price": 332197,
+     "price": 307054,
      "title": "(長期無料保証/配送設置無料) SONY（ソニー） K-55XR70M2 55V型　4Kチューナー内蔵液晶テレビ　BRAVIA 7 II　XR70M2シリーズ（",
      "rate": 1,
      "postage": ""
@@ -66,7 +66,7 @@
   },
   {
    "model": "TV-55Z95C",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -112,12 +112,12 @@
   },
   {
    "model": "55Z870N",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "stores": []
   },
   {
    "model": "4T-C55FN2",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -143,13 +143,13 @@
   },
   {
    "model": "55U9S",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "stores": [
     {
      "store": "ビックカメラ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4571637983883%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15573932%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 233706,
+     "price": 214607,
      "title": "買替えで15000pt進呈(12/3まで) Hisense｜ハイセンス 液晶テレビ ハイセンス RGB 55U9S [55V型 /4K対応 /144Hz /2番",
      "rate": 2.0,
      "from": false,
@@ -169,7 +169,7 @@
      "store": "コジマ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4571637983883%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11750591%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 233706,
+     "price": 214607,
      "title": "ハイセンス　RGB MiniLED液晶テレビ U9S 55V型 4K対応 4Kチューナー内蔵 YouTube対応 Bluetooth対応　RGB 55U9S（標",
      "rate": 2.0,
      "from": false,
@@ -177,11 +177,12 @@
     },
     {
      "store": "ケーズデンキ",
-     "mall": "Yahoo!",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4571637983883.html",
-     "price": 214412,
-     "title": "(配送設置無料) ハイセンス・ジャパン RGB 55U9S 55V型　4Kチューナー内蔵RGB Mini LED液晶テレビ",
-     "rate": 1,
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tit6o.dmbdn70a.g00tit6o.dmbdo1cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4571637983883%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fksdenki%2Fi%2F10536429%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 214607,
+     "title": "(配送設置無料) ハイセンス・ジャパン 55V型　4Kチューナー内蔵RGB Mini LED液晶テレビ RGB 55U9S",
+     "rate": 2.0,
+     "from": false,
      "postage": ""
     },
     {
@@ -199,7 +200,7 @@
  "drum-washer": [
   {
    "model": "NA-LX127FL",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -255,12 +256,12 @@
   },
   {
    "model": "BD-SG110KL",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "stores": []
   },
   {
    "model": "TW-127XP5L",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "stores": [
     {
      "store": "ソフマップ",
@@ -275,13 +276,13 @@
   },
   {
    "model": "AQW-DMS10A",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "stores": [
     {
      "store": "ビックカメラ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4582678515018%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15307328%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 142799,
+     "price": 139800,
      "title": "【無料延長保証】 AQUA｜アクア ドラム式洗濯乾燥機 サファイアブラック AQW-DMS10A-R(K) [洗濯10.0kg /乾燥5.0kg /右開き /ヒ",
      "rate": 2.0,
      "from": false,
@@ -290,9 +291,9 @@
     {
      "store": "ヤマダ",
      "mall": "楽天",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F404853035%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10673916%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 142799,
-     "title": "AQUA ドラム式洗濯機 右開き 洗濯10kg 乾燥5kg 幅59.5cm お湯洗い 泡フルウォッシュ まっ直ぐドラム AQW-DMS10A（RW) ホワイト系",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F404853011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10673912%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 142798,
+     "title": "AQUA ドラム式洗濯機 左開き 洗濯10kg 乾燥5kg 幅59.5cm お湯洗い 泡フルウォッシュ まっ直ぐドラム AQW-DMS10A（LW) ホワイト系",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -300,9 +301,9 @@
     {
      "store": "エディオン",
      "mall": "楽天",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r9svo.dmbdndbd.g00r9svo.dmbdo596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4582678514196%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10888350%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 172545,
-     "title": "AQUA 【左開き】10．0kgドラム式洗濯乾燥機 ホワイト AQW-DMS10A-L(W) [AQWDMS10ALW]【RNH】【NEOP】",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r9svo.dmbdndbd.g00r9svo.dmbdo596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4582678515018%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10888358%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 139800,
+     "title": "AQUA 【右開き】10．0kgドラム式洗濯乾燥機 サファイアブラック AQW-DMS10A-R(K) [AQWDMS10ARK]【RNH】",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -320,7 +321,7 @@
   },
   {
    "model": "FLK842",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "stores": [
     {
      "store": "ケーズデンキ",
@@ -338,7 +339,7 @@
  "humidifier": [
   {
    "model": "FE-KX07D",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -403,14 +404,14 @@
   },
   {
    "model": "KKS1-B25E",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "stores": []
   }
  ],
  "electric-shaver": [
   {
    "model": "ES-RT2N-K",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -436,7 +437,7 @@
      "store": "コジマ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4549980676301%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11408780%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 5590,
+     "price": 5570,
      "title": "パナソニック　Panasonic　電気シェーバー エントリーシェーバー メンズ 3枚刃 AC100V-240V 充電・交流式 本体まるごと水洗い対応 黒　ES-",
      "rate": 2.0,
      "from": false,
@@ -457,7 +458,7 @@
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r9svo.dmbdndbd.g00r9svo.dmbdo596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4549980676301%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10815627%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
      "price": 5430,
-     "title": "パナソニック 3枚刃シェーバー 黒 ES-RT2N-K [ESRT2NK]【RNH】【NEOP】",
+     "title": "パナソニック 3枚刃シェーバー 黒 ES-RT2N-K [ESRT2NK]【RNH】",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -485,7 +486,7 @@
   },
   {
    "model": "300s-B",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "stores": [
     {
      "store": "ヤマダ",
@@ -520,12 +521,12 @@
   },
   {
    "model": "S1133/41",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "stores": []
   },
   {
    "model": "RMH-F470B",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "stores": [
     {
      "store": "ジョーシン",
@@ -542,18 +543,19 @@
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r9svo.dmbdndbd.g00r9svo.dmbdo596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4526044015085%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10660652%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
      "price": 11254,
-     "title": "日立 4枚刃シェーバー S-blade レッド RMH-F470B R [RMHF470BR]【RNH】【NEOP】",
+     "title": "日立 4枚刃シェーバー S-blade レッド RMH-F470B R [RMHF470BR]【RNH】",
      "rate": 2.0,
      "from": false,
      "postage": ""
     },
     {
      "store": "ケーズデンキ",
-     "mall": "Yahoo!",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4526044015085.html",
-     "price": 11144,
-     "title": "日立（HITACHI） RMH-F470B-R 4枚刃往復式シェーバー充交式（ケース付／日本製）　S-blade レッド",
-     "rate": 1,
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tit6o.dmbdn70a.g00tit6o.dmbdo1cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4526044015085%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fksdenki%2Fi%2F10525903%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 11043,
+     "title": "日立（HITACHI） 4枚刃往復式シェーバー充交式（ケース付／日本製）　S-blade RMH-F470B-R レッド",
+     "rate": 2.0,
+     "from": false,
      "postage": ""
     },
     {
@@ -569,7 +571,7 @@
   },
   {
    "model": "IZF-V553W",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -585,7 +587,7 @@
      "store": "ヤマダ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F6790323015%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10599175%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 9871,
+     "price": 9772,
      "title": "IZUMI IZF-V553W-T メンズシェーバー ソリッドモデル 5枚刃 ブラウン IZFV553WT",
      "rate": 2.0,
      "from": false,
@@ -646,7 +648,7 @@
  "hair-dryer": [
   {
    "model": "EH-NA0K",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -711,7 +713,7 @@
   },
   {
    "model": "IB-RP7",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "stores": []
   }
  ]
