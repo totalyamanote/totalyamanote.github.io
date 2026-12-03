@@ -1,10 +1,10 @@
 {
- "at": "2026/12/3 01:23",
+ "at": "2026/12/4 05:48",
  "items": {
   "superdry": {
    "r": {
     "state": "ok",
-    "price": 4708
+    "price": 4497
    },
    "y": {
     "state": "error",
@@ -24,7 +24,7 @@
   "kuro": {
    "r": {
     "state": "ok",
-    "price": 4748
+    "price": 4680
    },
    "y": {
     "state": "error",
@@ -34,7 +34,7 @@
   "yebisu": {
    "r": {
     "state": "ok",
-    "price": 5003
+    "price": 4790
    },
    "y": {
     "state": "error",
@@ -44,7 +44,7 @@
   "ichiban": {
    "r": {
     "state": "ok",
-    "price": 5007
+    "price": 4698
    },
    "y": {
     "state": "error",
