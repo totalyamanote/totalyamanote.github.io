@@ -33,7 +33,7 @@
   "articles/booklive-guide.html": "871b4d5a86f5900cc91676cf7c08938d",
   "manga/faq.html": "3500972439fbc83d33fab264109d418b",
   "compare-method.html": "6b80a77429370cf9489f4a6841cb11fc",
-  "manga/new-releases.html": "09714377533517841d7bcec7639b02b5",
+  "manga/new-releases.html": "ee14c434b8ea17cd25cdc87961dbecb2",
   "manga/store-compare.html": "cc3d96ffbb8c13ff8569c5546d5f2b56",
   "manga/theme/always-free.html": "1b58fb67109b93cf8256bd7c49fc8829",
   "manga/w/ebj516901.html": "ce3c1446cca14aafca2071da5431f22e",
@@ -281,7 +281,7 @@
   "manga/w/kobo4a560544874c3b76a93501794927b50b.html": "274717e887eeff65ce723fcfff5b53eb",
   "manga/w/kobod2d106c449fe35d599f87a186bceeb50.html": "c9da8d0530a0f841f24953e694e7ca20"
  },
- "last_ping": "2026-12-03T07:52:05",
+ "last_ping": "2026-12-03T11:07:21",
  "lastmod": {
   "about.html": [
    "109689100fde569dceb4dbf52c6318b4",
@@ -688,7 +688,7 @@
    "2026-12-03"
   ],
   "manga/new-releases.html": [
-   "41a1e8e237b44563df5f5a958c5e7926",
+   "c549c863b87f9d51f17a010ca9bcbbb7",
    "2026-12-03"
   ],
   "manga/store-compare.html": [
