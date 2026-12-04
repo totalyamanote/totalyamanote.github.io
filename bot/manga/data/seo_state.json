@@ -14,7 +14,7 @@
   "articles/wearable-blanket.html": "96974b4610ebf6c3e2b37f0b94f5d2f2",
   "booklive-free.html": "7b2d4587c65c806c3e8c532337d7a8c0",
   "index.html": "981fefa147ac426d11e84e998eb0ad52",
-  "manga/index.html": "56f6d240b80094122c01207217a63f51",
+  "manga/index.html": "ccadb4a7b94267c69b365567c1e646de",
   "manga/theme/adapted.html": "e04a87a051127af50e284a96d493224c",
   "manga/theme/free-now.html": "f0571f02e7e5d9c0b217b77de85b141b",
   "manga/w/20206940.html": "959a1f2a49c53207c4b32d7f90b08373",
@@ -33,7 +33,7 @@
   "articles/booklive-guide.html": "d144584c3dd555230634061c6757a33a",
   "manga/faq.html": "800f7a936df5bce769f93d7190c0c97b",
   "compare-method.html": "6b80a77429370cf9489f4a6841cb11fc",
-  "manga/new-releases.html": "9fc44766e70ffc502323d4bb5e7bfaf0",
+  "manga/new-releases.html": "f0de2c2f6d740300faca731d6465cf9e",
   "manga/store-compare.html": "d16a538426f424aa6d187e6f256c5b02",
   "manga/theme/always-free.html": "48fe24b965f35eaafcd520e2d4af969a",
   "manga/w/ebj516901.html": "a021e775a605d0de32a81e0c49fefd2a",
@@ -219,7 +219,7 @@
   "articles/kani.html": "9d11d24e2c56e1285e61949acc75486e",
   "articles/osechi.html": "225348407f175328fdbd1a107826bd9f",
   "articles/shinmai.html": "8c841b0ed6860c80275ca6ccc4dc2870",
-  "instagram/index.html": "87d7ce415213cd7b380242bb7f94154f",
+  "instagram/index.html": "974590e6c3f1ca0b0414e410b4ab9eb8",
   "manga/w/kB00MQOMZGA.html": "43a0892d9a129919f8fbebeceebdf028",
   "manga/w/kB00DMU8KE8.html": "4ab0a73d11bf76c309fdb2e82204e5d0",
   "manga/w/kB098337D7X.html": "fc2cababfd060fb9a9319f6180d90fd3",
@@ -285,7 +285,7 @@
   "video/w/d-0261029.html": "cb65c7e928300fffd8dd243892babd6a",
   "video/w/m-0195923.html": "c30c57c5959d4d98849b54d62e386e2e"
  },
- "last_ping": "2026-12-04T19:53:40",
+ "last_ping": "2026-12-04T21:02:16",
  "lastmod": {
   "about.html": [
    "109689100fde569dceb4dbf52c6318b4",
@@ -680,7 +680,7 @@
    "2026-12-04"
   ],
   "instagram/index.html": [
-   "076db24d92c85a766f3e736ecfc9decb",
+   "ac67bace7fef0e749453648380ea0303",
    "2026-12-04"
   ],
   "manga/faq.html": [
@@ -688,11 +688,11 @@
    "2026-12-04"
   ],
   "manga/index.html": [
-   "7a0f8b467667cad2de9fb56fdef44797",
+   "80498bd233c18af604b3c47ce6209ed4",
    "2026-12-04"
   ],
   "manga/new-releases.html": [
-   "857c3dcdd99b2cbe8387a92f3dfedf95",
+   "d1298bd8d7e3192c222a9a672a9282f8",
    "2026-12-04"
   ],
   "manga/store-compare.html": [
