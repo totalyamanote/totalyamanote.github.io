@@ -96,9 +96,9 @@ def usable(x, slug, ng):
 
 
 CSS = ("<style>.rkb{list-style:none;padding:0;margin:10px 0;display:grid;gap:8px}"
-       ".rkb a{display:grid;grid-template-columns:34px 76px 1fr;gap:10px;align-items:center;text-decoration:none;color:inherit;"
+       ".rkb a{display:grid;grid-template-columns:46px 76px 1fr;gap:10px;align-items:center;text-decoration:none;color:inherit;"
        "border:1px solid var(--line,#e6dfd5);border-radius:12px;padding:8px 10px;background:var(--card,#fff)}"
-       ".rkb b.no{font-size:17px;text-align:center}.rkb img{width:76px;height:76px;object-fit:contain;background:#fff;border-radius:8px}"
+       ".rkb b.no{font-size:16px;text-align:center;white-space:nowrap}.rkb img{width:76px;height:76px;object-fit:contain;background:#fff;border-radius:8px}"
        ".rkb span{min-width:0;font-size:13px;line-height:1.5}.rkb strong{display:block;font-size:14px}.rkb em{font-style:normal;color:#bf0000;font-weight:bold;font-size:15px}</style>")
 
 
@@ -153,7 +153,7 @@ def box(items, word, now, slug=""):
                  f"<span><strong>{esc(nm)}</strong><em>¥{it['price']:,}</em>　{rv}"
                  + (f"<br>{mist(it['name'])}" if slug == "humidifier" and mist(it["name"]) else "") + "</span></a></li>")
     return (f"<!--rank-->{CSS}<h2 id=rank>今日の楽天 {word}ランキング（{day}時点）</h2>"
-            f"<p class=note>楽天市場の{word}ジャンルのランキング上位{len(items)}件を、順位のまま載せています（毎朝更新。付属品・別の種類の商品・レビューのない商品は除くため、順位が飛ぶことがあります）。"
+            f"<p class=note>楽天市場の{word}ジャンルのランキングから{len(items)}件を、順位の高い順に載せています（順位の数字は楽天のまま。毎朝更新。付属品・別の種類の商品・レビューのない商品は除くため、順位が飛ぶことがあります）。"
             "価格・順位・レビューは取得した時点のものです。タップすると楽天市場の商品ページが開きます。</p>"
             + summary(items)
             + f"<ol class=rkb>{rows}</ol><!--/rank-->")
@@ -163,7 +163,7 @@ def top3(items, word, now):
     """ページの一番上に置く、今日の1〜3位（検索した人への答えを先に出す）。"""
     li = "".join(f"<li><b>{it['rank']}位</b>　{esc(clean(it['name']))}<br>¥{it['price']:,}・★{it['review_avg']}（{it['review_count']:,}件）</li>" for it in items[:3])
     return (f"<!--ranktop--><div style='border:1px solid var(--line,#e6dfd5);border-radius:12px;background:var(--card,#fff);padding:10px 14px;margin:10px 0;font-size:14px;line-height:1.7;overflow-wrap:anywhere'>"
-            f"<p style='margin:0;font-weight:900;font-size:16px'>今日の楽天 {word}ランキング上位3つ（{now.month}/{now.day}）</p>"
+            f"<p style='margin:0;font-weight:900;font-size:16px'>今日の楽天 {word}ランキングの上のほう3つ（{now.month}/{now.day}）</p>"
             f"<ul style='list-style:none;padding:0;margin:6px 0'>{li}</ul><a href='#rank'>続きを見る ↓</a></div><!--/ranktop-->")
 
 
