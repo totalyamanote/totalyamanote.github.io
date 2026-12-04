@@ -540,6 +540,16 @@ def work_page(w, works=None):
         vols = f"<h2>表紙ギャラリー（1〜{_last}巻）</h2><div class=vols>" + "".join(
             f"<a href=\"{esc(VC + urllib.parse.quote(f'https://booklive.jp/product/index/title_id/{w[chr(114)+chr(101)+chr(97)+chr(108)+chr(95)+chr(105)+chr(100)]}/vol_no/{v}', safe=''))}\" rel=\"nofollow sponsored\"><img src='{esc(cover(w, v, 'M'))}' alt='{int(v)}巻の表紙' loading=lazy onerror=\"this.parentNode.style.display='none'\">{int(v)}巻</a>"
             for v in [f"{i:03d}" for i in range(1, _last + 1)]) + "</div><p class=note>表紙を押すと、その巻のページが開きます。</p>"
+    # ページ下のボタン：飛び先の枠があるときだけ上へ飛ばす。期限切れの無料は「無料」と書かない（2026-12-04）
+    _store = w.get("store") in ("ebookjapan", "kindle", "kobo")
+    if _store and "id=read" in buybox:
+        endbtn = "<p style='text-align:center'><a class=btn href='#read'>無料で読む・続きを読む ↑</a></p>"
+    elif _store and "id=buy" in buybox:
+        endbtn = "<p style='text-align:center'><a class=btn href='#buy'>続きを読む ↑</a></p>"
+    elif _store:
+        endbtn = ""
+    else:
+        endbtn = f"<p style='text-align:center'><a class=btn href=\"{esc(link(tid))}\" rel=\"nofollow sponsored\">1巻を見る{'（無料）' if dl is not None else ''}</a></p>"
     body = f"""<div class=hero style='{grad(tid)}'><div class=wrap>{cvh}<div><span class=kicker>マンガ情報</span><h1>『{esc(title)}』</h1><p>{free_badge}</p></div></div></div>
 <div>{tags}</div>
 {buybox}
@@ -551,7 +561,7 @@ def work_page(w, works=None):
 {faq}
 <p class=note>❓ 無料で読める仕組み・全巻無料・安全な読み方などは「<a href='../faq.html'>よくある質問</a>」にまとめています。</p><p class=note>🏪 どのストアで読むとおトク？ → 「<a href='../store-compare.html'>電子書籍ストア比較（初回クーポン・ポイント還元）</a>」</p>
 {vols}
-{"<p style='text-align:center'><a class=btn href='#read'>無料で読む・続きを読む ↑</a></p>" if w.get("store") in ("ebookjapan", "kindle", "kobo") else f"<p style='text-align:center'><a class=btn href=" + chr(34) + esc(link(tid)) + chr(34) + " rel=" + chr(34) + "nofollow sponsored" + chr(34) + ">1巻を見る" + ("（無料）" if dl is not None else "") + "</a></p>"}
+{endbtn}
 <p class=note>無料の対象・期限、配信状況、価格は変わります。購入前に作品ページで確認してください。巻数・連載期間は{today.strftime('%Y/%m/%d')}時点の公開情報にもとづきます。あらすじ・人物紹介は、公式の紹介をもとにした要約です。</p>
 {rel}"""
     p = OUT / "w" / f"{tid}.html"
@@ -639,11 +649,11 @@ def theme_pages(works):
             tg = "".join(f"<span class=badge>{esc(t)}</span>" for t in w.get("tags", [])[:4])
             rt = f"<span class=stars>★{esc(w['rating'])}</span>（{esc(w['reviews'])}件）<br>" if w.get("rating") else ""
             cv = cover(w, size="M")
-            cvb = f"<a class=boxcv href=\"{esc('../w/' + w['title_id'] + '.html#read' if ebj else link(w['title_id']))}\" rel=\"{'noopener' if ebj else 'nofollow sponsored'}\"><img src='{esc(cv)}' alt='『{esc(w['title'])}』の表紙' loading=lazy></a>" if cv else ""
+            cvb = f"<a class=boxcv href=\"{esc('../w/' + w['title_id'] + ('.html#read' if w.get('free_ongoing') else '.html') if ebj else link(w['title_id']))}\" rel=\"{'noopener' if ebj else 'nofollow sponsored'}\"><img src='{esc(cv)}' alt='『{esc(w['title'])}』の表紙' loading=lazy></a>" if cv else ""
             cards += (f"<div class=box style='{grad(w['title_id'])};border-top:6px solid var(--g1)'>{cvb}<p><b style='font-size:18px'><a href='../w/{w['title_id']}.html'>『{esc(w['title'])}』</a></b></p>"
                       f"<p class=note>{rt}{esc(w.get('author',''))}</p>{fu}<div>{tg}</div>"
                       f"<p>{esc(w.get('hook',''))}</p>"
-                      + (f"<p><a class=btn href='../w/{w['title_id']}.html#read' aria-label='『{esc(w['title'])}』を無料で読む・続きを読む'>無料で読む・続きを読む</a>" if ebj else f"<p><a class=btn href=\"{esc(link(w['title_id']))}\" rel=\"nofollow sponsored\" aria-label=\"『{esc(w['title'])}』1巻を見る\">1巻を見る</a>")
+                      + ((f"<p><a class=btn href='../w/{w['title_id']}.html#read' aria-label='『{esc(w['title'])}』を無料で読む・続きを読む'>無料で読む・続きを読む</a>" if w.get('free_ongoing') else f"<p><a class=btn href='../w/{w['title_id']}.html' aria-label='『{esc(w['title'])}』の続きを読む'>続きを読む</a>") if ebj else f"<p><a class=btn href=\"{esc(link(w['title_id']))}\" rel=\"nofollow sponsored\" aria-label=\"『{esc(w['title'])}』1巻を見る\">1巻を見る</a>")
                       + f"　<a href='../w/{w['title_id']}.html'>あらすじ・登場人物</a>" + (f"　<a href='../../video/w/{VIDEO_MAP[w['title_id']]}.html'>🎬 アニメ・ドラマを見る</a>" if w['title_id'] in VIDEO_MAP else "") + "</p></div>")
         body = (f"<div class=hero><span class=kicker>まとめ</span><h1>{esc(title)}</h1><p>{esc(intro)}</p></div>{cards}"
                 f"<p class=note>{today.strftime('%Y/%m/%d')}時点。対象・期限は、配信ストアの表示のとおりです。</p>")
