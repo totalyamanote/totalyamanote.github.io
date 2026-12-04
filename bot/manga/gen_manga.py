@@ -244,6 +244,8 @@ def thumb_vols(w, n=4):
 
 def wlink(w, vol="001"):
     """作品の「読む」リンク。ebookjapanの無料作品は無料で読めるページ（報酬なし）、それ以外はブックライブ（報酬あり）。"""
+    if w.get("store") == "kobo" and w.get("free_until") and w["free_until"] < datetime.date.today().isoformat():
+        return (w.get("buy") or {}).get("kobo") or w.get("free_url", "")   # 終わった無料版のページは消えることがあるので、続きの巻へ（2026-12-04）
     if w.get("store") in ("ebookjapan", "kindle", "kobo"):
         return w.get("free_url", "")
     return link(w["title_id"], vol)
@@ -367,6 +369,10 @@ def load_works():
                 w["real_id"] = rid
     DATA.parent.mkdir(exist_ok=True)
     DATA.write_text(json.dumps(works, ensure_ascii=False, indent=1), encoding="utf-8")
+    today = datetime.date.today().isoformat()
+    for _w in (works.values() if isinstance(works, dict) else works):   # 期限の日付が過ぎたら「キャンペーン中」と出さない（2026-12-04：期限切れの無料ボタンが残り、開けないページになっていた）
+        if _w.get("free_ongoing") and _w.get("free_until") and _w["free_until"] < today:
+            _w["free_ongoing"] = False
     return works
 
 
@@ -419,7 +425,7 @@ def work_page(w, works=None):
     elif w.get("free_until"):
         # 期限が切れたあとも、紹介ページは残す。過去の事実（いつまで無料だったか）を載せ、次の無料に備える
         d = datetime.date.fromisoformat(w["free_until"])
-        free_badge = f"<span class=badge>1巻無料のキャンペーンは{d.month}月{d.day}日に終了しました</span> <span class=note>次の無料キャンペーンが出たら、このページで知らせます</span>"
+        free_badge = f"<span class=badge>無料のキャンペーンは{d.month}月{d.day}日に終了しました</span> <span class=note>次の無料キャンペーンが出たら、このページで知らせます</span>"
     buybox = ""
     if w.get("free_ongoing"):
         if dl is not None:
