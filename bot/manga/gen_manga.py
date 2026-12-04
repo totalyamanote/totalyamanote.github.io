@@ -595,7 +595,7 @@ def work_page(w, works=None):
         ptitle = f"『{title}』1巻無料は{dd.month}/{dd.day}まで｜漫画の無料試し読み・あらすじ"
         pdesc = f"『{title}』{al}は1巻が{dd.month}/{dd.day}（{'月火水木金土日'[dd.weekday()]}）まで無料。{rt}{hk + ('' if hk[-1:] in '？！?!' else '。') if hk else ''}あらすじ・登場人物・連載期間・読者の声もまとめています。"
     else:
-        ptitle = f"『{title}』漫画を無料で読む方法｜あらすじ・登場人物・連載期間"
+        ptitle = f"『{title}』漫画の試し読み・無料で読む方法｜あらすじ・登場人物"
         pdesc = f"『{title}』{al}の漫画を無料・おトクに読む方法。{rt}{hk + ('' if hk[-1:] in '？！?!' else '。') if hk else ''}あらすじ・登場人物・連載期間・読者の声もまとめています。"
     # 説明文は120字以内に（長い別名の括弧と、末尾の定型句を短くする）（2026-11-25 Google点検）
     if len(pdesc) > 120:
