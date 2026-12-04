@@ -1,77 +1,77 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "items": [
   {
-   "asin": "B0GM6R2W5Q",
-   "name": "アタックZERO 洗濯洗剤 液体 大容量",
-   "image": "https://m.media-amazon.com/images/I/81W-9hO8qmL.jpg",
-   "why": "ドラッグストア ベストセラー4位"
+   "asin": "B0C1G32J1F",
+   "name": "キレイキレイ 薬用泡ハンドソープ 詰め替え 1760ml",
+   "image": "https://m.media-amazon.com/images/I/710WR7F7NNL.jpg",
+   "why": "ビューティー売れ筋1位"
   },
   {
-   "asin": "B0FKS6PXSM",
-   "name": "LUX スーパーリッチシャイン ダメージリペア シャンプー詰め替え 1690g",
-   "image": "https://m.media-amazon.com/images/I/61xbzLybf7L.jpg",
-   "why": "ビューティー売れ筋5位"
-  },
-  {
-   "asin": "B081DZMLYL",
-   "name": "ザバス ミルクプロテイン 脂肪ゼロ ココア風味 200ml×24本",
-   "image": "https://m.media-amazon.com/images/I/71L0iEnrBtL.jpg",
+   "asin": "B0DGFV8F6N",
+   "name": "ザバス ウェイトダウン チョコレート風味 820g",
+   "image": "https://m.media-amazon.com/images/I/81BFRtBrs9L.jpg",
    "why": "プロテイン 人気順で上位"
   },
   {
-   "asin": "B07NFGJTQZ",
-   "name": "AGF ブレンディ スティック カフェオレ 100本",
-   "image": "https://m.media-amazon.com/images/I/619cD9bQohL.jpg",
-   "why": "食品・飲料 ベストセラー6位"
+   "asin": "B0HCZSC21F",
+   "name": "ジアンサー シーズナルケア AW EXトリートメント 220g",
+   "image": "https://m.media-amazon.com/images/I/61gWGKJM-AL.jpg",
+   "why": "ビューティー売れ筋15位"
   },
   {
-   "asin": "B0DK4Y2YP3",
-   "name": "セリマックス レチナールショット タイトニングブースター 15ml",
-   "image": "https://m.media-amazon.com/images/I/517-8NAQ8oL.jpg",
-   "why": "ビューティー売れ筋3位"
+   "asin": "B0DBHLCCJC",
+   "name": "レノア ハピネス 柔軟剤 ホワイトティーの香り 詰め替え 1900mL",
+   "image": "https://m.media-amazon.com/images/I/81nbqImz+IL.jpg",
+   "why": "ドラッグストア ベストセラー1位"
   },
   {
-   "asin": "B0B9G4QR1M",
-   "name": "ザバス ホエイプロテイン100 リッチショコラ味 1kg",
-   "image": "https://m.media-amazon.com/images/I/81ez83BNLcL.jpg",
+   "asin": "B083X5R6VR",
+   "name": "VT CICA デイリースージングマスク",
+   "image": "https://m.media-amazon.com/images/I/51kN1876g9L.jpg",
+   "why": "ビューティー売れ筋2位"
+  },
+  {
+   "asin": "B07Z4S81ZQ",
+   "name": "ウィルキンソン タンサン ラベルレス 500ml×24本",
+   "image": "https://m.media-amazon.com/images/I/71MMOCYBQxL.jpg",
+   "why": "食品・飲料 ベストセラー4位"
+  },
+  {
+   "asin": "B0DGFTDTJD",
+   "name": "ザバス ソイプロテイン100 ココア味 920g",
+   "image": "https://m.media-amazon.com/images/I/81hrnUGobpL.jpg",
    "why": "プロテイン 人気順で上位"
   },
   {
-   "asin": "B092D5HM5S",
-   "name": "by Amazon 天然水 ラベルレス 500ml×24本",
-   "image": "https://m.media-amazon.com/images/I/51hwXLaE-8L.jpg",
-   "why": "食品・飲料 ベストセラー2位"
+   "asin": "B0GYRM1TJJ",
+   "name": "アタック抗菌EX つめかえ用 2000g",
+   "image": "https://m.media-amazon.com/images/I/8138MyX0YGL.jpg",
+   "why": "ドラッグストア ベストセラー2位"
   },
   {
-   "asin": "B0DHL3169M",
-   "name": "アヌア PDRNヒアルロン酸カプセル100セラム 30ml",
-   "image": "https://m.media-amazon.com/images/I/41XqMtONKnL.jpg",
-   "why": "ビューティー売れ筋6位"
+   "asin": "B07XZ9ZRVZ",
+   "name": "ニュートロジーナ インテンスリペア ボディエマルジョン 無香料 450ml",
+   "image": "https://m.media-amazon.com/images/I/61IrswIviXL.jpg",
+   "why": "ビューティー売れ筋4位"
   },
   {
-   "asin": "B0H1GPTTM6",
-   "name": "VALX ハイブリッドプロテイン 1kg チョコレート風味",
-   "image": "https://m.media-amazon.com/images/I/61FMOOvA9KL.jpg",
+   "asin": "B0C6X64277",
+   "name": "REYS ホエイプロテイン 山澤礼明監修 1kg",
+   "image": "https://m.media-amazon.com/images/I/71L89PGVtpL.jpg",
    "why": "プロテイン 人気順で上位"
   },
   {
-   "asin": "B0H28JVZ3B",
-   "name": "アリエール ジェルボール 部屋干し＆スポーツ 80個",
-   "image": "https://m.media-amazon.com/images/I/91xKtMiUDxL.jpg",
-   "why": "ドラッグストア ベストセラー9位"
+   "asin": "B092QXFHV9",
+   "name": "クノール たんぱく質がしっかり摂れるスープ コーンクリーム 15本",
+   "image": "https://m.media-amazon.com/images/I/81qKHEqMmfL.jpg",
+   "why": "食品・飲料 ベストセラー8位"
   },
   {
-   "asin": "B0BVZ694CN",
-   "name": "ロムアンド ハンオール ブロウカラ 03 モダンベージュ",
-   "image": "https://m.media-amazon.com/images/I/61KE1maPizL.jpg",
-   "why": "ビューティー売れ筋8位"
-  },
-  {
-   "asin": "B0CG5M15PQ",
-   "name": "キュキュット クリア除菌 食器用洗剤",
-   "image": "https://m.media-amazon.com/images/I/71s9hK9FZoL.jpg",
-   "why": "ドラッグストア ベストセラー5位"
+   "asin": "B0HB3BP9N5",
+   "name": "クリニカ アドバンテージ デンタルフロス Y字タイプ 100本",
+   "image": "https://m.media-amazon.com/images/I/81fVi2IBtlL.jpg",
+   "why": "ドラッグストア ベストセラー12位"
   }
  ]
 }
