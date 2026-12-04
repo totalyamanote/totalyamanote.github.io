@@ -134,17 +134,17 @@
  },
  "9784088852928": {
   "rating": 4.7,
-  "count": 961,
+  "count": 962,
   "source": "Kindle",
   "volume_used": "別の巻（37巻）",
-  "date": "2026-11-27"
+  "date": "2026-12-04"
  },
  "9784088853765": {
-  "rating": 4.8,
-  "count": 285,
+  "rating": 5.0,
+  "count": 36,
   "source": "Kindle",
-  "volume_used": "別の巻（27巻）",
-  "date": "2026-11-27"
+  "volume_used": "この巻",
+  "date": "2026-12-04"
  },
  "9784065457153": {
   "rating": 4.7,
@@ -410,6 +410,97 @@
   "count": 43,
   "source": "Kindle",
   "volume_used": "別の巻（222巻）",
+  "date": "2026-12-04"
+ },
+ "9784041177587": {
+  "rating": 4.7,
+  "count": 27,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-04"
+ },
+ "9784041179451": {
+  "rating": 5.0,
+  "count": 3,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-04"
+ },
+ "9784041179574": {
+  "rating": 4.9,
+  "count": 37,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-04"
+ },
+ "9784434372186": {
+  "rating": 4.4,
+  "count": 16,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-04"
+ },
+ "9784434369803": {
+  "rating": 4.8,
+  "count": 44,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-04"
+ },
+ "9784434367083": {
+  "rating": 4.9,
+  "count": 120,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-04"
+ },
+ "9784065456972": {
+  "rating": 4.8,
+  "count": 278,
+  "source": "Kindle",
+  "volume_used": "別の巻（5巻）",
+  "date": "2026-12-04"
+ },
+ "9784301009375": {
+  "rating": 4.9,
+  "count": 2410,
+  "source": "Kindle",
+  "volume_used": "別の巻（2巻）",
+  "date": "2026-12-04"
+ },
+ "9784301009344": {
+  "rating": 4.9,
+  "count": 2678,
+  "source": "Kindle",
+  "volume_used": "別の巻（9巻）",
+  "date": "2026-12-04"
+ },
+ "9784301009337": {
+  "rating": 4.7,
+  "count": 265,
+  "source": "Kindle",
+  "volume_used": "別の巻（12巻）",
+  "date": "2026-12-04"
+ },
+ "9784867209479": {
+  "rating": 4.4,
+  "count": 116,
+  "source": "Kindle",
+  "volume_used": "別の巻（5巻）",
+  "date": "2026-12-04"
+ },
+ "9784301009429": {
+  "rating": 4.7,
+  "count": 498,
+  "source": "Kindle",
+  "volume_used": "別の巻（13巻）",
+  "date": "2026-12-04"
+ },
+ "9784065455463": {
+  "rating": 4.8,
+  "count": 77,
+  "source": "Kindle",
+  "volume_used": "別の巻（4巻）",
   "date": "2026-12-04"
  }
 }
