@@ -3211,6 +3211,11 @@
    "date": "2026-12-02",
    "min_effective": 2708,
    "min_price": 2850
+  },
+  {
+   "date": "2026-12-05",
+   "min_effective": 2891,
+   "min_price": 2980
   }
  ],
  "海鮮セット": [
@@ -3281,6 +3286,11 @@
    "date": "2026-12-01",
    "min_effective": 14208,
    "min_price": 8800
+  },
+  {
+   "date": "2026-12-05",
+   "min_effective": 14900,
+   "min_price": 8800
   }
  ],
  "米（新米）": [
@@ -3298,6 +3308,11 @@
    "date": "2026-12-02",
    "min_effective": 2944,
    "min_price": 3099
+  },
+  {
+   "date": "2026-12-05",
+   "min_effective": 3023,
+   "min_price": 3359
   }
  ],
  "カニ": [
@@ -3310,6 +3325,11 @@
    "date": "2026-12-02",
    "min_effective": 5939,
    "min_price": 5999
+  },
+  {
+   "date": "2026-12-05",
+   "min_effective": 8514,
+   "min_price": 8600
   }
  ],
  "数の子・いくら": [

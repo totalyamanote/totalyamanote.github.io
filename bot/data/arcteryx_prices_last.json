@@ -1,5 +1,5 @@
 {
- "at": "2026/12/4 07:56",
+ "at": "2026/12/5 07:29",
  "items": {
   "beta": {
    "r": {
@@ -27,8 +27,8 @@
     "price": 59400
    },
    "y": {
-    "state": "ok",
-    "price": 56430
+    "state": "none",
+    "price": null
    }
   },
   "proton": {
