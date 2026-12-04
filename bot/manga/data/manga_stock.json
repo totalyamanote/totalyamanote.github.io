@@ -2162,5 +2162,617 @@
   "reviews": "61",
   "rating_src": "booklive",
   "rating_date": "2026-12-04"
+ },
+ {
+  "title_id": "kB07X25T546",
+  "title": "わたしの幸せな結婚",
+  "store": "kindle",
+  "aliases": [
+   "わたしの幸せな結婚（コミック）"
+  ],
+  "author": "原作：顎木あくみ／漫画：高坂りと（キャラクター原案：月岡月穂）",
+  "magazine": "スクウェア・エニックス（ガンガンONLINE）",
+  "period": "2019年に1巻発売〜（連載中）",
+  "volumes": "既刊6巻",
+  "fact": "テレビアニメ化（2023年）・実写映画化（2023年）",
+  "hook": "虐げられてきた娘が嫁いだ先は、冷酷と噂の家でした🌸 1巻が無料",
+  "synopsis": "異能の家系に生まれながら力を受け継がなかった斎森美世は、能力を開花させた異母妹に使用人のように扱われて育ちました。そんな美世に、冷酷無慈悲と噂される久堂家へ嫁ぐ話が持ち上がります。結婚から始まる、和風ファンタジーの恋物語です。",
+  "characters": [
+   [
+    "斎森美世",
+    "異能を受け継がず、家で使用人のように扱われてきた娘",
+    "",
+    "img/chars/kB07X25T546_f1.webp",
+    "アニメ『わたしの幸せな結婚』公式サイト"
+   ],
+   [
+    "久堂清霞",
+    "美世の嫁ぎ先、久堂家の当主",
+    "",
+    "img/chars/kB07X25T546_f2.webp",
+    "アニメ『わたしの幸せな結婚』公式サイト"
+   ],
+   [
+    "斎森香耶",
+    "能力を開花させた、美世の異母妹",
+    "",
+    "img/chars/kB07X25T546_f3.webp",
+    "アニメ『わたしの幸せな結婚』公式サイト"
+   ],
+   [
+    "辰石幸次",
+    "美世の唯一の味方だった幼馴染",
+    "",
+    "img/chars/kB07X25T546_f4.webp",
+    "アニメ『わたしの幸せな結婚』公式サイト"
+   ]
+  ],
+  "tags": [
+   "少女マンガ",
+   "恋愛",
+   "和風ファンタジー",
+   "嫁入り",
+   "アニメ化",
+   "映画化"
+  ],
+  "free_until": "2026-12-24",
+  "free_label": "1巻無料（Kindle）",
+  "free_store_name": "Kindle",
+  "free_url": "https://www.amazon.co.jp/dp/B07X25T546?tag=shogo450e-22",
+  "free_note": "Kindleの1巻の商品ページで「期間限定無料 2026/12/24 23:59まで」の表示（2巻は表示なし。12/4確認）。楽天Koboの1巻の無料版も12/24まで。 採用理由：アニメ化・映画化・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：アニメ化・映画化・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "release_on": "2026-12-16",
+  "free_ongoing": true,
+  "user_reviews": {
+   "tags": [
+    "絵がきれい",
+    "健気な主人公",
+    "続きが気になる"
+   ],
+   "top": [
+    [
+     "絵が美しい",
+     "絵がとても美しく、原作の幻想的な雰囲気を盛り立てているという声。",
+     0
+    ],
+    [
+     "幸せを願ってしまう",
+     "健気な主人公に、とにかく幸せになってほしいと願いながら読んでしまうという声。",
+     0
+    ],
+    [
+     "世界観が合っている",
+     "異能というファンタジーの要素とレトロな時代設定が、絵とよく溶け合っているという声。",
+     0
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/651658/vol_no/001",
+   "checked": "2026-12-04"
+  },
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4539/2000007724539.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2794/2000008862794.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5489/2000010365489.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7578/2000011977578.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4137/2000015354137.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9084/2000019629084.jpg"
+  },
+  "buy": {
+   "vol": 2,
+   "kindle": "https://www.amazon.co.jp/dp/B08H27MHN9?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4o.dmbdn449.g00reb4o.dmbdo1b8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F3fb498d787db3ba9945c80cbe1b74565%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00162440437.html"
+  },
+  "rating": "4.7",
+  "reviews": "174",
+  "rating_src": "sum",
+  "rating_date": "2026-12-04"
+ },
+ {
+  "title_id": "kB009UP2UPO",
+  "title": "君と僕。",
+  "store": "kindle",
+  "aliases": [
+   "きみとぼく"
+  ],
+  "author": "堀田きいち",
+  "magazine": "スクウェア・エニックス",
+  "period": "2005年に1巻発売〜2022年完結",
+  "volumes": "全17巻",
+  "fact": "テレビアニメ化（2011年・2012年）",
+  "hook": "熱血でもない、でもこれが青春。幼なじみのゆるい高校生活🌿 1〜3巻が無料",
+  "synopsis": "双子の兄弟の悠太と祐希、幼なじみの春と要。高校2年生の4人が送る、シニカルでゆるく、ほんのり優しい日常を描きます。にぎやかな転校生の千鶴も登場します。",
+  "characters": [
+   [
+    "浅羽悠太",
+    "浅羽兄弟の兄。冷静に周りを見ている面倒見のよい高校生",
+    "",
+    "img/chars/kB009UP2UPO_f1.webp",
+    "TVアニメ「君と僕。」公式サイト"
+   ],
+   [
+    "浅羽祐希",
+    "浅羽兄弟の弟。クールに見えて漫画とアニメに目がない",
+    "",
+    "img/chars/kB009UP2UPO_f2.webp",
+    "TVアニメ「君と僕。」公式サイト"
+   ],
+   [
+    "松岡春",
+    "メンバーの癒し系。茶道部に所属",
+    "",
+    "img/chars/kB009UP2UPO_f3.webp",
+    "TVアニメ「君と僕。」公式サイト"
+   ],
+   [
+    "塚原要",
+    "学級委員と生徒会委員を兼ねる、苦労性の学年首位",
+    "",
+    "img/chars/kB009UP2UPO_f4.webp",
+    "TVアニメ「君と僕。」公式サイト"
+   ],
+   [
+    "橘千鶴",
+    "帰国子女の転校生で、にぎやかなムードメーカー",
+    "",
+    "img/chars/kB009UP2UPO_f5.webp",
+    "TVアニメ「君と僕。」公式サイト"
+   ]
+  ],
+  "tags": [
+   "日常",
+   "青春",
+   "学園",
+   "幼なじみ",
+   "アニメ化"
+  ],
+  "free_until": "2026-12-27",
+  "free_label": "1〜3巻無料（Kindle）",
+  "free_store_name": "Kindle",
+  "free_url": "https://www.amazon.co.jp/dp/B009UP2UPO?tag=shogo450e-22",
+  "free_note": "Kindleの1〜3巻の商品ページで「期間限定無料 2026/12/27 23:59まで」の表示（4巻は表示なし。12/4確認）。楽天Koboの無料版も12/27まで。 採用理由：アニメ化・5巻以上・まるごと3巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：アニメ化・5巻以上・まるごと3巻無料・公開日から期限まで5日以上。",
+  "release_on": "2026-12-16",
+  "free_ongoing": true,
+  "user_reviews": {
+   "tags": [
+    "ほのぼの",
+    "空気感がいい",
+    "青春"
+   ],
+   "top": [
+    [
+     "ゆるい日常に和む",
+     "何気ない男子高校生の日常を切り取ったゆるい感じに、ほのぼのするという声。",
+     0
+    ],
+    [
+     "気持ちが軽くなる",
+     "爽やかさや寂しさがあり、読み終わると幸せな気持ちになれる温かい漫画という声。",
+     0
+    ],
+    [
+     "空気感が好き",
+     "アニメから知り、作品から漂う空気感がとても好きになったという声。",
+     0
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/146834/vol_no/001",
+   "checked": "2026-12-04"
+  },
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1485/2000006731485.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9626/2000006729626.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8526/2000006728526.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0671/2000006730671.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0353/2000006730353.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9259/2000006729259.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9233/2000006729233.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9126/2000006729126.jpg"
+  },
+  "buy": {
+   "vol": 4,
+   "kindle": "https://www.amazon.co.jp/dp/B009UP2UWW?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4o.dmbdn449.g00reb4o.dmbdo1b8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F58df31e5676535abb9586e5275114868%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060115143.html"
+  },
+  "rating": "4.3",
+  "reviews": "191",
+  "rating_src": "sum",
+  "rating_date": "2026-12-04"
+ },
+ {
+  "title_id": "kB08BFW6GSV",
+  "title": "推しの子",
+  "store": "kindle",
+  "aliases": [
+   "【推しの子】",
+   "おしのこ"
+  ],
+  "author": "赤坂アカ×横槍メンゴ",
+  "magazine": "集英社（週刊ヤングジャンプ）",
+  "period": "2020年〜2024年（連載終了）",
+  "volumes": "全16巻",
+  "fact": "テレビアニメ化（2023年〜）・実写ドラマ化・映画化（2024年）",
+  "hook": "「この芸能界において嘘は武器だ」⭐ 1巻が無料",
+  "synopsis": "地方都市で産婦人科医として働くゴローは、芸能界とは無縁の日々を送っていました。一方、彼の“推し”のアイドル・星野アイは、スターへの道を上り始めています。そんな二人の出会いから運命が動き出す、芸能界を新しい切り口で描く物語です。",
+  "characters": [
+   [
+    "星野アクア",
+    "ルビーの双子の兄。芸能界に足を踏み入れる",
+    "",
+    "img/chars/kB08BFW6GSV_f1.webp",
+    "アニメ『【推しの子】』公式サイト"
+   ],
+   [
+    "星野ルビー",
+    "アクアの双子の妹。アイドルを目指している",
+    "",
+    "img/chars/kB08BFW6GSV_f2.webp",
+    "アニメ『【推しの子】』公式サイト"
+   ],
+   [
+    "有馬かな",
+    "かつて天才子役と評判だった、芸能科の先輩",
+    "",
+    "img/chars/kB08BFW6GSV_f3.webp",
+    "アニメ『【推しの子】』公式サイト"
+   ]
+  ],
+  "tags": [
+   "青年マンガ",
+   "芸能界",
+   "サスペンス",
+   "アニメ化",
+   "映画化"
+  ],
+  "free_until": "2026-12-31",
+  "free_label": "1巻無料（Kindle）",
+  "free_store_name": "Kindle",
+  "free_url": "https://www.amazon.co.jp/dp/B08BFW6GSV?tag=shogo450e-22",
+  "free_note": "Kindleの1巻の商品ページで「期間限定無料 2026/12/31 23:59まで」の表示（2巻は表示なし。12/4確認）。楽天Koboの1巻の無料版も12/31まで。 採用理由：アニメ化・映画化・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：アニメ化・映画化・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "release_on": "2026-12-17",
+  "free_ongoing": true,
+  "user_reviews": {
+   "tags": [
+    "予想を裏切る展開",
+    "絵がきれい",
+    "続きが気になる"
+   ],
+   "top": [
+    [
+     "いい意味で裏切られた",
+     "アイドルものの漫画だと思ったら、いい意味で裏切られたという声。",
+     0
+    ],
+    [
+     "1巻で心をつかまれる",
+     "1巻の序盤で心をつかまれ、続きがとても気になるという声。",
+     0
+    ],
+    [
+     "絵と謎の両方が魅力",
+     "絵がきれいで、ミステリーのような要素もあり、先の展開が楽しみという声。",
+     0
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/815374/vol_no/001",
+   "checked": "2026-12-04"
+  },
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0607/2000008630607.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4466/2000008934466.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4171/2000009384171.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7246/2000009697246.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1505/2000010091505.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8413/2000010538413.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7879/2000010697879.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7399/2000011117399.jpg"
+  },
+  "buy": {
+   "vol": 2,
+   "kindle": "https://www.amazon.co.jp/dp/B08KDFKTKF?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4o.dmbdn449.g00reb4o.dmbdo1b8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fe7b407d9743a3b60aedd53d993955519%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00162460046.html"
+  },
+  "rating": "4.5",
+  "reviews": "110",
+  "rating_src": "sum",
+  "rating_date": "2026-12-04"
+ },
+ {
+  "title_id": "kB00C9DYZFC",
+  "title": "テラフォーマーズ",
+  "store": "kindle",
+  "aliases": [
+   "TERRA FORMARS"
+  ],
+  "author": "原作：貴家悠／漫画：橘賢一",
+  "magazine": "集英社（週刊ヤングジャンプ）",
+  "period": "2012年に1巻発売〜",
+  "volumes": "既刊24巻",
+  "fact": "テレビアニメ化（2014年・2016年）・実写映画化（2016年）",
+  "hook": "火星で待っていたのは、想定外の進化を遂げた生物でした🚀 1〜4巻が無料",
+  "synopsis": "西暦2599年。火星を人が住める星に変える計画が進み、地表は一面の苔と、ある生物に覆われていました。重要な任務を任された15人の若者は、宇宙船バグズ2号で火星へ向かいます。戦いの場面には激しい描写もあるSFアクションです。",
+  "characters": [
+   [
+    "小町小吉",
+    "後の「アネックス1号」の艦長（画像はアニメ版の後の時代の姿）",
+    "",
+    "img/chars/kB00C9DYZFC_f1.webp",
+    "TVアニメ『テラフォーマーズ リベンジ』公式サイト"
+   ],
+   [
+    "膝丸燈",
+    "後の「アネックス1号」編の主人公。正義感の強い青年",
+    "",
+    "img/chars/kB00C9DYZFC_f2.webp",
+    "TVアニメ『テラフォーマーズ リベンジ』公式サイト"
+   ],
+   [
+    "ミッシェル・K・デイヴス",
+    "アネックス1号で日米合同第二班の班長を務める女性",
+    "",
+    "img/chars/kB00C9DYZFC_f3.webp",
+    "TVアニメ『テラフォーマーズ リベンジ』公式サイト"
+   ]
+  ],
+  "tags": [
+   "青年マンガ",
+   "SF",
+   "アクション",
+   "アニメ化",
+   "映画化"
+  ],
+  "free_until": "2026-12-31",
+  "free_label": "1〜4巻無料（Kindle）",
+  "free_store_name": "Kindle",
+  "free_url": "https://www.amazon.co.jp/dp/B00C9DYZFC?tag=shogo450e-22",
+  "free_note": "Kindleの1〜4巻の商品ページで「期間限定無料 2026/12/31 23:59まで」の表示（5巻は表示なし。12/4確認）。楽天Koboの無料版も12/31まで。 採用理由：アニメ化・映画化・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと4巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：アニメ化・映画化・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと4巻無料・公開日から期限まで5日以上。",
+  "release_on": "2026-12-17",
+  "free_ongoing": true,
+  "user_reviews": {
+   "tags": [
+    "衝撃の展開",
+    "テンポがいい",
+    "グロい描写あり"
+   ],
+   "top": [
+    [
+     "1冊の密度が濃い",
+     "1巻だけで火星の計画から生物の進化、人間ドラマまで詰まっていて、テンポもよいという声。",
+     0
+    ],
+    [
+     "引き込まれる緊張感",
+     "火星という舞台にわくわくし、絶望的な状況で戦う姿に引き込まれたという声。",
+     0
+    ],
+    [
+     "描写は激しめ",
+     "面白いが、グロテスクな描写はあるという声。",
+     0
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/206769/vol_no/001",
+   "checked": "2026-12-04"
+  },
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7498/2000000257498.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9576/2000000129576.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9877/2000000139877.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9057/2000000169057.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9411/2000000189411.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9094/2000000209094.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0402/2000001780402.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5656/2000002015656.jpg"
+  },
+  "buy": {
+   "vol": 5,
+   "kindle": "https://www.amazon.co.jp/dp/B00E7QLNT0?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4o.dmbdn449.g00reb4o.dmbdo1b8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fc99e6c668d673f5e91bc53793a7b690b%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060153028.html"
+  },
+  "rating": "4.1",
+  "reviews": "144",
+  "rating_src": "sum",
+  "rating_date": "2026-12-04"
+ },
+ {
+  "title_id": "kB01AT6UKK4",
+  "title": "銀河英雄伝説",
+  "store": "kindle",
+  "aliases": [
+   "銀英伝"
+  ],
+  "author": "原作：田中芳樹／漫画：藤崎竜",
+  "magazine": "集英社",
+  "period": "2016年に1巻発売〜（連載中）",
+  "volumes": "既刊35巻",
+  "fact": "田中芳樹さんのSF小説の漫画化（原作はアニメ化もされている）",
+  "hook": "常勝の天才と、不敗の魔術師。銀河を舞台にしたSF英雄譚🌌 1〜5巻が無料",
+  "synopsis": "はるかな未来、“常勝の天才”ラインハルトと“不敗の魔術師”ヤン・ウェンリーが生まれます。二人の英雄の運命が銀河を翔け、人類の命運を動かしていくSFの物語です。",
+  "characters": [
+   [
+    "ラインハルト",
+    "“常勝の天才”と称される英雄",
+    "",
+    "img/chars/kB01AT6UKK4_f1.webp",
+    "漫画版1巻の表紙（©田中芳樹・藤崎竜／集英社）"
+   ],
+   [
+    "ヤン・ウェンリー",
+    "“不敗の魔術師”と称される英雄",
+    "",
+    "img/chars/kB01AT6UKK4_f2.webp",
+    "漫画版2巻の表紙（©田中芳樹・藤崎竜／集英社）"
+   ],
+   [
+    "キルヒアイス",
+    "ラインハルトの物語に欠かせない赤い髪の青年",
+    "",
+    "img/chars/kB01AT6UKK4_f3.webp",
+    "漫画版3巻の表紙（©田中芳樹・藤崎竜／集英社）"
+   ]
+  ],
+  "tags": [
+   "青年マンガ",
+   "SF",
+   "戦記",
+   "小説の漫画化"
+  ],
+  "free_until": "2026-12-31",
+  "free_label": "1〜5巻無料（Kindle）",
+  "free_store_name": "Kindle",
+  "free_url": "https://www.amazon.co.jp/dp/B01AT6UKK4?tag=shogo450e-22",
+  "free_note": "Kindleの1〜5巻の商品ページで「期間限定無料 2026/12/31 23:59まで」の表示（6巻は表示なし。12/4確認）。楽天Koboの無料版も12/31まで。 採用理由：原作がアニメ化・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと5巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：原作がアニメ化・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと5巻無料・公開日から期限まで5日以上。",
+  "release_on": "2026-12-18",
+  "free_ongoing": true,
+  "user_reviews": {
+   "tags": [
+    "壮大",
+    "人物が魅力的",
+    "テンポがいい"
+   ],
+   "top": [
+    [
+     "人物に魅力がある",
+     "中心の人物から脇役まで、キャラクターの造形に魅力と納得感があるという声。",
+     0
+    ],
+    [
+     "導入が読みやすい",
+     "気になっていた物語の導入を無料で読め、壮大な銀河が舞台の物語が最高という声。",
+     0
+    ],
+    [
+     "最初はカタカナに苦戦",
+     "最初はカタカナの名前に苦戦するが、どんどん物語に入っていけるという声。",
+     0
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/360405/vol_no/001",
+   "checked": "2026-12-04"
+  },
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4650/2000003964650.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9508/2000004259508.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9986/2000004539986.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9112/2000004769112.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5364/2000004925364.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7107/2000005107107.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3886/2000005393886.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7852/2000005607852.jpg"
+  },
+  "buy": {
+   "vol": 6,
+   "kindle": "https://www.amazon.co.jp/dp/B06ZZ4BYZ2?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4o.dmbdn449.g00reb4o.dmbdo1b8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fdfdbc64ae871326499300a7e4fbbe230%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00160745524.html"
+  },
+  "rating": "4.3",
+  "reviews": "52",
+  "rating_src": "sum",
+  "rating_date": "2026-12-04"
+ },
+ {
+  "title_id": "kB009PL86IS",
+  "title": "ジョジョリオン",
+  "store": "kindle",
+  "aliases": [
+   "ジョジョの奇妙な冒険 第8部 ジョジョリオン"
+  ],
+  "author": "荒木飛呂彦",
+  "magazine": "集英社（ウルトラジャンプ）",
+  "period": "2011年〜2021年（連載終了）",
+  "volumes": "全27巻",
+  "fact": "『ジョジョの奇妙な冒険』シリーズの第8部",
+  "hook": "町にあらわれた「壁の目」の近くで見つかった、謎の青年🌀 1巻が無料",
+  "synopsis": "震災のあと、S市杜王町に突然あらわれた「壁の目」と呼ばれる隆起物。その近くで、大学生の広瀬康穂は謎の青年を見つけます。身元を調べ始めた二人のまわりで、不可解な現象が起こり始めます。",
+  "characters": [
+   [
+    "東方定助",
+    "「壁の目」の近くで見つかった謎の青年",
+    "",
+    "img/chars/kB009PL86IS_f1.webp",
+    "『ジョジョリオン』2巻の表紙（©荒木飛呂彦／集英社）"
+   ],
+   [
+    "広瀬康穂",
+    "青年の身元を突き止めようとする大学生",
+    "",
+    "img/chars/kB009PL86IS_f2.webp",
+    "『ジョジョリオン』2巻の表紙（©荒木飛呂彦／集英社）"
+   ]
+  ],
+  "tags": [
+   "青年マンガ",
+   "サスペンス",
+   "アクション",
+   "ジョジョ"
+  ],
+  "free_until": "2026-12-31",
+  "free_label": "1巻無料（Kindle）",
+  "free_store_name": "Kindle",
+  "free_url": "https://www.amazon.co.jp/dp/B009PL86IS?tag=shogo450e-22",
+  "free_note": "Kindleの1巻の商品ページで「期間限定無料 2026/12/31 23:59まで」の表示（2巻は表示なし。12/4確認）。楽天Koboの1巻の無料版も12/31まで。 採用理由：Amazonレビュー500件以上★4.3以上・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：Amazonレビュー500件以上★4.3以上・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "release_on": "2026-12-18",
+  "free_ongoing": true,
+  "user_reviews": {
+   "tags": [
+    "続きが気になる",
+    "謎が多い",
+    "杜王町"
+   ],
+   "top": [
+    [
+     "先が読めない",
+     "続きが読めない展開に目が離せず、とても面白かったという声。",
+     0
+    ],
+    [
+     "4部好きにうれしい",
+     "第4部と同じ杜王町が舞台で、テンションが上がったという声。",
+     0
+    ],
+    [
+     "謎はこれから",
+     "まだ分からないところは多いが、この先の展開を期待して読むという声。",
+     0
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/186580/vol_no/001",
+   "checked": "2026-12-04"
+  },
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9200/2000000219200.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3317/2000000213317.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4920/2000000214920.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4550/2000000184550.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4472/2000001644472.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2667/2000002532667.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2666/2000002532666.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1111/2000002611111.jpg"
+  },
+  "buy": {
+   "vol": 2,
+   "kindle": "https://www.amazon.co.jp/dp/B009PL86JC?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4o.dmbdn449.g00reb4o.dmbdo1b8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fcb268ebe1a274c4e9787bf66c32ca43f%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060079989.html"
+  },
+  "rating": "4.4",
+  "reviews": "221",
+  "rating_src": "sum",
+  "rating_date": "2026-12-04"
  }
 ]
