@@ -1,4 +1,4 @@
-"""比較記事に「今日の楽天ランキング（上位5）」の段を入れ、更新のたびに入れ替える。
+"""比較記事に「今日の楽天ランキング（上位10）」の段を入れ、更新のたびに入れ替える。
 （2026-11-29 坂田さん「サイト流入増やし」。検索で「楽天 加湿器 ランキング」などで表示されているため、その日の順位を載せる）
 使い方: python bot/rank_box.py   （環境変数 SITE_DIR・CONFIG_BASE は bf_article.py と同じ。bf_article.py からも毎朝呼ぶ）"""
 import html, os, re, sys, time
@@ -13,7 +13,7 @@ from run_daily import short_name          # noqa: E402
 SITE = Path(os.environ.get("SITE_DIR") or BASE.parent).resolve()
 esc = html.escape
 N = 5
-N_BY = {"humidifier": 10}   # 検索で「楽天 加湿器 ランキング」が1ページ目の下あたり→10位まで載せて中身を厚くする（2026-12-04）
+TOP = 10   # 10位まで載せ、まとめと一番上の上位3つを付ける（2026-12-04 坂田さん「他 全ページも」）
 # 記事名：(楽天のジャンルID, 見出しの言葉, 外す商品)
 PAGES = {
     "humidifier": (204549, "加湿器", r"交換用|用フィルター|フィルターカートリッジ|アロマオイル|洗浄剤|クエン酸|温湿度計|精製水|詰め?替え?用"),
@@ -22,7 +22,59 @@ PAGES = {
     "shinmai": (201184, "お米", r"米びつ|米袋"),
     "protein": (567617, "プロテイン", r"シェイカー|プロテインバー|クッキー"),
     "hair-oil": (568579, "ヘアオイル", r"空容器|詰め替えボトル"),
+    "electric-blanket": (208397, "電気毛布", r"カバーのみ|収納袋"),
+    "wearable-blanket": (567532, "着る毛布", r"子供用のみ|ペット用"),
+    "electric-shaver": (208532, "電気シェーバー", r"替刃|替え刃|洗浄液|カートリッジ"),
+    "hair-dryer": (502792, "ドライヤー", r"スタンド|ホルダー|ノズル単品"),
+    "cleansing-oil": (405061, "クレンジングオイル", r"空容器|ポンプのみ"),
+    "pet-sheet": (409755, "ペットシーツ", r"トレー|トレイ本体"),
+    "toilet-paper-bulk": (501098, "トイレットペーパー", r"ホルダー|カバー"),
+    "toothpaste": (204759, "歯磨き粉", r"ホワイトニング ?シート|テープ|歯ブラシ単品"),
+    "washer-stand": (211876, "洗濯機かさ上げ台", r"乾太|防水パン|乾燥機専用"),
+    "water-filter-cartridge": (212491, "浄水器・カートリッジ", r"互換|対応 ?浄水|ビルトイン|水栓"),
+    "basketball-shoes": (214621, "バスケットシューズ", r"インソール|靴ひも|シューレース|シューズケース"),
 }
+MUST = {"humidifier": r"加湿", "electric-blanket": r"電気.{0,6}(毛布|ブランケット)|電熱", "wearable-blanket": r"着る毛布", "electric-shaver": r"シェーバー|髭剃り",
+        "hair-dryer": r"ドライヤー", "cleansing-oil": r"クレンジング.{0,12}オイル", "pet-sheet": r"ペットシー|トイレシー", "toilet-paper-bulk": r"トイレット",
+        "toothpaste": r"歯磨き|歯みがき|ハミガキ", "washer-stand": r"かさ上げ|かさあげ|洗濯機.{0,6}台", "water-filter-cartridge": r"浄水|カートリッジ",
+        "basketball-shoes": r"バスケ|バッシュ", "shinmai": r"新米|令和8年産"}
+# 偽物が出やすいブランドは、公式か大手の店だけ
+RISKY = r"ReFa|リファ|ダイソン|Dyson|シュウ ?ウエムラ|shu ?uemura|アルティム8"
+TRUSTED = r"MTG|公式|楽天ビック|ビックカメラ|ヤマダ|コジマ|ケーズ|エディオン|Joshin|ジョーシン"
+
+
+# 同じ商品が店ちがいで何度も並ばないようにする呼び名
+ALIAS = [r"LOA|ロア ?ザ", r"Brilliant|ブリリアント ?モア", r"エクスプロージョン", r"ビーレジェンド", r"GLIDE ?NOVA|グライド ?ノヴァ", r"スキンクリア", r"オルビス ?ザ ?クレンジング",
+         r"チェックアップ ?スタンダード|Check-?Up ?Standard", r"track ?(oil|トラック)|トラックオイル", r"ポリッシュオイル", r"マイルドクレンジング ?オイル", r"VITAS"]
+
+
+def same_item(a, b):
+    if any(re.search(r, a, re.I) and re.search(r, b, re.I) for r in ALIAS):
+        return True
+    g = lambda s: {s[i:i + 2] for i in range(len(s) - 1)}
+    x, y = g(re.sub(r"\W", "", a.lower())), g(re.sub(r"\W", "", b.lower()))
+    return len(x & y) / max(len(x | y), 1) > 0.55
+
+
+def pick(ranked, slug, ng, n):
+    out = []
+    for x in sorted(ranked, key=lambda x: x["rank"]):
+        if usable(x, slug, ng) and not any(same_item(x["name"], y["name"]) for y in out):
+            out.append(x)
+    return out[:n]
+
+
+def usable(x, slug, ng):
+    n, shop = x["name"], x.get("shop", "")
+    if not x.get("image") or not x["review_count"] or re.search(ng, n) or (slug in MUST and not re.search(MUST[slug], n, re.I)):
+        return False
+    if "LOHACO" in shop.upper() or "ふるさと納税" in n:
+        return False
+    if slug == "shinmai" and re.search(r"令和7年産", n):
+        return False
+    return not (re.search(RISKY, n, re.I) and not re.search(TRUSTED, shop))
+
+
 CSS = ("<style>.rkb{list-style:none;padding:0;margin:10px 0;display:grid;gap:8px}"
        ".rkb a{display:grid;grid-template-columns:34px 76px 1fr;gap:10px;align-items:center;text-decoration:none;color:inherit;"
        "border:1px solid var(--line,#e6dfd5);border-radius:12px;padding:8px 10px;background:var(--card,#fff)}"
@@ -81,9 +133,9 @@ def box(items, word, now, slug=""):
                  f"<span><strong>{esc(nm)}</strong><em>¥{it['price']:,}</em>　{rv}"
                  + (f"<br>{mist(it['name'])}" if slug == "humidifier" and mist(it["name"]) else "") + "</span></a></li>")
     return (f"<!--rank-->{CSS}<h2 id=rank>今日の楽天 {word}ランキング（{day}時点）</h2>"
-            f"<p class=note>楽天市場の{word}ジャンルのランキング上位{len(items)}件を、順位のまま載せています（毎朝更新。付属品や別の種類の商品は除くため、順位が飛ぶことがあります）。"
+            f"<p class=note>楽天市場の{word}ジャンルのランキング上位{len(items)}件を、順位のまま載せています（毎朝更新。付属品・別の種類の商品・レビューのない商品は除くため、順位が飛ぶことがあります）。"
             "価格・順位・レビューは取得した時点のものです。タップすると楽天市場の商品ページが開きます。</p>"
-            + (summary(items) if slug == "humidifier" else "")
+            + summary(items)
             + f"<ol class=rkb>{rows}</ol><!--/rank-->")
 
 
@@ -91,8 +143,8 @@ def top3(items, word, now):
     """ページの一番上に置く、今日の1〜3位（検索した人への答えを先に出す）。"""
     li = "".join(f"<li><b>{it['rank']}位</b>　{esc(clean(it['name']))}<br>¥{it['price']:,}・★{it['review_avg']}（{it['review_count']:,}件）</li>" for it in items[:3])
     return (f"<!--ranktop--><div style='border:1px solid var(--line,#e6dfd5);border-radius:12px;background:var(--card,#fff);padding:10px 14px;margin:10px 0;font-size:14px;line-height:1.7;overflow-wrap:anywhere'>"
-            f"<p style='margin:0;font-weight:900;font-size:16px'>今日の楽天 {word}ランキング 1〜3位（{now.month}/{now.day}）</p>"
-            f"<ul style='list-style:none;padding:0;margin:6px 0'>{li}</ul><a href='#rank'>10位まで見る ↓</a></div><!--/ranktop-->")
+            f"<p style='margin:0;font-weight:900;font-size:16px'>今日の楽天 {word}ランキング上位3つ（{now.month}/{now.day}）</p>"
+            f"<ul style='list-style:none;padding:0;margin:6px 0'>{li}</ul><a href='#rank'>続きを見る ↓</a></div><!--/ranktop-->")
 
 
 # 自動投入の洗剤・柔軟剤：楽天の商品検索から、商品名に「自動投入」とあるものをレビュー件数の多い順に（2026-12-04）
@@ -159,22 +211,23 @@ def apply(api, now=None):
         if not p.exists():
             continue
         try:
-            items = [x for x in sorted(api.ranking(genre), key=lambda x: x["rank"])
-                     if x.get("image") and not re.search(ng, x["name"])][:N_BY.get(slug, N)]
+            items = pick(api.ranking(genre), slug, ng, TOP)
         except Exception as e:
             print("ランキング失敗", slug, str(e)[:60]); continue
+        time.sleep(1.1)
         if len(items) < N:
-            continue
+            print("商品が少ないので入れません", slug, len(items)); continue
         if not put(p, box(items, word, now, slug)):
             continue
-        if slug == "humidifier":
-            t = p.read_text(encoding="utf-8")
-            tp = top3(items, word, now)
-            if "<!--ranktop-->" in t:
-                t = re.sub(r"<!--ranktop-->.*?<!--/ranktop-->", lambda _: tp, t, count=1, flags=re.S)
-            elif "<!--/upd-->" in t:
-                t = t.replace("<!--/upd-->", "<!--/upd-->" + tp, 1)
-            p.write_text(t, encoding="utf-8")
+        t = p.read_text(encoding="utf-8")
+        tp = top3(items, word, now)
+        if "<!--ranktop-->" in t:
+            t = re.sub(r"<!--ranktop-->.*?<!--/ranktop-->", lambda _: tp, t, count=1, flags=re.S)
+        elif "<!--/upd-->" in t:
+            t = t.replace("<!--/upd-->", "<!--/upd-->" + tp, 1)
+        else:
+            t = t.replace("</h1>", "</h1>" + tp, 1)
+        p.write_text(t, encoding="utf-8")
         done.append(slug)
     p = SITE / "articles" / "laundry-auto-dosing.html"
     if p.exists():
