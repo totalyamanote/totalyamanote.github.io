@@ -33,14 +33,30 @@ PAGES = {
     "washer-stand": (211876, "洗濯機かさ上げ台", r"乾太|防水パン|乾燥機専用"),
     "water-filter-cartridge": (212491, "浄水器・カートリッジ", r"互換|対応 ?浄水|ビルトイン|水栓"),
     "basketball-shoes": (214621, "バスケットシューズ", r"インソール|靴ひも|シューレース|シューズケース"),
+    "dishwasher-detergent": (216012, "食洗機用洗剤", r"業務用|庫内|クリーナー|ラック|食洗機本体|リンス|仕上剤|洗濯"),
+    "tv-makers": (563843, "55型テレビ", r"リモコン|スタンド|壁掛け|フィルム|テレビ台|中古"),
+    "down-jackets": (558873, "メンズ ダウンジャケット", r"レディース(?!.*メンズ)|キッズ|並行輸入|中古|フェイクダウン|プリマロフト|PRIMALOFT|中綿"),
+    "ladies-down-jackets": (555087, "レディース ダウン", r"メンズ(?!.*レディース)|キッズ|並行輸入|中古|フェイクダウン|中綿"),
+    "ladies-nakawata-outer": (555087, "レディース 中綿アウター", r"メンズ(?!.*レディース)|キッズ|並行輸入|中古"),
+    "ladies-sneakers": (206906, "レディース スニーカー", r"靴ひも|インソール|キッズ|並行輸入|中古|ミュール|ブーツ|サンダル"),
+    "christmas-cake": (410951, "クリスマスケーキ", r"業務用|オーナメント単品|型抜き"),
+    "drum-washer": (550648, "ドラム式洗濯機", r"中古|アウトレット|防振|マット|ゴム|かさ上げ|カバー|ポータブル"),
+    "toilet-cleaning": (216022, "トイレ掃除用品", r"業務用|互換|アラウーノ|小便器|補充液"),
 }
 MUST = {"humidifier": r"加湿", "electric-blanket": r"電気.{0,6}(毛布|ブランケット)|電熱", "wearable-blanket": r"着る毛布", "electric-shaver": r"シェーバー|髭剃り",
         "hair-dryer": r"ドライヤー", "cleansing-oil": r"クレンジング.{0,12}オイル", "pet-sheet": r"ペットシー|トイレシー", "toilet-paper-bulk": r"トイレット",
         "toothpaste": r"歯磨き|歯みがき|ハミガキ", "washer-stand": r"かさ上げ|かさあげ|洗濯機.{0,6}台", "water-filter-cartridge": r"浄水|カートリッジ",
-        "basketball-shoes": r"バスケ|バッシュ", "shinmai": r"新米|令和8年産"}
+        "basketball-shoes": r"バスケ|バッシュ", "shinmai": r"新米|令和8年産",
+        "dishwasher-detergent": r"食洗機|食器洗い乾燥機|食器洗い機", "tv-makers": r"55\s?(型|V|インチ)", "down-jackets": r"ダウン", "ladies-down-jackets": r"ダウン",
+        "ladies-nakawata-outer": r"中綿", "ladies-sneakers": r"スニーカー", "christmas-cake": r"クリスマス", "drum-washer": r"ドラム", "toilet-cleaning": r"トイレ"}
+MIN_PRICE = {"drum-washer": 60000}   # 本体だけを残す
+# 服と靴の人気ブランドは、公式か大手の店だけ
+RISKY_BY = {"down-jackets": r"NORTH ?FACE|ノース ?・?フェイス|モンクレール|MONCLER|水沢|カナダグース",
+            "ladies-down-jackets": r"NORTH ?FACE|ノース ?・?フェイス|モンクレール|MONCLER|水沢|カナダグース",
+            "ladies-sneakers": r"adidas|アディダス|New ?Balance|ニューバランス|NIKE|ナイキ"}
 # 偽物が出やすいブランドは、公式か大手の店だけ
 RISKY = r"ReFa|リファ|ダイソン|Dyson|シュウ ?ウエムラ|shu ?uemura|アルティム8"
-TRUSTED = r"MTG|公式|楽天ビック|ビックカメラ|ヤマダ|コジマ|ケーズ|エディオン|Joshin|ジョーシン"
+TRUSTED = r"MTG|公式|楽天ビック|ビックカメラ|ヤマダ|コジマ|ケーズ|エディオン|Joshin|ジョーシン|Rakuten Fashion|adidas Online|SuperSports|ABC|アルペン|ゼビオ|ヒマラヤ"
 
 
 # 同じ商品が店ちがいで何度も並ばないようにする呼び名
@@ -71,6 +87,10 @@ def usable(x, slug, ng):
     if "LOHACO" in shop.upper() or "ふるさと納税" in n:
         return False
     if slug == "shinmai" and re.search(r"令和7年産", n):
+        return False
+    if x["price"] < MIN_PRICE.get(slug, 0):
+        return False
+    if slug in RISKY_BY and re.search(RISKY_BY[slug], n, re.I) and not re.search(TRUSTED, shop):
         return False
     return not (re.search(RISKY, n, re.I) and not re.search(TRUSTED, shop))
 
@@ -195,6 +215,7 @@ def put(p, new):
         t2 = re.sub(r"<!--rank-->.*?<!--/rank-->", lambda _: new, t, count=1, flags=re.S)
     else:
         m = re.search(r"<h2[^>]*>よくある質問</h2>", t)
+        m = m or re.search(r"<h2[^>]*>関連する記事</h2>", t)
         if not m:
             print("入れる場所がありません", p.name); return False
         t2 = t[:m.start()] + new + t[m.start():]
@@ -211,7 +232,18 @@ def apply(api, now=None):
         if not p.exists():
             continue
         try:
-            items = pick(api.ranking(genre), slug, ng, TOP)
+            ranked = []
+            for page in (1, 2, 3, 4):   # 別の種類の商品が混ざるジャンルは、下の順位まで見る
+                try:
+                    ranked += api.ranking(genre, page=page) or []
+                except Exception:
+                    if page == 1:
+                        raise
+                    break   # 下の順位が無いジャンルは、あるところまで
+                items = pick(ranked, slug, ng, TOP)
+                if len(items) >= TOP:
+                    break
+                time.sleep(1.1)
         except Exception as e:
             print("ランキング失敗", slug, str(e)[:60]); continue
         time.sleep(1.1)

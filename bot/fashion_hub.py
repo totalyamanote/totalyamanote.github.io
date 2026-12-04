@@ -3,6 +3,7 @@
   - fashion/index.html の <!--fhub-->〜<!--/fhub--> を差し替え（ランキング＋ジャンル別4点ずつ）
   - fashion/<ジャンル>.html を作る（レビューが多い順12点）
 使い方: python bot/fashion_hub.py （SITE_DIR=サイトのフォルダ）"""
+from collections import Counter
 import html, json, os, re, sys, time, urllib.parse, urllib.request
 from datetime import datetime
 from pathlib import Path
@@ -493,6 +494,25 @@ def build_hub(rank5, gen, yh=None, cfg=None, ys=None, loco=""):
     return first, second + "<!--/fhub2-->"
 
 
+def genre_summary(its, src="rakuten"):
+    """一覧の一番上の「ひと目で分かる」まとめ（2026-12-04 坂田さん「サイト 全ページ」）。出ている商品の数字だけ。"""
+    pr = sorted(c["price"] for c in its)
+    lis = [f"{len(its)}点の価格は<b>¥{pr[0]:,}〜¥{pr[-1]:,}</b>（真ん中は¥{pr[len(pr) // 2]:,}）"]
+    off = [c for c in its if c.get("off")]
+    if off:
+        lis.append(f"値引き表示があるのは<b>{len(off)}点</b>")
+    rv = [(i, c) for i, c in enumerate(its, 1) if c.get("rc")]
+    if rv and src != "rakuten":   # 楽天の欄はレビュー順なので書かない
+        i, m = max(rv, key=lambda x: x[1]["rc"])
+        lis.append(f"レビューがいちばん多いのは<b>{i}位</b>（{m['rc']:,}件・★{m['av']:.2f}）")
+    names = Counter(c["brand"] for c in its if src != "rakuten" and c.get("brand") and c["brand"] != "ブランド登録なし")   # 楽天の欄はブランド名が取れないので書かない
+    top = [f"{esc(b)}（{n}点）" for b, n in names.most_common(3) if n >= 2]
+    if top:
+        lis.append("多いブランド：" + "、".join(top))
+    return ("<div style='border:1px solid #e7e5e4;border-radius:12px;padding:8px 14px;margin:8px 0'>"
+            "<ul style='margin:0;padding-left:18px;font-size:14px;line-height:1.9;overflow-wrap:anywhere'>" + "".join(f"<li>{s}</li>" for s in lis) + "</ul></div>")
+
+
 def build_genre_page(index_html, lab, slug, its, src="rakuten"):
     """index.html の外枠（head・ヘッダー・フッター）を使って、ジャンルごとのページを作る。"""
     head = index_html[: index_html.index("<h1")]
@@ -525,7 +545,7 @@ def build_genre_page(index_html, lab, slug, its, src="rakuten"):
     shop = "楽天市場" if src == "rakuten" else "ZOZOTOWN・Yahoo!ショッピング"
     link_mall = "楽天市場" if src == "rakuten" else "Yahoo!ショッピング"
     body = (f"<h1 style='font-size:20px;margin:10px 0 6px'>{esc(lab)}の人気ランキング（{shop}）</h1>"
-            f"{CSS}{SOFT}<div class=fgchips><a href='index.html'>ファッショントップ</a>{chips}</div>{stamp_html()}"
+            f"{CSS}{SOFT}<div class=fgchips><a href='index.html'>ファッショントップ</a>{chips}</div>{genre_summary(its, src)}{stamp_html()}"
             f"<section><div class=zg>{cards}</div>"
             f"<p class=meta style='font-size:12px'>PR｜{link_mall}へのリンクはアフィリエイト広告です。商品ページで最新の価格・ポイントをご確認ください。</p></section>")
     (SITE / "fashion" / f"{slug}.html").write_text(head + body + tail, encoding="utf-8")
