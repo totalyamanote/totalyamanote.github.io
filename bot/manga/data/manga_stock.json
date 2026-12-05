@@ -2579,5 +2579,206 @@
   "reviews": "221",
   "rating_src": "sum",
   "rating_date": "2026-12-04"
+ },
+ {
+  "title": "帝一の國",
+  "aliases": [],
+  "author": "古屋兎丸",
+  "magazine": "集英社（ジャンプスクエア）",
+  "period": "完結（2016年）",
+  "volumes": "全14巻",
+  "fact": "2017年に菅田将暉主演で実写映画化",
+  "hook": "名門校の生徒会長を目指す、昭和の学園政治バトル🔥 1巻が無料",
+  "synopsis": "時は昭和。官僚や政治家を数多く送り出してきた超名門校・海帝高校で、赤場帝一は頂点の生徒会長を目指します。政界さながらの派閥づくりと選挙戦が繰り広げられる学校で、帝一がまず狙うのはクラスのルーム長です。",
+  "characters": [
+   [
+    "赤場帝一",
+    "海帝高校で生徒会長の座を目指す新入生",
+    "",
+    "img/chars/kB00IYJ05XG_f1.webp",
+    "コミックナタリーの特集「帝一の國」掲載のカラーカット（©古屋兎丸／集英社）"
+   ],
+   [
+    "榊原光明",
+    "帝一の親友。選挙戦をそばで支える",
+    "",
+    "img/chars/kB00IYJ05XG_f2.webp",
+    "コミックナタリーの特集「帝一の國」掲載のカラーカット（©古屋兎丸／集英社）"
+   ]
+  ],
+  "tags": [
+   "青年マンガ",
+   "学園",
+   "コメディ",
+   "実写映画化"
+  ],
+  "free_until": "2026-12-31",
+  "free_note": "Kindleの1巻の商品ページで「期間限定無料 2026/12/31 23:59まで」の表示（2巻は表示なし。12/5確認）。楽天Koboの1巻の無料版も12/31 22:59まで。 採用理由：実写映画化（2017年）・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：実写映画化（2017年）・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "user_reviews": {
+   "tags": [
+    "アツい",
+    "笑える",
+    "頭脳戦"
+   ],
+   "top": [
+    [
+     "気づけば一気読み",
+     "主人公の帝一のキャラが絶妙で応援したくなり、終盤は一気に読んだという声。",
+     0
+    ],
+    [
+     "学校の中の政治劇",
+     "政治の縮図のような選挙が学校で描かれ、堅苦しくなく読みやすいという声。",
+     0
+    ],
+    [
+     "癖はある",
+     "絵も物語も癖があるが、引き込まれる頭脳戦のマンガだという声。",
+     0
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/254144/vol_no/001",
+   "checked": "2026-12-05"
+  },
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4112/2000001894112.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4103/2000001894103.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4105/2000001894105.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4117/2000001894117.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8087/2000001978087.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8083/2000001978083.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8081/2000001978081.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4299/2000002114299.jpg"
+  },
+  "title_id": "kB00IYJ05XG",
+  "store": "kindle",
+  "free_store_name": "Kindle",
+  "free_label": "1巻無料（Kindle）",
+  "free_url": "https://www.amazon.co.jp/dp/B00IYJ05XG?tag=shogo450e-22",
+  "release_on": "2026-12-19",
+  "free_ongoing": true,
+  "buy": {
+   "vol": 2,
+   "kindle": "https://www.amazon.co.jp/dp/B00IYJ05MC?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F5157a0920a8e3318933fad4ec2fc18f5%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060249370.html"
+  },
+  "rating": "4.4",
+  "reviews": "45",
+  "rating_src": "sum",
+  "rating_date": "2026-12-05"
+ },
+ {
+  "title": "田中くんはいつもけだるげ",
+  "aliases": [],
+  "author": "ウダノゾミ",
+  "magazine": "スクウェア・エニックス（ガンガンONLINE）",
+  "period": "2013年〜2019年（完結）",
+  "volumes": "全13巻",
+  "fact": "2016年にTVアニメ化",
+  "hook": "全力でだらけたい田中くんと、放っておけない太田くん💤 1巻が無料",
+  "synopsis": "ため息、片ひじ、ねむそうな目。いつもけだるげな高校生の田中くんと、そんな彼を放っておけない大きくて無口な太田くん。ゆるくてまったりした毎日を描く青春コメディです。",
+  "characters": [
+   [
+    "田中",
+    "けだるげな高校1年生。基本は動かず、頑張らない",
+    "",
+    "img/chars/kB00JFS6HUA_f1.webp",
+    "TVアニメ「田中くんはいつもけだるげ」公式サイト（©ウダノゾミ／スクウェアエニックス・製作委員会はいつもけだるげ）"
+   ],
+   [
+    "太田",
+    "コワモテだけれど気配りもできる、田中のクラスメイト",
+    "",
+    "img/chars/kB00JFS6HUA_f2.webp",
+    "TVアニメ「田中くんはいつもけだるげ」公式サイト（©ウダノゾミ／スクウェアエニックス・製作委員会はいつもけだるげ）"
+   ],
+   [
+    "宮野",
+    "いつも明るく元気な頑張り屋。田中とは正反対",
+    "",
+    "img/chars/kB00JFS6HUA_f3.webp",
+    "TVアニメ「田中くんはいつもけだるげ」公式サイト（©ウダノゾミ／スクウェアエニックス・製作委員会はいつもけだるげ）"
+   ],
+   [
+    "白石",
+    "田中のクラスの委員長。成績優秀な人気者",
+    "",
+    "img/chars/kB00JFS6HUA_f4.webp",
+    "TVアニメ「田中くんはいつもけだるげ」公式サイト（©ウダノゾミ／スクウェアエニックス・製作委員会はいつもけだるげ）"
+   ],
+   [
+    "越前",
+    "スケバン風だけれど、かわいいものが好き",
+    "",
+    "img/chars/kB00JFS6HUA_f5.webp",
+    "TVアニメ「田中くんはいつもけだるげ」公式サイト（©ウダノゾミ／スクウェアエニックス・製作委員会はいつもけだるげ）"
+   ]
+  ],
+  "tags": [
+   "少年マンガ",
+   "日常",
+   "コメディ",
+   "アニメ化"
+  ],
+  "free_until": "2026-12-27",
+  "free_note": "Kindleの1巻の商品ページで「期間限定無料 2026/12/27 23:59まで」の表示（2巻は表示なし。12/5確認）。 採用理由：TVアニメ化（2016年）・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：TVアニメ化（2016年）・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "user_reviews": {
+   "tags": [
+    "笑える",
+    "ほのぼの",
+    "癒やされる"
+   ],
+   "top": [
+    [
+     "のんびり癒やされる",
+     "ほのぼのした雰囲気で、田中くんと太田くんのコンビがいいという声。",
+     0
+    ],
+    [
+     "思わず笑ってしまう",
+     "けだるいことに全力な姿に、思わず笑ってしまう日常コメディだという声。",
+     0
+    ],
+    [
+     "とことんゆるい",
+     "緊張する場面がほとんどない、とことんゆるい内容だという声。",
+     0
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/259870/vol_no/001",
+   "checked": "2026-12-05"
+  },
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9271/2000006729271.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0241/2000006730241.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0875/2000006730875.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1192/2000006731192.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9550/2000006729550.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0379/2000006730379.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0047/2000006730047.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0921/2000006730921.jpg"
+  },
+  "title_id": "kB00JFS6HUA",
+  "store": "kindle",
+  "free_store_name": "Kindle",
+  "free_label": "1巻無料（Kindle）",
+  "free_url": "https://www.amazon.co.jp/dp/B00JFS6HUA?tag=shogo450e-22",
+  "release_on": "2026-12-19",
+  "free_ongoing": true,
+  "buy": {
+   "vol": 2,
+   "kindle": "https://www.amazon.co.jp/dp/B00LG8E79U?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F6b1af1d7d7693d8b9f51a6f5e2e11b71%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060288145.html"
+  },
+  "rating": "3.7",
+  "reviews": "24",
+  "rating_src": "sum",
+  "rating_date": "2026-12-05"
  }
 ]
