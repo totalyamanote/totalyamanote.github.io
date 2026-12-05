@@ -51,28 +51,6 @@ BAG_NG = re.compile(r"福袋|HAPPY BOX|福箱|ラッキーバッグ|LUCKY")
 SUMMER_NG = re.compile(r"半袖|ノースリーブ|キャミ|タンクトップ|サンダル|リネン|水着|ラッシュガード|水陸両用|サマー|夏|綿麻|ハーフスリーブ|ショートスリーブ|フレンチスリーブ|五分袖|5分袖") if datetime.now().month in (11, 12, 1, 2) else re.compile(r"(?!x)x")
 
 
-def maker_keys(c):
-    """同じメーカー（ブランド・お店）かを見分ける手がかり。ブランド欄が商品の種類の言葉だけのときは使わない。"""
-    b = re.sub(r"[\s・\-_.'’&+＋]", "", (c.get("brand") or "")).lower()
-    if re.fullmatch(r"(ブランド登録なし|レディース|レディス|発熱|ニット|セーター|コート|アウター|ワンピース|スカート|パンツ|カーディガン|ロング|ショート|秋冬|冬)?", b):
-        b = ""
-    return b, (c.get("shop") or "").strip()
-
-
-def one_per_maker(xs, n=999, used=None):
-    """同じメーカーは1点まで、上から n 点（2026-12-05 坂田さん「同じのたくさん入れないで1個ずつ」）。used に選んだメーカーを足す。"""
-    used = [] if used is None else used
-    out = []
-    for c in xs:
-        b, s = maker_keys(c)
-        if any((s and s == us) or (b and ub and (b == ub or (min(len(b), len(ub)) >= 6 and (b.startswith(ub) or ub.startswith(b))))) for ub, us in used):
-            continue
-        used.append((b, s)); out.append(c)
-        if len(out) >= n:
-            break
-    return out
-
-
 def kind_of(name):
     for label, rx in TYPES:
         if re.search(rx, name):
@@ -264,14 +242,14 @@ def pick(api):
                 ins_u.append(c); have |= {c["code"], k}
     uniq = [c for c in uniq if _nkey(c["name"]) not in recent]
     uniq = ins_u if len(ins_u) >= 8 else ins_u + uniq
-    chosen, kind_n, makers = [], {}, []
+    chosen, kind_n, per_brand = [], {}, {}
     for limit in (1, 2, 8):                          # まず種類ごとに1点（割引の大きい順）→ 足りなければ種類2点まで → それでも足りなければ制限なし
         for c in uniq:
             if len(chosen) >= 8:
                 break
-            if c in chosen or kind_n.get(c["kind"], 0) >= (max(limit, 2) if c.get("insta") else limit) or not one_per_maker([c], used=list(makers)):
+            if c in chosen or kind_n.get(c["kind"], 0) >= (max(limit, 2) if c.get("insta") else limit) or per_brand.get(c["brand"], 0) >= (3 if c.get("insta") and limit >= 2 else 2):
                 continue
-            chosen.append(c); kind_n[c["kind"]] = kind_n.get(c["kind"], 0) + 1; one_per_maker([c], used=makers)
+            chosen.append(c); kind_n[c["kind"]] = kind_n.get(c["kind"], 0) + 1; per_brand[c["brand"]] = per_brand.get(c["brand"], 0) + 1
     out = []
     for c in chosen:                                 # 並びは割引の大きい順
         d = api.item_detail(c["code"])                # 価格・ポイント・レビューを取り直す
