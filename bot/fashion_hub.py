@@ -287,8 +287,16 @@ def zname(c):
     return c
 
 
+UNDER = re.compile(r"ブラジャー|ノンワイヤー|ブラトップ|補正下着")
+
+
+def popular(xs):
+    """ZOZOTOWNの中の人気商品＝おすすめの上位から、レビューが多い順（2026-12-05 坂田さん「ZOZOのおすすめで。ZOZOTOWNの中での人気商品に」）。下着は出さない。"""
+    return sorted((c for c in xs if not UNDER.search(c.get("full") or c["name"])), key=lambda c: -c.get("rc", 0))
+
+
 def zozo_genres(cfg, n=GENRE_N, seen=None):
-    """ZOZOTOWN（Yahoo!ショッピングの公式店）の、靴・バッグ・小物の人気順。1ブランドは3点まで、検索の言葉ごとに順番に取って偏らせない。"""
+    """ZOZOTOWN（Yahoo!ショッピングの公式店）の、靴・バッグ・小物の人気商品（おすすめの中でレビューが多い順）。1ブランドは3点まで、検索の言葉ごとに順番に取って偏らせない。"""
     y = (cfg or {}).get("yahoo", {})
     appid = os.environ.get("YAHOO_APP_ID") or y.get("app_id", "")
     sid, pid = str(y.get("vc_sid", "")), str(y.get("vc_pid", ""))
@@ -305,7 +313,7 @@ def zozo_genres(cfg, n=GENRE_N, seen=None):
             except Exception as e:
                 print("ZOZO検索失敗", q, str(e)[:60]); continue
             xs = [c for c in (yhit(h) for h in d.get("hits", [])) if c]
-            lists.append([c for c in xs if re.search(need_rx, c["full"]) and not re.search(ng_rx, c["full"])])
+            lists.append(popular(c for c in xs if re.search(need_rx, c["full"]) and not re.search(ng_rx, c["full"])))
         picked, mine, per = [], set(), {}
         for i in range(max((len(x) for x in lists), default=0)):
             for xs in lists:
@@ -318,7 +326,7 @@ def zozo_genres(cfg, n=GENRE_N, seen=None):
                     continue
                 mine.update((key, nkey)); per[b] = per.get(b, 0) + 1
                 c = zname(c); seen |= pkeys(c); picked.append(c)
-        out[slug] = picked
+        out[slug] = sorted(picked, key=lambda c: -c.get("rc", 0))
     return out
 
 
@@ -342,6 +350,8 @@ def yahoo_store_sections(cfg, n=6, big=("ZOZOTOWN", "マルイ（丸井）", "�
         except Exception:
             continue
         items = [c for c in (yhit(h) for h in d.get("hits", [])) if c]
+        if label == "ZOZOTOWN":
+            items = popular(items)
         items = dedup(items, 12 if label == "ZOZOTOWN" else (6 if label in big else n))
         if items:
             top = vc + urllib.parse.quote(f"https://store.shopping.yahoo.co.jp/{sidn}/", safe="")
@@ -467,9 +477,9 @@ def build_hub(rank5, gen, yh=None, cfg=None, ys=None, loco=""):
     first = f"<!--fhub-->{CSS}{SOFT}{stamp_html()}"
     zz = by.get("ZOZOTOWN")
     if zz and len(zz[2]) >= 6:
-        # ランキング＝ZOZOTOWN（Yahoo!ショッピング）の人気順の上位5（2026-11-25 坂田さん「ランキングはZOZOにしよう」）。下のZOZOTOWNの段は6位以降
-        first += "<h2 id=ranking>人気ランキング<small>ZOZOTOWN（Yahoo!ショッピング）</small></h2>" + stores_cards_block([("ZOZOTOWN", zz[0], zz[1], zz[2][:6])], ranked=True)
-        first += sect("zozo", "ZOZOTOWNの人気商品", "ZOZOTOWN", slice(6, 12))
+        # 一番上＝ZOZOTOWNの人気商品の上位6（おすすめの中でレビューが多い順。2026-12-05）。下の段は7点目以降
+        first += "<h2 id=ranking>ZOZOTOWNの人気商品<small>おすすめの中でレビューが多い順（Yahoo!ショッピング内の店）</small></h2>" + stores_cards_block([("ZOZOTOWN", zz[0], zz[1], zz[2][:6])], ranked=True)
+        first += sect("zozo", "ZOZOTOWNの人気商品（つづき）", "ZOZOTOWN", slice(6, 12))
     else:
         rk = "".join(card(c, f"<span class=rkn>{i}</span>") for i, c in enumerate(rank5, 1))
         if rk:
@@ -523,7 +533,7 @@ def build_genre_page(index_html, lab, slug, its, src="rakuten"):
     if src == "rakuten":
         desc = f"楽天市場のレディースファッション「{lab}」を、レビューが多い順に{len(its)}点。価格・ポイント・レビューつき。{datetime.now().strftime('%m/%d')}時点。"
     else:
-        desc = f"ZOZOTOWN（Yahoo!ショッピング）のレディース{lab}を、人気順に{len(its)}点。ブランド・価格・割引・ポイントつき。{datetime.now().strftime('%m/%d')}時点。"
+        desc = f"ZOZOTOWNの人気のレディース{lab}{len(its)}点を、レビューが多い順に（Yahoo!ショッピング内の店のおすすめから）。ブランド・価格・割引・ポイントつき。{datetime.now().strftime('%m/%d')}時点。"
     head = re.sub(r"<title>.*?</title>", lambda m: f"<title>{esc(title)}</title>", head, 1, re.S)
     head = re.sub(r"<meta name=description content='[^']*'>", lambda m: f"<meta name=description content='{esc(desc)}'>", head, 1)
     head = re.sub(r"<link rel=canonical href='[^']*'>", f"<link rel=canonical href='{url}'>", head, 1)
@@ -544,7 +554,9 @@ def build_genre_page(index_html, lab, slug, its, src="rakuten"):
     head = re.sub(r"<nav class=bc.*?</nav>", lambda m: nav, head, 1, re.S)
     shop = "楽天市場" if src == "rakuten" else "ZOZOTOWN・Yahoo!ショッピング"
     link_mall = "楽天市場" if src == "rakuten" else "Yahoo!ショッピング"
-    body = (f"<h1 style='font-size:20px;margin:10px 0 6px'>{esc(lab)}の人気ランキング（{shop}）</h1>"
+    h1 = f"{esc(lab)}の人気ランキング（{shop}）" if src == "rakuten" else f"ZOZOTOWNの人気{esc(lab)}"
+    basis = "" if src == "rakuten" else "<p style='font-size:12px;color:#665d55;margin:0 0 6px'>Yahoo!ショッピング内のZOZOTOWNのおすすめから、レビューが多い順に並べています。</p>"
+    body = (f"<h1 style='font-size:20px;margin:10px 0 6px'>{h1}</h1>{basis}"
             f"{CSS}{SOFT}<div class=fgchips><a href='index.html'>ファッショントップ</a>{chips}</div>{genre_summary(its, src)}{stamp_html()}"
             f"<section><div class=zg>{cards}</div>"
             f"<p class=meta style='font-size:12px'>PR｜{link_mall}へのリンクはアフィリエイト広告です。商品ページで最新の価格・ポイントをご確認ください。</p></section>")
