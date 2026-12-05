@@ -11,7 +11,7 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent
 sys.path.insert(0, str(BASE))
 from rakuten import RANKING_URL, SEARCH_URL, Rakuten, load_config  # noqa: E402
-from fashion import ztile, brand, clean, kind_of, OTHER_NG, BAG_NG, SUMMER_NG, USED_NG, TYPES  # noqa: E402
+from fashion import ztile, brand, clean, maker_keys, one_per_maker, kind_of, OTHER_NG, BAG_NG, SUMMER_NG, USED_NG, TYPES  # noqa: E402
 
 SITE = Path(os.environ.get("SITE_DIR") or BASE.parent).resolve()
 BASEURL = "https://totalyamanote.jp/"
@@ -66,7 +66,7 @@ def item(x, rank=None):
     pr = int(x.get("pointRate") or 1)
     p = int(x["itemPrice"])
     return {"name": nm, "sale": sale, "price": p, "pr": pr, "pt": p * pr // 100, "rc": int(x.get("reviewCount") or 0), "av": float(x.get("reviewAverage") or 0),
-            "img": img_of(x), "brand": "" if CLAIM.search(brand(x["itemName"])) else brand(x["itemName"]), "url": x.get("affiliateUrl") or x["itemUrl"], "shop": x.get("shopName", ""), "kind": kind_of(clean(x["itemName"])[0]), "code": x["itemCode"], "rank": rank}
+            "img": img_of(x), "brand": "" if CLAIM.search(brand(x["itemName"])) or not maker_keys({"brand": brand(x["itemName"])})[0] else brand(x["itemName"]), "url": x.get("affiliateUrl") or x["itemUrl"], "shop": x.get("shopName", ""), "kind": kind_of(clean(x["itemName"])[0]), "code": x["itemCode"], "rank": rank}
 
 
 CLAIM = re.compile(r"[-−ー]?\s*\d+\s*(?:kg|㎏|キロ)見え|全?骨格(?:対応)?|着?細見え|着[やや痩]せ|すっきり見せ|脚?すっきり|脚長(?:効果)?|美脚(?:魅せ)?|スタイルアップ")   # 体型の効果をうたう言葉は商品名から外す（2026-12-05）
@@ -118,7 +118,7 @@ def ranking(api):
             if ok(x, 20, 4.0):
                 out.append(item(x, int(x["rank"])))
     out.sort(key=lambda c: c["rank"])
-    return dedup(out, 5)
+    return dedup(one_per_maker(out), 5)
 
 
 def pkeys(c):
@@ -158,9 +158,9 @@ def genre_items(api, kw, label, n, seen=None):
             if kind_of(clean(x["itemName"])[0]) != label and label not in c["name"]:
                 continue
             out.append(c)
-        if len(unique(dedup(out, 999), n, set(seen))) >= n:
+        if len(unique(one_per_maker(dedup(out, 999)), n, set(seen))) >= n:
             break
-    return unique(dedup(out, 999), n, seen)
+    return unique(one_per_maker(dedup(out, 999)), n, seen)
 
 
 def card(c, badge=""):
@@ -300,7 +300,7 @@ def popular(xs):
 
 
 def zozo_genres(cfg, n=GENRE_N, seen=None):
-    """ZOZOTOWN（Yahoo!ショッピングの公式店）の、靴・バッグ・小物の人気商品（おすすめの中でレビューが多い順）。1ブランドは3点まで、検索の言葉ごとに順番に取って偏らせない。"""
+    """ZOZOTOWN（Yahoo!ショッピングの公式店）の、靴・バッグ・小物の人気商品（おすすめの中でレビューが多い順）。同じメーカーは1点まで、検索の言葉ごとに順番に取って偏らせない。"""
     y = (cfg or {}).get("yahoo", {})
     appid = os.environ.get("YAHOO_APP_ID") or y.get("app_id", "")
     sid, pid = str(y.get("vc_sid", "")), str(y.get("vc_pid", ""))
@@ -318,7 +318,7 @@ def zozo_genres(cfg, n=GENRE_N, seen=None):
                 print("ZOZO検索失敗", q, str(e)[:60]); continue
             xs = [c for c in (yhit(h) for h in d.get("hits", [])) if c]
             lists.append(popular(c for c in xs if re.search(need_rx, c["full"]) and not re.search(ng_rx, c["full"])))
-        picked, mine, per = [], set(), {}
+        picked, mine, makers = [], set(), []
         for i in range(max((len(x) for x in lists), default=0)):
             for xs in lists:
                 if i >= len(xs) or len(picked) >= n:
@@ -326,9 +326,9 @@ def zozo_genres(cfg, n=GENRE_N, seen=None):
                 c = xs[i]
                 key, b = c["img"], c["brand"].lower()
                 nkey = b + re.sub(r"\s+", "", c["name"])[:16]
-                if key in mine or nkey in mine or (b and per.get(b, 0) >= 3) or pkeys(c) & seen:
+                if key in mine or nkey in mine or pkeys(c) & seen or not one_per_maker([c], used=list(makers)):
                     continue
-                mine.update((key, nkey)); per[b] = per.get(b, 0) + 1
+                mine.update((key, nkey)); one_per_maker([c], used=makers)
                 c = zname(c); seen |= pkeys(c); picked.append(c)
         out[slug] = sorted(picked, key=lambda c: -c.get("rc", 0))
     return out
@@ -356,6 +356,8 @@ def yahoo_store_sections(cfg, n=6, big=("ZOZOTOWN", "マルイ（丸井）", "�
         items = [c for c in (yhit(h) for h in d.get("hits", [])) if c]
         if label == "ZOZOTOWN":
             items = popular(items)
+        if label in big:   # 百貨店・通販モールは、同じメーカーを1点まで（自社ブランドだけのお店はそのまま）
+            items = one_per_maker(items)
         items = dedup(items, 12 if label == "ZOZOTOWN" else (6 if label in big else n))
         if items:
             top = vc + urllib.parse.quote(f"https://store.shopping.yahoo.co.jp/{sidn}/", safe="")
