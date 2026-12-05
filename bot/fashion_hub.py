@@ -69,7 +69,11 @@ def item(x, rank=None):
             "img": img_of(x), "brand": brand(x["itemName"]), "url": x.get("affiliateUrl") or x["itemUrl"], "shop": x.get("shopName", ""), "kind": kind_of(clean(x["itemName"])[0]), "code": x["itemCode"], "rank": rank}
 
 
+CLAIM = re.compile(r"[-−ー]?\s*\d+\s*(?:kg|㎏|キロ)見え|全?骨格(?:対応)?|着?細見え|着[やや痩]せ|すっきり見せ|すっきり|脚長(?:効果)?|美脚(?:魅せ)?|スタイルアップ")   # 体型の効果をうたう言葉は商品名から外す（2026-12-05）
+
+
 def tidy(nm):
+    nm = CLAIM.sub(" ", nm)
     nm = re.sub(r"「[^」]*」|『[^』]*』|【[^】]*】|\([^)]*\)?|（[^）]*）|[「」『』]", " ", nm)
     return re.sub(r"\s+", " ", nm).strip()
 
@@ -512,9 +516,8 @@ def genre_summary(its, src="rakuten"):
     if off:
         lis.append(f"値引き表示があるのは<b>{len(off)}点</b>")
     rv = [(i, c) for i, c in enumerate(its, 1) if c.get("rc")]
-    if rv and src != "rakuten":   # 楽天の欄はレビュー順なので書かない
-        i, m = max(rv, key=lambda x: x[1]["rc"])
-        lis.append(f"レビューがいちばん多いのは<b>{i}位</b>（{m['rc']:,}件・★{m['av']:.2f}）")
+    if rv and src != "rakuten":   # どちらの欄もレビューが多い順なので、件数だけ書く
+        lis.append(f"レビューは多いもので<b>{max(c['rc'] for _, c in rv):,}件</b>")
     names = Counter(c["brand"] for c in its if src != "rakuten" and c.get("brand") and c["brand"] != "ブランド登録なし")   # 楽天の欄はブランド名が取れないので書かない
     top = [f"{esc(b)}（{n}点）" for b, n in names.most_common(3) if n >= 2]
     if top:
