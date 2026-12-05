@@ -2823,6 +2823,11 @@
    "date": "2026-12-04",
    "min_effective": 3940,
    "min_price": 3980
+  },
+  {
+   "date": "2026-12-06",
+   "min_effective": 2347,
+   "min_price": 2420
   }
  ],
  "ハイボール缶": [
@@ -3233,6 +3238,11 @@
    "date": "2026-12-02",
    "min_effective": 8330,
    "min_price": 8500
+  },
+  {
+   "date": "2026-12-06",
+   "min_effective": 10672,
+   "min_price": 4380
   }
  ],
  "すき焼き・焼肉（和牛）": [
@@ -3250,6 +3260,11 @@
    "date": "2026-12-03",
    "min_effective": 3940,
    "min_price": 3980
+  },
+  {
+   "date": "2026-12-06",
+   "min_effective": 4255,
+   "min_price": 4298
   }
  ],
  "年越しそば": [
@@ -3274,6 +3289,11 @@
    "date": "2026-12-03",
    "min_effective": 2653,
    "min_price": 2680
+  },
+  {
+   "date": "2026-12-06",
+   "min_effective": 2950,
+   "min_price": 2980
   }
  ],
  "おせち": [
