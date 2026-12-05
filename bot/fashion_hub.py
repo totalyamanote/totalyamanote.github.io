@@ -66,10 +66,10 @@ def item(x, rank=None):
     pr = int(x.get("pointRate") or 1)
     p = int(x["itemPrice"])
     return {"name": nm, "sale": sale, "price": p, "pr": pr, "pt": p * pr // 100, "rc": int(x.get("reviewCount") or 0), "av": float(x.get("reviewAverage") or 0),
-            "img": img_of(x), "brand": brand(x["itemName"]), "url": x.get("affiliateUrl") or x["itemUrl"], "shop": x.get("shopName", ""), "kind": kind_of(clean(x["itemName"])[0]), "code": x["itemCode"], "rank": rank}
+            "img": img_of(x), "brand": "" if CLAIM.search(brand(x["itemName"])) else brand(x["itemName"]), "url": x.get("affiliateUrl") or x["itemUrl"], "shop": x.get("shopName", ""), "kind": kind_of(clean(x["itemName"])[0]), "code": x["itemCode"], "rank": rank}
 
 
-CLAIM = re.compile(r"[-−ー]?\s*\d+\s*(?:kg|㎏|キロ)見え|全?骨格(?:対応)?|着?細見え|着[やや痩]せ|すっきり見せ|すっきり|脚長(?:効果)?|美脚(?:魅せ)?|スタイルアップ")   # 体型の効果をうたう言葉は商品名から外す（2026-12-05）
+CLAIM = re.compile(r"[-−ー]?\s*\d+\s*(?:kg|㎏|キロ)見え|全?骨格(?:対応)?|着?細見え|着[やや痩]せ|すっきり見せ|脚?すっきり|脚長(?:効果)?|美脚(?:魅せ)?|スタイルアップ")   # 体型の効果をうたう言葉は商品名から外す（2026-12-05）
 
 
 def tidy(nm):
