@@ -1,5 +1,5 @@
 {
- "at": "2026/12/6 07:27",
+ "at": "2026/12/6 10:52",
  "items": {
   "nb530": {
    "r": {
@@ -23,8 +23,8 @@
   },
   "mexico66": {
    "r": {
-    "state": "ok",
-    "price": 16500
+    "state": "none",
+    "price": null
    }
   },
   "revolution8": {
