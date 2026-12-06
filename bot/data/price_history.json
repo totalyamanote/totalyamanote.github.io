@@ -923,6 +923,11 @@
    "date": "2026-12-04",
    "min_effective": 3336,
    "min_price": 2160
+  },
+  {
+   "date": "2026-12-07",
+   "min_effective": 3429,
+   "min_price": 3464
   }
  ],
  "無洗米": [
@@ -1160,6 +1165,11 @@
    "date": "2026-12-04",
    "min_effective": 3167,
    "min_price": 3199
+  },
+  {
+   "date": "2026-12-07",
+   "min_effective": 3266,
+   "min_price": 3299
   }
  ],
  "プロテイン": [
@@ -2828,6 +2838,11 @@
    "date": "2026-12-06",
    "min_effective": 2347,
    "min_price": 2420
+  },
+  {
+   "date": "2026-12-07",
+   "min_effective": 3950,
+   "min_price": 3990
   }
  ],
  "ハイボール缶": [
@@ -3294,6 +3309,11 @@
    "date": "2026-12-06",
    "min_effective": 2950,
    "min_price": 2980
+  },
+  {
+   "date": "2026-12-07",
+   "min_effective": 3849,
+   "min_price": 3888
   }
  ],
  "おせち": [

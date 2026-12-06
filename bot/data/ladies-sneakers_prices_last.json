@@ -1,10 +1,10 @@
 {
- "at": "2026/12/6 10:52",
+ "at": "2026/12/7 07:27",
  "items": {
   "nb530": {
    "r": {
-    "state": "none",
-    "price": null
+    "state": "ok",
+    "price": 12980
    },
    "y": {
     "state": "error",
@@ -23,8 +23,8 @@
   },
   "mexico66": {
    "r": {
-    "state": "none",
-    "price": null
+    "state": "ok",
+    "price": 16500
    }
   },
   "revolution8": {
