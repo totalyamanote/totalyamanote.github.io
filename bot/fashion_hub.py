@@ -529,6 +529,14 @@ def genre_summary(its, src="rakuten"):
             "<ul style='margin:0;padding-left:18px;font-size:14px;line-height:1.9;overflow-wrap:anywhere'>" + "".join(f"<li>{s}</li>" for s in lis) + "</ul></div>")
 
 
+SEO_HEAD = {
+    "knit": ("レディース ニット人気ランキング{n}点｜価格とレビュー【楽天市場】｜やまのて",
+             "【{d}更新】レディースのニット・セーター{n}点を楽天市場のレビューが多い順に。価格は¥{lo}〜¥{hi}。商品ごとの価格・ポイント・レビュー件数を並べて比べられます。"),
+    "muffler": ("マフラー レディース人気ランキング{n}点｜ZOZOTOWNのおすすめ｜やまのて",
+                "【{d}更新】ZOZOTOWNのレディースマフラー・ストール{n}点をレビューが多い順に（Yahoo!ショッピング内の店のおすすめから）。価格は¥{lo}〜¥{hi}。ブランド・割引・ポイントつき。"),
+}
+
+
 def build_genre_page(index_html, lab, slug, its, src="rakuten"):
     """index.html の外枠（head・ヘッダー・フッター）を使って、ジャンルごとのページを作る。"""
     head = index_html[: index_html.index("<h1")]
@@ -540,6 +548,9 @@ def build_genre_page(index_html, lab, slug, its, src="rakuten"):
         desc = f"楽天市場のレディースファッション「{lab}」を、レビューが多い順に{len(its)}点。価格・ポイント・レビューつき。{datetime.now().strftime('%m/%d')}時点。"
     else:
         desc = f"ZOZOTOWNの人気のレディース{lab}{len(its)}点を、レビューが多い順に（Yahoo!ショッピング内の店のおすすめから）。ブランド・価格・割引・ポイントつき。{datetime.now().strftime('%m/%d')}時点。"
+    if slug in SEO_HEAD:   # 検索で表示されるのに押されないページだけ、検索の言葉と数字を先頭に（2026-12-06）
+        pr = sorted(c["price"] for c in its)
+        title, desc = (t.format(n=len(its), lo=f"{pr[0]:,}", hi=f"{pr[-1]:,}", d=f"{datetime.now().month}/{datetime.now().day}") for t in SEO_HEAD[slug])
     head = re.sub(r"<title>.*?</title>", lambda m: f"<title>{esc(title)}</title>", head, 1, re.S)
     head = re.sub(r"<meta name=description content='[^']*'>", lambda m: f"<meta name=description content='{esc(desc)}'>", head, 1)
     head = re.sub(r"<link rel=canonical href='[^']*'>", f"<link rel=canonical href='{url}'>", head, 1)
