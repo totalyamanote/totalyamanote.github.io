@@ -1,4 +1,4 @@
-"""比較記事に「今日の楽天ランキング（上位10）」の段を入れ、更新のたびに入れ替える。
+"""比較記事に「今日の楽天ランキング（上位5）」の段を入れ、更新のたびに入れ替える。
 （2026-11-29 坂田さん「サイト流入増やし」。検索で「楽天 加湿器 ランキング」などで表示されているため、その日の順位を載せる）
 使い方: python bot/rank_box.py   （環境変数 SITE_DIR・CONFIG_BASE は bf_article.py と同じ。bf_article.py からも毎朝呼ぶ）"""
 import html, os, re, sys, time
@@ -13,7 +13,7 @@ from run_daily import short_name          # noqa: E402
 SITE = Path(os.environ.get("SITE_DIR") or BASE.parent).resolve()
 esc = html.escape
 N = 5
-TOP = 10   # 10位まで載せ、まとめと一番上の上位3つを付ける（2026-12-04 坂田さん「他 全ページも」）
+TOP = 5   # 5位まで載せ、まとめと一番上の上位3つを付ける（2026-12-07 坂田さん「ランキングは5位まで」。以前は10位）
 # 記事名：(楽天のジャンルID, 見出しの言葉, 外す商品)
 PAGES = {
     "microwave-vs-oven-range": (502695, "オーブンレンジ", r"皿|ターンテーブル単品|ラップ|カバー|ミトン|ふるさと|部品|中古"),
