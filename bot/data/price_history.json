@@ -1545,6 +1545,11 @@
    "date": "2026-12-04",
    "min_effective": 4138,
    "min_price": 4180
+  },
+  {
+   "date": "2026-12-08",
+   "min_effective": 3931,
+   "min_price": 3348
   }
  ],
  "緑茶ティーバッグ": [
@@ -3236,6 +3241,11 @@
    "date": "2026-12-05",
    "min_effective": 2891,
    "min_price": 2980
+  },
+  {
+   "date": "2026-12-08",
+   "min_effective": 2835,
+   "min_price": 2984
   }
  ],
  "海鮮セット": [
@@ -3353,6 +3363,11 @@
    "date": "2026-12-05",
    "min_effective": 3023,
    "min_price": 3359
+  },
+  {
+   "date": "2026-12-08",
+   "min_effective": 4749,
+   "min_price": 4999
   }
  ],
  "カニ": [
@@ -3370,6 +3385,11 @@
    "date": "2026-12-05",
    "min_effective": 8514,
    "min_price": 8600
+  },
+  {
+   "date": "2026-12-08",
+   "min_effective": 29700,
+   "min_price": 5880
   }
  ],
  "数の子・いくら": [

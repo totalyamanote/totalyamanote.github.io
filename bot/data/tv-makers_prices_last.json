@@ -1,10 +1,10 @@
 {
- "at": "2026/12/7 11:05",
+ "at": "2026/12/8 07:28",
  "items": {
   "sony": {
    "r": {
     "state": "ok",
-    "price": 294500
+    "price": 275000
    },
    "y": {
     "state": "error",
@@ -44,7 +44,7 @@
   "hisense": {
    "r": {
     "state": "ok",
-    "price": 226800
+    "price": 224530
    },
    "y": {
     "state": "error",
