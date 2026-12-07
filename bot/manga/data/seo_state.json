@@ -33,7 +33,7 @@
   "articles/booklive-guide.html": "4d7270c872bde81eabebd9b30cfdd8df",
   "manga/faq.html": "d86a38cc9e19113d7eff3a61edb2edf9",
   "compare-method.html": "6b80a77429370cf9489f4a6841cb11fc",
-  "manga/new-releases.html": "cf9d1c413851c270169533875d7ffcd0",
+  "manga/new-releases.html": "7b5b561630b93f1d0f83fa4de669785c",
   "manga/store-compare.html": "87880a3bade0eeb89ce302314dc1d2c8",
   "manga/theme/always-free.html": "3bed91fd4d7a0d0c85aef2212a45d073",
   "manga/w/ebj516901.html": "aa0f3706a44f967fae735f15eb88a2c1",
@@ -219,7 +219,7 @@
   "articles/kani.html": "49c8c46d1efbacf29ebcd4b2fd2a186c",
   "articles/osechi.html": "80951cb18b9adf4567369d815f86736b",
   "articles/shinmai.html": "21880c8d544c32e1a88efc1485b9fb42",
-  "instagram/index.html": "c146723a3f2eba5e346dee9ae678c1ab",
+  "instagram/index.html": "87c132c857fcc625f43dfa4a6db6259d",
   "manga/w/kB00MQOMZGA.html": "71485ca13362dc9370ae38c3aa935012",
   "manga/w/kB00DMU8KE8.html": "5210b2f1beb58a658157727e6f1eb836",
   "manga/w/kB098337D7X.html": "6d006f71d2a948264d189c7268945888",
@@ -256,7 +256,7 @@
   "articles/beer-mailorder-ranking.html": "53fd7d33bf251b6d0961d4e7c3b2b8bd",
   "articles/ladies-nakawata-outer.html": "3a8626addf33fde57140e5f977480df0",
   "articles/rakuten-supersale-202612.html": "82b0457d2123e7c830706b2d67d5d9a0",
-  "articles/yahoo-paypay-202612.html": "178a1c143434e78d0921f68b830297c8",
+  "articles/yahoo-paypay-202612.html": "623ebeec570ffed3cf2482416041a1d7",
   "manga/w/kB00AU3M82U.html": "5db52ed65e75ea18b48a73c4afca1c7a",
   "manga/w/kobo1c1727d6bf44333ba7bacff327144c4c.html": "7ab960b2127fa218bb0358f7a507397e",
   "video/w/a-0305799.html": "41703ef93b6ec5e1f53a7b20eee364b7",
@@ -290,30 +290,30 @@
   "manga/w/kB00L9QZIAG.html": "66bcebeecf42f2821eea7add8771821c",
   "manga/w/kB07HRQJ1WV.html": "6cf261953696769ebc6b6959c02ee177",
   "video/w/a-0163336.html": "891924c7220e3bec465facbe519da62f",
-  "articles/airpods-vs-pro.html": "850f04486679b368fe7d673546231dd2",
-  "articles/butter-vs-margarine.html": "2de71cb7291b657df8bb4fc4bed1167d",
-  "articles/circulator-vs-fan.html": "cb4c0e277574a16fa0e0523053d7cf0a",
-  "articles/cream-vs-whip.html": "d0bd574961f8b0f7eeb4e91668d9cfa9",
-  "articles/down-vs-nakawata.html": "200b927297ca32cae1afe9e50a55f317",
-  "articles/drum-vs-tategata.html": "778be47073b7fe61cfca04445704b207",
-  "articles/headphone-vs-earphone.html": "f2895c10805559b01b9b128c647d52a0",
-  "articles/heater-vs-stove.html": "87a82c9626e2769aa44a5a398e8a2218",
-  "articles/ih-vs-micom-rice-cooker.html": "b277e0208ee39529225143dccb22fd7e",
+  "articles/airpods-vs-pro.html": "15e504231d191ef2193b3c217ab94903",
+  "articles/butter-vs-margarine.html": "652d1e1adde5df4bb1204ad466bbfe6e",
+  "articles/circulator-vs-fan.html": "b85bc17527512d7c5d23772203f45224",
+  "articles/cream-vs-whip.html": "df2a0c68c6511a60e53c6cce163dd676",
+  "articles/down-vs-nakawata.html": "785ff96323dc1efb4367230df7e7bc67",
+  "articles/drum-vs-tategata.html": "598eeb2301d136c7dfff35aa2f9e72d0",
+  "articles/headphone-vs-earphone.html": "0033d0bfd8dae402da0cc5077e572f99",
+  "articles/heater-vs-stove.html": "73eb0db4bae8d35da05af519de83eda0",
+  "articles/ih-vs-micom-rice-cooker.html": "28bb52d35fbf978f58bb5ad49f7150d7",
   "articles/ikura-vs-sujiko.html": "2603cc700f43dc8f5e18c72024c56e34",
-  "articles/ipad-air-vs-pro.html": "950a19bb71dec438f2f0b6fa2c7beeac",
-  "articles/lotion-vs-emulsion.html": "c6015ac0db5aa4dab487cf02f770d0c0",
-  "articles/microwave-vs-oven-range.html": "b2a2f7f30f3b3efea15a3b20977ac349",
-  "articles/mirin-vs-ryorizake.html": "f0653426f61e04ee94c4285fe4414011",
-  "articles/oled-vs-lcd.html": "de5ac13a9fa14376a4cfe3902bb587e7",
-  "articles/sake-vs-shochu.html": "387fef563f0cf232cbc8ba16c7c798c3",
-  "articles/ssd-vs-hdd.html": "c6e8a46506a48b51131463c6c44623e1",
+  "articles/ipad-air-vs-pro.html": "20a267e419e435978fd562c5741d01d4",
+  "articles/lotion-vs-emulsion.html": "653ebd19679ce7ca87f7236b2a574b57",
+  "articles/microwave-vs-oven-range.html": "721e44c20d7609baf56f6362ed6e62fd",
+  "articles/mirin-vs-ryorizake.html": "8c46bf6eb11976a60492a6fe20a4f346",
+  "articles/oled-vs-lcd.html": "cd7eb8665096482809055b02bb9953f2",
+  "articles/sake-vs-shochu.html": "a1725c4b51cd9a7cc14fa7b5f2c58850",
+  "articles/ssd-vs-hdd.html": "15d14598088e76cf3a9f300bfb60c3bd",
   "articles/tarako-vs-mentaiko.html": "57dfe6d0041eb175201606c72659cac8",
-  "articles/usukuchi-vs-koikuchi.html": "72ff2be0c86d7d1020a408fa4bfdf65d",
+  "articles/usukuchi-vs-koikuchi.html": "54ee0b5439c72035666d0cc1d388172b",
   "manga/w/kB00BCY0GB6.html": "2101e68ad735c7aea8dce3bcd8113bfb",
   "manga/w/kB00CSOKQZK.html": "e0b911d609fb78a349d207b9f6bd83c5",
   "video/w/a-0235257.html": "f21540770958c91b58da23be7e6e79ff"
  },
- "last_ping": "2026-12-07T11:57:52",
+ "last_ping": "2026-12-07T19:51:47",
  "lastmod": {
   "about.html": [
    "109689100fde569dceb4dbf52c6318b4",
@@ -504,7 +504,7 @@
    "2026-12-07"
   ],
   "articles/yahoo-paypay-202612.html": [
-   "8420650218f38ab23d7ae881e70721da",
+   "c8aa401eee8b26e49be00d60d1b35571",
    "2026-12-07"
   ],
   "compare/index.html": [
@@ -708,8 +708,8 @@
    "2026-12-07"
   ],
   "instagram/index.html": [
-   "ff3beeecd716a176f3b6946f1d9f6e14",
-   "2026-12-06"
+   "b82b35814ce1b7afc8c1c6d1e1ccfdc8",
+   "2026-12-07"
   ],
   "manga/faq.html": [
    "d7f164c1f326041bbbdd3414c45b8e87",
@@ -720,7 +720,7 @@
    "2026-12-07"
   ],
   "manga/new-releases.html": [
-   "7ec557aa1e2e7626daf9d4331ce640e5",
+   "316cc17136560299428f41a3fc26d087",
    "2026-12-07"
   ],
   "manga/store-compare.html": [
@@ -1436,39 +1436,39 @@
    "2026-12-07"
   ],
   "articles/airpods-vs-pro.html": [
-   "b9d4daa1e6ea125597203a100155df7e",
+   "faea1dd8d5a210c64da957f1771faac3",
    "2026-12-07"
   ],
   "articles/butter-vs-margarine.html": [
-   "0dc8d0e184f1aa70ea0910cba3a9bc01",
+   "80abf23297eb063945e1d8307fb81e5c",
    "2026-12-07"
   ],
   "articles/circulator-vs-fan.html": [
-   "b400baf5506cef8954fe7be783e20806",
+   "05d9e4944b4cc95b95bf2184cd139791",
    "2026-12-07"
   ],
   "articles/cream-vs-whip.html": [
-   "8c40a22b81e1a73af83c0fb03e0d92bd",
+   "9308bbf4c152f5bbf72962a7ea0af41f",
    "2026-12-07"
   ],
   "articles/down-vs-nakawata.html": [
-   "87d7d0f4c63027fd912f3f282b8af3e8",
+   "d31344db329c4dfa1c612b425b5a8f2b",
    "2026-12-07"
   ],
   "articles/drum-vs-tategata.html": [
-   "7be9db884a876e0a456a7d5e38916e57",
+   "a9d2629e6c54f3e3a4cfc96d5296003a",
    "2026-12-07"
   ],
   "articles/headphone-vs-earphone.html": [
-   "7725ce7e2a3ede43f1db46b1d9c670b8",
+   "4e19f356faa0659e7efdaabb3b7cfc68",
    "2026-12-07"
   ],
   "articles/heater-vs-stove.html": [
-   "650aef4ac8fdbb93ffc4b84cdcfe58c5",
+   "cf97d1987e22b567381873acc6184179",
    "2026-12-07"
   ],
   "articles/ih-vs-micom-rice-cooker.html": [
-   "ef9f9b3c90686b34460be1943814b03a",
+   "99f7398763d21b001f6ea1b7f1d9ae4a",
    "2026-12-07"
   ],
   "articles/ikura-vs-sujiko.html": [
@@ -1476,31 +1476,31 @@
    "2026-12-07"
   ],
   "articles/ipad-air-vs-pro.html": [
-   "8e1a8b6368cb981970210651af50e3ae",
+   "1dcc302bcb636f7f183e1b3b76328b16",
    "2026-12-07"
   ],
   "articles/lotion-vs-emulsion.html": [
-   "8f485397626880a106e4b5a091821f77",
+   "d37b50acbf9e7495e0930f5ea39d3138",
    "2026-12-07"
   ],
   "articles/microwave-vs-oven-range.html": [
-   "2f755e41525601968cea031a4f21e4ad",
+   "2915983a5b6862897da42bac214ae28d",
    "2026-12-07"
   ],
   "articles/mirin-vs-ryorizake.html": [
-   "2f513f5bac472e132378aabdc9787086",
+   "8f44451d097cd9a66776aa08043e48b1",
    "2026-12-07"
   ],
   "articles/oled-vs-lcd.html": [
-   "d5226a53c96d4accba4384c0f0bccc76",
+   "d9ebfd2999bf6d3e92a3158c5123cd6c",
    "2026-12-07"
   ],
   "articles/sake-vs-shochu.html": [
-   "caf22790e99b9f9ae2e9e424109d71ed",
+   "32877e8e4c83098c8c100edd8f85ef08",
    "2026-12-07"
   ],
   "articles/ssd-vs-hdd.html": [
-   "a9df4da6b1ba416683a42e556ab23feb",
+   "59a7cddf60a42db64bc438f9bd26f07d",
    "2026-12-07"
   ],
   "articles/tarako-vs-mentaiko.html": [
@@ -1508,7 +1508,7 @@
    "2026-12-07"
   ],
   "articles/usukuchi-vs-koikuchi.html": [
-   "ae985b40ced3d8d08fa6d95fdcbe2d40",
+   "366ec14715ba1b267766e9408c8b1b61",
    "2026-12-07"
   ],
   "manga/w/kB00BCY0GB6.html": [
