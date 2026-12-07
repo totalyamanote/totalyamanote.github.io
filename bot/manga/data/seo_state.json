@@ -33,7 +33,7 @@
   "articles/booklive-guide.html": "4d7270c872bde81eabebd9b30cfdd8df",
   "manga/faq.html": "d86a38cc9e19113d7eff3a61edb2edf9",
   "compare-method.html": "6b80a77429370cf9489f4a6841cb11fc",
-  "manga/new-releases.html": "7b5b561630b93f1d0f83fa4de669785c",
+  "manga/new-releases.html": "55e4b85b695145f7d501ea979765d992",
   "manga/store-compare.html": "87880a3bade0eeb89ce302314dc1d2c8",
   "manga/theme/always-free.html": "3bed91fd4d7a0d0c85aef2212a45d073",
   "manga/w/ebj516901.html": "aa0f3706a44f967fae735f15eb88a2c1",
@@ -219,7 +219,7 @@
   "articles/kani.html": "49c8c46d1efbacf29ebcd4b2fd2a186c",
   "articles/osechi.html": "80951cb18b9adf4567369d815f86736b",
   "articles/shinmai.html": "21880c8d544c32e1a88efc1485b9fb42",
-  "instagram/index.html": "87c132c857fcc625f43dfa4a6db6259d",
+  "instagram/index.html": "8af38492a90967261cfe61d4b5884966",
   "manga/w/kB00MQOMZGA.html": "71485ca13362dc9370ae38c3aa935012",
   "manga/w/kB00DMU8KE8.html": "5210b2f1beb58a658157727e6f1eb836",
   "manga/w/kB098337D7X.html": "6d006f71d2a948264d189c7268945888",
@@ -313,7 +313,7 @@
   "manga/w/kB00CSOKQZK.html": "e0b911d609fb78a349d207b9f6bd83c5",
   "video/w/a-0235257.html": "f21540770958c91b58da23be7e6e79ff"
  },
- "last_ping": "2026-12-07T19:51:47",
+ "last_ping": "2026-12-07T22:10:56",
  "lastmod": {
   "about.html": [
    "109689100fde569dceb4dbf52c6318b4",
@@ -708,7 +708,7 @@
    "2026-12-07"
   ],
   "instagram/index.html": [
-   "b82b35814ce1b7afc8c1c6d1e1ccfdc8",
+   "fea9f7a9d65ff1f3b63e870304d6c49d",
    "2026-12-07"
   ],
   "manga/faq.html": [
@@ -720,7 +720,7 @@
    "2026-12-07"
   ],
   "manga/new-releases.html": [
-   "316cc17136560299428f41a3fc26d087",
+   "f79dec5e681e243fd1bd001fc3b9cf62",
    "2026-12-07"
   ],
   "manga/store-compare.html": [
