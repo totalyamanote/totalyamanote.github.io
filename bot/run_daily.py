@@ -27,8 +27,9 @@ DATA = Path(os.environ.get("DATA_DIR") or BASE / "data").resolve()
 OUT = Path(os.environ.get("OUT_DIR") or BASE / "out").resolve()
 SITE = Path(os.environ.get("SITE_DIR") or BASE / "site").resolve()
 HISTORY_DAYS = 90
-MIN_PRICE = 1980   # 安っぽい雑貨は出さない（ユーザー指定 2026-10-16：1,980〜9,800円の商品を載せる）
-MAX_PRICE = 999999999   # 上限なし（2026-11-25 坂田さん「9,800円のリミット外す」。売れたのは2.9万〜5.9万円の商品）。下限1,980円は維持
+MIN_PRICE = 3000   # 安っぽい商品は出さない（2026-12-09 持ち主「あんまりチープすぎる商品はやめて」）
+MIN_REV = 1000     # 掲載する商品はレビュー1,000件以上・売れ筋（レビューの多い順）（2026-12-09 持ち主）
+MAX_PRICE = 999999999   # 上限なし（2026-11-25 坂田さん「9,800円のリミット外す」。売れたのは2.9万〜5.9万円の商品）。下限は MIN_PRICE
 FURUSATO_MAX = 9999
 # 今どき使う人が少ない・紹介しても響かない商品は出さない（2026-09-28 ユーザー指定「プリンターのインクなど不要」）
 OLD_NG = re.compile(r"水筒|タンブラー|マグボトル|灰皿|コスチューム|仮装|衣装(?!ケース|収納|ボックス|BOX)|コスプレ|タバコ|煙草|たばこ|アイコス|IQOS|iQOS|シケモク|VAPE|ベイプ|ニコチン|互換機|インク|トナー|プリンタ|カートリッジ|リボン|FAX|ファックス|感熱紙|フロッピー|CD-R|DVD-R|ブルーレイディスク|BD-R|(?<![A-Za-z])MD(?![A-Za-z])|カセットテープ|VHS|ビデオテープ|電話機|ワープロ|ラミネートフィルム|不織布|(?<!フェイス)(?<!シート)(?<!美容)(?<!ヘア)(?<!アイ)(?<!スリープ)マスク(?!パック)")   # マスクも不要（2026-09-28 ユーザー指定）。灰皿・コスチューム/仮装/衣装も不要（2026-11-23 坂田さん）
@@ -402,7 +403,7 @@ def fresh_picks(api, cfg, posts, sh, per_genre=2):
             for it in pool:
                 k = dedupe_key(it)
                 w = (short_name(it["name"], 80).split() or [""])[0]
-                if (not MIN_PRICE <= it["price"] <= MAX_PRICE or it["review_count"] < (100 if it.get("rank") and it["rank"] <= 40 else 300) or it.get("point_rate", 1) < PICK_MIN_RATE
+                if (not MIN_PRICE <= it["price"] <= MAX_PRICE or it["review_count"] < MIN_REV or it.get("point_rate", 1) < PICK_MIN_RATE
                         or PICK_JUNK.search(it["name"]) or OLD_NG.search(short_name(it["name"], 80)) or ELEC_NG.search(it["name"])
                         or was_shown(sh, it) or k in keys or (len(w) >= 4 and w in heads)):
                     continue
@@ -488,7 +489,7 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
                                         sort=w.get("sort", "+itemPrice"), genre_id=w.get("genre_id"))
             items += [it for it in batch
                       if not any(n in it["name"] for n in ng)
-                      and it["review_count"] >= max(w.get("min_reviews", 30), 30)
+                      and it["review_count"] >= MIN_REV
                       and MIN_PRICE <= it["price"] <= MAX_PRICE
                       and relevant(it, w) and not OLD_NG.search(short_name(it["name"], 80)) and not ELEC_NG.search(it["name"])]   # 項目名と関係ない商品は出さない
             if len({it.get("shop") for it in items}) >= 6 or len(batch) < 30:   # 同じショップばかりだと重複除外で足りなくなるので、6ショップそろうまで見る
@@ -504,11 +505,11 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
                   and MIN_PRICE <= it["price"] <= MAX_PRICE
                   and relevant(it, w) and not ELEC_NG.search(it["name"])
                   and not any(n in it["name"] for n in ng)
-                  and it["review_count"] >= max(w.get("min_reviews", 30), 30)]
+                  and it["review_count"] >= MIN_REV]
         for it in items:
             # 実質価格＝価格−獲得ポイント（通常1倍=1%として計算）
             it["effective"] = round(it["price"] * (1 - it["point_rate"] / 100))
-        items.sort(key=lambda x: x["effective"])
+        items.sort(key=lambda x: -x["review_count"])   # 売れ筋（レビューの多い順）。安い順はやめた（2026-12-09）
         items_all = list(items)   # 過去に出した商品も含む全候補（6件に足りない分の補充用）
         items = [it for it in items if not was_shown(sh, it)]
         # 重複を除く：同じ商品（色違い・出品違い）は一番安い1件だけ、ほかの項目に出た商品も除く
@@ -552,10 +553,10 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
                         if y["item_code"] in seen_y:
                             continue
                         seen_y.add(y["item_code"])
-                        if (y["review_count"] >= 30 and relevant(y, w) and not OLD_NG.search(short_name(y["name"], 80)) and not ELEC_NG.search(y["name"])
+                        if (y["review_count"] >= MIN_REV and relevant(y, w) and not OLD_NG.search(short_name(y["name"], 80)) and not ELEC_NG.search(y["name"])
                                 and not any(n in y["name"] for n in ng) and not was_shown(sh, y)):
                             cand.append(y)
-                cand.sort(key=lambda y: y["effective"])
+                cand.sort(key=lambda y: -y["review_count"])
                 ykeys = set()
                 for y in cand:
                     k2 = ("shop", y.get("shop", ""))
@@ -572,7 +573,7 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
         top = top[:keep]
         h = [x for x in hist.get(w["name"], []) if x["date"] >= cutoff and x["date"] != today]
         if top:
-            h.append({"date": today, "min_effective": top[0]["effective"], "min_price": min(i["price"] for i in top)})
+            h.append({"date": today, "min_effective": min(i["effective"] for i in top), "min_price": min(i["price"] for i in top)})
         hist[w["name"]] = h
 
         past = [x["min_effective"] for x in h if x["date"] != today]
@@ -582,7 +583,7 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
             "name": w["name"],
             "items": top,
             "low_30": min([x["min_effective"] for x in h if x["date"] >= (datetime.now() - timedelta(days=30)).strftime("%Y-%m-%d")] or [None]) if h else None,
-            "is_new_low": bool(top and past and top[0]["effective"] < min(past)),
+            "is_new_low": bool(top and past and min(i["effective"] for i in top) < min(past)),
             "days": len(h),
         })
 
@@ -838,7 +839,7 @@ def yahoo_cards(yahoo, n=4):
     for q in qs:
         try:
             cand = [y for y in yahoo.search(q, MIN_PRICE, MAX_PRICE, results=50, sort="-score")
-                    if y["review_count"] >= 100 and not OLD_NG.search(short_name(y["name"], 80)) and not ELEC_NG.search(y["name"])]
+                    if y["review_count"] >= MIN_REV and not OLD_NG.search(short_name(y["name"], 80)) and not ELEC_NG.search(y["name"])]
         except Exception as e:
             print(f"   ⚠ Yahoo検索に失敗（{q}）: {e}", file=sys.stderr)
             continue
@@ -1011,7 +1012,7 @@ def render_site(cfg, results, stamp, picks=None, books_html="", bottom_html="", 
             img = badge + (f"<img src='{esc(it['image'])}' alt='{esc(short_name(it.get('name') or '', 40))}' loading=lazy>" if it.get("image") else "<div class=noimg>No Image</div>")
             rows.append(
                 f"<a class=card href='{esc(it['url'])}' rel='sponsored nofollow noopener' target=_blank>"
-                f"<span class=gtag>実質最安{i}位</span>{img}"
+                f"<span class=gtag>レビュー数{i}位</span>{img}"
                 f"<span class=nm>{esc(short_name(it['name'], 40))}</span>"
                 f"<span class=yen>¥{it['price']:,}</span>"
                 f"<span class=pts>ポイント{it['point_rate']}倍（{it['price'] * it['point_rate'] // 100:,}pt）</span>"
@@ -1037,7 +1038,7 @@ def render_site(cfg, results, stamp, picks=None, books_html="", bottom_html="", 
         if r.get("alcohol"):
             low = (low + "　" if low else "") + "※お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。"
         sections.append(
-            f"<section><h2>{esc(r['name'])}の実質最安 {badge}</h2><p class=meta>{low}</p>{amz}"
+            f"<section><h2>{esc(r['name'])}の人気商品 {badge}</h2><p class=meta>{low}</p>{amz}"
             f"<div class=cards>{''.join(rows) or '<p class=meta>該当なし</p>'}</div></section>"
         )
 
