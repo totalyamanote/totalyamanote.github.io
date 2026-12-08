@@ -2543,5 +2543,222 @@
   "reviews": "482",
   "rating_src": "ebookjapan",
   "rating_date": "2026-12-07"
+ },
+ {
+  "title_id": "kobo04bed84614dc367e9b6a5dba6445ffc3",
+  "store": "kobo",
+  "title": "スティール・ボール・ラン",
+  "aliases": [
+   "ジョジョの奇妙な冒険 第7部 スティール・ボール・ラン",
+   "ジョジョ7部",
+   "SBR",
+   "STEEL BALL RUN"
+  ],
+  "author": "荒木飛呂彦",
+  "magazine": "集英社（週刊少年ジャンプ→ウルトラジャンプ）",
+  "period": "2004年〜2011年（連載終了）",
+  "volumes": "全24巻",
+  "fact": "2026年にアニメ化（Netflix配信）。『ジョジョの奇妙な冒険』の第7部",
+  "hook": "約6,000kmの北米大陸横断レース🐎 ジョジョ7部の1巻が無料",
+  "synopsis": "舞台は1890年のアメリカ。賞金5千万ドルをかけた、馬で北米大陸を横断する約6,000kmのレース『スティール・ボール・ラン』が開かれます。腕に覚えのある冒険者たちが集まるなか、元騎手のジョニィは謎の男ジャイロと出会い、自分もレースへ飛び込みます。",
+  "tags": [
+   "少年マンガ",
+   "バトル",
+   "冒険",
+   "レース",
+   "アニメ化"
+  ],
+  "free_label": "1巻無料（楽天Kobo）",
+  "free_note": "楽天Koboの無料版（1巻）の商品ページで「2026/12/31 22:59まで」の表示（12/8確認）。Kindleは未確認。 採用理由：アニメ化・全24巻・まるごと1巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：アニメ化・全24巻・まるごと1巻無料・公開日から期限まで5日以上。検索の多さも基準以上（12/8測定）。",
+  "user_reviews": {
+   "tags": [
+    "熱い展開",
+    "迫力",
+    "一気読み"
+   ],
+   "top": [
+    [
+     "脇役まで熱い",
+     "最初は地味に見えた登場人物が、読み進めると熱い活躍をして好きになるという声。",
+     0
+    ],
+    [
+     "今回のジョジョも好きになる",
+     "前の部を超えるものはないと思っていても、この部も大好きになるという声。",
+     0
+    ],
+    [
+     "やめられなくなる",
+     "久しぶりにマンガを読んだら止まらなくなり、数週間で読み終えたという声。",
+     0
+    ]
+   ],
+   "source": "ebookjapan",
+   "url": "https://ebookjapan.yahoo.co.jp/books/132402/",
+   "checked": "2026-12-08"
+  },
+  "characters": [
+   [
+    "ジョニィ・ジョースター",
+    "元天才騎手。ジャイロの「回転」に希望を見て、レースに挑む",
+    "",
+    "img/chars/kobo04bed84614dc367e9b6a5dba6445ffc3_f1.webp",
+    "アニメ『スティール・ボール・ラン ジョジョの奇妙な冒険』公式サイト"
+   ],
+   [
+    "ジャイロ・ツェペリ",
+    "鉄球を操る謎の男。大陸横断レースの参加者",
+    "",
+    "img/chars/kobo04bed84614dc367e9b6a5dba6445ffc3_f2.webp",
+    "アニメ『スティール・ボール・ラン ジョジョの奇妙な冒険』公式サイト"
+   ],
+   [
+    "ディエゴ・ブランドー",
+    "優勝を狙う天才騎手",
+    "",
+    "img/chars/kobo04bed84614dc367e9b6a5dba6445ffc3_f3.webp",
+    "アニメ『スティール・ボール・ラン ジョジョの奇妙な冒険』公式サイト"
+   ],
+   [
+    "ルーシー・スティール",
+    "レースの主催者スティーブン・スティールの妻",
+    "",
+    "img/chars/kobo04bed84614dc367e9b6a5dba6445ffc3_f4.webp",
+    "アニメ『スティール・ボール・ラン ジョジョの奇妙な冒険』公式サイト"
+   ]
+  ],
+  "free_ongoing": true,
+  "free_until": "2026-12-31",
+  "free_store_name": "楽天Kobo",
+  "free_url": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F04bed84614dc367e9b6a5dba6445ffc3%2F",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1581/2000000251581.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0029/2000000210029.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3398/2000000253398.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8354/2000000198354.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9756/2000000159756.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5754/2000000255754.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6136/2000000226136.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9407/2000000149407.jpg"
+  },
+  "buy": {
+   "vol": 2,
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F115c21d918d34e12a3e10967da339641%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060079965.html"
+  },
+  "release_on": "2026-12-22",
+  "rating": "4.3",
+  "reviews": "95",
+  "rating_src": "sum",
+  "rating_date": "2026-12-08"
+ },
+ {
+  "title_id": "kobo9989007327133c4299f733fa7714d786",
+  "store": "kobo",
+  "title": "こち亀",
+  "aliases": [
+   "こちら葛飾区亀有公園前派出所",
+   "こちかめ"
+  ],
+  "author": "秋本治",
+  "magazine": "集英社（週刊少年ジャンプ）",
+  "period": "1976年〜2016年（週刊連載）",
+  "volumes": "既刊200巻超",
+  "fact": "テレビアニメ化・実写ドラマ化。2027年に新作アニメ『新こちら葛飾区亀有公園前派出所』の放送予定",
+  "hook": "下町の派出所で両さんが大暴れ👮 こち亀が2巻まで無料",
+  "synopsis": "東京の下町・亀有の派出所に勤める両津勘吉は、型破りでお金もうけが大好きな警察官。同僚を巻き込みながら、毎回さまざまな騒動を起こします。1976年に始まり、週刊連載が40年続いた人情ギャグマンガです。",
+  "tags": [
+   "少年マンガ",
+   "ギャグ",
+   "人情",
+   "警察",
+   "アニメ化",
+   "ドラマ化"
+  ],
+  "free_label": "2巻まで無料（楽天Kobo）",
+  "free_note": "楽天Koboの無料版（1・2巻）の商品ページで「2026/12/31 22:59まで」の表示（12/8確認）。Kindleは未確認。 採用理由：アニメ化・ドラマ化・5巻以上・まるごと2巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：アニメ化・ドラマ化・5巻以上・まるごと2巻無料・公開日から期限まで5日以上。検索の多さも基準以上（12/8測定）。",
+  "user_reviews": {
+   "tags": [
+    "笑える",
+    "下町人情",
+    "長く読める"
+   ],
+   "top": [
+    [
+     "親子で楽しめる",
+     "子どもが興味を持ったのをきっかけに、親も一緒に1巻から読んでいるという声。",
+     0
+    ],
+    [
+     "にぎやかな顔ぶれ",
+     "型破りな両さんに加えて個性の強い人物が多く、振り回し振り回されるのが面白いという声。",
+     0
+    ],
+    [
+     "出番の入れ替わり",
+     "長い連載なので、以前はよく出ていた人物を後の巻であまり見かけなくなるという声。",
+     0
+    ]
+   ],
+   "source": "ebookjapan",
+   "url": "https://ebookjapan.yahoo.co.jp/books/134386/",
+   "checked": "2026-12-08"
+  },
+  "characters": [
+   [
+    "両津勘吉",
+    "亀有公園前派出所に勤める、型破りでお金もうけが好きな警察官",
+    "",
+    "img/chars/kobo9989007327133c4299f733fa7714d786_f1.webp",
+    "アニメ『新こちら葛飾区亀有公園前派出所』公式サイト"
+   ],
+   [
+    "中川圭一",
+    "派出所の同僚の警察官",
+    "",
+    "img/chars/kobo9989007327133c4299f733fa7714d786_f2.webp",
+    "アニメ『新こちら葛飾区亀有公園前派出所』公式サイト"
+   ],
+   [
+    "秋本・カトリーヌ・麗子",
+    "派出所に勤める女性警察官",
+    "",
+    "img/chars/kobo9989007327133c4299f733fa7714d786_f3.webp",
+    "アニメ『新こちら葛飾区亀有公園前派出所』公式サイト"
+   ],
+   [
+    "大原大次郎",
+    "派出所の上司にあたる部長",
+    "",
+    "img/chars/kobo9989007327133c4299f733fa7714d786_f4.webp",
+    "アニメ『新こちら葛飾区亀有公園前派出所』公式サイト"
+   ]
+  ],
+  "free_ongoing": true,
+  "free_until": "2026-12-31",
+  "free_store_name": "楽天Kobo",
+  "free_url": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F9989007327133c4299f733fa7714d786%2F",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0898/2000000140898.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4281/2000000144281.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6259/2000000186259.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5324/2000000235324.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4261/2000000144261.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0303/2000000150303.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2315/2000000152315.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4384/2000000174384.jpg"
+  },
+  "buy": {
+   "vol": 3,
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F54d00901b2f24944964809dea96762fa%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060083686.html"
+  },
+  "release_on": "2026-12-22",
+  "rating": "4.3",
+  "reviews": "28",
+  "rating_src": "sum",
+  "rating_date": "2026-12-08"
  }
 ]
