@@ -5576,5 +5576,212 @@
   "rating_src": "sum",
   "rating_date": "2026-11-30",
   "added": "2026-12-08"
+ },
+ "kB00CTEUGG8": {
+  "title_id": "kB00CTEUGG8",
+  "title": "帰宅部活動記録",
+  "store": "kindle",
+  "aliases": [],
+  "author": "くろは",
+  "magazine": "スクウェア・エニックス（ガンガンONLINE）",
+  "period": "2011年〜2014年（連載終了）",
+  "volumes": "全5巻",
+  "fact": "テレビアニメ化（2013年・全12話）",
+  "hook": "帰るだけのはずが、放課後は大騒ぎに🏫 1巻が無料",
+  "synopsis": "部活の上下関係が面倒で帰宅部でいいと考えていた新入生の安藤夏希は、学校に「帰宅部」という名の部活があると知り、流されるまま入部します。放課後を楽しく過ごすことに全力な少女たちの、勢いのある学園ギャグです。",
+  "characters": [
+   [
+    "安藤夏希",
+    "流されて帰宅部に入る1年生。ツッコミ担当",
+    "002",
+    "img/chars/kB00CTEUGG8_f1.webp",
+    "コミックナタリー掲載の公式ビジュアル（©くろは／スクウェアエニックス・製作委員会）"
+   ],
+   [
+    "道明寺桜",
+    "帰宅部を作った部長の2年生",
+    "001",
+    "img/chars/kB00CTEUGG8_f2.webp",
+    "TVアニメ『帰宅部活動記録』公式の絵（VAP公式サイト）"
+   ],
+   [
+    "大萩牡丹",
+    "古武術の継承者で、ゲームが大好きな2年生",
+    "003",
+    "img/chars/kB00CTEUGG8_f3.webp",
+    "TVアニメ『帰宅部活動記録』公式の絵（VAP公式サイト）"
+   ],
+   [
+    "塔野花梨",
+    "夏希を帰宅部に誘う1年生",
+    "",
+    "img/chars/kB00CTEUGG8_f4.webp",
+    "コミックナタリー掲載の公式ビジュアル（©くろは／スクウェアエニックス・製作委員会）"
+   ],
+   [
+    "九重クレア",
+    "大財閥「九重財閥」の令嬢の2年生",
+    "",
+    "img/chars/kB00CTEUGG8_f5.webp",
+    "TVアニメ『帰宅部活動記録』公式の絵（VAP公式サイト）"
+   ]
+  ],
+  "tags": [
+   "ギャグ",
+   "学園",
+   "日常",
+   "部活",
+   "アニメ化"
+  ],
+  "free_until": "2026-12-17",
+  "free_label": "1巻無料（Kindle）",
+  "free_note": "Kindleの商品ページで1巻に「期間限定無料 2026/12/17 23:59まで」の表示（2巻は表示なし）（11/30確認）。",
+  "note": "採用理由：テレビアニメ化・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "user_reviews": {
+   "tags": [
+    "とことん笑える",
+    "ハイテンション",
+    "キャラが個性的",
+    "かわいい",
+    "学園コメディ"
+   ],
+   "top": [
+    [
+     "思いきり笑いたいときに",
+     "悩みがあってもなくても、とことん笑いたいときに読みたくなる質の高い学園コメディ。",
+     0
+    ],
+    [
+     "勢いがあるのに読みやすい",
+     "テンションは高いのに読み手を置いていかず、部員の個性が強くてかわいいのも魅力。",
+     0
+    ],
+    [
+     "青春らしいノリ",
+     "女子高生らしいハイテンションが最初から最後まで続き、絵の味わいも面白さにつながっている。",
+     0
+    ]
+   ],
+   "source": "ebookjapan",
+   "url": "https://ebookjapan.yahoo.co.jp/books/167445/",
+   "checked": "2026-11-30"
+  },
+  "free_store_name": "Kindle",
+  "free_url": "https://www.amazon.co.jp/dp/B00CTEUGG8?tag=shogo450e-22",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8601/2000006728601.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9780/2000006729780.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8856/2000006728856.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0462/2000006730462.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0455/2000006730455.jpg"
+  },
+  "buy": {
+   "vol": 2,
+   "kindle": "https://www.amazon.co.jp/dp/B00CTEUGHC?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F1b6210a0056a3f4e96f8366176bb1258%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060137656.html"
+  },
+  "free_ongoing": true,
+  "rating": "4.1",
+  "reviews": "11",
+  "rating_src": "booklive",
+  "rating_date": "2026-11-30",
+  "added": "2026-12-09"
+ },
+ "kB07BSZLR4X": {
+  "title_id": "kB07BSZLR4X",
+  "title": "デッドマウント・デスプレイ",
+  "store": "kindle",
+  "aliases": [
+   "デッドマウントデスプレイ",
+   "DMDP"
+  ],
+  "author": "成田良悟（原作）・藤本新太（作画）",
+  "magazine": "スクウェア・エニックス（ヤングガンガン）",
+  "period": "2017年〜（連載中）",
+  "volumes": "既刊18巻",
+  "fact": "テレビアニメ化（2023年・全2クール）・原作は『デュラララ!!』の成田良悟",
+  "hook": "異世界の死霊使いが、目覚めた先は新宿でした💀 1巻が無料",
+  "synopsis": "異世界で英雄と戦った希代の死霊使いは、現代の新宿で少年・四乃山ポルカの体に宿って目を覚まします。平穏を求める彼の前に、殺し屋や、ただの人間とは思えない力を持つ裏社会の面々が現れる、転生ノワール・ファンタジーです。",
+  "characters": [
+   [
+    "四乃山ポルカ",
+    "新宿で目覚めた少年。異世界の死霊使いが宿っている",
+    "001",
+    "img/chars/kB07BSZLR4X_f1.webp",
+    "TVアニメ「デッドマウント・デスプレイ」公式サイト"
+   ],
+   [
+    "崎宮ミサキ",
+    "ポルカを執拗に追い詰める、眼鏡の少女",
+    "002",
+    "img/chars/kB07BSZLR4X_f2.webp",
+    "TVアニメ「デッドマウント・デスプレイ」公式サイト"
+   ]
+  ],
+  "tags": [
+   "青年マンガ",
+   "転生",
+   "ダークファンタジー",
+   "アクション",
+   "アニメ化"
+  ],
+  "free_until": "2026-12-24",
+  "free_label": "1巻無料（Kindle）",
+  "free_note": "Kindleの商品ページで1巻は「期間限定無料 2026/12/24 23:59まで」、2・3巻は「2026/12/10 23:59まで」の表示（11/30確認）。",
+  "note": "採用理由：テレビアニメ化・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "user_reviews": {
+   "tags": [
+    "高い画力",
+    "ストーリーが面白い",
+    "魅力的なキャラ",
+    "絵がきれい",
+    "伏線が多い"
+   ],
+   "top": [
+    [
+     "よくある転生ものと違う",
+     "切り口が新しく、伏線が多くて考察が楽しい。画力が高く、たくさんの登場人物の描き分けも丁寧。",
+     5
+    ],
+    [
+     "出だしのつかみが抜群",
+     "試し読みで物語に引き込まれて続きを買った。かわいくきれいな絵で読みやすい。",
+     0
+    ],
+    [
+     "続きをそろえたくなる",
+     "人に借りて読み進め、待ちきれずに自分で集めると決めた異色の異世界もの。",
+     0
+    ]
+   ],
+   "source": "ebookjapan",
+   "url": "https://ebookjapan.yahoo.co.jp/books/454057/",
+   "checked": "2026-11-30"
+  },
+  "free_store_name": "Kindle",
+  "free_url": "https://www.amazon.co.jp/dp/B07BSZLR4X?tag=shogo450e-22",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1242/2000006731242.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9271/2000006929271.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9788/2000007329788.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8315/2000007928315.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8572/2000008418572.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8518/2000009088518.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4410/2000009594410.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8224/2000010548224.jpg"
+  },
+  "buy": {
+   "vol": 2,
+   "kindle": "https://www.amazon.co.jp/dp/B07K16ST89?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F568198db8b25338db14aff3e009801b0%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00162070941.html"
+  },
+  "free_ongoing": true,
+  "rating": "4.6",
+  "reviews": "52",
+  "rating_src": "booklive",
+  "rating_date": "2026-11-30",
+  "added": "2026-12-09"
  }
 }
