@@ -1,4 +1,16 @@
 {
+ "kotatsu": [
+  {
+   "model": "PKC-70S",
+   "checked": "2026-12-08",
+   "stores": []
+  },
+  {
+   "model": "EKA-680AW",
+   "checked": "2026-12-08",
+   "stores": []
+  }
+ ],
  "tv-makers": [
   {
    "model": "K-55XR70M2",
@@ -567,7 +579,7 @@
      "store": "ビックカメラ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4906274014872%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F14428904%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 8720,
+     "price": 8076,
      "title": "IZUMI｜イズミ 往復式5枚刃シェーバー ソリッドモデル ブラウン IZF-V553W-T [5枚刃]",
      "rate": 2.0,
      "from": false,
