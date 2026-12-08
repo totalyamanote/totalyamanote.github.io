@@ -1016,11 +1016,11 @@ def zozo_rank_sections():
     for g in d.get("genres", []):
         cards = "".join(
             f"<a class='card yh' href='{esc(it['url'])}' rel='sponsored nofollow noopener' target=_blank>"
-            f"<span class=gtag>ZOZOランキング{it['rank']}位</span>"
             f"<img src='{esc(it['image'])}' alt='{esc(it['brand'])}' loading=lazy>"
+            f"<span class=pts><b>ZOZOランキング{it['rank']}位</b></span>"   # .card.yh .gtag は隠れるので本文の欄に書く
             f"<span class=nm>{esc(it['brand'])} {esc(short_name(it['name'], 30))}</span>"
             f"<span class=yen>¥{it['price']:,}</span>"
-            f"<span class='go ygo'>ZOZOTOWN（Yahoo!店）で見る →</span></a>" for it in g["items"])
+            f"<span class='go ygo'>ZOZOTOWN（Yahoo!店）で見る →</span></a>" for it in g["items"][:6])
         out.append(f"<section><h2>{esc(g['cat'])}の売れ筋（ZOZOTOWN）</h2>"
                    f"<p class=meta>{esc(g.get('why', ''))}順位はZOZOTOWNのレディース{md}時点です。</p><div class=cards>{cards}</div></section>")
     return out
