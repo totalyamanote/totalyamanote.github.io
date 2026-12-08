@@ -579,6 +579,7 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
         past = [x["min_effective"] for x in h if x["date"] != today]
         results.append({
             "yahoo": ys,
+            "why": w.get("why", ""),
             "alcohol": w.get("alcohol", False),
             "name": w["name"],
             "items": top,
@@ -1001,9 +1002,33 @@ def kobo_section(api, cfg, today):
     return "".join(out)
 
 
+def zozo_rank_sections():
+    """ZOZOTOWNの公式ランキング上位（tools/zozo_rank.py が作る data/zozo_rank.json）。ファッションはZOZOTOWN最優先（2026-12-09 持ち主）。
+    順位は日々変わるので、調べて7日を過ぎたら出さない。"""
+    d = load_json(BASE / "data" / "zozo_rank.json", {})
+    try:
+        checked = datetime.strptime(d["checked"], "%Y-%m-%d")
+    except (KeyError, ValueError):
+        return []
+    if datetime.now() - checked > timedelta(days=7):
+        return []
+    esc, md, out = html.escape, f"{checked.month}/{checked.day}", []
+    for g in d.get("genres", []):
+        cards = "".join(
+            f"<a class='card yh' href='{esc(it['url'])}' rel='sponsored nofollow noopener' target=_blank>"
+            f"<span class=gtag>ZOZOランキング{it['rank']}位</span>"
+            f"<img src='{esc(it['image'])}' alt='{esc(it['brand'])}' loading=lazy>"
+            f"<span class=nm>{esc(it['brand'])} {esc(short_name(it['name'], 30))}</span>"
+            f"<span class=yen>¥{it['price']:,}</span>"
+            f"<span class='go ygo'>ZOZOTOWN（Yahoo!店）で見る →</span></a>" for it in g["items"])
+        out.append(f"<section><h2>{esc(g['cat'])}の売れ筋（ZOZOTOWN）</h2>"
+                   f"<p class=meta>{esc(g.get('why', ''))}順位はZOZOTOWNのレディース{md}時点です。</p><div class=cards>{cards}</div></section>")
+    return out
+
+
 def render_site(cfg, results, stamp, picks=None, books_html="", bottom_html="", yahoo=None):
     esc = html.escape
-    sections = []
+    sections = zozo_rank_sections()
     for r in results:
         rows = []
         for i, it in enumerate(r["items"], 1):
@@ -1030,6 +1055,7 @@ def render_site(cfg, results, stamp, picks=None, books_html="", bottom_html="", 
                 f"<span class='go ygo'>Yahoo!で見る →</span></a>")
         badge = ""
         low = ""   # 「直近30日の実質最安」の表記は不要（2026-11-24 坂田さん「意味がわからない表記」）
+        low = esc(r.get("why", ""))   # なぜ今このジャンルか（2026-12-09 持ち主「深みだしていこうな」）
         amz = ""
         if False:  # Amazonの検索結果へのリンクは出さない（同じ商品のページにつながらないため・2026-11-14）
             kw = urllib.parse.quote(r.get("amazon_keyword") or r["name"])
