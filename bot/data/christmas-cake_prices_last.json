@@ -1,5 +1,5 @@
 {
- "at": "2026/12/9 15:06",
+ "at": "2026/12/9 15:28",
  "items": {
   "letao": {
    "r": {
@@ -27,8 +27,8 @@
     "price": 4980
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 4980
    }
   },
   "tenshi": {
