@@ -1,5 +1,5 @@
 {
- "at": "2026/12/9 10:39",
+ "at": "2026/12/9 11:43",
  "items": {
   "nupse": {
    "r": {
@@ -7,8 +7,8 @@
     "price": 31999
    },
    "y": {
-    "state": "ok",
-    "price": 31999
+    "state": "error",
+    "price": null
    }
   },
   "taion": {
@@ -17,14 +17,14 @@
     "price": 22000
    },
    "y": {
-    "state": "ok",
-    "price": 22000
+    "state": "error",
+    "price": null
    }
   },
   "descente": {
    "y": {
-    "state": "ok",
-    "price": 143000
+    "state": "error",
+    "price": null
    }
   },
   "nanga": {
@@ -33,7 +33,7 @@
     "price": 49500
    },
    "y": {
-    "state": "none",
+    "state": "error",
     "price": null
    }
   },
