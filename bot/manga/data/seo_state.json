@@ -14,7 +14,7 @@
   "articles/wearable-blanket.html": "2f98df09d3da92241b3cb2d68a313e91",
   "booklive-free.html": "7b2d4587c65c806c3e8c532337d7a8c0",
   "index.html": "ea5d517e209c9fc68280bb1ab16f3cdc",
-  "manga/index.html": "4a65ba907183ee290d820b78ccb29b92",
+  "manga/index.html": "892b1cb6377098e617d06d831cdd8490",
   "manga/theme/adapted.html": "bc0fd5b176bff675af2066da8afb5221",
   "manga/theme/free-now.html": "3fc235edec04f093cd73f485e8f65f67",
   "manga/w/20206940.html": "dc133c67cee27f9698685484075ec494",
@@ -77,7 +77,7 @@
   "articles/mirrorless-makers-compare-2026.html": "85610311182dd5e6c9de4ee6b31b57c0",
   "manga/w/ebj120481.html": "f0553b411c15b0140ac2ad3f9381ab41",
   "manga/w/ebj424599.html": "08a8381f33a6f1fb5a8870309addeb6e",
-  "video/index.html": "11dff6ef32b7f5284ead4341a254f276",
+  "video/index.html": "9c8f356074310f09fe9f2b20cd593db0",
   "video/w/blue-lock.html": "7099638d3b3933b8b10f3bb8128d8e93",
   "video/w/boku-yaba.html": "cb929d94d439d6de8c8df1eabd38b29c",
   "video/w/haikyu.html": "3ded5d3dce5a64e9d9c527eee65e8d24",
@@ -160,7 +160,7 @@
   "video/w/m-0057314.html": "3e531e3f7dfd5dd5f450cb1e09d6b9b8",
   "video/w/m-0078613.html": "a464f5ec33d1a4307b0804b20cd3d87e",
   "video/w/m-0242285.html": "73311cfaf73b98bbb4e2137cd71f545c",
-  "game/index.html": "e16a846cd6ef225c7a94493e7c8e3b47",
+  "game/index.html": "758da2dbeea237e30138ee5a95afd0b1",
   "game/ps5.html": "0a11cf5a7d3225aa2ff6a577c66f8343",
   "game/switch.html": "6d2ffd9fb502a13fec19b07f5197e47a",
   "game/switch2.html": "61f00b0e11eefb0059c7e2c6e04849d2",
@@ -321,7 +321,7 @@
   "game/w/g-4976219141383.html": "b2a133bfea25be49754583ab69604ba9",
   "game/w/g-4988615217692.html": "5a4fdfb119aee59532dd57a421c48688"
  },
- "last_ping": "2026-12-09T09:54:24",
+ "last_ping": "2026-12-09T10:08:43",
  "lastmod": {
   "about.html": [
    "109689100fde569dceb4dbf52c6318b4",
@@ -556,7 +556,7 @@
    "2026-12-09"
   ],
   "game/index.html": [
-   "4d159e963051b7ea2e5369eb9ffadfa6",
+   "cca2d3aa1ba7dd40fc3111a29800741a",
    "2026-12-09"
   ],
   "game/ps5.html": [
@@ -724,7 +724,7 @@
    "2026-12-09"
   ],
   "manga/index.html": [
-   "daac14bda65380682e22c717b5c2b414",
+   "208685d944a1534ac31f6ad912faddf8",
    "2026-12-09"
   ],
   "manga/new-releases.html": [
@@ -912,7 +912,7 @@
    "2026-12-09"
   ],
   "video/index.html": [
-   "d011719defbf7ea721545dee1f79cd26",
+   "055c8f268c017570ffae56775a5f7c4c",
    "2026-12-09"
   ],
   "video/movie.html": [
