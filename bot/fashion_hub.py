@@ -464,6 +464,25 @@ def locondo_block(cfg, items):
     return (f"<h2 id=locondo>ロコンドの靴・ファッション<small>楽天市場の公式店・レビューが多い順</small></h2><div class=zg>{''.join(ztile(c) for c in items)}</div>{more}")
 
 
+def zozo_official():
+    """ZOZOTOWN公式の売れ筋ランキング（tools/zozo_rank.py が作る data/zozo_rank.json）。物販トップから移した（2026-12-09 持ち主「ファッションはファッションページに統合」）。
+    順位は日々変わるので、調べて7日を過ぎたら出さない。"""
+    try:
+        d = json.loads((BASE / "data" / "zozo_rank.json").read_text(encoding="utf-8"))
+        checked = datetime.strptime(d["checked"], "%Y-%m-%d")
+    except Exception:
+        return ""
+    if (datetime.now() - checked).days > 7:
+        return ""
+    md, out = f"{checked.month}/{checked.day}", ""
+    for i, g in enumerate(d.get("genres", [])):
+        tiles = "".join(ztile({"name": it["name"], "brand": it.get("brand", ""), "price": it["price"], "img": it["image"], "url": it["url"]}, it["rank"]) for it in g["items"][:6])
+        hid = " id=zrank" if i == 0 else ""
+        out += (f"<h2{hid}>{esc(g['cat'])}の売れ筋<small>ZOZOTOWN公式ランキング（レディース・{md}時点）</small></h2>"
+                f"<p style='font-size:12px;color:#665d55;margin:0 0 8px'>{esc(g.get('why', ''))}</p><div class=zg>{tiles}</div>")
+    return out
+
+
 def all_genres():
     """画面に出すジャンル：(名前, ページ名, 取り先)。服は楽天市場、靴・バッグ・小物は ZOZOTOWN。"""
     return [(g[0], g[1], "rakuten") for g in GENRES] + [(g[0], g[1], "zozo") for g in ZGENRES]
@@ -481,7 +500,7 @@ def build_hub(rank5, gen, yh=None, cfg=None, ys=None, loco=""):
         if sl is not None:
             items = items[sl]
         return f"<h2 id={hid}>{title}</h2>" + stores_cards_block([(lab, tag, top, items)])
-    first = f"<!--fhub-->{CSS}{SOFT}{stamp_html()}"
+    first = f"<!--fhub-->{CSS}{SOFT}{stamp_html()}{zozo_official()}"
     zz = by.get("ZOZOTOWN")
     if zz and len(zz[2]) >= 6:
         # 一番上＝ZOZOTOWNの人気商品の上位6（おすすめの中でレビューが多い順。2026-12-05）。下の段は7点目以降
@@ -606,6 +625,8 @@ def main():
         loco = m.group(0) if m else ""
     if loco and "href='#locondo'" not in t:
         t = t.replace("<a href='#fashion'>楽天ファッション</a>", "<a href='#locondo'>ロコンド</a><a href='#fashion'>楽天ファッション</a>", 1)
+    if "href='#zrank'" not in t:
+        t = t.replace("<a href='#ranking'>人気ランキング</a>", "<a href='#zrank'>売れ筋ランキング</a><a href='#ranking'>人気ランキング</a>", 1)
     blk, blk2 = build_hub(rank5, gen, yh, cfg, ys, loco)
     if "<!--fhub-->" in t:
         t = re.sub(r"<!--fhub-->.*?<!--/fhub-->", lambda m: blk, t, 1, re.S)

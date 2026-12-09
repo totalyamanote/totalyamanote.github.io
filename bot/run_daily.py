@@ -1002,33 +1002,9 @@ def kobo_section(api, cfg, today):
     return "".join(out)
 
 
-def zozo_rank_sections():
-    """ZOZOTOWNの公式ランキング上位（tools/zozo_rank.py が作る data/zozo_rank.json）。ファッションはZOZOTOWN最優先（2026-12-09 持ち主）。
-    順位は日々変わるので、調べて7日を過ぎたら出さない。"""
-    d = load_json(BASE / "data" / "zozo_rank.json", {})
-    try:
-        checked = datetime.strptime(d["checked"], "%Y-%m-%d")
-    except (KeyError, ValueError):
-        return []
-    if datetime.now() - checked > timedelta(days=7):
-        return []
-    esc, md, out = html.escape, f"{checked.month}/{checked.day}", []
-    for g in d.get("genres", []):
-        cards = "".join(
-            f"<a class='card yh' href='{esc(it['url'])}' rel='sponsored nofollow noopener' target=_blank>"
-            f"<img src='{esc(it['image'])}' alt='{esc(it['brand'])}' loading=lazy>"
-            f"<span class=pts><b>ZOZO {it['rank']}位</b></span>"   # .card.yh .gtag は隠れるので本文の欄に書く
-            f"<span class=nm>{esc(it['brand'])} {esc(short_name(it['name'], 30))}</span>"
-            f"<span class=yen>¥{it['price']:,}</span>"
-            f"<span class='go ygo'>ZOZOTOWN（Yahoo!店）で見る →</span></a>" for it in g["items"][:6])
-        out.append(f"<section><h2>{esc(g['cat'])}の売れ筋（ZOZOTOWN）</h2>"
-                   f"<p class=meta>{esc(g.get('why', ''))}順位はZOZOTOWNのレディース{md}時点です。</p><div class=cards>{cards}</div></section>")
-    return out
-
-
 def render_site(cfg, results, stamp, picks=None, books_html="", bottom_html="", yahoo=None):
     esc = html.escape
-    sections = zozo_rank_sections()
+    sections = []   # ZOZOTOWNの売れ筋はファッションページ（fashion_hub.py）へ移した（2026-12-09）
     for r in results:
         rows = []
         for i, it in enumerate(r["items"], 1):
@@ -1053,6 +1029,7 @@ def render_site(cfg, results, stamp, picks=None, books_html="", bottom_html="", 
                 f"<span class=pts>{it['point']:,}pt付与（LINEヤフー連携時）</span>"
                 f"<span class=rv>⭐{it['review_avg']}（{it['review_count']:,}件）</span>"
                 f"<span class='go ygo'>Yahoo!で見る →</span></a>")
+        rows = [x for x in rows if "card yh" not in x][:2] + [x for x in rows if "card yh" in x][:1] if any("card yh" in x for x in rows) else rows[:3]   # 欄を増やしたので1欄3点（1列）
         badge = ""
         low = ""   # 「直近30日の実質最安」の表記は不要（2026-11-24 坂田さん「意味がわからない表記」）
         low = esc(r.get("why", ""))   # なぜ今このジャンルか（2026-12-09 持ち主「深みだしていこうな」）
