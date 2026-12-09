@@ -2325,6 +2325,11 @@
    "date": "2026-11-20",
    "min_effective": 5694,
    "min_price": 5900
+  },
+  {
+   "date": "2026-12-09",
+   "min_effective": 6425,
+   "min_price": 6490
   }
  ],
  "靴下（メンズ）": [
@@ -3488,6 +3493,34 @@
    "date": "2026-12-09",
    "min_effective": 3416,
    "min_price": 3450
+  }
+ ],
+ "収納": [
+  {
+   "date": "2026-12-09",
+   "min_effective": 3168,
+   "min_price": 3520
+  }
+ ],
+ "鍋": [
+  {
+   "date": "2026-12-09",
+   "min_effective": 3485,
+   "min_price": 3520
+  }
+ ],
+ "お菓子": [
+  {
+   "date": "2026-12-09",
+   "min_effective": 3247,
+   "min_price": 3280
+  }
+ ],
+ "コーヒー": [
+  {
+   "date": "2026-12-09",
+   "min_effective": 5344,
+   "min_price": 5398
   }
  ]
 }
