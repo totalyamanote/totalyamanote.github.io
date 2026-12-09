@@ -1,5 +1,5 @@
 {
- "at": "2026/12/9 10:24",
+ "at": "2026/12/9 10:39",
  "items": {
   "lx127f": {
    "r": {
@@ -7,8 +7,8 @@
     "price": 341686
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 341686
    }
   },
   "sg110k": {
@@ -23,8 +23,8 @@
     "price": 231000
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 224100
    }
   },
   "aqua": {
@@ -33,8 +33,8 @@
     "price": 137879
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 140800
    }
   },
   "iris": {
@@ -43,8 +43,8 @@
     "price": 95800
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 125790
    }
   }
  }
