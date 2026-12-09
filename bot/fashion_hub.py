@@ -479,7 +479,7 @@ def zozo_official():
         tiles = "".join(ztile({"name": tidy(it["name"]) or it["name"], "brand": it.get("brand", ""), "price": it["price"], "img": it["image"], "url": it["url"]}, it["rank"]) for it in g["items"][:6])
         hid = " id=zrank" if i == 0 else ""
         out += (f"<h2{hid}>{esc(g['cat'])}の売れ筋<small>ZOZOTOWN公式ランキング（レディース・{md}時点）</small></h2>"
-                f"<p style='font-size:12px;color:#665d55;margin:0 0 8px'>{esc(g.get('why', ''))}</p><div class=zg>{tiles}</div>")
+                f"<div class=zg>{tiles}</div>")
     return out
 
 

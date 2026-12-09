@@ -916,7 +916,7 @@ def picks_html(picks, yahoo=None):
                 f"<span class=go>楽天で見る →</span></a>")
     cards += [yahoo_cards(yahoo, 4)]
     cards += amazon_cards(2)
-    ttl = "🔥ブラックフライデー中：ポイント倍率が高い商品（楽天・Yahoo!・Amazonの人気商品から・毎日入れ替え）" if BF_ON else "ポイント倍率が高い商品（検索が多いジャンルから・3日ごとに入れ替え）"
+    ttl = "🔥ブラックフライデー中：ポイント倍率が高い商品（楽天・Yahoo!・Amazonの人気商品から・毎日入れ替え）" if BF_ON else "ポイント倍率が高い商品（3日ごとに入れ替え）"
     return (f"<section><h2>{ttl}</h2>"
             "<div class=cards>" + "".join(cards) + "</div></section>")
 
@@ -1056,7 +1056,7 @@ def render_site(cfg, results, stamp, picks=None, books_html="", bottom_html="", 
         rows = [x for x in rows if "card yh" not in x][:2] + [x for x in rows if "card yh" in x][:1] if any("card yh" in x for x in rows) else rows[:3]   # 欄を増やしたので1欄3点（1列）
         badge = ""
         low = ""   # 「直近30日の実質最安」の表記は不要（2026-11-24 坂田さん「意味がわからない表記」）
-        low = esc(r.get("why", ""))   # なぜ今このジャンルか（2026-12-09 持ち主「深みだしていこうな」）
+        low = ""   # 検索の倍率など、選んだ理由はお客さんに見せない（2026-12-09 持ち主「消費者にとっては関係ない」）
         amz = ""
         if False:  # Amazonの検索結果へのリンクは出さない（同じ商品のページにつながらないため・2026-11-14）
             kw = urllib.parse.quote(r.get("amazon_keyword") or r["name"])
