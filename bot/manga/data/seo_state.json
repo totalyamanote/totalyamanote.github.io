@@ -77,7 +77,7 @@
   "articles/mirrorless-makers-compare-2026.html": "85610311182dd5e6c9de4ee6b31b57c0",
   "manga/w/ebj120481.html": "f0553b411c15b0140ac2ad3f9381ab41",
   "manga/w/ebj424599.html": "08a8381f33a6f1fb5a8870309addeb6e",
-  "video/index.html": "00ec26ec321db4136e43189943abe9fe",
+  "video/index.html": "11dff6ef32b7f5284ead4341a254f276",
   "video/w/blue-lock.html": "7099638d3b3933b8b10f3bb8128d8e93",
   "video/w/boku-yaba.html": "cb929d94d439d6de8c8df1eabd38b29c",
   "video/w/haikyu.html": "3ded5d3dce5a64e9d9c527eee65e8d24",
@@ -321,7 +321,7 @@
   "game/w/g-4976219141383.html": "b2a133bfea25be49754583ab69604ba9",
   "game/w/g-4988615217692.html": "5a4fdfb119aee59532dd57a421c48688"
  },
- "last_ping": "2026-12-09T09:46:22",
+ "last_ping": "2026-12-09T09:54:24",
  "lastmod": {
   "about.html": [
    "109689100fde569dceb4dbf52c6318b4",
@@ -912,7 +912,7 @@
    "2026-12-09"
   ],
   "video/index.html": [
-   "6402dc8ea0cb8f1261cd15908f24e775",
+   "d011719defbf7ea721545dee1f79cd26",
    "2026-12-09"
   ],
   "video/movie.html": [
