@@ -533,7 +533,7 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
             it["effective"] = round(it["price"] * (1 - it["point_rate"] / 100))
         items.sort(key=lambda x: -x["review_count"])   # 売れ筋（レビューの多い順）。安い順はやめた（2026-12-09）
         items_all = list(items)   # 過去に出した商品も含む全候補（6件に足りない分の補充用）
-        items = [it for it in items if not was_shown(sh, it)]
+        items = [it for it in items if w.get("allow_repeat") or not was_shown(sh, it)]   # 季節の目玉などは、紹介済みでも出してよい（2026-12-09 持ち主）
         # 重複を除く：同じ商品（色違い・出品違い）は一番安い1件だけ、ほかの項目に出た商品も除く
         top, keys = [], set()
         for it in items:
@@ -576,7 +576,7 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
                             continue
                         seen_y.add(y["item_code"])
                         if (y["review_count"] >= w.get("min_rev", MIN_REV) and relevant(y, w) and not OLD_NG.search(short_name(y["name"], 80)) and not ELEC_NG.search(y["name"])
-                                and not any(n in y["name"] for n in ng) and not was_shown(sh, y)):
+                                and not any(n in y["name"] for n in ng) and (w.get("allow_repeat") or not was_shown(sh, y))):
                             cand.append(y)
                 cand.sort(key=lambda y: -y["review_count"])
                 ykeys = set()
