@@ -2328,8 +2328,8 @@
   },
   {
    "date": "2026-12-09",
-   "min_effective": 6425,
-   "min_price": 6490
+   "min_effective": 5881,
+   "min_price": 5940
   }
  ],
  "靴下（メンズ）": [
@@ -3449,8 +3449,8 @@
  "福袋": [
   {
    "date": "2026-12-09",
-   "min_effective": 3445,
-   "min_price": 3480
+   "min_effective": 3528,
+   "min_price": 3600
   }
  ],
  "お歳暮": [
@@ -3463,7 +3463,7 @@
  "クリスマスケーキ": [
   {
    "date": "2026-12-09",
-   "min_effective": 3643,
+   "min_effective": 3438,
    "min_price": 3680
   }
  ],
@@ -3484,8 +3484,8 @@
  "シャンプー": [
   {
    "date": "2026-12-09",
-   "min_effective": 3643,
-   "min_price": 3680
+   "min_effective": 3093,
+   "min_price": 3124
   }
  ],
  "美容液": [
@@ -3512,15 +3512,15 @@
  "お菓子": [
   {
    "date": "2026-12-09",
-   "min_effective": 3247,
-   "min_price": 3280
+   "min_effective": 3451,
+   "min_price": 3486
   }
  ],
  "コーヒー": [
   {
    "date": "2026-12-09",
-   "min_effective": 5344,
-   "min_price": 5398
+   "min_effective": 5534,
+   "min_price": 5590
   }
  ]
 }

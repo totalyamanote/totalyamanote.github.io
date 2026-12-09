@@ -1,10 +1,10 @@
 {
- "at": "2026/12/9 18:04",
+ "at": "2026/12/9 23:05",
  "items": {
   "nb530": {
    "r": {
-    "state": "none",
-    "price": null
+    "state": "ok",
+    "price": 12980
    },
    "y": {
     "state": "error",
