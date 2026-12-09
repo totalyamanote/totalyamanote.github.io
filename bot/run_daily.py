@@ -511,7 +511,7 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
                                         sort=w.get("sort", "+itemPrice"), genre_id=w.get("genre_id"))
             items += [it for it in batch
                       if not any(n in it["name"] for n in ng)
-                      and it["review_count"] >= MIN_REV
+                      and it["review_count"] >= w.get("min_rev", MIN_REV)
                       and MIN_PRICE <= it["price"] <= MAX_PRICE
                       and relevant(it, w) and not OLD_NG.search(short_name(it["name"], 80)) and not ELEC_NG.search(it["name"])]   # 項目名と関係ない商品は出さない
             if len({it.get("shop") for it in items}) >= 6 or len(batch) < 30:   # 同じショップばかりだと重複除外で足りなくなるので、6ショップそろうまで見る
@@ -527,7 +527,7 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
                   and MIN_PRICE <= it["price"] <= MAX_PRICE
                   and relevant(it, w) and not ELEC_NG.search(it["name"])
                   and not any(n in it["name"] for n in ng)
-                  and it["review_count"] >= MIN_REV]
+                  and it["review_count"] >= w.get("min_rev", MIN_REV)]
         for it in items:
             # 実質価格＝価格−獲得ポイント（通常1倍=1%として計算）
             it["effective"] = round(it["price"] * (1 - it["point_rate"] / 100))
@@ -575,7 +575,7 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
                         if y["item_code"] in seen_y:
                             continue
                         seen_y.add(y["item_code"])
-                        if (y["review_count"] >= MIN_REV and relevant(y, w) and not OLD_NG.search(short_name(y["name"], 80)) and not ELEC_NG.search(y["name"])
+                        if (y["review_count"] >= w.get("min_rev", MIN_REV) and relevant(y, w) and not OLD_NG.search(short_name(y["name"], 80)) and not ELEC_NG.search(y["name"])
                                 and not any(n in y["name"] for n in ng) and not was_shown(sh, y)):
                             cand.append(y)
                 cand.sort(key=lambda y: -y["review_count"])
@@ -867,7 +867,7 @@ def yahoo_cards(yahoo, n=4):
         try:
             _w = WATCH.get(q, {})
             cand = [y for y in yahoo.search(q, MIN_PRICE, MAX_PRICE, results=50, sort="-score")
-                    if y["review_count"] >= MIN_REV and not OLD_NG.search(short_name(y["name"], 80)) and not ELEC_NG.search(y["name"])
+                    if y["review_count"] >= _w.get("min_rev", MIN_REV) and not OLD_NG.search(short_name(y["name"], 80)) and not ELEC_NG.search(y["name"])
                     and not any(n in y["name"] for n in _w.get("ng_words", [])) and (relevant(y, _w) if _w else True)]
         except Exception as e:
             print(f"   ⚠ Yahoo検索に失敗（{q}）: {e}", file=sys.stderr)
