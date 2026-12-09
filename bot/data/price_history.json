@@ -3449,8 +3449,8 @@
  "福袋": [
   {
    "date": "2026-12-09",
-   "min_effective": 3528,
-   "min_price": 3600
+   "min_effective": 3445,
+   "min_price": 3480
   }
  ],
  "お歳暮": [
@@ -3499,7 +3499,7 @@
   {
    "date": "2026-12-09",
    "min_effective": 3168,
-   "min_price": 3520
+   "min_price": 3366
   }
  ],
  "鍋": [
