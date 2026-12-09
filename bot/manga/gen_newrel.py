@@ -366,8 +366,11 @@ def buttons(e):
     同じ巻のページを確認できたストアはそのページへ。まだ無いストアは「シリーズ」と表示して、シリーズ名の検索ページへ。"""
     kobo_s, ebj_s = series_links(e)
     day = (f"<small>{int(e['kobo_date'][5:7])}/{int(e['kobo_date'][8:])}配信</small>" if e.get("kobo") and e.get("kobo_date") and e["kobo_date"] != e["date"] else "")
-    out = ""
-    for cls, name, direct, series, extra in (("a", "Kindle", e.get("kindle"), kindle_search(e), ""), ("e", "ebookjapan", e.get("ebj"), ebj_s, ""),
+    # Amazon（Kindle）を大きな主ボタンにし、ほかの2店は控えめに（2026-12-09 持ち主「みんなAmazonで買ってる、その心理を突いて」）
+    out = (f"<a class='nbtn a' href='{esc(e.get('kindle') or kindle_search(e))}' rel='sponsored nofollow noopener' target=_blank "
+           f"aria-label='{esc(e['title'])}をAmazon（Kindle）で{'読む' if e.get('kindle') else '探す'}'>"
+           + ("Amazonで読む<small>Kindle版</small>" if e.get("kindle") else "Amazonで探す<small>Kindle版</small>") + "</a>")
+    for cls, name, direct, series, extra in (("e", "ebookjapan", e.get("ebj"), ebj_s, ""),
                                              ("k", "楽天Kobo", e.get("kobo"), kobo_s, day)):
         label = f"{esc(e['title'])}を{name}で見る" if direct else f"{esc(series_kw(e['title']))}を{name}で探す（シリーズ）"
         out += (f"<a class='nbtn {cls}' href='{esc(direct or series)}' rel='sponsored nofollow noopener' target=_blank aria-label='{label}'>"
@@ -379,16 +382,16 @@ def card(e, today):
     d = datetime.date.fromisoformat(e["date"])
     left = (d - today).days
     tag = ("<b class=nd>今日発売</b>" if left == 0 else (f"<b class=nd>あと{left}日</b>" if left > 0 else f"<span class=nd2>{-left}日前に発売</span>"))
-    eu = e.get('kindle') or e.get('ebj') or e.get('kobo')
+    eu = e.get('kindle') or kindle_search(e)   # 表紙と題名もAmazonへ
     img = f"<img src='{esc(e['img'])}' alt='{esc(e['title'])}の表紙' loading=lazy width=120 height=170>"
     return ((f"<div class=ncard id=n{e.get('isbn', '')}><a href='{esc(eu)}' rel='sponsored nofollow noopener' target=_blank class=nimg>{img}</a>" if eu else f"<div class=ncard id=n{e.get('isbn', '')}><span class=nimg>{img}</span>")
             + f"<span class=ndate>{d.month}/{d.day}（{WD[d.weekday()]}）{'頃' if e['approx'] else ''} {tag}</span>"
             + (f"<a class=nt href='{esc(eu)}' rel='sponsored nofollow noopener' target=_blank>{esc(e['title'])}</a>" if eu else f"<b class=nt>{esc(e['title'])}</b>")
             + ((lambda r: f"<span class=nr><b>★{r[0]}</b>（{int(str(r[1]).replace(',', '')):,}件）</span>" if r else "")(rating_of(e)))
             + f"<span class=na>{esc(e['author'])}｜{esc(e['publisher'])}</span>"
-            # 値段の表示はKindleを優先（2026-11-14 坂田さん指定）。Kindleの値段が分からないときだけ楽天Kobo
+            # 値段はKindle版。分からないときは紙の本の定価（楽天Koboの値段は出さない・2026-12-09 持ち主）
             + (f"<span class=np>¥{e['kindle_price']:,}（Kindle）</span>" if e.get('kindle_price') and e.get('kindle')
-               else (f"<span class=np>¥{e['kobo_price']:,}（楽天Kobo）</span>" if e.get('kobo_price') else (f"<span class=np>¥{e['price']:,}（紙の本・税込）</span>" if e.get('price') else "")))
+               else (f"<span class=np>¥{e['price']:,}（紙の本・税込）</span>" if e.get('price') else ""))
             + "<div class=nbtns>" + buttons(e)
             + ("" if e.get("kobo") or e.get("kindle") or e.get("ebj") else "<span class=nwait>この巻の電子版は配信準備中。「シリーズ」から前の巻を読めます</span>")
             + "</div></div>")
@@ -402,7 +405,7 @@ OPEN_JS = ("<script>(function(){function o(){var e=location.hash&&document.getEl
 CSS = (".nfold{margin:6px 0}.nfold>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:800;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card,#fff)}"
        ".nfold>summary::-webkit-details-marker{display:none}.nfold>summary::after{content:'＋';margin-left:auto;font-size:18px}.nfold[open]>summary::after{content:'－'}.nfold>summary small{font-weight:400;font-size:12px;color:var(--mut)}.nfold>.ngrid{margin:10px 0 14px}"
        ".ntext{list-style:none;margin:8px 0 22px;padding:0}.ntext li{display:grid;grid-template-columns:78px minmax(0,1fr);gap:0 8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.5}"
-       ".ntb{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:6px}.ntb .nbtn{font-size:12px;justify-content:center}.ntb .nbtn small{font-size:10px}"
+       ".ntb{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:6px}.ntb .nbtn{font-size:12px;justify-content:center}.ntb .nbtn small{font-size:10px}"
        ".ntext li b{grid-row:span 2;font-size:12px}.ntext li>a{font-weight:700;color:inherit!important;overflow-wrap:anywhere}.ntext li span{font-size:11px;color:var(--mut)}"
        ".ngrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:10px 0 22px}"
        ".ncard{display:flex;flex-direction:column;gap:4px;background:var(--card,#fff);border:1px solid var(--line);border-radius:12px;padding:8px}"
@@ -411,7 +414,7 @@ CSS = (".nfold{margin:6px 0}.nfold>summary{cursor:pointer;list-style:none;displa
        ".nt{font-size:13px;line-height:1.35;font-weight:800;color:inherit!important;text-decoration:none}a.nt:hover{text-decoration:underline}.na,.np{font-size:12px;color:var(--mut)}"
        ".nr{font-size:12px;font-weight:700;color:var(--mut)}.nr b{color:#b45309}.nr small{display:block;font-weight:400;font-size:10px}.nbtns{margin-top:auto;display:flex;flex-direction:column;gap:4px}"
        ".nbtn{display:flex;flex-direction:column;align-items:center;text-align:center;color:#fff!important;font-weight:900;font-size:13px;border-radius:8px;padding:7px 6px;white-space:normal;word-break:break-word;text-decoration:none;line-height:1.2;box-shadow:0 2px 0 rgba(0,0,0,.2)}"
-       ".nbtn small{font-size:11px;font-weight:700;opacity:.95}.nbtn.r{background:#bf0000}.nbtn.k{background:#bf0000}.nbtn.e{background:#d4002a}.nbtn.off{background:#e7e5e4;color:#5f5f5f!important;box-shadow:none;font-weight:700}.nbtn.y{background:#d4002a}.nbtn.a{background:#ff9900;color:#111!important}.nwait{grid-column:1/-1;text-align:center;font-size:11px;color:var(--mut);background:#f5f5f4;border-radius:8px;padding:6px}")
+       ".nbtn small{font-size:11px;font-weight:700;opacity:.95}.nbtn.r{background:#bf0000}.nbtn.k{background:#bf0000}.nbtn.e{background:#d4002a}.nbtn.off{background:#e7e5e4;color:#5f5f5f!important;box-shadow:none;font-weight:700}.nbtn.y{background:#d4002a}.nbtn.a{background:#ff9900;color:#111!important;font-size:15px;padding:11px 6px;grid-column:1/-1}.nbtns .nbtn.e,.nbtns .nbtn.k,.ntb .nbtn.e,.ntb .nbtn.k{background:var(--card,#fff);color:var(--mut)!important;border:1px solid var(--line);box-shadow:none;font-weight:700;font-size:11px;padding:4px 6px}.nwait{grid-column:1/-1;text-align:center;font-size:11px;color:var(--mut);background:#f5f5f4;border-radius:8px;padding:6px}")
 
 
 def build():
@@ -439,7 +442,7 @@ def build():
     top = sorted(soon_c or past, key=lambda e: e["rank"])[:3]
     _clean = lambda t: re.sub(r"【.*?】|\[.*?\]", "", t).strip()
     tops = "・".join(_clean(e["title"]) + f"（{int(e['date'][5:7])}/{int(e['date'][8:])}）" for e in top)
-    desc = f"{tops}など、今週発売の人気マンガの新刊{len(soon)}冊（売れ筋と話題作・3巻以上）を一覧に。楽天Kobo・Kindleの電子書籍版へのリンクつき。定期更新。"
+    desc = f"{tops}など、今週発売の人気マンガの新刊{len(soon)}冊（売れ筋と話題作・3巻以上）を一覧に。Kindle（Amazon）などの電子書籍版へのリンクつき。定期更新。"
     body = (f"<div style='margin:10px 0 14px'><h1 style='font-size:18px;font-weight:700;margin:0 0 4px'>マンガ新刊の発売日カレンダー</h1>"
             f"<p style='font-size:13px;color:#5f5f5f;margin:0'>楽天ブックスの売れ筋（上位600位まで）と、アニメ化・ドラマ化などの話題作の新刊（3巻以上）のうち、発売日の前後1週間のものを発売日順に並べています（{today.strftime('%Y/%m/%d')}時点・定期更新）。</p></div>"
             f"<style>{CSS}</style>"
