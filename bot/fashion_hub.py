@@ -476,7 +476,7 @@ def zozo_official():
         return ""
     md, out = f"{checked.month}/{checked.day}", ""
     for i, g in enumerate(d.get("genres", [])):
-        tiles = "".join(ztile({"name": it["name"], "brand": it.get("brand", ""), "price": it["price"], "img": it["image"], "url": it["url"]}, it["rank"]) for it in g["items"][:6])
+        tiles = "".join(ztile({"name": tidy(it["name"]) or it["name"], "brand": it.get("brand", ""), "price": it["price"], "img": it["image"], "url": it["url"]}, it["rank"]) for it in g["items"][:6])
         hid = " id=zrank" if i == 0 else ""
         out += (f"<h2{hid}>{esc(g['cat'])}の売れ筋<small>ZOZOTOWN公式ランキング（レディース・{md}時点）</small></h2>"
                 f"<p style='font-size:12px;color:#665d55;margin:0 0 8px'>{esc(g.get('why', ''))}</p><div class=zg>{tiles}</div>")
@@ -485,7 +485,12 @@ def zozo_official():
 
 def all_genres():
     """画面に出すジャンル：(名前, ページ名, 取り先)。服は楽天市場、靴・バッグ・小物は ZOZOTOWN。"""
-    return [(g[0], g[1], "rakuten") for g in GENRES] + [(g[0], g[1], "zozo") for g in ZGENRES]
+    out = [(g[0], g[1], "rakuten") for g in GENRES] + [(g[0], g[1], "zozo") for g in ZGENRES]
+    try:   # 検索の多いジャンルから並べる（data/fashion_trend.json・2026-12-09 持ち主「掲載する商品はGoogleトレンドが前提」）
+        v = json.loads((BASE / "data" / "fashion_trend.json").read_text(encoding="utf-8"))["values"]
+    except Exception:
+        return out
+    return sorted(out, key=lambda g: -v.get(g[1], 0))
 
 
 def build_hub(rank5, gen, yh=None, cfg=None, ys=None, loco=""):

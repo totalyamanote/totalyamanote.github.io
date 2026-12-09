@@ -391,6 +391,28 @@ def fresh_picks(api, cfg, posts, sh, per_genre=2):
     ランキングを上から見て、足りなければポイントアップ中の商品検索（pointRateFlag=1）で補う。
     ランキングの倍率は古いことがあるので、選んだ商品は検索APIで倍率を取り直して確かめる。"""
     out, heads = [], set()   # heads：商品名の最初の語（同じ商品の別ショップ出品を、ジャンルをまたいで1つにする）
+    if cfg.get("picks_from_watchlist"):   # ポイントの欄も、検索が多いジャンル（watchlist）の中から選ぶ（2026-12-09 持ち主「掲載する商品はGoogleトレンドが前提」）
+        for w in cfg["watchlist"]:
+            cands = []
+            for page in (1, 2, 3):
+                try:
+                    pool = api.search_cheapest(w["keyword"], MIN_PRICE, MAX_PRICE, page=page, sort="-reviewCount", point_only=True)
+                except RuntimeError:
+                    break
+                cands += [it for it in pool
+                          if MIN_PRICE <= it["price"] <= MAX_PRICE and it["review_count"] >= MIN_REV and it.get("point_rate", 1) >= PICK_MIN_RATE
+                          and relevant(it, w) and not any(n in it["name"] for n in w.get("ng_words", []))
+                          and not PICK_JUNK.search(it["name"]) and not OLD_NG.search(short_name(it["name"], 80)) and not ELEC_NG.search(it["name"])
+                          and not was_shown(sh, it)]
+                if len(cands) >= 3 or len(pool) < 30:
+                    break
+            for it in cands:
+                head = (short_name(it["name"], 80).split() or [""])[0]
+                if (len(head) >= 4 and head in heads) or is_dup(it, out):
+                    continue
+                heads.add(head); out.append({"genre": w["name"], "_head": head, **it})
+                break
+        return out
     gw = genre_weights()
     for g in cfg["ranking_genres"]:
         cands, keys = [], set()
@@ -894,7 +916,7 @@ def picks_html(picks, yahoo=None):
                 f"<span class=go>楽天で見る →</span></a>")
     cards += [yahoo_cards(yahoo, 4)]
     cards += amazon_cards(2)
-    ttl = "🔥ブラックフライデー中：ポイント倍率が高い商品（楽天・Yahoo!・Amazonの人気商品から・毎日入れ替え）" if BF_ON else "ポイント倍率が高い商品（楽天・Yahoo!・Amazonの人気商品から・3日ごとに入れ替え）"
+    ttl = "🔥ブラックフライデー中：ポイント倍率が高い商品（楽天・Yahoo!・Amazonの人気商品から・毎日入れ替え）" if BF_ON else "ポイント倍率が高い商品（検索が多いジャンルから・3日ごとに入れ替え）"
     return (f"<section><h2>{ttl}</h2>"
             "<div class=cards>" + "".join(cards) + "</div></section>")
 
@@ -1004,6 +1026,8 @@ def kobo_section(api, cfg, today):
 
 def render_site(cfg, results, stamp, picks=None, books_html="", bottom_html="", yahoo=None):
     esc = html.escape
+    if cfg.get("picks_from_watchlist"):   # ポイントの欄のYahoo!も、同じ「検索が多いジャンル」から（2026-12-09）
+        YH_QUERIES[:] = [w["name"] for w in cfg["watchlist"]]
     sections = []   # ZOZOTOWNの売れ筋はファッションページ（fashion_hub.py）へ移した（2026-12-09）
     for r in results:
         rows = []
