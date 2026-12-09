@@ -3364,8 +3364,8 @@
   },
   {
    "date": "2026-12-09",
-   "min_effective": 9682,
-   "min_price": 9780
+   "min_effective": 11250,
+   "min_price": 12500
   }
  ],
  "米（新米）": [
@@ -3427,15 +3427,29 @@
  "クリスマスプレゼント": [
   {
    "date": "2026-12-09",
-   "min_effective": 3762,
-   "min_price": 3800
+   "min_effective": 4675,
+   "min_price": 5500
   }
  ],
  "福袋": [
   {
    "date": "2026-12-09",
-   "min_effective": 3528,
-   "min_price": 3600
+   "min_effective": 3445,
+   "min_price": 3480
+  }
+ ],
+ "お歳暮": [
+  {
+   "date": "2026-12-09",
+   "min_effective": 2700,
+   "min_price": 3000
+  }
+ ],
+ "クリスマスケーキ": [
+  {
+   "date": "2026-12-09",
+   "min_effective": 3445,
+   "min_price": 3480
   }
  ]
 }
