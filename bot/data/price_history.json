@@ -3484,8 +3484,8 @@
  "シャンプー": [
   {
    "date": "2026-12-09",
-   "min_effective": 3093,
-   "min_price": 3124
+   "min_effective": 3168,
+   "min_price": 3520
   }
  ],
  "美容液": [
@@ -3499,7 +3499,7 @@
   {
    "date": "2026-12-09",
    "min_effective": 3168,
-   "min_price": 3366
+   "min_price": 3520
   }
  ],
  "鍋": [
@@ -3519,8 +3519,8 @@
  "コーヒー": [
   {
    "date": "2026-12-09",
-   "min_effective": 5534,
-   "min_price": 5590
+   "min_effective": 4118,
+   "min_price": 4160
   }
  ]
 }
