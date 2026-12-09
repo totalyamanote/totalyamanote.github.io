@@ -1,5 +1,5 @@
 {
- "at": "2026/12/9 12:01",
+ "at": "2026/12/9 12:51",
  "items": {
   "lx127f": {
    "r": {
@@ -29,8 +29,8 @@
   },
   "aqua": {
    "r": {
-    "state": "none",
-    "price": null
+    "state": "ok",
+    "price": 142797
    },
    "y": {
     "state": "error",
