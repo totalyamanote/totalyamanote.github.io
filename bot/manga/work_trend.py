@@ -27,4 +27,4 @@ def why_html(e):
 
 def note():
     d = datetime.date.fromisoformat(json.loads(_P.read_text(encoding="utf-8"))["checked"])
-    return f"<p class=note style='font-size:12px;margin:0 0 4px'>Googleの検索の増え方と発売・放送の予定から選んでいます（{d.month}/{d.day}時点。「◯倍」は直近1週間の検索を、その前の2週間と比べた数字）。</p>"
+    return f"<p class=note style='font-size:12px;margin:0 0 4px'>直近1か月のGoogleの検索の多さと増え方、発売・放送の予定から選んでいます（{d.month}/{d.day}時点。「◯倍」は直近1か月の検索を、その前の1か月と比べた数字）。</p>"

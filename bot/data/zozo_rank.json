@@ -3,7 +3,7 @@
  "genres": [
   {
    "cat": "バッグ",
-   "why": "「バッグ」の検索は今とても多く、前の2週間より増えています（Googleトレンド・12/9調べ）。",
+   "why": "「バッグ」は直近2週間の検索がとても多い言葉です（Googleトレンド・12/9調べ）。",
    "items": [
     {
      "rank": 1,
@@ -62,8 +62,68 @@
    ]
   },
   {
+   "cat": "コート",
+   "why": "「コート」も直近2週間の検索が多い言葉です（Googleトレンド・12/9調べ）。",
+   "items": [
+    {
+     "rank": 1,
+     "brand": "classicalelf",
+     "name": "【26AW新色登場♪】かわいさも、大人っぽさも叶える。着こなし自在の2way仕様が嬉しい♪ミドル丈アレンジコート",
+     "price": 6999,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F92451528.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_92451528",
+     "code": "yahoo:zozo_92451528"
+    },
+    {
+     "rank": 2,
+     "brand": "RAY CASSIN",
+     "name": "ウールライクトレンチコート（2WAYカラー / ショート丈）",
+     "price": 14300,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F110968720.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_110968720",
+     "code": "yahoo:zozo_110968720"
+    },
+    {
+     "rank": 3,
+     "brand": "FOLLOWIN",
+     "name": "【お気に入り登録者89,000人突破！】【新色追加/動画あり/FLW MADE/ファー取り外し可能/UNISEX】2WAYファー フードジャケット",
+     "price": 6270,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F98696678.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_98696678",
+     "code": "yahoo:zozo_98696678"
+    },
+    {
+     "rank": 4,
+     "brand": "FTW",
+     "name": "COMPACT P COAT",
+     "price": 12980,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F98520690.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_98520690",
+     "code": "yahoo:zozo_98520690"
+    },
+    {
+     "rank": 6,
+     "brand": "WHO'S WHO gallery",
+     "name": "【セットアップ可能/サイズ展開あり】2WAYナポレオンファーブルゾン",
+     "price": 16830,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F108884187.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_108884187",
+     "code": "yahoo:zozo_108884187"
+    },
+    {
+     "rank": 9,
+     "brand": "moment+",
+     "name": "【累計販売枚数10万枚突破！】ニットメルトンサイドスリットロングチェスターコート",
+     "price": 5999,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F52919268.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_52919268",
+     "code": "yahoo:zozo_52919268"
+    }
+   ]
+  },
+  {
    "cat": "財布",
-   "why": "「財布」の検索は、前の2週間の1.2倍に増えています（Googleトレンド・12/9調べ）。",
+   "why": "「財布」の検索は、直近2週間が前の2週間の1.2倍です（Googleトレンド・12/9調べ）。",
    "items": [
     {
      "rank": 2,
@@ -122,71 +182,80 @@
    ]
   },
   {
-   "cat": "コート",
-   "why": "「コート」は検索が多い言葉です（Googleトレンド・12/9調べ）。",
+   "cat": "アクセサリー",
+   "why": "「ネックレス」の検索は、直近2週間が前の2週間の1.1倍です（Googleトレンド・12/9調べ）。",
    "items": [
     {
      "rank": 1,
-     "brand": "classicalelf",
-     "name": "【26AW新色登場♪】かわいさも、大人っぽさも叶える。着こなし自在の2way仕様が嬉しい♪ミドル丈アレンジコート",
-     "price": 6999,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F92451528.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_92451528",
-     "code": "yahoo:zozo_92451528"
+     "brand": "muku",
+     "name": "NC/CRESCENT MOON",
+     "price": 3300,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F96594470.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_96594470",
+     "code": "yahoo:zozo_96594470"
     },
     {
      "rank": 2,
-     "brand": "RAY CASSIN",
-     "name": "ウールライクトレンチコート（2WAYカラー / ショート丈）",
-     "price": 14300,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F110968720.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_110968720",
-     "code": "yahoo:zozo_110968720"
+     "brand": "SWAROVSKI",
+     "name": "【公式】【スワロフスキー】Constella ペンダント, クリスタル・パール, ラウンドカット, ホワイト, ローズゴールドトーン・プレーティング",
+     "price": 23650,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F94842862.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_94842862",
+     "code": "yahoo:zozo_94842862"
     },
     {
      "rank": 3,
-     "brand": "FOLLOWIN",
-     "name": "【お気に入り登録者89,000人突破！】【新色追加/動画あり/FLW MADE/ファー取り外し可能/UNISEX】2WAYファー フードジャケット",
-     "price": 6270,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F98696678.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_98696678",
-     "code": "yahoo:zozo_98696678"
+     "brand": "ete",
+     "name": "【ZOZOTOWN限定】ペタルチェーン ブレスレット",
+     "price": 6600,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F78541502.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_78541502",
+     "code": "yahoo:zozo_78541502"
     },
     {
      "rank": 4,
-     "brand": "FTW",
-     "name": "COMPACT P COAT",
-     "price": 12980,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F98520690.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_98520690",
-     "code": "yahoo:zozo_98520690"
+     "brand": "MARY QUANT",
+     "name": "ハーフストーンデイジー ネックレス",
+     "price": 2970,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F33560388.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_33560388",
+     "code": "yahoo:zozo_33560388"
     },
     {
      "rank": 5,
-     "brand": "moment+",
-     "name": "【累計販売枚数2万枚突破！】2WAYカラーアレンジミドル丈トレンチコート",
-     "price": 6990,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F66363375.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_66363375",
-     "code": "yahoo:zozo_66363375"
+     "brand": "ete",
+     "name": "[ONLINE Limited] クレセントムーン リング",
+     "price": 8800,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F85075063.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_85075063",
+     "code": "yahoo:zozo_85075063"
     },
     {
      "rank": 6,
-     "brand": "WHO'S WHO gallery",
-     "name": "【セットアップ可能/サイズ展開あり】2WAYナポレオンファーブルゾン",
-     "price": 16830,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F108884187.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_108884187",
-     "code": "yahoo:zozo_108884187"
+     "brand": "ete",
+     "name": "[レイヤード] ダイヤモンド ネックレス",
+     "price": 16500,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F83236481.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_83236481",
+     "code": "yahoo:zozo_83236481"
+    },
+    {
+     "rank": 7,
+     "brand": "SWAROVSKI",
+     "name": "【公式】【スワロフスキー】Matrix Vittore リング, ラウンドカット, ホワイト, シルバー系仕上げ",
+     "price": 16500,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F92016329.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_92016329",
+     "code": "yahoo:zozo_92016329"
     },
     {
      "rank": 9,
-     "brand": "moment+",
-     "name": "【累計販売枚数10万枚突破！】ニットメルトンサイドスリットロングチェスターコート",
-     "price": 5999,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F52919268.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_52919268",
-     "code": "yahoo:zozo_52919268"
+     "brand": "Pandora",
+     "name": "スプリット ソリティア シルバー リング",
+     "price": 5500,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F108722629.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_108722629",
+     "code": "yahoo:zozo_108722629"
     }
    ]
   }
