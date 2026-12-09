@@ -138,8 +138,8 @@
   },
   {
    "date": "2026-12-09",
-   "min_effective": 3208,
-   "min_price": 3240
+   "min_effective": 3910,
+   "min_price": 3950
   }
  ],
  "日焼け止め": [
@@ -1295,8 +1295,8 @@
   },
   {
    "date": "2026-12-09",
-   "min_effective": 4534,
-   "min_price": 4580
+   "min_effective": 3152,
+   "min_price": 3184
   }
  ],
  "シャンプー 詰め替え": [
@@ -3374,8 +3374,8 @@
   },
   {
    "date": "2026-12-09",
-   "min_effective": 11870,
-   "min_price": 11990
+   "min_effective": 11250,
+   "min_price": 12500
   }
  ],
  "米（新米）": [
@@ -3451,8 +3451,8 @@
  "お歳暮": [
   {
    "date": "2026-12-09",
-   "min_effective": 3204,
-   "min_price": 3560
+   "min_effective": 2700,
+   "min_price": 3000
   }
  ],
  "クリスマスケーキ": [
@@ -3472,15 +3472,15 @@
  "フライパン": [
   {
    "date": "2026-12-09",
-   "min_effective": 2864,
-   "min_price": 3080
+   "min_effective": 4950,
+   "min_price": 5500
   }
  ],
  "シャンプー": [
   {
    "date": "2026-12-09",
-   "min_effective": 3643,
-   "min_price": 3680
+   "min_effective": 3093,
+   "min_price": 3124
   }
  ],
  "美容液": [
