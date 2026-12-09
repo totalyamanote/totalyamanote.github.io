@@ -850,6 +850,7 @@ def articles_html():
 YH_QUERIES = ["プロテイン", "化粧水", "シャンプー", "洗顔フォーム", "コーヒー", "日焼け止め", "サプリメント", "洗濯洗剤", "ボディソープ", "ミネラルウォーター"]
 
 
+CFG_PICKS_WL = False
 WATCH = {}   # ジャンル名 → watchlistの項目（Yahoo!の商品にも同じ除外の言葉をかける）
 
 
@@ -920,7 +921,8 @@ def picks_html(picks, yahoo=None):
                 f"<span class=rv>⭐{it['review_avg']}（{it['review_count']:,}件）</span>"
                 f"<span class=go>楽天で見る →</span></a>")
     cards += [yahoo_cards(yahoo, 4)]
-    cards += amazon_cards(2)
+    if not CFG_PICKS_WL:   # 検索の多いジャンルから選ぶときは、ジャンルと関係ないAmazonの2点は出さない（2026-12-09）
+        cards += amazon_cards(2)
     ttl = "🔥ブラックフライデー中：ポイント倍率が高い商品（楽天・Yahoo!・Amazonの人気商品から・毎日入れ替え）" if BF_ON else "ポイント倍率が高い商品（3日ごとに入れ替え）"
     return (f"<section><h2>{ttl}</h2>"
             "<div class=cards>" + "".join(cards) + "</div></section>")
@@ -1034,6 +1036,8 @@ def render_site(cfg, results, stamp, picks=None, books_html="", bottom_html="", 
     if cfg.get("picks_from_watchlist"):   # ポイントの欄のYahoo!も、同じ「検索が多いジャンル」から（2026-12-09）
         YH_QUERIES[:] = [w["name"] for w in cfg["watchlist"]]
         WATCH.update({w["name"]: w for w in cfg["watchlist"]})
+        global CFG_PICKS_WL
+        CFG_PICKS_WL = True
     sections = []   # ZOZOTOWNの売れ筋はファッションページ（fashion_hub.py）へ移した（2026-12-09）
     for r in results:
         rows = []
