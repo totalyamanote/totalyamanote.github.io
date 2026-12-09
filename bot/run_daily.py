@@ -850,6 +850,9 @@ def articles_html():
 YH_QUERIES = ["プロテイン", "化粧水", "シャンプー", "洗顔フォーム", "コーヒー", "日焼け止め", "サプリメント", "洗濯洗剤", "ボディソープ", "ミネラルウォーター"]
 
 
+WATCH = {}   # ジャンル名 → watchlistの項目（Yahoo!の商品にも同じ除外の言葉をかける）
+
+
 def yahoo_cards(yahoo, n=4):
     """トップ「ポイント倍率が高い商品」にも、Yahoo!ショッピングの人気商品を混ぜる（2026-11-24 坂田さん「各項目Yahooも載せて・楽天に偏ってる」）。
     毎日キーワードを回し、レビュー100件以上・1,980〜9,800円・付与ポイントの率が高い順。1店舗1件。"""
@@ -861,8 +864,10 @@ def yahoo_cards(yahoo, n=4):
     out, shops, names = "", set(), []
     for q in qs:
         try:
+            _w = WATCH.get(q, {})
             cand = [y for y in yahoo.search(q, MIN_PRICE, MAX_PRICE, results=50, sort="-score")
-                    if y["review_count"] >= MIN_REV and not OLD_NG.search(short_name(y["name"], 80)) and not ELEC_NG.search(y["name"])]
+                    if y["review_count"] >= MIN_REV and not OLD_NG.search(short_name(y["name"], 80)) and not ELEC_NG.search(y["name"])
+                    and not any(n in y["name"] for n in _w.get("ng_words", [])) and (relevant(y, _w) if _w else True)]
         except Exception as e:
             print(f"   ⚠ Yahoo検索に失敗（{q}）: {e}", file=sys.stderr)
             continue
@@ -1028,6 +1033,7 @@ def render_site(cfg, results, stamp, picks=None, books_html="", bottom_html="", 
     esc = html.escape
     if cfg.get("picks_from_watchlist"):   # ポイントの欄のYahoo!も、同じ「検索が多いジャンル」から（2026-12-09）
         YH_QUERIES[:] = [w["name"] for w in cfg["watchlist"]]
+        WATCH.update({w["name"]: w for w in cfg["watchlist"]})
     sections = []   # ZOZOTOWNの売れ筋はファッションページ（fashion_hub.py）へ移した（2026-12-09）
     for r in results:
         rows = []
