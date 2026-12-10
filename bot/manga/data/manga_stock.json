@@ -2330,5 +2330,195 @@
   "reviews": "28",
   "rating_src": "sum",
   "rating_date": "2026-12-08"
+ },
+ {
+  "title_id": "kobob6efbec5a9c3323eac115ce282b99da5",
+  "store": "kobo",
+  "title": "薬屋のひとりごと 猫猫の後宮謎解き手帳",
+  "aliases": [
+   "薬屋のひとりごと〜猫猫の後宮謎解き手帳〜",
+   "薬屋のひとりごと（倉田三ノ路版）",
+   "猫猫の後宮謎解き手帳"
+  ],
+  "author": "原作：日向夏／作画：倉田三ノ路／キャラクター原案：しのとうこ",
+  "magazine": "小学館（月刊サンデーGX）",
+  "period": "2018年3月に1巻・連載中",
+  "volumes": "既刊23巻",
+  "fact": "テレビアニメ化（2023年〜・第3期まで制作）。2026年12月に劇場版が公開",
+  "hook": "後宮に売られた薬屋の少女が謎に挑む🌿 薬屋のひとりごと（倉田三ノ路版）が5巻まで無料",
+  "synopsis": "さらわれて大国の後宮に売られた、薬屋の少女・猫猫（マオマオ）。年季が明けるまでおとなしく過ごすつもりでしたが、皇帝の子どもたちが続けて不審な死をとげていると知り、薬の知識で謎を調べ始めます。その行動が、猫猫の運命を大きく変えていきます。同じ原作を倉田三ノ路さんが描いた、もう一つのマンガ版です。",
+  "tags": [
+   "後宮",
+   "ミステリー",
+   "薬",
+   "中華風",
+   "アニメ化",
+   "映画化"
+  ],
+  "free_label": "5巻まで無料（楽天Kobo）",
+  "free_note": "楽天Koboの無料お試し版（1〜5巻）の商品ページで「2026/12/29 22:59まで」（無料試し読み閲覧期間 2026/12/09〜12/29）の表示（12/10確認。同じ巻で12/28までの版もあり）。ebookjapanでも5巻まで無料。Kindleは未確認（Chromeでamazon.co.jpが開けず）。同じ原作をねこクラゲさんが描いた『薬屋のひとりごと』（スクウェア・エニックス）は別のマンガ版。",
+  "note": "採用理由：アニメ化・映画化・5巻以上・まるごと5巻無料・公開日から期限まで5日以上（12/23公開→12/29まで）。",
+  "user_reviews": {
+   "tags": [
+    "読みやすい絵",
+    "読み比べ",
+    "アニメから"
+   ],
+   "top": [
+    [
+     "絵で伝わる",
+     "二つのマンガ版を読み比べて、説明を台詞に頼らず絵や間で見せるこちらの描き方が合っていたという声。",
+     336
+    ],
+    [
+     "見比べる楽しさ",
+     "同じ原作でも絵も構成も違うので、もう一つのマンガ版と見比べるのも面白いという声。",
+     4
+    ],
+    [
+     "アニメから入った",
+     "アニメをきっかけに読み始め、絵柄が好みでこちらの版を選んだという声。",
+     0
+    ]
+   ],
+   "source": "ebookjapan",
+   "url": "https://ebookjapan.yahoo.co.jp/books/445364/",
+   "checked": "2026-12-10"
+  },
+  "characters": [
+   [
+    "猫猫（マオマオ）",
+    "花街で薬師をしていた少女。後宮で下働きをしながら、薬と毒の知識で宮中の謎を解いていく",
+    "",
+    "img/chars/kobob6efbec5a9c3323eac115ce282b99da5_f1.webp",
+    "TVアニメ『薬屋のひとりごと』七夕ビジュアル（コミックナタリー掲載）"
+   ],
+   [
+    "壬氏（ジンシ）",
+    "後宮を取りしきる、美しい宦官。猫猫の知識に目をつけ、そばに置こうとする",
+    "",
+    "img/chars/kobob6efbec5a9c3323eac115ce282b99da5_f2.webp",
+    "TVアニメ『薬屋のひとりごと』七夕ビジュアル（コミックナタリー掲載）"
+   ]
+  ],
+  "free_ongoing": true,
+  "free_until": "2026-12-29",
+  "free_store_name": "楽天Kobo",
+  "free_url": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fb6efbec5a9c3323eac115ce282b99da5%2F",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6575/2000006026575.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1157/2000006551157.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8219/2000006728219.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2091/2000007112091.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4212/2000007444212.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0321/2000007860321.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5346/2000008155346.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9456/2000008559456.jpg"
+  },
+  "buy": {
+   "vol": 6,
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fc8b75283c7f83d4484610d04914e6c14%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00162272911.html"
+  },
+  "release_on": "2026-12-23",
+  "rating": "4.5",
+  "reviews": "62",
+  "rating_src": "sum",
+  "rating_date": "2026-12-10"
+ },
+ {
+  "title_id": "kobo1d2b1b1ee72738b0a1b8e32e46853980",
+  "store": "kobo",
+  "title": "薬屋のひとりごと",
+  "aliases": [
+   "薬屋のひとりごと（ねこクラゲ版）",
+   "薬屋のひとりごと ビッグガンガン",
+   "くすりやのひとりごと"
+  ],
+  "author": "原作：日向夏／作画：ねこクラゲ／構成：七緒一綺／キャラクター原案：しのとうこ",
+  "magazine": "スクウェア・エニックス（月刊ビッグガンガン）",
+  "period": "2017年9月に1巻・連載中",
+  "volumes": "既刊17巻",
+  "fact": "テレビアニメ化（2023年〜・第3期まで制作）。2026年12月に劇場版が公開",
+  "hook": "薬と毒の知識で後宮の謎を解く🌿 薬屋のひとりごと（ねこクラゲ版）が3巻まで無料",
+  "synopsis": "花街で薬師をしていた少女・猫猫（マオマオ）は、宮中で下働きをする身に。帝の子どもたちがみな幼くして亡くなるといううわさを聞き、薬の知識でその原因に気づいてしまいます。目立たずに過ごすつもりが、美しい宦官・壬氏に目をつけられて……。宮中で起きる出来事を、薬と毒の知識で解き明かしていく後宮ミステリーです。",
+  "tags": [
+   "後宮",
+   "ミステリー",
+   "薬",
+   "中華風",
+   "アニメ化",
+   "映画化"
+  ],
+  "free_label": "3巻まで無料（楽天Kobo）",
+  "free_note": "楽天Koboの無料お試し版（1〜3巻）の商品ページで「2027/01/31 22:59まで」「2026年12月9日〜2027年1月31日の無料お試し版」の表示（12/10確認）。ebookjapanでも1〜3巻が無料。Kindleは未確認（Chromeでamazon.co.jpが開けず）。同じ原作を倉田三ノ路さんが描いた『猫猫の後宮謎解き手帳』は別のマンガ版。",
+  "note": "採用理由：アニメ化・映画化・5巻以上・まるごと3巻無料・公開日から期限まで5日以上。",
+  "user_reviews": {
+   "tags": [
+    "後宮ミステリー",
+    "薬の知識",
+    "じれったい二人"
+   ],
+   "top": [
+    [
+     "巻き込まれていく面白さ",
+     "薬が大好きな地味な少女が、好奇心から宮中のたくらみに次々と巻き込まれていくのが楽しいという声。",
+     148
+    ],
+    [
+     "表情まで描かれる",
+     "原作の小説にない場面や、登場人物の表情が絵で見られるのがうれしいという声。",
+     40
+    ],
+    [
+     "まとめて読みたくなる",
+     "試し読みで気に入り、続きの巻をまとめて買って一気に読んだという声。",
+     12
+    ]
+   ],
+   "source": "ebookjapan",
+   "url": "https://ebookjapan.yahoo.co.jp/books/423421/",
+   "checked": "2026-12-10"
+  },
+  "characters": [
+   [
+    "猫猫（マオマオ）",
+    "花街で薬師をしていた少女。後宮で下働きをしながら、薬と毒の知識で宮中の謎を解いていく",
+    "",
+    "img/chars/kobo1d2b1b1ee72738b0a1b8e32e46853980_f1.webp",
+    "TVアニメ『薬屋のひとりごと』七夕ビジュアル（コミックナタリー掲載）"
+   ],
+   [
+    "壬氏（ジンシ）",
+    "後宮を取りしきる、美しい宦官。猫猫の知識に目をつけ、そばに置こうとする",
+    "",
+    "img/chars/kobo1d2b1b1ee72738b0a1b8e32e46853980_f2.webp",
+    "TVアニメ『薬屋のひとりごと』七夕ビジュアル（コミックナタリー掲載）"
+   ]
+  ],
+  "free_ongoing": true,
+  "free_until": "2027-01-31",
+  "free_store_name": "楽天Kobo",
+  "free_url": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F1d2b1b1ee72738b0a1b8e32e46853980%2F",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1456/2000006731456.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9959/2000006729959.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0747/2000006730747.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8430/2000007178430.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1585/2000007581585.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3375/2000008323375.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8488/2000009088488.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2272/2000009702272.jpg"
+  },
+  "buy": {
+   "vol": 4,
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Faf10ffff7ddc380995297e9711048049%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00162120856.html"
+  },
+  "release_on": "2026-12-24",
+  "rating": "4.4",
+  "reviews": "134",
+  "rating_src": "sum",
+  "rating_date": "2026-12-10"
  }
 ]
