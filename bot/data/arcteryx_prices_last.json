@@ -1,5 +1,5 @@
 {
- "at": "2026/12/10 07:23",
+ "at": "2026/12/10 18:02",
  "items": {
   "beta": {
    "r": {
@@ -17,8 +17,8 @@
     "price": 49500
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 47025
    }
   },
   "atomsv": {
@@ -27,7 +27,7 @@
     "price": 59400
    },
    "y": {
-    "state": "error",
+    "state": "none",
     "price": null
    }
   },
@@ -37,7 +37,7 @@
     "price": 47520
    },
    "y": {
-    "state": "error",
+    "state": "none",
     "price": null
    }
   },
@@ -47,8 +47,8 @@
     "price": 33000
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 33000
    }
   }
  }
