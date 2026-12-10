@@ -92,8 +92,7 @@ def price_html(c):
     """値段の横に「◯%OFF」、その下にポイントの％とpt（2026-11-25 坂田さん）。"""
     off = f"<b class=off>{c['off']}%OFF</b>" if c.get("off") else (f"<b class=off>{c['sale']}%OFF</b>" if c.get("sale") else "")
     pt = ""
-    if c.get("pt", 0) > 0 and c.get("price"):
-        pt = f"<span class=pts>ポイント{max(1, round(c['pt'] * 100 / c['price']))}%（{c['pt']:,}pt）</span>"
+    # レディースファッションはポイントを出さない（2026-12-11 坂田さん）
     return f"<span class=yenrow><span class=yen>¥{c['price']:,}</span>{off}</span>{pt}"
 
 
@@ -392,7 +391,7 @@ SOFT = ("<style id=fsoft>body{background:#fff}main{color:#222}"
 
 def stamp_html():
     """価格を取った日時（ページに見える形で出す。2026-11-28 坂田さん「日付も最新に・毎日変更しといて」）。"""
-    return (f"<p class=fstamp style='font-size:12px;color:#665d55;margin:0 0 8px'>価格・ポイント・レビューは{datetime.now().strftime('%Y/%m/%d %H:%M')}時点のものです。"
+    return (f"<p class=fstamp style='font-size:12px;color:#665d55;margin:0 0 8px'>価格・レビューは{datetime.now().strftime('%Y/%m/%d %H:%M')}時点のものです。"
             "最新はお店のページでご確認ください。</p>")
 
 
@@ -555,9 +554,9 @@ def genre_summary(its, src="rakuten"):
 
 SEO_HEAD = {
     "knit": ("レディース ニット人気ランキング{n}点｜価格とレビュー【楽天市場】｜やまのて",
-             "【{d}更新】レディースのニット・セーター{n}点を楽天市場のレビューが多い順に。価格は¥{lo}〜¥{hi}。商品ごとの価格・ポイント・レビュー件数を並べて比べられます。"),
+             "【{d}更新】レディースのニット・セーター{n}点を楽天市場のレビューが多い順に。価格は¥{lo}〜¥{hi}。商品ごとの価格・レビュー件数を並べて比べられます。"),
     "muffler": ("マフラー レディース人気ランキング{n}点｜ZOZOTOWNのおすすめ｜やまのて",
-                "【{d}更新】ZOZOTOWNのレディースマフラー・ストール{n}点をレビューが多い順に（Yahoo!ショッピング内の店のおすすめから）。価格は¥{lo}〜¥{hi}。ブランド・割引・ポイントつき。"),
+                "【{d}更新】ZOZOTOWNのレディースマフラー・ストール{n}点をレビューが多い順に（Yahoo!ショッピング内の店のおすすめから）。価格は¥{lo}〜¥{hi}。ブランド・割引つき。"),
 }
 
 
@@ -569,9 +568,9 @@ def build_genre_page(index_html, lab, slug, its, src="rakuten"):
     mall = "楽天市場" if src == "rakuten" else "ZOZOTOWN"
     title = f"レディース {lab}の人気ランキング【{datetime.now().year}年】{mall}｜やまのて ファッション"   # 検索される言葉を先頭に（2026-11-29）
     if src == "rakuten":
-        desc = f"楽天市場のレディースファッション「{lab}」を、レビューが多い順に{len(its)}点。価格・ポイント・レビューつき。{datetime.now().strftime('%m/%d')}時点。"
+        desc = f"楽天市場のレディースファッション「{lab}」を、レビューが多い順に{len(its)}点。価格・レビューつき。{datetime.now().strftime('%m/%d')}時点。"
     else:
-        desc = f"ZOZOTOWNの人気のレディース{lab}{len(its)}点を、レビューが多い順に（Yahoo!ショッピング内の店のおすすめから）。ブランド・価格・割引・ポイントつき。{datetime.now().strftime('%m/%d')}時点。"
+        desc = f"ZOZOTOWNの人気のレディース{lab}{len(its)}点を、レビューが多い順に（Yahoo!ショッピング内の店のおすすめから）。ブランド・価格・割引つき。{datetime.now().strftime('%m/%d')}時点。"
     if slug in SEO_HEAD:   # 検索で表示されるのに押されないページだけ、検索の言葉と数字を先頭に（2026-12-06）
         pr = sorted(c["price"] for c in its)
         title, desc = (t.format(n=len(its), lo=f"{pr[0]:,}", hi=f"{pr[-1]:,}", d=f"{datetime.now().month}/{datetime.now().day}") for t in SEO_HEAD[slug])
@@ -600,7 +599,7 @@ def build_genre_page(index_html, lab, slug, its, src="rakuten"):
     body = (f"<h1 style='font-size:20px;margin:10px 0 6px'>{h1}</h1>{basis}"
             f"{CSS}{SOFT}<div class=fgchips><a href='index.html'>ファッショントップ</a>{chips}</div>{genre_summary(its, src)}{stamp_html()}"
             f"<section><div class=zg>{cards}</div>"
-            f"<p class=meta style='font-size:12px'>PR｜{link_mall}へのリンクはアフィリエイト広告です。商品ページで最新の価格・ポイントをご確認ください。</p></section>")
+            f"<p class=meta style='font-size:12px'>PR｜{link_mall}へのリンクはアフィリエイト広告です。商品ページで最新の価格をご確認ください。</p></section>")
     (SITE / "fashion" / f"{slug}.html").write_text(head + body + tail, encoding="utf-8")
 
 

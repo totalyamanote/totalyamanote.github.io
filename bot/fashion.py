@@ -273,14 +273,13 @@ def render(items, stamp):
         cards += (f"<a class=card href='{esc(it['url'])}' rel='sponsored nofollow noopener' target=_blank>"
                   f"<span class=gtag>{esc(it['kind'])}" + (f"・ランキング{it['rank']}位" if it['rank'] < 999 else "") + f"</span>{sale}<img src='{esc(it['img'])}' alt='{esc(it['name'])}' loading=lazy>"
                   f"<span class=nm>{esc(it['name'])}</span><span class=yen>¥{it['price']:,}</span>"
-                  f"<span class=pts>ポイント{it['pr']}倍（{it['pt']:,}pt）</span>"
                   + (f"<span class=rv>⭐{it['av']}（{it['rc']:,}件）</span>" if it['rc'] else "<span class=rv>新着・レビューはこれから</span>")
                   + "<span class=go>楽天市場で見る →</span></a>")
     if not cards:
         return "<!--hubf--><!--/hubf-->"
     return ("<!--hubf--><section id=fashion style='margin-top:12px'><h2>👗 楽天ファッション（インフルエンサー発ブランド）</h2>"
             f"<div class=cards>{cards}</div>"
-            "<p class=meta style='font-size:12px'>PR｜楽天市場へのリンクはアフィリエイト広告です。価格・ポイントは更新時点の表示で、商品ページで最新をご確認ください。</p></section><!--/hubf-->")
+            "<p class=meta style='font-size:12px'>PR｜楽天市場へのリンクはアフィリエイト広告です。価格は更新時点の表示で、商品ページで最新をご確認ください。</p></section><!--/hubf-->")
 
 
 def ztile(c, rank=None, store=""):
@@ -297,7 +296,7 @@ def ztile(c, rank=None, store=""):
         _nm = _nm[len(_b):].strip() or _nm
     brand_ = esc(_b.upper())
     pr = f"<span class='zp{' zred' if off else ''}'>¥{price:,}</span>" + (f"<s class=zorig>¥{orig:,}</s>" if orig and orig > price else "")
-    ptx = f"<span class=zpt>ポイント{max(1, round(pt * 100 / price))}%（{pt:,}pt）</span>" if pt > 0 and price else ""
+    ptx = ""  # レディースファッションはポイントを出さない（2026-12-11 坂田さん「レディースファッションは、ポイント表記しないで」）
     rv = f"<span class=zrv>★{float(c['av']):.1f}<small>（{int(c['rc']):,}）</small></span>" if c.get("rc") else ""
     return (f"<a class=zc href='{esc(c['url'])}' rel='sponsored nofollow noopener' target=_blank><span class=zi><img src='{esc(c['img'])}' alt='{esc(c['name'])}' width=300 height=400 loading=lazy>{lb}{rk}</span>"
             f"<b class=zb>{brand_}</b><span class=zn>{esc(_nm)}</span><span class=zprow>{pr}</span>{ptx}{rv}</a>")
@@ -362,7 +361,7 @@ def main():
     items = items[:6]   # 6点（3列×2行）（2026-11-25 坂田さん「商品6点表示されるように」）
     # 日付は、見せている商品のうち一番古い取得日時（取り直せなかった商品に今日の日付を付けない）
     _ats = [c.get("at") for c in items]
-    note = (f"<p style='font-size:12px;color:#665d55;margin:0 0 8px'>価格・ポイントは{min(_ats)}時点のものです。</p>" if items and all(_ats) else "")
+    note = (f"<p style='font-size:12px;color:#665d55;margin:0 0 8px'>価格は{min(_ats)}時点のものです。</p>" if items and all(_ats) else "")
     blk = render_z(items, note)
     # 2026-11-25 坂田さん「物販のレディースファッションはファッションページへ移籍」：商品の段は fashion/index.html に出す。トップ（物販）からは外す。
     p = SITE / "fashion" / "index.html"
