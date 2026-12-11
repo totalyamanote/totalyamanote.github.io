@@ -1,10 +1,10 @@
 {
- "at": "2026/12/11 19:27",
+ "at": "2026/12/12 07:28",
  "items": {
   "mexico": {
    "r": {
-    "state": "ok",
-    "price": 16500
+    "state": "none",
+    "price": null
    }
   },
   "slipon": {

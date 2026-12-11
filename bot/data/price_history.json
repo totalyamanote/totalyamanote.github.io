@@ -2330,6 +2330,11 @@
    "date": "2026-12-09",
    "min_effective": 5881,
    "min_price": 5940
+  },
+  {
+   "date": "2026-12-12",
+   "min_effective": 6425,
+   "min_price": 6490
   }
  ],
  "靴下（メンズ）": [
@@ -3451,6 +3456,11 @@
    "date": "2026-12-09",
    "min_effective": 3528,
    "min_price": 3600
+  },
+  {
+   "date": "2026-12-12",
+   "min_effective": 3528,
+   "min_price": 3600
   }
  ],
  "お歳暮": [
@@ -3465,6 +3475,11 @@
    "date": "2026-12-09",
    "min_effective": 3438,
    "min_price": 3680
+  },
+  {
+   "date": "2026-12-12",
+   "min_effective": 3438,
+   "min_price": 3800
   }
  ],
  "タオル": [
@@ -3486,6 +3501,11 @@
    "date": "2026-12-09",
    "min_effective": 3168,
    "min_price": 3520
+  },
+  {
+   "date": "2026-12-12",
+   "min_effective": 3168,
+   "min_price": 3520
   }
  ],
  "美容液": [
@@ -3498,6 +3518,11 @@
  "収納": [
   {
    "date": "2026-12-09",
+   "min_effective": 3168,
+   "min_price": 3520
+  },
+  {
+   "date": "2026-12-12",
    "min_effective": 3168,
    "min_price": 3520
   }
@@ -3521,6 +3546,11 @@
    "date": "2026-12-09",
    "min_effective": 4118,
    "min_price": 4160
+  },
+  {
+   "date": "2026-12-12",
+   "min_effective": 3208,
+   "min_price": 3240
   }
  ]
 }
