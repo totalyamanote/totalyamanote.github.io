@@ -2334,5 +2334,319 @@
   "reviews": "134",
   "rating_src": "sum",
   "rating_date": "2026-12-10"
+ },
+ {
+  "title_id": "kobod348111a25e332f6a557bacf99366c02",
+  "store": "kobo",
+  "title": "不滅のあなたへ",
+  "aliases": [
+   "不滅"
+  ],
+  "author": "大今良時",
+  "magazine": "講談社（週刊少年マガジン）",
+  "period": "2016年連載開始",
+  "volumes": "既刊25巻（完結）",
+  "fact": "NHK総合でテレビアニメ化（Season1〜3）",
+  "hook": "姿を写しとる「球」が旅をする🌍 不滅のあなたへが3巻まで無料",
+  "synopsis": "ある日、地上に投げ込まれた謎の「球」。石や獣、そして出会った人の姿を写しとりながら、球は「フシ」として旅を始めます。出会いと別れを重ねるうちに、フシは感情や痛みを知っていきます。長い時間を旅する、壮大な物語です。",
+  "tags": [
+   "少年マンガ",
+   "ファンタジー",
+   "ヒューマンドラマ",
+   "旅",
+   "アニメ化"
+  ],
+  "free_label": "3巻まで無料（楽天Kobo）",
+  "free_note": "楽天Koboの無料お試し版（1〜3巻）の商品ページで「2026/12/28 22:59まで」の表示（12/11確認）。Kindleは未確認（Amazonが開けなかったため）。 採用理由：アニメ化・5巻以上・まるごと3巻無料・公開日から期限まで5日。",
+  "note": "採用理由：アニメ化・5巻以上・まるごと3巻無料・公開日から期限まで5日。検索の多さは基準の約400倍（12/11測定）。",
+  "user_reviews": {
+   "tags": [
+    "壮大",
+    "1話から引き込まれる",
+    "一気読み"
+   ],
+   "top": [
+    [
+     "壮大な世界",
+     "出会ったものの姿を写しとる「球」の旅と成長を描く、壮大な世界観に引き込まれるという声。",
+     23
+    ],
+    [
+     "1話の完成度",
+     "第1話だけで1本の優れた短編として読めるほど、完成度が高いという声。",
+     22
+    ],
+    [
+     "アニメから一気読み",
+     "アニメの第1話を観て、そのまま最新巻まで一気に読んでしまったという声。",
+     9
+    ]
+   ],
+   "source": "ebookjapan",
+   "url": "https://ebookjapan.yahoo.co.jp/books/391004/",
+   "checked": "2026-12-11"
+  },
+  "characters": [
+   [
+    "フシ",
+    "地上に投げ込まれた「球」が、出会ったものの姿を写しとって生まれた存在",
+    "",
+    "img/chars/kobod348111a25e332f6a557bacf99366c02_f1.webp",
+    "アニメ『不滅のあなたへ』公式サイト"
+   ],
+   [
+    "マーチ",
+    "フシが旅の途中で出会う、大人になることを夢見る小さな女の子",
+    "",
+    "img/chars/kobod348111a25e332f6a557bacf99366c02_f2.webp",
+    "アニメ『不滅のあなたへ』公式サイト"
+   ],
+   [
+    "観察者",
+    "フシを地上に投げ込んだ、黒い服の謎の人物",
+    "",
+    "img/chars/kobod348111a25e332f6a557bacf99366c02_f3.webp",
+    "アニメ『不滅のあなたへ』公式サイト"
+   ]
+  ],
+  "free_ongoing": true,
+  "free_until": "2026-12-28",
+  "free_store_name": "楽天Kobo",
+  "free_url": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fd348111a25e332f6a557bacf99366c02%2F",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7013/2000004897013.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5925/2000005015925.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7024/2000005207024.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8258/2000005488258.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8115/2000005668115.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1684/2000006061684.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4458/2000006494458.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0361/2000006760361.jpg"
+  },
+  "buy": {
+   "vol": 4,
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F1c9f5896931a3b0e9a871939c24b08bb%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00160779824.html"
+  },
+  "release_on": "2026-12-23",
+  "rating": "4.3",
+  "reviews": "41",
+  "rating_src": "sum",
+  "rating_date": "2026-12-11"
+ },
+ {
+  "title_id": "kobo1e0f584f8f5934cdb18aba3f401f2212",
+  "store": "kobo",
+  "title": "恋は雨上がりのように",
+  "aliases": [
+   "恋雨",
+   "こいあめ"
+  ],
+  "author": "眉月じゅん",
+  "magazine": "小学館（ビッグコミックスピリッツ）※電子版は現在集英社から配信",
+  "period": "2014年〜2018年",
+  "volumes": "全10巻",
+  "fact": "テレビアニメ化（2018年）・実写映画化（2018年）",
+  "hook": "17歳の女子高生と45歳の店長☔ 恋は雨上がりのようにが2巻まで無料",
+  "synopsis": "陸上部のエースだった17歳の橘あきらは、けがで走れなくなってしまいます。雨の日に立ち寄ったファミレスで、店長の近藤に何気ない優しさを向けられたことがきっかけで、あきらはそこでアルバイトを始めます。45歳の店長へのまっすぐな想いと、立ち止まった2人のそれぞれの夢を描く物語です。",
+  "tags": [
+   "青年マンガ",
+   "恋愛",
+   "青春",
+   "アニメ化",
+   "映画化"
+  ],
+  "free_label": "2巻まで無料（楽天Kobo）",
+  "free_note": "楽天Koboの無料版（1・2巻）の商品ページで「2026/12/31 22:59まで」の表示（12/11確認）。ebookjapanでも「2冊無料」の表示。Kindleは未確認（Amazonが開けなかったため）。 採用理由：アニメ化・映画化・5巻以上・まるごと2巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：アニメ化・映画化・5巻以上・まるごと2巻無料・公開日から期限まで7日。検索の多さは基準の約160倍（12/11測定）。",
+  "user_reviews": {
+   "tags": [
+    "切ない",
+    "胸キュン",
+    "エモい"
+   ],
+   "top": [
+    [
+     "まっすぐな想い",
+     "ファミレスでアルバイトを始めたあきらの想いが純粋で、相手がしっかりした大人なので読みごたえがあるという声。",
+     0
+    ],
+    [
+     "文学的な物語",
+     "恋を雨宿りにたとえた物語が文学的で、ノスタルジックな絵柄も好きだという声。",
+     0
+    ],
+    [
+     "何度でも",
+     "アニメと実写映画を観たあとでも、マンガを何度も読み返しているという声。",
+     0
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/20120231/vol_no/001",
+   "checked": "2026-12-11"
+  },
+  "characters": [
+   [
+    "橘あきら",
+    "けがで陸上をやめた17歳の高校生。ファミレスでアルバイトを始める",
+    "",
+    "img/chars/kobo1e0f584f8f5934cdb18aba3f401f2212_f1.webp",
+    "TVアニメ『恋は雨上がりのように』公式サイト"
+   ],
+   [
+    "近藤正己",
+    "あきらのアルバイト先、ファミレス「ガーデン」の45歳の店長",
+    "",
+    "img/chars/kobo1e0f584f8f5934cdb18aba3f401f2212_f2.webp",
+    "TVアニメ『恋は雨上がりのように』公式サイト"
+   ],
+   [
+    "喜屋武はるか",
+    "あきらとずっと一緒だった親友",
+    "",
+    "img/chars/kobo1e0f584f8f5934cdb18aba3f401f2212_f3.webp",
+    "TVアニメ『恋は雨上がりのように』公式サイト"
+   ]
+  ],
+  "free_ongoing": true,
+  "free_until": "2026-12-31",
+  "free_store_name": "楽天Kobo",
+  "free_url": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F1e0f584f8f5934cdb18aba3f401f2212%2F",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7848/2000017077848.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7861/2000017077861.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7840/2000017077840.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7849/2000017077849.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7886/2000017077886.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7820/2000017077820.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7836/2000017077836.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7879/2000017077879.jpg"
+  },
+  "buy": {
+   "vol": 3,
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F7e430131dc663952ab77b9f7bdf95398%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00165796484.html"
+  },
+  "release_on": "2026-12-24",
+  "rating": "4.2",
+  "reviews": "66",
+  "rating_src": "sum",
+  "rating_date": "2026-12-11"
+ },
+ {
+  "title_id": "kobo555bda0be511379aa21fd63d59e55cc9",
+  "store": "kobo",
+  "title": "ちびまる子ちゃん",
+  "aliases": [
+   "まる子",
+   "ちびまる子"
+  ],
+  "author": "さくらももこ",
+  "magazine": "集英社（りぼん）",
+  "period": "1986年連載開始",
+  "volumes": "既刊18巻",
+  "fact": "テレビアニメ化（フジテレビで1990年から放送）・実写ドラマ化",
+  "hook": "まる子の毎日はいつもにぎやか🍒 ちびまる子ちゃんが2巻まで無料",
+  "synopsis": "静岡県清水市に住む小学3年生のまる子は、ちょっとなまけ者だけれど好奇心いっぱいの女の子。お姉ちゃんやおじいちゃんたち家族、たまちゃんや花輪クンたちクラスの仲間との毎日を、笑いたっぷりに描きます。作者の子ども時代をもとにした、なつかしさの詰まった作品です。",
+  "tags": [
+   "少女マンガ",
+   "ギャグ",
+   "家族",
+   "日常",
+   "アニメ化",
+   "ドラマ化"
+  ],
+  "free_label": "2巻まで無料（楽天Kobo）",
+  "free_note": "楽天Koboの無料版（1・2巻）の商品ページで「2026/12/31 22:59まで」の表示（12/11確認。同じ題名で12/16までの無料版もあり）。ebookjapanでも「2冊無料」の表示。Kindleは未確認（Amazonが開けなかったため）。 採用理由：アニメ化・ドラマ化・5巻以上・まるごと2巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：アニメ化・ドラマ化・5巻以上・まるごと2巻無料・公開日から期限まで6日。国民的アニメの原作で検索の多さも基準以上。",
+  "user_reviews": {
+   "tags": [
+    "笑える",
+    "なつかしい",
+    "家族"
+   ],
+   "top": [
+    [
+     "一緒に育った",
+     "りぼんの連載と日曜のテレビ放送を楽しみに、まる子と一緒に育ったという声。",
+     5
+    ],
+    [
+     "おなじみの顔ぶれ",
+     "2巻でたまちゃん・丸尾くん・花輪くんがおなじみの人物としてそろっていくのがうれしいという声。",
+     1
+    ],
+    [
+     "読み返しても笑える",
+     "おじいちゃんと年賀状を書く話など、昔読んだ巻を読み返しても大笑いしたという声。",
+     0
+    ]
+   ],
+   "source": "ebookjapan",
+   "url": "https://ebookjapan.yahoo.co.jp/books/192035/",
+   "checked": "2026-12-11"
+  },
+  "characters": [
+   [
+    "まる子（さくらももこ）",
+    "ちょっとなまけ者だけれど、面白いことには好奇心いっぱいの小学3年生",
+    "",
+    "img/chars/kobo555bda0be511379aa21fd63d59e55cc9_f1.webp",
+    "アニメ『ちびまる子ちゃん』公式サイト"
+   ],
+   [
+    "お姉ちゃん（さくらさきこ）",
+    "まじめで冷静な、まる子のお姉ちゃん",
+    "",
+    "img/chars/kobo555bda0be511379aa21fd63d59e55cc9_f2.webp",
+    "アニメ『ちびまる子ちゃん』公式サイト"
+   ],
+   [
+    "おじいちゃん（さくら友蔵）",
+    "まる子が大好きで、つい甘やかしてしまうやさしいおじいちゃん",
+    "",
+    "img/chars/kobo555bda0be511379aa21fd63d59e55cc9_f3.webp",
+    "アニメ『ちびまる子ちゃん』公式サイト"
+   ],
+   [
+    "たまちゃん（穂波たまえ）",
+    "三つ編みとメガネの、まる子の大の仲良し",
+    "",
+    "img/chars/kobo555bda0be511379aa21fd63d59e55cc9_f4.webp",
+    "アニメ『ちびまる子ちゃん』公式サイト"
+   ],
+   [
+    "花輪クン（花輪和彦）",
+    "お金持ちの家の、ちょっとキザだけれど親切な男の子",
+    "",
+    "img/chars/kobo555bda0be511379aa21fd63d59e55cc9_f5.webp",
+    "アニメ『ちびまる子ちゃん』公式サイト"
+   ]
+  ],
+  "free_ongoing": true,
+  "free_until": "2026-12-31",
+  "free_store_name": "楽天Kobo",
+  "free_url": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F555bda0be511379aa21fd63d59e55cc9%2F",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2386/2000000142386.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1735/2000000141735.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1578/2000000121578.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5736/2000000225736.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6314/2000000256314.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1253/2000000071253.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6239/2000000146239.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6480/2000000196480.jpg"
+  },
+  "buy": {
+   "vol": 3,
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F1966406861ee312f9c588bc0ac6bf79c%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060173981.html"
+  },
+  "release_on": "2026-12-25",
+  "rating": "4.4",
+  "reviews": "78",
+  "rating_src": "sum",
+  "rating_date": "2026-12-11"
  }
 ]
