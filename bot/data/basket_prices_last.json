@@ -1,5 +1,5 @@
 {
- "at": "2026/12/12 07:26",
+ "at": "2026/12/12 19:43",
  "items": {
   "curry": {
    "r": {
@@ -17,8 +17,8 @@
     "price": 6990
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 6990
    }
   },
   "book": {
@@ -27,8 +27,8 @@
     "price": 11600
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 14300
    }
   },
   "luka77": {
@@ -37,14 +37,14 @@
     "price": 13200
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 13200
    }
   },
   "harden9": {
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 8360
    }
   },
   "gelhoop": {
@@ -53,20 +53,20 @@
     "price": 9850
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 9850
    }
   },
   "af1": {
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 16500
    }
   },
   "dunk": {
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 17050
    }
   },
   "forum": {
@@ -75,8 +75,8 @@
     "price": 6589
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 6589
    }
   },
   "allstar": {
@@ -85,8 +85,8 @@
     "price": 6490
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 6490
    }
   },
   "bb550": {
@@ -95,7 +95,7 @@
     "price": null
    },
    "y": {
-    "state": "error",
+    "state": "none",
     "price": null
    }
   }
