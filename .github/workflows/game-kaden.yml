@@ -1,0 +1,75 @@
+# ゲームの価格と星・ゲームページ、家電の比較記事の「家電量販店で見る」ボタンの毎朝の更新（Macの yamanote-refresh から移したもの。2026-12-14）。
+# 楽天・Yahoo!の公式APIとお店の公開ページだけを使う（Chrome不要）。家電のAmazonボタン（kaden_amazon.json）はMacのまま。
+name: game-kaden
+
+on:
+  schedule:
+    - cron: "15 21 * * *"   # 毎朝 06:15 JST（Macのときと同じ時刻。遅れることがある）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-site
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Pillow and Japanese fonts (link images)
+        run: |
+          pip install -q pillow
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-cjk-extra >/dev/null
+      - name: Kaden store buttons
+        id: kaden
+        continue-on-error: true
+        env:
+          TZ: Asia/Tokyo
+          RAKUTEN_APP_ID: ${{ secrets.RAKUTEN_APP_ID }}
+          RAKUTEN_ACCESS_KEY: ${{ secrets.RAKUTEN_ACCESS_KEY }}
+          RAKUTEN_AFFILIATE_ID: ${{ secrets.RAKUTEN_AFFILIATE_ID }}
+          YAHOO_APP_ID: ${{ secrets.YAHOO_APP_ID }}
+        run: python bot/kaden/cloud.py
+      - name: Game prices, stars and pages
+        id: game
+        continue-on-error: true
+        env:
+          TZ: Asia/Tokyo
+          RAKUTEN_APP_ID: ${{ secrets.RAKUTEN_APP_ID }}
+          RAKUTEN_ACCESS_KEY: ${{ secrets.RAKUTEN_ACCESS_KEY }}
+          RAKUTEN_AFFILIATE_ID: ${{ secrets.RAKUTEN_AFFILIATE_ID }}
+          YAHOO_APP_ID: ${{ secrets.YAHOO_APP_ID }}
+        run: python bot/game/cloud.py
+      - name: Commit and push
+        env:
+          TZ: Asia/Tokyo
+          KADEN: ${{ steps.kaden.outcome }}
+          GAME: ${{ steps.game.outcome }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$KADEN" = "success" ]; then git add bot/data/kaden_stores.json articles; fi
+          if [ "$GAME" = "success" ]; then git add game img/og search-index.json llms.txt sitemap.xml bot/game/data; fi
+          if git diff --cached --quiet; then echo "変更なし（kaden=$KADEN game=$GAME）"; else
+            git commit -qm "ゲーム・家電更新 $(date '+%Y-%m-%d %H:%M') (actions)"
+            git checkout -q -- . 2>/dev/null || true
+            git clean -fdq 2>/dev/null || true
+            ok=0
+            for i in 1 2 3 4; do
+              if git pull --rebase -q origin main && git push -q origin main; then ok=1; break; fi
+              git rebase --abort 2>/dev/null || true
+              sleep 8
+            done
+            [ "$ok" = 1 ] || exit 1
+          fi
+          if [ "$KADEN" != "success" ] || [ "$GAME" != "success" ]; then echo "失敗あり kaden=$KADEN game=$GAME"; exit 1; fi
