@@ -1,5 +1,5 @@
 {
- "at": "2026/12/13 07:23",
+ "at": "2026/12/13 17:46",
  "items": {
   "beta": {
    "r": {
@@ -37,7 +37,7 @@
     "price": null
    },
    "y": {
-    "state": "error",
+    "state": "none",
     "price": null
    }
   },
@@ -47,8 +47,8 @@
     "price": 33000
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 33000
    }
   }
  }
