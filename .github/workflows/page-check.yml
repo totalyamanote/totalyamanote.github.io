@@ -10,6 +10,9 @@ on:
       hours:
         description: "何時間前までに増えたページを点検するか"
         default: "24"
+      test_notice:
+        description: "通知の届き方を試す（yes でテスト用の issue を1件作る）"
+        default: "no"
 
 permissions:
   contents: read
@@ -43,3 +46,10 @@ jobs:
           n=$(gh issue list --state open --search "ページ点検で問題あり in:title" --json number --jq '.[0].number')
           if [ -n "$n" ]; then gh issue comment "$n" --body-file body.md
           else gh issue create --title "ページ点検で問題あり" --body-file body.md; fi
+      - name: Test notice
+        if: github.event.inputs.test_notice == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TZ: Asia/Tokyo
+        run: |
+          gh issue create --title "【テスト】ページ点検の通知の確認（すぐ閉じます）" --body "$(date '+%Y-%m-%d %H:%M') 毎晩のページ点検で問題が見つかったときは、このように issue で知らせます。これは通知が届くかの確認です。対応は不要です。"
