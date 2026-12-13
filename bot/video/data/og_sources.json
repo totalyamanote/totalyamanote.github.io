@@ -1,0 +1,1786 @@
+{
+ "articles/osechi.html": {
+  "sig": "2bd89f2c9cabc81b681c26ed76964dab",
+  "src": [
+   "1f985a119157eb1263f69e1cfe1789d7"
+  ]
+ },
+ "articles/kani.html": {
+  "sig": "2fa547a5c2d5cec2d8a4211313654486",
+  "src": [
+   "9d1545b5e0878c04c523b8600d3c4df5"
+  ]
+ },
+ "manga/w/20206940.html": {
+  "sig": "9463a713c6f98ad195850818a195a502",
+  "src": [
+   "https://res.booklive.jp/618908/001/thumbnail/2L.jpg"
+  ]
+ },
+ "manga/w/ebj120481.html": {
+  "sig": "ff675986004d70d792e9a9539cff6394",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1559/2000000161559.jpg"
+  ]
+ },
+ "video/w/blue-lock.html": {
+  "sig": "08a685a6ce95819a53981242b4abf068",
+  "src": [
+   "https://totalyamanote.jp/img/posters/blue-lock.webp"
+  ]
+ },
+ "game/w/g-4571304479312.html": {
+  "sig": "eddc525f183d6b427a10967815b69d23",
+  "src": [
+   "https://item-shopping.c.yimg.jp/i/n/light-hikari_4571304479312"
+  ]
+ },
+ "articles/booklive-guide.html": {
+  "sig": "09c4ebf2c74027a47d3dd3dce5356cf3",
+  "src": []
+ },
+ "index.html": {
+  "sig": "2db6d578ad55afa3d9b5f7b72a191f78",
+  "src": []
+ },
+ "video/index.html": {
+  "sig": "1f80aa72143d207639ebbcef99335119",
+  "src": []
+ },
+ "404.html": {
+  "sig": "9786e7b270a242160d0fa5cb26b1918e",
+  "src": []
+ },
+ "about.html": {
+  "sig": "a0102d5dc45069618a9bea7eaf14750d",
+  "src": []
+ },
+ "articles/cleansing-oil.html": {
+  "sig": "f972e234cb903f75641439790916ab63",
+  "src": [
+   "c62230f775e76f78904902bc74c04743"
+  ]
+ },
+ "articles/dishwasher-detergent.html": {
+  "sig": "d56e1a4474460ebc5f2be0165e6a369f",
+  "src": [
+   "46ad2acb9b188dc6cf474a51d487c00b"
+  ]
+ },
+ "articles/electric-blanket.html": {
+  "sig": "e0c407848d8aec7cfea8bfee965d14e6",
+  "src": [
+   "66c92983ef219f46028482a86d0f56b7"
+  ]
+ },
+ "articles/electric-shaver.html": {
+  "sig": "06fe430ccd28b8c48888e47693f3779f",
+  "src": [
+   "0f7ce70f9686c9b8de29da7b966e4ffe"
+  ]
+ },
+ "articles/hair-dryer.html": {
+  "sig": "f7f770fceb22bf98ba5d9f19bba86242",
+  "src": [
+   "03bfd51e913f4c96700e5d21374abaae"
+  ]
+ },
+ "articles/hair-oil.html": {
+  "sig": "7eb884d89d7cfe7f5f33a1f7efaaa908",
+  "src": [
+   "0f72962ca01f3a759359c6f52f00e68c"
+  ]
+ },
+ "articles/humidifier.html": {
+  "sig": "8c6abb17fb47faa867e266c333283aae",
+  "src": [
+   "44f81d7767a7ee1d7f30034e42daa8c1"
+  ]
+ },
+ "articles/laundry-auto-dosing.html": {
+  "sig": "bd0709747aba46a5486ee5f38ba03a2e",
+  "src": [
+   "db16dd70af9adab911c3ce354af350c5"
+  ]
+ },
+ "articles/pet-sheet.html": {
+  "sig": "195ad1ebeb686abb9d3bccd427aee3e1",
+  "src": [
+   "5eb8e899250929eaf65482c33cc46b8a"
+  ]
+ },
+ "articles/protein.html": {
+  "sig": "12a43af9a4f23593eb61d44c63b652a2",
+  "src": [
+   "36b262f5df374a5d69b21f36918c2c9f"
+  ]
+ },
+ "articles/shinmai.html": {
+  "sig": "b16d8ecb9b706ad4a6d21833987f1185",
+  "src": [
+   "4e7e60a6c78160efa1c2e22a406cb4d9"
+  ]
+ },
+ "articles/toilet-cleaning.html": {
+  "sig": "39427a1fb6615fdc15a1d8d46d1c0b9c",
+  "src": [
+   "ae46d136cd99fc3072cffe77aba848ab"
+  ]
+ },
+ "articles/toilet-paper-bulk.html": {
+  "sig": "dcb13e9b34b7171b2252ae8b11cb62ee",
+  "src": [
+   "a5a8eb4e1b9a8851fb1592adb869d2a2"
+  ]
+ },
+ "articles/toothpaste.html": {
+  "sig": "6feaba214c84c505b2b8df55aa1e952c",
+  "src": [
+   "f58e8b46def8391a3864182c63dc95e6"
+  ]
+ },
+ "articles/washer-stand.html": {
+  "sig": "c041d8b7e298a692aa121a6e532d267e",
+  "src": [
+   "29b34cb97198ea059390afb08a36740f"
+  ]
+ },
+ "articles/water-filter-cartridge.html": {
+  "sig": "cd97a55022c992a19652c95c5e5925cc",
+  "src": [
+   "a5c5ef603e061f202901df3734cf207e"
+  ]
+ },
+ "articles/wearable-blanket.html": {
+  "sig": "5406c4c846eab120bac4979647ad2535",
+  "src": [
+   "5b768740c7745caaf668a105f290db39"
+  ]
+ },
+ "compare-method.html": {
+  "sig": "11fddb7bd5dc47bf3699eecc8a0b30e1",
+  "src": []
+ },
+ "compare/index.html": {
+  "sig": "4f8b2e796b1e30667fcb3f7b2f2722ee",
+  "src": []
+ },
+ "fashion/cardigan.html": {
+  "sig": "a20203996cb3e587fa6d00f0c5e0cf2c",
+  "src": []
+ },
+ "fashion/index.html": {
+  "sig": "fa8d06b4d056d33b1ba56d895bca0dfc",
+  "src": []
+ },
+ "fashion/knit.html": {
+  "sig": "30f019a55dcc0afd1e390791eff345aa",
+  "src": []
+ },
+ "fashion/onepiece.html": {
+  "sig": "050e9856953e30d4c8a81e6d1673e83e",
+  "src": []
+ },
+ "fashion/outer.html": {
+  "sig": "3964dc94db8f1c8293a629fd86350533",
+  "src": []
+ },
+ "fashion/pants.html": {
+  "sig": "631885564f683680ddf48e2b4023fba6",
+  "src": []
+ },
+ "fashion/skirt.html": {
+  "sig": "2847cd89968b3e0ffb7ef2b79de5ceba",
+  "src": []
+ },
+ "fashion/tops.html": {
+  "sig": "86ace778cf7507a2e66e96956faf5bbc",
+  "src": []
+ },
+ "game/index.html": {
+  "sig": "669d619299b887a35878b5b735dccee5",
+  "src": []
+ },
+ "game/ps5.html": {
+  "sig": "d3b391f240f13950e5885007d0da6e64",
+  "src": []
+ },
+ "game/switch.html": {
+  "sig": "e20ed5679e247251e83fb9cdff239f04",
+  "src": []
+ },
+ "game/switch2.html": {
+  "sig": "955e8a6d6486d48b6fc53fb1855d5298",
+  "src": []
+ },
+ "game/w/g-4521329460420.html": {
+  "sig": "36103cf734c281c80ad9d0737f26d7f1",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0420/4521329460420_1_5.jpg"
+  ]
+ },
+ "game/w/g-4549576094113.html": {
+  "sig": "aa7fd5c09ab308aec1472ef62abad43f",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4113/4549576094113_1_2.jpg"
+  ]
+ },
+ "game/w/g-4580891516072.html": {
+  "sig": "de604064f3eee11d769a3444e65b05f4",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6072/4580891516072.jpg"
+  ]
+ },
+ "game/w/g-4902370536485.html": {
+  "sig": "15edd16c974c76c4e9d5898f3f642de7",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6485/4902370536485_1_3.jpg"
+  ]
+ },
+ "game/w/g-4902370537789.html": {
+  "sig": "d1641b37c7f33cbbc20234cba0706892",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7789/4902370537789_1_3.jpg"
+  ]
+ },
+ "game/w/g-4902370540734.html": {
+  "sig": "114ffa3330b1b397f6b5c182fe6e008c",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0734/4902370540734_1_3.jpg"
+  ]
+ },
+ "game/w/g-4902370545319.html": {
+  "sig": "d12ddcdf4f4a9ea4508613d7fd398830",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5319/4902370545319.jpg"
+  ]
+ },
+ "game/w/g-4902370550337.html": {
+  "sig": "38331bcd9d2cc2f221126a4efd8b3a81",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0337/4902370550337.jpg"
+  ]
+ },
+ "game/w/g-4902370550559.html": {
+  "sig": "c0cf1f97dc630c9d3b2ae1b69f3eb21a",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0559/4902370550559.jpg"
+  ]
+ },
+ "game/w/g-4902370550979.html": {
+  "sig": "0c43fc3fe5db89fb06de5119284a05bc",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0979/4902370550979.jpg"
+  ]
+ },
+ "game/w/g-4902370551150.html": {
+  "sig": "e459477f1ecb3d4ed40a69de38b996e2",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1150/4902370551150_1_2.jpg"
+  ]
+ },
+ "game/w/g-4902370552430.html": {
+  "sig": "b750f42a18e53f8ecc04b51bf28dc552",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2430/4902370552430_1_3.jpg"
+  ]
+ },
+ "game/w/g-4902370553260.html": {
+  "sig": "9254d7f829dbe165447951af815d6720",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3260/4902370553260_1_4.jpg"
+  ]
+ },
+ "game/w/g-4902370553352.html": {
+  "sig": "d2b92854278e78a146dc4ac48e107adc",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3352/4902370553352_1_3.jpg"
+  ]
+ },
+ "game/w/g-4902370553413.html": {
+  "sig": "befb209605172ab83deb4b10c4955425",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3413/4902370553413_1_5.jpg"
+  ]
+ },
+ "game/w/g-4902370553574.html": {
+  "sig": "bec2fa12527f9babdca731eaab59c5e5",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3574/4902370553574.jpg"
+  ]
+ },
+ "game/w/g-4902370553963.html": {
+  "sig": "deed8e35562d82716e9682b9e71f0da4",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3963/4902370553963.jpg"
+  ]
+ },
+ "game/w/g-4902370554298.html": {
+  "sig": "ee3e9fd9b52297521e55d62ae20b8fd5",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4298/4902370554298.jpg"
+  ]
+ },
+ "game/w/g-4902370554359.html": {
+  "sig": "18bde8669451533ddec4dc8ca13cdc9d",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4359/4902370554359.jpg"
+  ]
+ },
+ "game/w/g-4902370554892.html": {
+  "sig": "99374dab7dcde0f303db27ce5392330c",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4892/4902370554892.jpg"
+  ]
+ },
+ "game/w/g-4902370554922.html": {
+  "sig": "d28c6fe9fe76141674d4ec7dbb1685ed",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4922/4902370554922.jpg"
+  ]
+ },
+ "game/w/g-4948872016131.html": {
+  "sig": "9409df1c2db192d4883d18d6d04fa9a5",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6131/4948872016131_1_3.jpg"
+  ]
+ },
+ "game/w/g-4948872016186.html": {
+  "sig": "5d2af2663f9b4e1888c1b5d2cb1473a7",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6186/4948872016186_1_3.jpg"
+  ]
+ },
+ "game/w/g-4948872016810.html": {
+  "sig": "ce7edfe7064870db47efdaaf10b26514",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6810/4948872016810.jpg"
+  ]
+ },
+ "game/w/g-4948872016858.html": {
+  "sig": "781fc68954524252337aa78c5a3eb12f",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6858/4948872016858.jpg"
+  ]
+ },
+ "game/w/g-4948872017183.html": {
+  "sig": "e06db383937a03f93a1753685e3c8cb1",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7183/4948872017183.jpg"
+  ]
+ },
+ "game/w/g-4948872017213.html": {
+  "sig": "422343cc5adb3c1f8182093b9ef14cfa",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7213/4948872017213.jpg"
+  ]
+ },
+ "game/w/g-4976219131797.html": {
+  "sig": "d807bb9a14a4cfb97e9e22cb005247f6",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1797/4976219131797.jpg"
+  ]
+ },
+ "game/w/g-4984995909691.html": {
+  "sig": "3d08dd3512b1d4c771630d108a1363fe",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/0096/4984995909691.jpg"
+  ]
+ },
+ "game/w/g-4988601011815.html": {
+  "sig": "e166b49309779638ea1b720ced1b70b9",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1815/4988601011815.jpg"
+  ]
+ },
+ "game/w/g-4988601011952.html": {
+  "sig": "e97d28f3e262e47a5245f053a2fbb43e",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1952/4988601011952_1_2.jpg"
+  ]
+ },
+ "game/w/g-4988601011976.html": {
+  "sig": "69060a53ac6136b2a221d705fb325a12",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1976/4988601011976_1_2.jpg"
+  ]
+ },
+ "game/w/g-4988602179231.html": {
+  "sig": "ba8807fb156f9e50c8d96d199ae5d731",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9231/4988602179231_1_2.jpg"
+  ]
+ },
+ "game/w/g-4988615211102.html": {
+  "sig": "f767f641e9a779038eb403857609fa39",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1102/4988615211102.jpg"
+  ]
+ },
+ "instagram/index.html": {
+  "sig": "c5cf94f3d6ca37b77f4c86255729697e",
+  "src": []
+ },
+ "manga/faq.html": {
+  "sig": "5fd634659e9b26c2478264c18634474f",
+  "src": []
+ },
+ "manga/index.html": {
+  "sig": "a981bc1b40d5e0dec430c8477e56febd",
+  "src": []
+ },
+ "manga/new-releases.html": {
+  "sig": "f8e297334525714435fda9734c2819c8",
+  "src": []
+ },
+ "manga/store-compare.html": {
+  "sig": "9fbf42dbc59aa45ca69d3dbb84b0b7a8",
+  "src": []
+ },
+ "manga/theme/adapted.html": {
+  "sig": "fb8a31f0ae39ca4e9f7ef71cade31057",
+  "src": []
+ },
+ "manga/theme/always-free.html": {
+  "sig": "8d6e46ce151fe2ca19f8ea6febad1db1",
+  "src": []
+ },
+ "manga/theme/free-now.html": {
+  "sig": "1c2b1802d3b5b09c40cdb49f91b07e8c",
+  "src": []
+ },
+ "manga/w/20206948.html": {
+  "sig": "655ae45689fdd66d4e37bf547c546af8",
+  "src": [
+   "https://res.booklive.jp/919339/001/thumbnail/2L.jpg"
+  ]
+ },
+ "manga/w/2504807.html": {
+  "sig": "ec0f968292a15243c94fb0ddf8ff222f",
+  "src": [
+   "https://res.booklive.jp/1307852/001/thumbnail/2L.jpg"
+  ]
+ },
+ "manga/w/2509724.html": {
+  "sig": "c5e6afb023e1663868281809541518b5",
+  "src": [
+   "https://res.booklive.jp/1887937/001/thumbnail/2L.jpg"
+  ]
+ },
+ "manga/w/2509732.html": {
+  "sig": "46f8ba848f2aac57b71c5a2ef3c715ff",
+  "src": [
+   "https://res.booklive.jp/60009926/001/thumbnail/2L.jpg"
+  ]
+ },
+ "manga/w/2509734.html": {
+  "sig": "7d7a74138c04739cb37c7eaf3885cca1",
+  "src": [
+   "https://res.booklive.jp/855223/001/thumbnail/2L.jpg"
+  ]
+ },
+ "manga/w/ebj132460.html": {
+  "sig": "5fd0fa56bc43bd17dace19afeed65dd4",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7481/2000000157481.jpg"
+  ]
+ },
+ "manga/w/ebj134503.html": {
+  "sig": "0d5041ba0c40db1e27accdd43d6776fd",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0038/2000000120038.jpg"
+  ]
+ },
+ "manga/w/ebj390133.html": {
+  "sig": "e6af0b809d46a6ea16a9addeb22ea9da",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3434/2000004783434.jpg"
+  ]
+ },
+ "manga/w/ebj424599.html": {
+  "sig": "d3ddc2eba061c6e11db4719924b95704",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3481/2000005583481.jpg"
+  ]
+ },
+ "manga/w/ebj495291.html": {
+  "sig": "a4a0906f9f846d8ff467900e01e4314c",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4021/2000006894021.jpg"
+  ]
+ },
+ "manga/w/ebj516901.html": {
+  "sig": "092970b556216638152c6f41edaaadb9",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6158/9784253226158.jpg"
+  ]
+ },
+ "manga/w/ebj518550.html": {
+  "sig": "46ae9e2c57a338b0262f3b889db5c5a6",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1123/2000007071123.jpg"
+  ]
+ },
+ "manga/w/ebj769663.html": {
+  "sig": "47a6f45e73f35c7d18d298e11370c2bb",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6230/2000013116230.jpg"
+  ]
+ },
+ "manga/w/kB00AA6MPWU.html": {
+  "sig": "e09ec0b7fd352d7b7b8a619e2c6bf25d",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0216/2000000110216.jpg"
+  ]
+ },
+ "manga/w/kB00DMU8KE8.html": {
+  "sig": "eefd7e043d00cd86d2a3f4417f9baba6",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7267/2000000197267.jpg"
+  ]
+ },
+ "manga/w/kB00MQOMZGA.html": {
+  "sig": "ffd9f9e171b83b5a5c72b64adc5ab6be",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6951/2000002266951.jpg"
+  ]
+ },
+ "manga/w/kB0819V93V9.html": {
+  "sig": "debc032090e365ca1b368b3cdc8c3710",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1991/2000007911991.jpg"
+  ]
+ },
+ "manga/w/kB08HLGFJB3.html": {
+  "sig": "1753bb475825ffc62c0d380cb312dc03",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1274/2000008881274.jpg"
+  ]
+ },
+ "manga/w/kB098337D7X.html": {
+  "sig": "d0d3001e040baed7a55a1adc06b0efa7",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8433/2000009998433.jpg"
+  ]
+ },
+ "manga/w/kB09TS9FHX1.html": {
+  "sig": "67fed4d2b804e60ea03e8876acfa3748",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5487/2000010935487.jpg"
+  ]
+ },
+ "manga/w/kB09YYKLTW7.html": {
+  "sig": "f76bfd2a7bfe4d5328b3ac00c0cab327",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7306/2000011147306.jpg"
+  ]
+ },
+ "manga/w/kB0BKSR5555.html": {
+  "sig": "440ec54c8a7a3ca84be2fcc990026ec7",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8030/2000012088030.jpg"
+  ]
+ },
+ "manga/w/kB0BLMYSHY6.html": {
+  "sig": "3341a73f96f84176da4f2c7901bf1d1f",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3321/2000012133321.jpg"
+  ]
+ },
+ "manga/w/kB0C13NM1ZK.html": {
+  "sig": "0b5ce44674308694d317fcf0f206c8d2",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4479/2000012894479.jpg"
+  ]
+ },
+ "manga/w/kB0C9BSDSWZ.html": {
+  "sig": "8674c8b4904098608400545201560022",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9312/2000013199312.jpg"
+  ]
+ },
+ "manga/w/kB0F3G6YCWB.html": {
+  "sig": "84521adb3ed7132a8b068c7ab758f955",
+  "src": [
+   "https://m.media-amazon.com/images/I/91pGrZ5kp2L._SL500_.jpg"
+  ]
+ },
+ "manga/w/kobo153fa5036946361290bf7b7e58fed3b5.html": {
+  "sig": "0f84049caf8f54eca9296425af94cea6",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4389/2000004354389.jpg"
+  ]
+ },
+ "manga/w/kobo1e66bc136efa3aafa944dfc854a9f2b0.html": {
+  "sig": "fdf08d07ad6ad824b0d38c2cf0422467",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6956/2000006856956.jpg"
+  ]
+ },
+ "manga/w/koboa07e80a4008139bebd5748703259b8b3.html": {
+  "sig": "b64f22f3a822f9c4416bfbcea470156d",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9238/2000010979238.jpg"
+  ]
+ },
+ "manga/w/kobodcf484ebabcb385ca9f45621f968b76b.html": {
+  "sig": "d790847345b4601b62c5ff92b9a33098",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7829/2000000167829.jpg"
+  ]
+ },
+ "privacy.html": {
+  "sig": "9cbf805548de78d753eb37c8d65a0556",
+  "src": []
+ },
+ "sale.html": {
+  "sig": "a912b2ebc84fc59a8f133268bb3c8882",
+  "src": []
+ },
+ "video/anime.html": {
+  "sig": "3681e826b3a66ec6487779db94d58518",
+  "src": []
+ },
+ "video/drama.html": {
+  "sig": "6ad7306898db125b3c4f89f936805ece",
+  "src": []
+ },
+ "video/faq.html": {
+  "sig": "11d1f8a89d05c22750c560bda8594212",
+  "src": []
+ },
+ "video/movie.html": {
+  "sig": "1f50ecec3594e17d0a62152015640ef0",
+  "src": []
+ },
+ "video/theme/manga-origin.html": {
+  "sig": "9fa0ddbf68c5173a6bb9976a4149cd6e",
+  "src": []
+ },
+ "video/theme/mihoudai.html": {
+  "sig": "a17fb67272a85ae5b784382dc4eef765",
+  "src": []
+ },
+ "video/w/a-0056138.html": {
+  "sig": "ea7c33e20cd00bfe98fcaa8d0c8748dd",
+  "src": [
+   "https://totalyamanote.jp/img/posters/a-0056138.webp"
+  ]
+ },
+ "video/w/a-0305833.html": {
+  "sig": "d26b58047c3ad7c1b047637fa3e826f0",
+  "src": [
+   "https://totalyamanote.jp/img/posters/a-0305833.webp"
+  ]
+ },
+ "video/w/a-0305840.html": {
+  "sig": "49da582100daf85d7b01b252207d839f",
+  "src": [
+   "https://totalyamanote.jp/img/posters/a-0305840.webp"
+  ]
+ },
+ "video/w/a-0316422.html": {
+  "sig": "c988a27e41fb04e5d477bbc4ddeacc3d",
+  "src": [
+   "https://totalyamanote.jp/img/posters/a-0316422.webp"
+  ]
+ },
+ "video/w/a-0316440.html": {
+  "sig": "ea82200fc61ff8896f904a4b322c583d",
+  "src": [
+   "https://totalyamanote.jp/img/posters/a-0316440.webp"
+  ]
+ },
+ "video/w/boku-yaba.html": {
+  "sig": "05b1de826573fca9bade947f9582fcc4",
+  "src": [
+   "https://totalyamanote.jp/img/posters/boku-yaba.webp"
+  ]
+ },
+ "video/w/d-0002474.html": {
+  "sig": "8fd506f2acbad85f453411da495e8592",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0002474.webp"
+  ]
+ },
+ "video/w/d-0013046.html": {
+  "sig": "e8cb23e0b9c996787a50fd9cc336d1aa",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0013046.webp"
+  ]
+ },
+ "video/w/d-0013230.html": {
+  "sig": "729016a1e1c489243851e832739197c2",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0013230.webp"
+  ]
+ },
+ "video/w/d-0013461.html": {
+  "sig": "a2d56295c57f9c7e986f68c06e4adcd7",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0013461.webp"
+  ]
+ },
+ "video/w/d-0028118.html": {
+  "sig": "f966387bcbca18b17863d204593c4d6c",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0028118.webp"
+  ]
+ },
+ "video/w/d-0033828.html": {
+  "sig": "3ba2244f09e3e72dc8520490e3dcf4cb",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0033828.webp"
+  ]
+ },
+ "video/w/d-0034399.html": {
+  "sig": "281e5672a647681fea6b3fee5c7b3a8a",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0034399.webp"
+  ]
+ },
+ "video/w/d-0037634.html": {
+  "sig": "9811d0d06f78dd3d41f4a0c3d857ff00",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0037634.webp"
+  ]
+ },
+ "video/w/d-0039881.html": {
+  "sig": "8316cd5bf602a735d915d9c15e1ebcdd",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0039881.webp"
+  ]
+ },
+ "video/w/d-0053404.html": {
+  "sig": "376540c6d261256b06bf2c6061e3afcf",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0053404.webp"
+  ]
+ },
+ "video/w/d-0056779.html": {
+  "sig": "1e2b24869461540bc3640fa0d3404121",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0056779.webp"
+  ]
+ },
+ "video/w/d-0059447.html": {
+  "sig": "07707c34f6216a4f84ad9a4fb44b0f37",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0059447.webp"
+  ]
+ },
+ "video/w/d-0062254.html": {
+  "sig": "484e5c7ad261c8af941ea6a3245747a6",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0062254.webp"
+  ]
+ },
+ "video/w/d-0063284.html": {
+  "sig": "2fc37991dede57499e291ca9a59a14ef",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0063284.webp"
+  ]
+ },
+ "video/w/d-0067661.html": {
+  "sig": "bf57e561e5d26270605c2db407f514e2",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0067661.webp"
+  ]
+ },
+ "video/w/d-0070634.html": {
+  "sig": "35c1b91879d825f5044a8d6d5cc4dada",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0070634.webp"
+  ]
+ },
+ "video/w/d-0071578.html": {
+  "sig": "cb4262e433fe08047379d7e694d4128f",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0071578.webp"
+  ]
+ },
+ "video/w/d-0077958.html": {
+  "sig": "e10ea20821a1e60ee95b3cd4a65198fe",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0077958.webp"
+  ]
+ },
+ "video/w/d-0089893.html": {
+  "sig": "8b37ebe8c19859db57710f81c2c1e6c6",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0089893.webp"
+  ]
+ },
+ "video/w/d-0095630.html": {
+  "sig": "7194426cbbec332f3d6750c2c6545881",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0095630.webp"
+  ]
+ },
+ "video/w/d-0100802.html": {
+  "sig": "1638d4bbfad60be4eb82a77650b5fc0a",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0100802.webp"
+  ]
+ },
+ "video/w/d-0101144.html": {
+  "sig": "88a3ce0109dd59181017d9f7b09e1a91",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0101144.webp"
+  ]
+ },
+ "video/w/d-0103424.html": {
+  "sig": "74db6e13e2012e1c33f334ccec05f244",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0103424_sll.webp"
+  ]
+ },
+ "video/w/d-0104839.html": {
+  "sig": "09f40ebd825dba72a3ade3d08b6049f3",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0104839.webp"
+  ]
+ },
+ "video/w/d-0124993.html": {
+  "sig": "824032a77c2d7ed801d499f28b7e3208",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0124993.webp"
+  ]
+ },
+ "video/w/d-0209355.html": {
+  "sig": "34cd5b7dcb92684c54afeb4ef4d6f477",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0209355.webp"
+  ]
+ },
+ "video/w/d-0291622.html": {
+  "sig": "935b728e1682ddd60e83edd15883a98a",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0291622.webp"
+  ]
+ },
+ "video/w/haikyu.html": {
+  "sig": "d586d22434c4d2ffed4bf67c545bcf62",
+  "src": [
+   "https://totalyamanote.jp/img/posters/haikyu.webp"
+  ]
+ },
+ "video/w/hikaru-no-go.html": {
+  "sig": "1e60c893118d8636d25c86fd3c0688e5",
+  "src": [
+   "https://totalyamanote.jp/img/posters/hikaru-no-go.webp"
+  ]
+ },
+ "video/w/hotaru-no-yomeiri.html": {
+  "sig": "28aed3ceacafe92507ebf87ab8309ce4",
+  "src": [
+   "https://totalyamanote.jp/img/posters/hotaru-no-yomeiri.webp"
+  ]
+ },
+ "video/w/kanokari.html": {
+  "sig": "1e58cb5cf16f5c4ae744a74241e98581",
+  "src": [
+   "https://totalyamanote.jp/img/posters/kanokari.webp"
+  ]
+ },
+ "video/w/kingdom.html": {
+  "sig": "79831bfe550026dcb9cf27259bb2b304",
+  "src": [
+   "https://totalyamanote.jp/img/posters/kingdom.webp"
+  ]
+ },
+ "video/w/m-0002808.html": {
+  "sig": "13f48bf41946181a864c2f014ee0a8f0",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0002808.webp"
+  ]
+ },
+ "video/w/m-0002936.html": {
+  "sig": "e93dc6939bd607f3d2969cb68867d172",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0002936.webp"
+  ]
+ },
+ "video/w/m-0003844.html": {
+  "sig": "83e378037b71484cd5d4e9d6e57ba6f6",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0003844.webp"
+  ]
+ },
+ "video/w/m-0012346.html": {
+  "sig": "6ab6bf9205441804535f77d0c7581821",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0012346.webp"
+  ]
+ },
+ "video/w/m-0020840.html": {
+  "sig": "52a73f41400fae2ef00b3ab0f351bceb",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0020840.webp"
+  ]
+ },
+ "video/w/m-0021125.html": {
+  "sig": "b73980d70767f0628025fcb28d6594d6",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0021125.webp"
+  ]
+ },
+ "video/w/m-0022034.html": {
+  "sig": "6b25f4b35769ecae188fc464e281926c",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0022034.webp"
+  ]
+ },
+ "video/w/m-0022580.html": {
+  "sig": "03cc1b6a15aed18e4b582f7b63536aa3",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0022580.webp"
+  ]
+ },
+ "video/w/m-0026139.html": {
+  "sig": "3370afd5e65bd0039554e0e9b37d40cc",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0026139.webp"
+  ]
+ },
+ "video/w/m-0029295.html": {
+  "sig": "57dcd87d22c9217be9d011074f6a2802",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0029295.webp"
+  ]
+ },
+ "video/w/m-0031200.html": {
+  "sig": "6cd1d7121aa73ae0bc0809f9186e08e2",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0031200.webp"
+  ]
+ },
+ "video/w/m-0034894.html": {
+  "sig": "3ea90b19752338d41587389d26818623",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0034894.webp"
+  ]
+ },
+ "video/w/m-0042855.html": {
+  "sig": "0975926e82d2b8346069dbeffd3a9293",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0042855.webp"
+  ]
+ },
+ "video/w/m-0042994.html": {
+  "sig": "ba9ea16186e531001716c27b7c27d005",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0042994.webp"
+  ]
+ },
+ "video/w/m-0044717.html": {
+  "sig": "038edc3ab7906bfc7680c53585aeff73",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0044717.webp"
+  ]
+ },
+ "video/w/m-0047285.html": {
+  "sig": "2aabc5d86eac2e612d079b52b8378bdb",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0047285.webp"
+  ]
+ },
+ "video/w/m-0057314.html": {
+  "sig": "c8edae24095961d4d425d2d180a1983c",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0057314.webp"
+  ]
+ },
+ "video/w/m-0068673.html": {
+  "sig": "491718e92f5555a27fdc42d9e992e9f2",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0068673.webp"
+  ]
+ },
+ "video/w/m-0072511.html": {
+  "sig": "9dae6d12907e60991aae1fdb5ad32069",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0072511.webp"
+  ]
+ },
+ "video/w/m-0075359.html": {
+  "sig": "f59310aa74db06f63790665c575897cc",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0075359.webp"
+  ]
+ },
+ "video/w/m-0078613.html": {
+  "sig": "d7f15faadf054ea24f4de59658f41dea",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0078613.webp"
+  ]
+ },
+ "video/w/m-0078792.html": {
+  "sig": "065fb15a67163652dc31eb3244c89606",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0078792.webp"
+  ]
+ },
+ "video/w/m-0092130.html": {
+  "sig": "45265e97716f2ff18f8a117bb80e8ca9",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0092130.webp"
+  ]
+ },
+ "video/w/m-0125020.html": {
+  "sig": "7d09ffd416c51990e75952cf00eec8eb",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0125020.webp"
+  ]
+ },
+ "video/w/m-0157267.html": {
+  "sig": "3a9ecd8c645028bd5a8fdc7e1a9a7e25",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0157267.webp"
+  ]
+ },
+ "video/w/m-0159138.html": {
+  "sig": "14743f01b730c759ef7a8c0cc3bc5ce9",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0159138.webp"
+  ]
+ },
+ "video/w/m-0159292.html": {
+  "sig": "e36c500ff124e2191cb15f207f0a8813",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0159292.webp"
+  ]
+ },
+ "video/w/m-0201307.html": {
+  "sig": "79db0f597b674e24def61a46de4aa2a9",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0201307.webp"
+  ]
+ },
+ "video/w/m-0205789.html": {
+  "sig": "83c20d00fc98184b30a1e2d4ab1e5cad",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0205789.webp"
+  ]
+ },
+ "video/w/m-0242285.html": {
+  "sig": "789e555eb39b732c6c5d01979b4ff496",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0242285.webp"
+  ]
+ },
+ "video/w/m-0251822.html": {
+  "sig": "79ea80280cdd1475b123751ac0be4fe2",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0251822.webp"
+  ]
+ },
+ "video/w/m-0311025.html": {
+  "sig": "fd3bfe737366a1210fad60ff1f06115f",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0311025.webp"
+  ]
+ },
+ "video/w/m-0315530.html": {
+  "sig": "4da015d2daa68c80c1804b9b3bd52563",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0315530.webp"
+  ]
+ },
+ "video/w/sakamoto-days.html": {
+  "sig": "cc252cb9c51870a8af306205e0fcc1d8",
+  "src": [
+   "https://totalyamanote.jp/img/posters/sakamoto-days.webp"
+  ]
+ },
+ "video/w/shangri-la-frontier.html": {
+  "sig": "508a6994d3f7441e6a6eff1852be6d44",
+  "src": [
+   "https://totalyamanote.jp/img/posters/shangri-la-frontier.webp"
+  ]
+ },
+ "video/w/shin-tennis.html": {
+  "sig": "aeca88952188aea14210613a492fa57f",
+  "src": [
+   "https://totalyamanote.jp/img/posters/shin-tennis.webp"
+  ]
+ },
+ "video/w/spy-family.html": {
+  "sig": "aa9b748006e532b14351d5571b5fd4d2",
+  "src": [
+   "https://totalyamanote.jp/img/posters/spy-family.webp"
+  ]
+ },
+ "video/w/tengoku-daimakyo.html": {
+  "sig": "9e198bb4d435380c51d95a653238fdee",
+  "src": [
+   "https://totalyamanote.jp/img/posters/tengoku-daimakyo.webp"
+  ]
+ },
+ "video/w/the-fable.html": {
+  "sig": "2e46d92ed15129d2e883aeb74f4ddc5c",
+  "src": [
+   "https://totalyamanote.jp/img/posters/the-fable.webp"
+  ]
+ },
+ "video/w/yakusoku-neverland.html": {
+  "sig": "e19582c15cd8fc9606080fdce1385dde",
+  "src": [
+   "https://totalyamanote.jp/img/posters/yakusoku-neverland.webp"
+  ]
+ },
+ "video/w/a-0251558.html": {
+  "sig": "d37f75134f27836213b2bfe97e8d383a",
+  "src": [
+   "https://totalyamanote.jp/img/posters/a-0251558.webp"
+  ]
+ },
+ "video/w/a-0251565.html": {
+  "sig": "7fd855d7e358c5c4c54bfd5de51bb69d",
+  "src": [
+   "https://totalyamanote.jp/img/posters/a-0251565.webp"
+  ]
+ },
+ "video/w/a-0284840.html": {
+  "sig": "ad1c8999c86df2632a69e71cd7fd30a2",
+  "src": [
+   "https://totalyamanote.jp/img/posters/a-0284840.webp"
+  ]
+ },
+ "video/w/a-0305796.html": {
+  "sig": "e704ed4bfaf0ed4eb97329fbf2888d92",
+  "src": [
+   "https://totalyamanote.jp/img/posters/a-0305796.webp"
+  ]
+ },
+ "video/w/a-0305826.html": {
+  "sig": "ab2f3c2c1ec0aec99741aabc0aba370b",
+  "src": [
+   "https://totalyamanote.jp/img/posters/a-0305826.webp"
+  ]
+ },
+ "video/w/m-0239684.html": {
+  "sig": "0f607ee237fa5d873e2df8f909e67ce0",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0239684.webp"
+  ]
+ },
+ "video/w/m-0271103.html": {
+  "sig": "fba1dba75d362899a7b79fcde3bad4f1",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0271103.webp"
+  ]
+ },
+ "video/w/m-0296274.html": {
+  "sig": "782c477e2d2059ff299b265574ecd408",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0296274.webp"
+  ]
+ },
+ "video/w/m-0311962.html": {
+  "sig": "81b0cb34554c43c0e55a528732f9b120",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0311962.webp"
+  ]
+ },
+ "video/w/d-0235282.html": {
+  "sig": "196a72fb660d5a060b6a88ca92ccc5c2",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0235282_sll.webp"
+  ]
+ },
+ "video/w/d-0287204.html": {
+  "sig": "eb734b317c6047c896c3ae4e0092f7ab",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0287204_studios.webp"
+  ]
+ },
+ "video/w/d-0292436.html": {
+  "sig": "54b68db3338c071e056ee5d7950cd08b",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3929/4571519943929.jpg"
+  ]
+ },
+ "video/w/a-0316402.html": {
+  "sig": "fcc2e7e9d62ce4e2665bb53e02e4ba50",
+  "src": [
+   "https://totalyamanote.jp/img/posters/a-0316402.webp"
+  ]
+ },
+ "video/w/m-0261891.html": {
+  "sig": "d25d296da5e1110b48a1dd08578dabcf",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0261891.webp"
+  ]
+ },
+ "video/w/d-0306235.html": {
+  "sig": "6c71a8beaf675f951f5a739561c99eed",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9442/4988131709442.jpg"
+  ]
+ },
+ "manga/w/kB01EJ7AK40.html": {
+  "sig": "5db5b2ed04d09aef31106691f1192741",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9568/2000004259568.jpg"
+  ]
+ },
+ "manga/w/kobod798a108acfd35e7abea5f8665176298.html": {
+  "sig": "c77f1c240e462b8f4f4a3876c22b184e",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7546/2000000217546.jpg"
+  ]
+ },
+ "video/w/a-0282788.html": {
+  "sig": "a52f7eb70b60a63cbaac4be268b4fd75",
+  "src": [
+   "https://totalyamanote.jp/img/posters/a-0282788.webp"
+  ]
+ },
+ "articles/dslr-compare-2026.html": {
+  "sig": "e78e97e33e0685285d1e2f5e292746eb",
+  "src": [
+   "035248b7b2df8f762fc714b2ced8200e"
+  ]
+ },
+ "articles/mirrorless-makers-compare-2026.html": {
+  "sig": "98d1c738283651e3f3dea1856bd38e47",
+  "src": [
+   "adcb9e93bc0049f23f3497c340a93b31"
+  ]
+ },
+ "articles/outdoor-brands-2026.html": {
+  "sig": "8f0e2e03677a85d91dc9001401d81ae5",
+  "src": [
+   "e30e008240cd139dd7ce898b55e11230"
+  ]
+ },
+ "articles/basketball-shoes.html": {
+  "sig": "1665597d6e73e31b4666056959c42966",
+  "src": [
+   "042f5d1a04fe45ad81f79e12dbe73eb9"
+  ]
+ },
+ "articles/watch-makers-compare-2026.html": {
+  "sig": "305d50f36f8d581650521ec2845e015e",
+  "src": [
+   "035b7b4a60227e08935fbb50da0225e0"
+  ]
+ },
+ "articles/smartphone-makers-compare-2026.html": {
+  "sig": "af39a38a896dee73b3a315cea2f9c198",
+  "src": [
+   "bfde783ee7521666dc27f08fcf04b19d"
+  ]
+ },
+ "articles/arcteryx-jackets.html": {
+  "sig": "28ab314ed9213abb6477f7790991519f",
+  "src": [
+   "23964c388ee642d13dc405776a9a1d87"
+  ]
+ },
+ "articles/christmas-cake.html": {
+  "sig": "e7feb7b2f9058b460ad9ac8b15c80fc8",
+  "src": [
+   "f40526bf529028fa1ca9b3d14033ff92"
+  ]
+ },
+ "articles/drum-washer.html": {
+  "sig": "5c8d3336aee5a977f89d6ceeabf32b89",
+  "src": [
+   "402009ca8cd927aa8b227c07f32fba0d"
+  ]
+ },
+ "articles/tv-makers.html": {
+  "sig": "a8ae47890dfc578fcca1620fce18a591",
+  "src": [
+   "d4b976529ab2d0177f99f2d22910c073"
+  ]
+ },
+ "articles/asics-onitsuka.html": {
+  "sig": "08185566badbeae483cee728361a07e9",
+  "src": [
+   "acdc1ca37880cacacf3375aa8c831cde"
+  ]
+ },
+ "articles/down-jackets.html": {
+  "sig": "96a45bea2f3372104364fab9fbd833e8",
+  "src": [
+   "9b2bdb3bff29d0f586e47146c3d94a4c"
+  ]
+ },
+ "articles/ladies-down-jackets.html": {
+  "sig": "51e6c15c7617730282bbdf692ddc77ab",
+  "src": [
+   "8556d2ba450900beb521b115f907bcab"
+  ]
+ },
+ "articles/ladies-sneakers.html": {
+  "sig": "0b113b3ed7186379e04b3e71c712a6ba",
+  "src": [
+   "64d238e1e36b466eb599fe055f248c88"
+  ]
+ },
+ "manga/w/koboab33d6a89ae83d628803404787f16d66.html": {
+  "sig": "bbeedb9c9cf8f860da810622413bb916",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0902/2000008410902.jpg"
+  ]
+ },
+ "manga/w/kobod64fc9d99be330ff89d98c01b0dac9f1.html": {
+  "sig": "e263bac915411ece798929bfd09be72b",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9053/2000000149053.jpg"
+  ]
+ },
+ "video/w/a-0282460.html": {
+  "sig": "31473d6cdf84c7e1bba8476143575056",
+  "src": [
+   "https://totalyamanote.jp/img/posters/a-0282460.webp"
+  ]
+ },
+ "articles/beer-mailorder-ranking.html": {
+  "sig": "55f8371890f4dcab0467da22e37d09e1",
+  "src": [
+   "92694ae7cd82af54aac6e415262b51e9"
+  ]
+ },
+ "articles/ladies-nakawata-outer.html": {
+  "sig": "b851c82d455c9a225c05ac2d6d722a3d",
+  "src": [
+   "0e52c192b0503506c08aa146cd5a9b45"
+  ]
+ },
+ "articles/rakuten-supersale-202612.html": {
+  "sig": "455bd927ac8ffec661f6de0f3a2a3373",
+  "src": [
+   "bf44a34a5797d963965b582c92f4c5eb"
+  ]
+ },
+ "articles/yahoo-paypay-202612.html": {
+  "sig": "73e5b6f7a5fa717fc70898a4e882f403",
+  "src": [
+   "04e05c68c8a163940aab98beae996186"
+  ]
+ },
+ "manga/w/kB00AU3M82U.html": {
+  "sig": "f41bb3a555f3b1803c024cb901724362",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2392/2000000252392.jpg"
+  ]
+ },
+ "manga/w/kobo1c1727d6bf44333ba7bacff327144c4c.html": {
+  "sig": "a668ef6dfa123478f04e61b510713978",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4830/9784065154830_1_5.jpg"
+  ]
+ },
+ "video/w/a-0305799.html": {
+  "sig": "51b76ed6e8d13a0dd11709ba7630dece",
+  "src": [
+   "https://totalyamanote.jp/img/posters/a-0305799.webp"
+  ]
+ },
+ "fashion/bag.html": {
+  "sig": "c072879f94f20b54db38b6ec58c7e9ca",
+  "src": []
+ },
+ "fashion/boots.html": {
+  "sig": "f8dea845b7087af467ebdc6037bc2a2f",
+  "src": []
+ },
+ "fashion/gloves.html": {
+  "sig": "13701d7da2a6b7bcb711ea186734b2a8",
+  "src": []
+ },
+ "fashion/loafer.html": {
+  "sig": "4ae53e1db44e6df9f4ef561f2d9fc498",
+  "src": []
+ },
+ "fashion/muffler.html": {
+  "sig": "137bc4ba35dc5692210477dfe095983f",
+  "src": []
+ },
+ "fashion/pumps.html": {
+  "sig": "68c5809f11a2720ad267000b79f28315",
+  "src": []
+ },
+ "fashion/sneaker.html": {
+  "sig": "f3062929425c157d318e5d1d34ecc68f",
+  "src": []
+ },
+ "fashion/wallet.html": {
+  "sig": "b3d6a2b88901387db23b9e8c5321783e",
+  "src": []
+ },
+ "game/w/g-4902370554472.html": {
+  "sig": "ad2938d1248708e21034c46f693367be",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/sokutei/cabinet/item14/4902370554472.jpg"
+  ]
+ },
+ "game/w/g-4988601012171.html": {
+  "sig": "9a01c5bd70a727c2b4574240dcc00dac",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/0096/4988601012171.jpg"
+  ]
+ },
+ "manga/w/kobo5c69540362643c9e96002d1400ac9f0b.html": {
+  "sig": "d6825167bbfd15d00392b65701659e21",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6851/2000004016851.jpg"
+  ]
+ },
+ "manga/w/kobo850c1cb9ccc83837aa25bd0f80155f7e.html": {
+  "sig": "63c8ed2ce1432c9df2a6a60467328028",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5197/2000008895197.jpg"
+  ]
+ },
+ "video/w/a-0181262.html": {
+  "sig": "2538598c5fb03e88d3b1ff0da34ae657",
+  "src": [
+   "https://totalyamanote.jp/img/posters/a-0181262.webp"
+  ]
+ },
+ "video/w/d-0295051.html": {
+  "sig": "624d8a66d2427cee94b4b1e2401d3e51",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0295051.webp"
+  ]
+ },
+ "video/w/m-0313079.html": {
+  "sig": "985b3aa95781f7a5549acb2cd4d582bd",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0313079.webp"
+  ]
+ },
+ "video/w/a-0234939.html": {
+  "sig": "69ba67d33114a6dc87f72f832eb74272",
+  "src": [
+   "https://totalyamanote.jp/img/posters/a-0234939.webp"
+  ]
+ },
+ "manga/w/kB009KYC3B6.html": {
+  "sig": "77ee8db037aa69e44a3159dd483ebb5e",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7873/2000000187873.jpg"
+  ]
+ },
+ "manga/w/kobo343586bb0af838e6946c9ae4106b0d54.html": {
+  "sig": "063497e662d2fe8fdf3c6a2f10d50919",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8666/2000006318666.jpg"
+  ]
+ },
+ "manga/w/kobo4a560544874c3b76a93501794927b50b.html": {
+  "sig": "8ca29e07cc03cbb4c5cfba4f7c631c9d",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4362/2000005784362.jpg"
+  ]
+ },
+ "manga/w/kobod2d106c449fe35d599f87a186bceeb50.html": {
+  "sig": "db940c718cd3ef396802b295ff2c9ab5",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5857/2000005525857.jpg"
+  ]
+ },
+ "manga/w/kB08PP58FQR.html": {
+  "sig": "f1a7f8a33d47a3d813d58157a190afd5",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3221/2000009193221.jpg"
+  ]
+ },
+ "manga/w/kobodafac7cd0ee93b2dbb9cb2323d9443dd.html": {
+  "sig": "e97c9fa1b1c0b5e88f2df6597f2d3d9e",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7553/2000000167553.jpg"
+  ]
+ },
+ "video/w/d-0261029.html": {
+  "sig": "811f95302daca0657c3a0c344a5ba2ab",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0261029.webp"
+  ]
+ },
+ "video/w/m-0195923.html": {
+  "sig": "6e5d0c0d97440919308015ef907ac554",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0195923.webp"
+  ]
+ },
+ "manga/w/kB00GWVP6TG.html": {
+  "sig": "50b9bc7a64fe07ae35ffe038f2b9110c",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2457/2000001562457.jpg"
+  ]
+ },
+ "manga/w/kB00WVRC6JI.html": {
+  "sig": "1c0f866e3bc2e4a15248710a9ed835cc",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1537/2000006731537.jpg"
+  ]
+ },
+ "video/w/a-0305812.html": {
+  "sig": "aa2983b85e3063c1b79bf4d561919dd2",
+  "src": [
+   "https://totalyamanote.jp/img/posters/a-0305812.webp"
+  ]
+ },
+ "manga/w/kB00L9QZIAG.html": {
+  "sig": "17b046f2a18279bca1d3c743be848ba8",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6229/2000002146229.jpg"
+  ]
+ },
+ "manga/w/kB07HRQJ1WV.html": {
+  "sig": "ef2d5a97bb5614d1c137f59c62b9b60c",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4740/2000006854740.jpg"
+  ]
+ },
+ "video/w/a-0163336.html": {
+  "sig": "9c184dfae1f022a7e79c8dfc5291fa7f",
+  "src": [
+   "https://totalyamanote.jp/img/posters/a-0163336.webp"
+  ]
+ },
+ "articles/humidifier-types.html": {
+  "sig": "20e96432f3908a7f779002e271f8adb8",
+  "src": [
+   "17f473834dd93102f93654efa7347753"
+  ]
+ },
+ "articles/down-vs-nakawata.html": {
+  "sig": "e23555e146dd3cdea61f9234a70b2400",
+  "src": [
+   "9c12ebba6aa61f9062d67709dfcd14da"
+  ]
+ },
+ "articles/drum-vs-tategata.html": {
+  "sig": "7623675cb7ef7097edfe55f39533f774",
+  "src": [
+   "8e47858f220c1e70e7c049da09774c17"
+  ]
+ },
+ "articles/supersale-vs-paypay.html": {
+  "sig": "55d160b87fa18b60aa9994bbec7ababa",
+  "src": [
+   "1f8ae6176674f6b9bfc89dc77002aece"
+  ]
+ },
+ "articles/raincoat-vs-poncho.html": {
+  "sig": "5316a98494163aa302c9fa5e3a0cc312",
+  "src": [
+   "9a0d1ce39b219f134971f8f21a64c1d0"
+  ]
+ },
+ "articles/cordless-vacuum-types.html": {
+  "sig": "f3d667ed510a7faf5fa591f6ef213b13",
+  "src": [
+   "367f3cac56e9ddf80f1ad76fcf31b750"
+  ]
+ },
+ "articles/circulator-vs-fan.html": {
+  "sig": "c7dbc817e4e946bf08ca5556bc8d6c6a",
+  "src": [
+   "4b8c63cd90f7a8ace334dba65f2c3177"
+  ]
+ },
+ "articles/microwave-vs-oven-range.html": {
+  "sig": "7fdc18c9bb2dcda83bf1bfaea8ef040a",
+  "src": [
+   "8b9e91daf9c82c261235597d920a64db"
+  ]
+ },
+ "articles/ssd-vs-hdd.html": {
+  "sig": "4f0de31e26aa3b6151b7ffc938bd2a3f",
+  "src": [
+   "5e3f69ed0f07e6801948c1676126ef20"
+  ]
+ },
+ "articles/heater-vs-stove.html": {
+  "sig": "57254c1b62bb455dafd1dcf6c7c145d9",
+  "src": [
+   "bd57f1da94268d56e9ca4b87badcac53"
+  ]
+ },
+ "articles/usukuchi-vs-koikuchi.html": {
+  "sig": "34df366697b1e6577de51af2fcd420ab",
+  "src": [
+   "fe7b6640842571172522467607983663"
+  ]
+ },
+ "articles/mirin-vs-ryorizake.html": {
+  "sig": "7cdde7cf35bd4d5d9f4860c49da49e31",
+  "src": [
+   "7e0eff2478322a4b13d81a39fd673dcf"
+  ]
+ },
+ "articles/lotion-vs-emulsion.html": {
+  "sig": "7fb31d84aa6a24c313b7f5a32087813b",
+  "src": [
+   "b5f9f1f3de31bcaa327ac60bacdadfb6"
+  ]
+ },
+ "articles/oled-vs-lcd.html": {
+  "sig": "549a3ec99f49d0aa852201c57170669c",
+  "src": [
+   "c38902d8995ec1c7c9d28b13a9b8a5a1"
+  ]
+ },
+ "articles/ipad-air-vs-pro.html": {
+  "sig": "b800a552bb54eaee105fdb86510caf51",
+  "src": [
+   "ee381e52be1c1c82bb60a7be8381b876"
+  ]
+ },
+ "articles/headphone-vs-earphone.html": {
+  "sig": "ef5b5f54298efcddf3b9df8da41a5eaa",
+  "src": [
+   "38fece59151c5922fc7a1dd9141cfd5d"
+  ]
+ },
+ "articles/ih-vs-micom-rice-cooker.html": {
+  "sig": "95d2e2facea5d0d0d57b2e07cf2c5eaf",
+  "src": [
+   "ad1063688b57560afe1b919bee339b15"
+  ]
+ },
+ "articles/airpods-vs-pro.html": {
+  "sig": "1ba769f14661a1a62df019f743cdf843",
+  "src": [
+   "2ee037c1ad9204a67abbd2652f3b4412"
+  ]
+ },
+ "articles/sake-vs-shochu.html": {
+  "sig": "d66e5294be5e4a8e45266811007e8822",
+  "src": [
+   "151bc59a4812c788754a5681b4921f35"
+  ]
+ },
+ "articles/butter-vs-margarine.html": {
+  "sig": "256cf4ede346ff4a30acec7dc6db55d1",
+  "src": [
+   "8b7f77a50c996f82136e64973c297155"
+  ]
+ },
+ "articles/cream-vs-whip.html": {
+  "sig": "2ac91ddc7b02bb335cd7121b2f8168f6",
+  "src": [
+   "c607838eac37db620c6ba0d975a2ce32"
+  ]
+ },
+ "articles/ikura-vs-sujiko.html": {
+  "sig": "5194ebce8f1067360c50579216ba64ac",
+  "src": [
+   "1390117c782b5786d663d37b1e812720"
+  ]
+ },
+ "articles/tarako-vs-mentaiko.html": {
+  "sig": "895836d9967e61d52bc6a1397bb5d5d2",
+  "src": [
+   "6b3222482f6e285a213682e7943c9471"
+  ]
+ },
+ "video/w/a-0235257.html": {
+  "sig": "cc631809459e6acd5ae67532e66fcbee",
+  "src": [
+   "https://totalyamanote.jp/img/posters/a-0235257.webp"
+  ]
+ },
+ "manga/w/kB00BCY0GB6.html": {
+  "sig": "12f4edf011063bf468336f5399a5972c",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2844/2000000252844.jpg"
+  ]
+ },
+ "manga/w/kB00CSOKQZK.html": {
+  "sig": "3ba76b80c55eb47e4764ac51a7d68b9a",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8406/2000000168406.jpg"
+  ]
+ },
+ "manga/w/kB009JZHQB8.html": {
+  "sig": "c9255199105d8521f103883389154a5d",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4237/2000000104237.jpg"
+  ]
+ },
+ "manga/w/kB0DCGH3MMR.html": {
+  "sig": "0046e7e4ea665fd699b7eb346f93e622",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0205/2000015780205.jpg"
+  ]
+ },
+ "articles/kotatsu.html": {
+  "sig": "015bcf19cc8b72012df81dddcab4fb44",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/rank-img/018/main-r8e49.jpg",
+   "https://item-shopping.c.yimg.jp/i/n/irisplaza_7172871f",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/dondon/cabinet/otkt01-70_2.jpg",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/seikotsu/cabinet/25kotatu/10000800.jpg",
+   "https://item-shopping.c.yimg.jp/i/n/irisplaza_7252040"
+  ]
+ },
+ "video/w/d-0195982.html": {
+  "sig": "d07d5210007d548112c84eab51972837",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0195982.webp"
+  ]
+ },
+ "manga/w/kB00CTEUGG8.html": {
+  "sig": "d8cacdb2bdce4d35541666bc104bced5",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8601/2000006728601.jpg"
+  ]
+ },
+ "manga/w/kB07BSZLR4X.html": {
+  "sig": "4abef6a806f19276be4808263048ed5d",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1242/2000006731242.jpg"
+  ]
+ },
+ "game/w/g-4976219141383.html": {
+  "sig": "61bdb1fad1e761d18a9409dd2807c8d4",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1383/4976219141383.jpg"
+  ]
+ },
+ "game/w/g-4988615217692.html": {
+  "sig": "25a1af70d2150951b9e7c3533433e9df",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7692/4988615217692.jpg"
+  ]
+ },
+ "video/w/a-0252765.html": {
+  "sig": "7b438a83f2880b29837c20874309aa3a",
+  "src": [
+   "https://totalyamanote.jp/img/posters/a-0252765.webp"
+  ]
+ },
+ "video/w/d-0305797.html": {
+  "sig": "faf26e7876757412eeec7a321c85fb44",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0305797.webp"
+  ]
+ },
+ "manga/w/kB009T8RYF8.html": {
+  "sig": "70e75aa25610db8013384288b9074d3a",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9782/2000006729782.jpg"
+  ]
+ },
+ "manga/w/kB074N5517Y.html": {
+  "sig": "f0ed02a3fa2d48f2df29f0b8b6b54628",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9313/2000005409313.jpg"
+  ]
+ },
+ "game/w/g-4988601012225.html": {
+  "sig": "1b89cc03df00c43d40529be402b5072d",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2225/4988601012225.jpg"
+  ]
+ }
+}

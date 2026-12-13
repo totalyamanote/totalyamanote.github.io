@@ -1,0 +1,28 @@
+{
+ "fetched": "2026-12-07",
+ "sources": [
+  "JustWatch（総合の人気順・U-NEXTの人気順）"
+ ],
+ "order": [
+  {
+   "slug": "d-0100802",
+   "why": "JustWatch U-NEXT2位・総合3位"
+  },
+  {
+   "slug": "d-0063284",
+   "why": "JustWatch U-NEXT4位・総合13位"
+  },
+  {
+   "slug": "m-0159292",
+   "why": "JustWatch U-NEXT5位・総合24位"
+  },
+  {
+   "slug": "a-0316440",
+   "why": "JustWatch U-NEXT13位・総合46位"
+  },
+  {
+   "slug": "m-0251822",
+   "why": "JustWatch U-NEXT18位・総合59位"
+  }
+ ]
+}

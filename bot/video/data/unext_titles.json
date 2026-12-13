@@ -1,0 +1,335 @@
+{
+ "checked_at": "2026-12-10",
+ "lp": [
+  {
+   "genre": "総合(汎用)",
+   "name": "汎用LP",
+   "id": "715351",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100fbyv00p32l",
+   "note": "文言:日本最大級のビデオオンデマンド"
+  },
+  {
+   "genre": "総合(汎用)",
+   "name": "汎用LP",
+   "id": "715352",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100fbyw00p32l",
+   "note": "文言:動画を見るならU-NEXT"
+  },
+  {
+   "genre": "総合(汎用)",
+   "name": "汎用LP",
+   "id": "756477",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100g7p900p32l",
+   "note": "文言:動画を見るならU-NEXT"
+  },
+  {
+   "genre": "総合(汎用)",
+   "name": "汎用LP",
+   "id": "757050",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100g85600p32l",
+   "note": "文言:動画を見るならU-NEXT"
+  },
+  {
+   "genre": "総合(汎用)",
+   "name": "汎用LP",
+   "id": "757055",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100g85b00p32l",
+   "note": "文言:動画を見るならU-NEXT"
+  },
+  {
+   "genre": "総合(汎用)",
+   "name": "汎用LP",
+   "id": "789748",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100gxdg00p32l",
+   "note": "文言:U-NEXT"
+  },
+  {
+   "genre": "総合(汎用)",
+   "name": "汎用LP(音楽LP文言)",
+   "id": "831733",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100htrp00p32l",
+   "note": "文言が音楽LP。動画紹介には不向き"
+  },
+  {
+   "genre": "総合(汎用)",
+   "name": "汎用LP",
+   "id": "868321",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100im0100p32l",
+   "note": "文言:U-NEXT"
+  },
+  {
+   "genre": "総合(汎用)",
+   "name": "通常LP",
+   "id": "1004447",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100lj1b00p32l",
+   "note": "文言:U-NEXT"
+  },
+  {
+   "genre": "総合(汎用)",
+   "name": "U-NEXT(名称のみ)",
+   "id": "945386",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100k9gq00p32l",
+   "note": "LP種別不明"
+  },
+  {
+   "genre": "総合(汎用)",
+   "name": "U-NEXT(名称のみ)",
+   "id": "980891",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100l0uz00p32l",
+   "note": "LP種別不明"
+  },
+  {
+   "genre": "総合(汎用)",
+   "name": "U-NEXT(名称のみ)",
+   "id": "981876",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100l1mc00p32l",
+   "note": "LP種別不明"
+  },
+  {
+   "genre": "総合(汎用)",
+   "name": "U-NEXT(名称のみ)",
+   "id": "981877",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100l1md00p32l",
+   "note": "LP種別不明"
+  },
+  {
+   "genre": "アニメ",
+   "name": "アニメ用LP",
+   "id": "1159212",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100ougc00p32l",
+   "note": "更新日2021/10/12。公式LP一覧のアニメLPに対応"
+  },
+  {
+   "genre": "映画",
+   "name": "映画LP",
+   "id": "1094365",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100ngf100p32l",
+   "note": ""
+  },
+  {
+   "genre": "海外ドラマ",
+   "name": "【海外ドラマ訴求】専用LP",
+   "id": "985249",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100l48100p32l",
+   "note": ""
+  },
+  {
+   "genre": "韓流ドラマ",
+   "name": "韓流ドラマ専用LP",
+   "id": "978712",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100kz6g00p32l",
+   "note": ""
+  },
+  {
+   "genre": "キッズ",
+   "name": "キッズ訴求用LP",
+   "id": "956295",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100khvr00p32l",
+   "note": ""
+  },
+  {
+   "genre": "NHK",
+   "name": "NHK専用LP",
+   "id": "1164267",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100oycr00p32l",
+   "note": "NHKオンデマンド作品訴求時のみ。他で使うと提携解除・成果却下"
+  },
+  {
+   "genre": "女優",
+   "name": "【女優LP】",
+   "id": "765829",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100gex100p32l",
+   "note": ""
+  },
+  {
+   "genre": "女優",
+   "name": "【有名女優訴求】専用LP",
+   "id": "986551",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100l58700p32l",
+   "note": ""
+  },
+  {
+   "genre": "格闘技",
+   "name": "ライジン配信用",
+   "id": "1157494",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100ot4m00p32l",
+   "note": ""
+  },
+  {
+   "genre": "格闘技",
+   "name": "ベラトール配信用",
+   "id": "1162848",
+   "link_code_url": "https://h.accesstrade.net/sp/cc?rk=0100ox9c00p32l",
+   "note": ""
+  },
+  {
+   "genre": "マンガ(電子書籍)",
+   "name": "無し",
+   "id": null,
+   "link_code_url": null,
+   "note": "テキスト素材26件に電子書籍LPなし。バナーに『リブランディング後書籍バナー』(979090-979094)あり(リンクコード未取得)。商品リンクで www.video.unext.jp/book/title/BSD… のURLを指定すれば作れる"
+  },
+  {
+   "genre": "国内ドラマ",
+   "name": "無し",
+   "id": null,
+   "link_code_url": null,
+   "note": "専用LPなし。汎用LPを使う"
+  }
+ ],
+ "titles": [
+  {
+   "title": "SPY×FAMILY",
+   "status": "見放題",
+   "seasons": "S1 全25話(SID0066846)/S2 全12話(MISSION26〜、SID0091752)/S3 全13話(MISSION38〜、1話無料、SID0232885)/劇場版CODE: White(見放題、SID0125020)",
+   "title_url": "https://video.unext.jp/title/SID0066846",
+   "summary": "凄腕スパイ、殺し屋、超能力者の少女が正体を隠したまま偽りの家族として暮らすスパイコメディ。2022年",
+   "checked_at": "2026-12-10",
+   "note": ""
+  },
+  {
+   "title": "SAKAMOTO DAYS",
+   "status": "見放題",
+   "seasons": "全22話 2025年",
+   "title_url": "https://video.unext.jp/title/SID0163171",
+   "summary": "伝説の殺し屋が一目ぼれで引退して家族を持ち、平和な日常を守って戦うアクション",
+   "checked_at": "2026-12-10",
+   "note": ""
+  },
+  {
+   "title": "ブルーロック",
+   "status": "見放題",
+   "seasons": "S1 全24話 2022(SID0073159)/VS. U-20 JAPAN 全14話 2024(SID0157091)",
+   "title_url": "https://video.unext.jp/title/SID0073159",
+   "summary": "日本をW杯優勝に導くストライカーを育てる監獄プロジェクトに集められた300人のサバイバル",
+   "checked_at": "2026-12-10",
+   "note": ""
+  },
+  {
+   "title": "約束のネバーランド",
+   "status": "見放題",
+   "seasons": "S1 全12話 2019(SID0039149)/S2 全11話 2021(SID0052902)。実写映画2020(SID0057503)も見放題",
+   "title_url": "https://video.unext.jp/title/SID0039149",
+   "summary": "楽園に見えた孤児院の真実を知った子供たちの脱走劇",
+   "checked_at": "2026-12-10",
+   "note": "アニメと実写映画で別ページ"
+  },
+  {
+   "title": "彼女、お借りします",
+   "status": "見放題",
+   "seasons": "アニメ S1 全12話(SID0047356)/S3 全12話(SID0087614)/S4 全12話(SID0200152)/S5 全12話 2026(SID0285876)。S2はTOP5検索に出ず未確認。実写ドラマ2022 全10話(SID0094790)も別ページで見放題",
+   "title_url": "https://video.unext.jp/title/SID0047356",
+   "summary": "フラれた大学生がレンタル彼女と出会い、嘘から始まる関係が動くラブコメ",
+   "checked_at": "2026-12-10",
+   "note": "実写ドラマの放送局は未確認(日テレ/TBS/FOD系の可能性は未検証)"
+  },
+  {
+   "title": "僕の心のヤバイやつ",
+   "status": "見放題",
+   "seasons": "S1 全12話 2023(SID0080180)/第2期 全13話 2024(SID0096010)",
+   "title_url": "https://video.unext.jp/title/SID0080180",
+   "summary": "中二病気味の陰キャ男子が人気者の美少女に惹かれていく青春ラブコメ",
+   "checked_at": "2026-12-10",
+   "note": ""
+  },
+  {
+   "title": "キングダム",
+   "status": "見放題",
+   "seasons": "アニメ 第1 全38話(SID0014598)/第2 全39話(SID0014599)/第3 全26話(SID0047162)/第4 全26話(SID0066844)/第5 全13話(SID0095996)/第6 全13話 2025(SID0232883)。実写映画2019(SID0043028)・大将軍の帰還2024(SID0171318)も見放題",
+   "title_url": "https://video.unext.jp/title/SID0014598",
+   "summary": "戦災孤児の信が天下の大将軍を目指す中華戦国大河",
+   "checked_at": "2026-12-10",
+   "note": ""
+  },
+  {
+   "title": "ホタルの嫁入り",
+   "status": "見放題",
+   "seasons": "全9話配信中(#9)、毎週土曜更新、2026年放送中",
+   "title_url": "https://video.unext.jp/title/SID0316421",
+   "summary": "2026年配信中の新作アニメ(検索で単独ヒット)。詳細あらすじは未取得",
+   "checked_at": "2026-12-10",
+   "note": "放送中のため話数は日々変動"
+  },
+  {
+   "title": "天国大魔境",
+   "status": "ポイント",
+   "seasons": "全13話 2023年。1話275円(税込表記)",
+   "title_url": "https://video.unext.jp/title/SID0088254",
+   "summary": "文明が崩壊した世界で外の世界と天国を目指す物語",
+   "checked_at": "2026-12-10",
+   "note": "見放題ではない。見放題と書かない"
+  },
+  {
+   "title": "シャングリラ・フロンティア",
+   "status": "見放題",
+   "seasons": "S1 全25話(SID0091715、1話無料)/2nd Season 全25話(SID0157059)",
+   "title_url": "https://video.unext.jp/title/SID0091715",
+   "summary": "クソゲーばかり遊ぶ主人公が神ゲーの世界で冒険するゲームファンタジー",
+   "checked_at": "2026-12-10",
+   "note": ""
+  },
+  {
+   "title": "新テニスの王子様",
+   "status": "見放題",
+   "seasons": "新テニス 全13話 2012(SID0011461)/U-17 WORLD CUP 全13話 2022(SID0069680)/決勝メンバー決定戦 全9話 毎週木曜00:30更新 2026(SID0316409)",
+   "title_url": "https://video.unext.jp/title/SID0011461",
+   "summary": "日本代表合宿に集められた中学生たちのテニス新章",
+   "checked_at": "2026-12-10",
+   "note": ""
+  },
+  {
+   "title": "ヒカルの碁",
+   "status": "見放題",
+   "seasons": "アニメ 全75話 2001(SID0016481)。SID0158059は中国制作の別作品(2020)で同一ではない",
+   "title_url": "https://video.unext.jp/title/SID0016481",
+   "summary": "囲碁の天才棋士の霊に出会った小学生が頂点を目指す",
+   "checked_at": "2026-12-10",
+   "note": ""
+  },
+  {
+   "title": "ハイキュー!!",
+   "status": "見放題",
+   "seasons": "1期 全25話(SID0002774、1話無料)/セカンド 全25話(SID0020198)/烏野vs白鳥沢 全10話(SID0026840)/TO THE TOP 全25話(SID0045516)/ほか劇場版・OVAあり",
+   "title_url": "https://video.unext.jp/title/SID0002774",
+   "summary": "烏野高校排球部の青春バレーボール",
+   "checked_at": "2026-12-10",
+   "note": ""
+  },
+  {
+   "title": "ザ・ファブル",
+   "status": "見放題",
+   "seasons": "実写映画 2019 見放題(SID0044717)/殺さない殺し屋 2021 見放題(SID0062759)/アニメ 全25話 2024 見放題、1話無料(SID0100087)",
+   "title_url": "https://video.unext.jp/title/SID0044717",
+   "summary": "伝説の殺し屋が1年間の休業で一般人として暮らすクライムアクション",
+   "checked_at": "2026-12-10",
+   "note": "2026-12-01確認：アニメ版がポイント作品から見放題に変わっていた。実写映画の放送局系列なし"
+  },
+  {
+   "title": "これは経費で落ちません！",
+   "status": "ポイント",
+   "seasons": "全10話 2019。1話220円。NHKパックの表示あり",
+   "title_url": "https://video.unext.jp/title/SID0042570",
+   "summary": "経理部の森若さんが社内の経費の謎に向き合う会社ドラマ",
+   "checked_at": "2026-11-24",
+   "note": "NHK作品。NHKオンデマンド作品訴求は NHK専用LP(1164267)のみ使用可。見放題と書かない"
+  },
+  {
+   "title": "ラジエーションハウス",
+   "status": "配信なし",
+   "seasons": "ドラマ本編は検索でヒットせず。劇場版のみ見放題 2022(SID0071859)",
+   "title_url": "https://video.unext.jp/title/SID0071859",
+   "summary": "放射線技師たちの医療ドラマの劇場版",
+   "checked_at": "2026-11-24",
+   "note": "フジテレビ系作品。FODジャンル該当は未確認だが、本編が無いため訴求は劇場版に限る。リスクあり"
+  }
+ ],
+ "rules": [
+  "【禁止】リスティング広告(社名・作品名問わず)/『無料で見放題』『全部見放題』/ポイント作品を見放題と書く/配信終了作品を視聴可能と書く/無料視聴訴求/リトライキャンペーン/月額1490プラン/アダルト(その他♡)/ドメインに u-next・unext・h-next・hnext を含むサイト",
+  "【必須】広告表記(PR)をファーストビューに/価格は税込総額表示/『本ページの情報は○○年○月時点のものです。最新の配信状況はU-NEXTサイトにてご確認ください。』を記載/31日間無料トライアルを『期間限定』『今だけ』と書かない",
+  "【画像】作品画像・動画の素材は提供されない。自分で集めた場合の責任は自己負担",
+  "【訴求禁止作品】TBS作品・TBSオンデマンド/日テレ作品/FOD(フジ)作品/HBO・HBO Max/DOWNTOWN+パックはSNS不可/アボンリー・大草原の小さな家・三銃士・刑事フォイル 等(ガイドライン2026.11.9改訂)",
+  "【商品リンク】ATは www.video.unext.jp/title/SIDxxxx の形(wwwが必要、wwwなしは不可)で作品単位のリンクが作れる。ただし商品画像・価格・紹介文の併記はNG。LP一覧以外のLPでの成果は却下",
+  "【料金】月額2,189円(税込)・31日間無料・500ポイント付与・見放題44万本/レンタル6万本(2026年10月時点)"
+ ],
+ "genre_check_note": "日テレ/TBS/FODジャンルページ(MNU0000822/824/826)は一部しか読めず(各10〜21件)、対象作品は見つからなかったが網羅確認ではない"
+}

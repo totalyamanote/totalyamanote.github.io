@@ -1,0 +1,85 @@
+{
+ "食品・グルメ": [
+  "ikura-vs-sujiko",
+  "tarako-vs-mentaiko",
+  "sake-vs-shochu",
+  "butter-vs-margarine",
+  "cream-vs-whip",
+  "usukuchi-vs-koikuchi",
+  "mirin-vs-ryorizake",
+  "beer-mailorder-ranking",
+  "christmas-cake",
+  "osechi",
+  "kani",
+  "shinmai"
+ ],
+ "家電・生活家電": [
+  "kotatsu",
+  "airpods-vs-pro",
+  "headphone-vs-earphone",
+  "ih-vs-micom-rice-cooker",
+  "oled-vs-lcd",
+  "ipad-air-vs-pro",
+  "heater-vs-stove",
+  "ssd-vs-hdd",
+  "microwave-vs-oven-range",
+  "circulator-vs-fan",
+  "drum-vs-tategata",
+  "tv-makers",
+  "drum-washer",
+  "humidifier",
+  "hair-dryer",
+  "electric-blanket",
+  "electric-shaver",
+  "wearable-blanket",
+  "dslr-compare-2026",
+  "mirrorless-makers-compare-2026"
+ ],
+ "美容・ヘルスケア": [
+  "lotion-vs-emulsion",
+  "hair-oil",
+  "toothpaste",
+  "protein",
+  "cleansing-oil"
+ ],
+ "日用品・ペット・キッチン": [
+  "dishwasher-detergent",
+  "laundry-auto-dosing",
+  "toilet-cleaning",
+  "toilet-paper-bulk",
+  "pet-sheet",
+  "water-filter-cartridge",
+  "washer-stand"
+ ],
+ "通信・AI・ふるさと納税・電子書籍": [
+  "mobile-ymobile-linemo-uq",
+  "rakuten-mobile-2026",
+  "ai-agent-compare-2026",
+  "furusato-sites-2026",
+  "booklive-guide"
+ ],
+ "セール・ポイント": [
+  "rakuten-supersale-202612",
+  "yahoo-paypay-202612",
+  "black-friday-2026",
+  "black-friday-ec-compare-2026",
+  "point-up"
+ ],
+ "アウトドア・ファッション": [
+  "down-vs-nakawata",
+  "ladies-nakawata-outer",
+  "ladies-sneakers",
+  "ladies-down-jackets",
+  "down-jackets",
+  "asics-onitsuka",
+  "outdoor-brands-2026",
+  "basketball-shoes",
+  "arcteryx-jackets"
+ ],
+ "旅行・店舗・ブランド": [
+  "travel-sites-compare-2026",
+  "kaden-ryohanten-compare-2026",
+  "watch-makers-compare-2026",
+  "smartphone-makers-compare-2026"
+ ]
+}
