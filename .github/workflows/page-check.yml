@@ -1,0 +1,45 @@
+# その日に増えたページの点検（毎晩 23:30 JST ごろ。Claudeは使わない）。2026-12-14
+# 問題があるときだけ、このリポジトリの issue「ページ点検で問題あり」に書き込む（持ち主に GitHub から通知が届く）。
+name: page-check
+
+on:
+  schedule:
+    - cron: "30 14 * * *"
+  workflow_dispatch:
+    inputs:
+      hours:
+        description: "何時間前までに増えたページを点検するか"
+        default: "24"
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Check new pages
+        id: chk
+        env:
+          TZ: Asia/Tokyo
+        run: python bot/page_check.py --hours "${{ github.event.inputs.hours || '24' }}"
+      - name: Tell the owner
+        if: failure() && steps.chk.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TZ: Asia/Tokyo
+        run: |
+          f="$RUNNER_TEMP/page_check.md"
+          [ -f "$f" ] || exit 0
+          { echo "$(date '+%Y-%m-%d %H:%M') の点検"; echo; cat "$f"; echo; echo "（自動の点検です。直したら、この issue は閉じてください）"; } > body.md
+          n=$(gh issue list --state open --search "ページ点検で問題あり in:title" --json number --jq '.[0].number')
+          if [ -n "$n" ]; then gh issue comment "$n" --body-file body.md
+          else gh issue create --title "ページ点検で問題あり" --body-file body.md; fi
