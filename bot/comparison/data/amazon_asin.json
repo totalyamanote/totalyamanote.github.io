@@ -1,0 +1,200 @@
+{
+ "airpods-vs-pro|AirPods 5の商品": {
+  "key": "Apple AirPods5",
+  "asin": "B0HJ9VNBZ8",
+  "name": "Apple AirPods 5",
+  "same": true
+ },
+ "airpods-vs-pro|AirPods Pro 3の商品": {
+  "key": "Apple AirPods Pro3",
+  "asin": "B0FQFQDN6K",
+  "name": "Apple AirPods Pro 3",
+  "same": true
+ },
+ "butter-vs-margarine|バターの人気商品": {
+  "key": "よつ葉バター",
+  "asin": "B003H577EM",
+  "name": "よつ葉バター 食塩不使用 450g",
+  "same": false
+ },
+ "butter-vs-margarine|マーガリンの人気商品": {
+  "key": "マーガリン 雪印 ネオソフト",
+  "asin": "B073ZD3NTP",
+  "name": "雪印 ネオソフト 300g",
+  "same": false
+ },
+ "circulator-vs-fan|サーキュレーターの人気商品": {
+  "key": "PCF-MKM15EC",
+  "asin": "B0G6KCNKVH",
+  "name": "アイリスオーヤマ PCF-MKM15EC",
+  "same": true
+ },
+ "circulator-vs-fan|扇風機の人気商品": {
+  "key": "2011500184785",
+  "asin": "B0CCY1PLVV",
+  "name": "カモメファン 扇風機 K-F28AY",
+  "same": false
+ },
+ "cream-vs-whip|生クリームの人気商品": {
+  "key": "生クリーム 北海道 乳脂肪",
+  "asin": "B0D1FWTBQY",
+  "name": "森永 大雪原45 1000ml",
+  "same": false
+ },
+ "cream-vs-whip|ホイップクリームの人気商品": {
+  "key": "4902705047105",
+  "asin": "B085XFDQSN",
+  "name": "雪印 ホイップ植物性脂肪 200ml",
+  "same": false
+ },
+ "down-vs-nakawata|ダウンジャケットの人気商品": {
+  "key": "ダウンジャケット 軽量 防寒",
+  "asin": "B07MMVQPCT",
+  "name": "TAION インナーダウン 104",
+  "same": false
+ },
+ "down-vs-nakawata|中綿ジャケットの人気商品": {
+  "key": "4571657572814",
+  "asin": "B0BK1STDCM",
+  "name": "ニューバランス 中綿ジャケット",
+  "same": false
+ },
+ "drum-vs-tategata|縦型洗濯機の人気商品": {
+  "key": "ITW-100B01",
+  "asin": "B0DF1PZP2W",
+  "name": "アイリスオーヤマ ITW-100B01",
+  "same": true
+ },
+ "headphone-vs-earphone|ワイヤレスイヤホンの人気商品": {
+  "key": "WF-LS900N",
+  "asin": "B0B127JJQ2",
+  "name": "ソニー WF-LS900N",
+  "same": true
+ },
+ "headphone-vs-earphone|ワイヤレスヘッドホンの人気商品": {
+  "key": "ワイヤレスヘッドホン ノイズキャンセリング",
+  "asin": "B0C6MK4LXR",
+  "name": "Anker Soundcore Space One",
+  "same": false
+ },
+ "heater-vs-stove|電気ヒーターの人気商品": {
+  "key": "HF-L122",
+  "asin": "B0DDKTVYCW",
+  "name": "山善 セラミックヒーター HF-L122",
+  "same": true
+ },
+ "heater-vs-stove|石油ファンヒーターの人気商品": {
+  "key": "石油ファンヒーター",
+  "asin": "B0HFQW2DM8",
+  "name": "コロナ 石油ファンヒーター FH-G32YA6",
+  "same": false
+ },
+ "ih-vs-micom-rice-cooker|IH炊飯器の人気商品": {
+  "key": "IH炊飯器 5.5合",
+  "asin": "B0D5LSTSZ1",
+  "name": "象印 IH炊飯器 NW-VJ10",
+  "same": false
+ },
+ "ih-vs-micom-rice-cooker|マイコン炊飯器の人気商品": {
+  "key": "RC-BMA30",
+  "asin": "B0DTPDZP1S",
+  "name": "アイリスオーヤマ RC-BMA30",
+  "same": true
+ },
+ "ipad-air-vs-pro|iPad Airの人気商品": {
+  "key": "Apple iPad Air 11インチ M4 新品",
+  "asin": "B0GQWJCR4K",
+  "name": "iPad Air 11インチ M4 128GB",
+  "same": true
+ },
+ "ipad-air-vs-pro|iPad Proの人気商品": {
+  "key": "Apple iPad Pro 11インチ M5 新品",
+  "asin": "B0FWDC2FKB",
+  "name": "iPad Pro 11インチ M5 256GB",
+  "same": true
+ },
+ "lotion-vs-emulsion|化粧水の人気商品": {
+  "key": "化粧水 ローション 保湿 500ml",
+  "asin": "B007KWV5QO",
+  "name": "キールズ ハーバル トナー 250mL",
+  "same": false
+ },
+ "lotion-vs-emulsion|乳液の人気商品": {
+  "key": "乳液 保湿 ミルク 顔",
+  "asin": "B0118L85GA",
+  "name": "菊正宗 日本酒の乳液 380ml",
+  "same": false
+ },
+ "microwave-vs-oven-range|電子レンジ（単機能）の人気商品": {
+  "key": "YRM-HF171",
+  "asin": "B09Q82DLKN",
+  "name": "山善 電子レンジ YRM-HF171",
+  "same": true
+ },
+ "microwave-vs-oven-range|オーブンレンジの人気商品": {
+  "key": "RE-SS26B",
+  "asin": "B09KBNHH3M",
+  "name": "シャープ RE-SS26B",
+  "same": true
+ },
+ "mirin-vs-ryorizake|本みりんの人気商品": {
+  "key": "4938209701403",
+  "asin": "B004Y3URIO",
+  "name": "三州三河みりん 1800ml",
+  "same": true
+ },
+ "mirin-vs-ryorizake|料理酒の人気商品": {
+  "key": "料理酒 1.8L",
+  "asin": "B004J2WKUS",
+  "name": "こんにちは料理酒 1.8L",
+  "same": false
+ },
+ "oled-vs-lcd|有機ELテレビの人気商品": {
+  "key": "有機ELテレビ 55型 4K",
+  "asin": "B0F7X793PD",
+  "name": "パナソニック 55型 有機EL TV-55Z90B",
+  "same": false
+ },
+ "oled-vs-lcd|液晶テレビの人気商品": {
+  "key": "4580652112994",
+  "asin": "B0FR9PXMJ8",
+  "name": "REGZA 55型 液晶 55M550R",
+  "same": false
+ },
+ "sake-vs-shochu|日本酒の人気商品": {
+  "key": "4936446001089",
+  "asin": "B002MM8G8M",
+  "name": "獺祭 磨き三割九分 720ml",
+  "same": true
+ },
+ "sake-vs-shochu|本格焼酎の人気商品": {
+  "key": "4951693300211",
+  "asin": "B07H6GC4KY",
+  "name": "だいやめ 25度 900ml 1本",
+  "same": false
+ },
+ "ssd-vs-hdd|外付けSSDの人気商品": {
+  "key": "SDSSDE61-1T00-J25",
+  "asin": "B0B5Q4D1W6",
+  "name": "サンディスク SDSSDE61-1T00-J25",
+  "same": true
+ },
+ "ssd-vs-hdd|外付けHDDの人気商品": {
+  "key": "0760557840701",
+  "asin": "B07B4KXTQK",
+  "name": "トランセンド 2TB TS2TSJ25M3S",
+  "same": false
+ },
+ "usukuchi-vs-koikuchi|薄口しょうゆの人気商品": {
+  "key": "うすくち醤油 1L",
+  "asin": "B0CHMNV9C4",
+  "name": "ヒガシマル うすくち 1L×3本",
+  "same": false
+ },
+ "usukuchi-vs-koikuchi|濃口しょうゆの人気商品": {
+  "key": "濃口醤油 1L",
+  "asin": "B000V2FDP4",
+  "name": "金笛 濃口しょうゆ 1L",
+  "same": false
+ }
+}

@@ -1,0 +1,791 @@
+{
+ "_note": "記事どうしの内部リンク（2026-11-16 持ち主承認）。cards＝記事の最後の「関連する記事」カード（3〜4本・関係の深いものだけ）。inline＝本文の説明の文の中のリンク [見つける言葉, リンク先]（本文で最初に出てきた所に1回だけ。すでに同じリンク先へのリンクが本文にあれば足さない）。gen_hub.apply_related() が毎回かけ直す。新しい記事を作ったらここに足し、既存の記事の cards/inline にも1本以上返す。ふるさと納税の記事にはブラックフライデーのリンクを入れない。 exclude＝「ほかの比較記事」一覧にも出さない記事（ふるさと納税からブラックフライデーへのリンクは出さない）。",
+ "ai-agent-compare-2026.html": {
+  "cards": [
+   "mobile-ymobile-linemo-uq.html",
+   "rakuten-mobile-2026.html",
+   "black-friday-ec-compare-2026.html"
+  ],
+  "inline": []
+ },
+ "black-friday-2026.html": {
+  "cards": [
+   "black-friday-ec-compare-2026.html",
+   "point-up.html",
+   "rakuten-mobile-2026.html",
+   "electric-blanket.html",
+   "outdoor-brands-2026.html"
+  ],
+  "inline": [
+   [
+    "実質価格",
+    "point-up.html"
+   ],
+   [
+    "楽天モバイル（Rakuten最強プラン）の契約者",
+    "rakuten-mobile-2026.html"
+   ]
+  ]
+ },
+ "black-friday-ec-compare-2026.html": {
+  "cards": [
+   "rakuten-supersale-202612.html",
+   "black-friday-2026.html",
+   "point-up.html",
+   "rakuten-mobile-2026.html"
+  ],
+  "inline": [
+   [
+    "ブラックフライデーは、どの通販サイトで",
+    "black-friday-2026.html"
+   ],
+   [
+    "LYPプレミアム会員",
+    "black-friday-2026.html#lyp"
+   ]
+  ]
+ },
+ "booklive-guide.html": {
+  "cards": [
+   "../manga/store-compare.html",
+   "../manga/theme/free-now.html",
+   "point-up.html"
+  ],
+  "inline": [
+   [
+    "マンガだけでなく",
+    "../manga/store-compare.html"
+   ]
+  ]
+ },
+ "cleansing-oil.html": {
+  "cards": [
+   "lotion-vs-emulsion.html",
+   "hair-oil.html",
+   "point-up.html",
+   "dishwasher-detergent.html"
+  ],
+  "inline": [
+   [
+    "ブラックフライデー",
+    "black-friday-2026.html"
+   ],
+   [
+    "実質価格",
+    "point-up.html"
+   ]
+  ]
+ },
+ "dishwasher-detergent.html": {
+  "cards": [
+   "laundry-auto-dosing.html",
+   "toilet-cleaning.html",
+   "water-filter-cartridge.html"
+  ],
+  "inline": [
+   [
+    "ブラックフライデー",
+    "black-friday-2026.html"
+   ],
+   [
+    "実質価格",
+    "point-up.html"
+   ]
+  ]
+ },
+ "electric-blanket.html": {
+  "cards": [
+   "kotatsu.html",
+   "heater-vs-stove.html",
+   "wearable-blanket.html",
+   "electric-shaver.html"
+  ],
+  "inline": [
+   [
+    "ブラックフライデー",
+    "black-friday-2026.html"
+   ],
+   [
+    "実質価格",
+    "point-up.html"
+   ]
+  ]
+ },
+ "electric-shaver.html": {
+  "cards": [
+   "hair-dryer.html",
+   "electric-blanket.html",
+   "black-friday-2026.html",
+   "point-up.html"
+  ],
+  "inline": [
+   [
+    "ブラックフライデー",
+    "black-friday-2026.html"
+   ],
+   [
+    "実質価格",
+    "point-up.html"
+   ]
+  ]
+ },
+ "furusato-sites-2026.html": {
+  "cards": [
+   "ikura-vs-sujiko.html",
+   "tarako-vs-mentaiko.html",
+   "rakuten-mobile-2026.html",
+   "point-up.html"
+  ],
+  "inline": [
+   [
+    "SPU",
+    "rakuten-mobile-2026.html"
+   ],
+   [
+    "お買い物マラソン",
+    "point-up.html"
+   ]
+  ],
+  "exclude": [
+   "black-friday-2026.html",
+   "black-friday-ec-compare-2026.html"
+  ]
+ },
+ "laundry-auto-dosing.html": {
+  "cards": [
+   "drum-washer.html",
+   "washer-stand.html",
+   "dishwasher-detergent.html",
+   "toilet-cleaning.html"
+  ],
+  "inline": [
+   [
+    "ポイントアップ",
+    "point-up.html"
+   ]
+  ]
+ },
+ "mobile-ymobile-linemo-uq.html": {
+  "cards": [
+   "rakuten-mobile-2026.html",
+   "black-friday-2026.html",
+   "black-friday-ec-compare-2026.html",
+   "ai-agent-compare-2026.html"
+  ],
+  "inline": [
+   [
+    "SPU+4倍",
+    "rakuten-mobile-2026.html"
+   ],
+   [
+    "楽天市場のポイントアップ",
+    "point-up.html"
+   ]
+  ]
+ },
+ "pet-sheet.html": {
+  "cards": [
+   "toilet-paper-bulk.html",
+   "toilet-cleaning.html",
+   "point-up.html"
+  ],
+  "inline": [
+   [
+    "ブラックフライデー",
+    "black-friday-2026.html"
+   ],
+   [
+    "実質価格",
+    "point-up.html"
+   ]
+  ]
+ },
+ "point-up.html": {
+  "cards": [
+   "black-friday-2026.html",
+   "black-friday-ec-compare-2026.html",
+   "furusato-sites-2026.html",
+   "rakuten-mobile-2026.html",
+   "travel-sites-compare-2026.html"
+  ],
+  "inline": []
+ },
+ "rakuten-mobile-2026.html": {
+  "cards": [
+   "mobile-ymobile-linemo-uq.html",
+   "point-up.html",
+   "furusato-sites-2026.html",
+   "black-friday-2026.html"
+  ],
+  "inline": [
+   [
+    "楽天ポイントとの関係",
+    "point-up.html"
+   ]
+  ]
+ },
+ "toilet-cleaning.html": {
+  "cards": [
+   "toilet-paper-bulk.html",
+   "laundry-auto-dosing.html",
+   "dishwasher-detergent.html"
+  ],
+  "inline": [
+   [
+    "ポイントアップ",
+    "point-up.html"
+   ]
+  ]
+ },
+ "toilet-paper-bulk.html": {
+  "cards": [
+   "toilet-cleaning.html",
+   "pet-sheet.html",
+   "point-up.html"
+  ],
+  "inline": [
+   [
+    "ブラックフライデー",
+    "black-friday-2026.html"
+   ],
+   [
+    "実質価格",
+    "point-up.html"
+   ]
+  ]
+ },
+ "washer-stand.html": {
+  "cards": [
+   "cordless-vacuum-types.html",
+   "drum-vs-tategata.html",
+   "drum-washer.html",
+   "laundry-auto-dosing.html"
+  ],
+  "inline": [
+   [
+    "ブラックフライデー",
+    "black-friday-2026.html"
+   ],
+   [
+    "実質価格",
+    "point-up.html"
+   ]
+  ]
+ },
+ "water-filter-cartridge.html": {
+  "cards": [
+   "dishwasher-detergent.html",
+   "point-up.html",
+   "black-friday-2026.html"
+  ],
+  "inline": [
+   [
+    "ブラックフライデー",
+    "black-friday-2026.html"
+   ],
+   [
+    "実質価格",
+    "point-up.html"
+   ]
+  ]
+ },
+ "wearable-blanket.html": {
+  "cards": [
+   "electric-blanket.html",
+   "black-friday-2026.html",
+   "point-up.html",
+   "humidifier.html"
+  ],
+  "inline": [
+   [
+    "ブラックフライデー",
+    "black-friday-2026.html"
+   ],
+   [
+    "実質価格",
+    "point-up.html"
+   ]
+  ]
+ },
+ "outdoor-brands-2026.html": {
+  "cards": [
+   "raincoat-vs-poncho.html",
+   "ladies-down-jackets.html",
+   "down-jackets.html",
+   "basketball-shoes.html"
+  ],
+  "inline": []
+ },
+ "humidifier.html": {
+  "cards": [
+   "microwave-vs-oven-range.html",
+   "circulator-vs-fan.html",
+   "humidifier-types.html",
+   "electric-blanket.html"
+  ],
+  "inline": [
+   [
+    "ブラックフライデー",
+    "black-friday-2026.html"
+   ],
+   [
+    "実質価格",
+    "point-up.html"
+   ]
+  ]
+ },
+ "protein.html": {
+  "cards": [
+   "point-up.html",
+   "black-friday-2026.html",
+   "toothpaste.html",
+   "hair-oil.html"
+  ],
+  "inline": [
+   [
+    "ブラックフライデー",
+    "black-friday-2026.html"
+   ],
+   [
+    "実質価格",
+    "point-up.html"
+   ]
+  ]
+ },
+ "toothpaste.html": {
+  "cards": [
+   "hair-oil.html",
+   "hair-dryer.html",
+   "cleansing-oil.html",
+   "point-up.html"
+  ],
+  "inline": [
+   [
+    "実質価格",
+    "point-up.html"
+   ]
+  ]
+ },
+ "hair-oil.html": {
+  "cards": [
+   "hair-dryer.html",
+   "cleansing-oil.html",
+   "toothpaste.html",
+   "black-friday-2026.html"
+  ],
+  "inline": [
+   [
+    "ブラックフライデー",
+    "black-friday-2026.html"
+   ]
+  ]
+ },
+ "hair-dryer.html": {
+  "cards": [
+   "hair-oil.html",
+   "electric-shaver.html",
+   "humidifier.html",
+   "black-friday-2026.html"
+  ],
+  "inline": [
+   [
+    "ブラックフライデー",
+    "black-friday-2026.html"
+   ],
+   [
+    "実質価格",
+    "point-up.html"
+   ]
+  ]
+ },
+ "travel-sites-compare-2026.html": {
+  "cards": [
+   "kaden-ryohanten-compare-2026.html",
+   "smartphone-makers-compare-2026.html",
+   "watch-makers-compare-2026.html",
+   "black-friday-ec-compare-2026.html"
+  ],
+  "inline": []
+ },
+ "kaden-ryohanten-compare-2026.html": {
+  "cards": [
+   "tv-makers.html",
+   "travel-sites-compare-2026.html",
+   "black-friday-ec-compare-2026.html",
+   "outdoor-brands-2026.html"
+  ],
+  "inline": []
+ },
+ "watch-makers-compare-2026.html": {
+  "cards": [
+   "travel-sites-compare-2026.html",
+   "black-friday-ec-compare-2026.html",
+   "outdoor-brands-2026.html",
+   "mirrorless-makers-compare-2026.html"
+  ],
+  "inline": []
+ },
+ "smartphone-makers-compare-2026.html": {
+  "cards": [
+   "travel-sites-compare-2026.html",
+   "black-friday-ec-compare-2026.html",
+   "outdoor-brands-2026.html",
+   "mirrorless-makers-compare-2026.html"
+  ],
+  "inline": []
+ },
+ "dslr-compare-2026.html": {
+  "cards": [
+   "kaden-ryohanten-compare-2026.html",
+   "smartphone-makers-compare-2026.html",
+   "watch-makers-compare-2026.html",
+   "mirrorless-makers-compare-2026.html"
+  ],
+  "inline": []
+ },
+ "mirrorless-makers-compare-2026.html": {
+  "cards": [
+   "dslr-compare-2026.html",
+   "smartphone-makers-compare-2026.html",
+   "watch-makers-compare-2026.html",
+   "kaden-ryohanten-compare-2026.html"
+  ],
+  "inline": []
+ },
+ "basketball-shoes.html": {
+  "cards": [
+   "ladies-sneakers.html",
+   "asics-onitsuka.html",
+   "outdoor-brands-2026.html",
+   "black-friday-2026.html"
+  ],
+  "inline": []
+ },
+ "arcteryx-jackets.html": {
+  "cards": [
+   "down-jackets.html",
+   "outdoor-brands-2026.html",
+   "basketball-shoes.html"
+  ],
+  "inline": []
+ },
+ "christmas-cake.html": {
+  "cards": [
+   "cream-vs-whip.html",
+   "beer-mailorder-ranking.html",
+   "osechi.html",
+   "kani.html"
+  ],
+  "inline": []
+ },
+ "osechi.html": {
+  "cards": [
+   "beer-mailorder-ranking.html",
+   "christmas-cake.html"
+  ],
+  "inline": []
+ },
+ "kani.html": {
+  "cards": [
+   "beer-mailorder-ranking.html",
+   "christmas-cake.html"
+  ],
+  "inline": []
+ },
+ "drum-washer.html": {
+  "cards": [
+   "drum-vs-tategata.html",
+   "laundry-auto-dosing.html",
+   "washer-stand.html",
+   "toilet-cleaning.html"
+  ],
+  "inline": []
+ },
+ "tv-makers.html": {
+  "cards": [
+   "oled-vs-lcd.html",
+   "ipad-air-vs-pro.html",
+   "ssd-vs-hdd.html",
+   "kaden-ryohanten-compare-2026.html"
+  ],
+  "inline": []
+ },
+ "asics-onitsuka.html": {
+  "cards": [
+   "basketball-shoes.html",
+   "outdoor-brands-2026.html",
+   "down-jackets.html"
+  ],
+  "inline": []
+ },
+ "down-jackets.html": {
+  "cards": [
+   "down-vs-nakawata.html",
+   "arcteryx-jackets.html",
+   "outdoor-brands-2026.html",
+   "electric-blanket.html"
+  ],
+  "inline": []
+ },
+ "ladies-down-jackets.html": {
+  "cards": [
+   "down-vs-nakawata.html",
+   "ladies-nakawata-outer.html",
+   "down-jackets.html",
+   "outdoor-brands-2026.html"
+  ],
+  "inline": []
+ },
+ "ladies-sneakers.html": {
+  "cards": [
+   "ladies-nakawata-outer.html",
+   "asics-onitsuka.html",
+   "basketball-shoes.html",
+   "ladies-down-jackets.html"
+  ],
+  "inline": []
+ },
+ "beer-mailorder-ranking.html": {
+  "cards": [
+   "osechi.html",
+   "kani.html",
+   "christmas-cake.html"
+  ],
+  "inline": []
+ },
+ "ladies-nakawata-outer.html": {
+  "cards": [
+   "down-vs-nakawata.html",
+   "ladies-down-jackets.html",
+   "down-jackets.html",
+   "ladies-sneakers.html"
+  ],
+  "inline": []
+ },
+ "rakuten-supersale-202612.html": {
+  "cards": [
+   "supersale-vs-paypay.html",
+   "yahoo-paypay-202612.html",
+   "black-friday-2026.html",
+   "black-friday-ec-compare-2026.html"
+  ],
+  "inline": []
+ },
+ "yahoo-paypay-202612.html": {
+  "cards": [
+   "rakuten-supersale-202612.html",
+   "black-friday-2026.html",
+   "black-friday-ec-compare-2026.html"
+  ],
+  "inline": []
+ },
+ "supersale-vs-paypay.html": {
+  "cards": [
+   "rakuten-supersale-202612.html",
+   "yahoo-paypay-202612.html",
+   "black-friday-ec-compare-2026.html"
+  ],
+  "inline": []
+ },
+ "drum-vs-tategata.html": {
+  "cards": [
+   "drum-washer.html",
+   "washer-stand.html",
+   "laundry-auto-dosing.html"
+  ],
+  "inline": []
+ },
+ "down-vs-nakawata.html": {
+  "cards": [
+   "ladies-down-jackets.html",
+   "ladies-nakawata-outer.html",
+   "down-jackets.html"
+  ],
+  "inline": []
+ },
+ "humidifier-types.html": {
+  "cards": [
+   "humidifier.html",
+   "electric-blanket.html",
+   "wearable-blanket.html"
+  ],
+  "inline": []
+ },
+ "circulator-vs-fan.html": {
+  "cards": [
+   "humidifier.html",
+   "drum-washer.html",
+   "electric-blanket.html"
+  ],
+  "inline": []
+ },
+ "cordless-vacuum-types.html": {
+  "cards": [
+   "washer-stand.html",
+   "drum-washer.html",
+   "humidifier.html"
+  ],
+  "inline": []
+ },
+ "raincoat-vs-poncho.html": {
+  "cards": [
+   "down-jackets.html",
+   "outdoor-brands-2026.html",
+   "ladies-sneakers.html"
+  ],
+  "inline": []
+ },
+ "microwave-vs-oven-range.html": {
+  "cards": [
+   "ih-vs-micom-rice-cooker.html",
+   "humidifier.html",
+   "drum-washer.html",
+   "tv-makers.html"
+  ],
+  "inline": []
+ },
+ "ssd-vs-hdd.html": {
+  "cards": [
+   "smartphone-makers-compare-2026.html",
+   "tv-makers.html",
+   "microwave-vs-oven-range.html"
+  ],
+  "inline": []
+ },
+ "heater-vs-stove.html": {
+  "cards": [
+   "kotatsu.html",
+   "circulator-vs-fan.html",
+   "humidifier.html",
+   "electric-blanket.html"
+  ],
+  "inline": []
+ },
+ "lotion-vs-emulsion.html": {
+  "cards": [
+   "hair-oil.html",
+   "cleansing-oil.html",
+   "toothpaste.html"
+  ],
+  "inline": []
+ },
+ "mirin-vs-ryorizake.html": {
+  "cards": [
+   "sake-vs-shochu.html",
+   "butter-vs-margarine.html",
+   "kani.html",
+   "shinmai.html"
+  ],
+  "inline": []
+ },
+ "shinmai.html": {
+  "cards": [
+   "usukuchi-vs-koikuchi.html",
+   "mirin-vs-ryorizake.html"
+  ],
+  "inline": []
+ },
+ "usukuchi-vs-koikuchi.html": {
+  "cards": [
+   "mirin-vs-ryorizake.html",
+   "kani.html",
+   "shinmai.html"
+  ],
+  "inline": []
+ },
+ "ipad-air-vs-pro.html": {
+  "cards": [
+   "headphone-vs-earphone.html",
+   "tv-makers.html",
+   "smartphone-makers-compare-2026.html",
+   "ssd-vs-hdd.html"
+  ],
+  "inline": []
+ },
+ "oled-vs-lcd.html": {
+  "cards": [
+   "tv-makers.html",
+   "ssd-vs-hdd.html",
+   "microwave-vs-oven-range.html"
+  ],
+  "inline": []
+ },
+ "ih-vs-micom-rice-cooker.html": {
+  "cards": [
+   "microwave-vs-oven-range.html",
+   "mirin-vs-ryorizake.html",
+   "usukuchi-vs-koikuchi.html"
+  ],
+  "inline": []
+ },
+ "headphone-vs-earphone.html": {
+  "cards": [
+   "airpods-vs-pro.html",
+   "ipad-air-vs-pro.html",
+   "oled-vs-lcd.html",
+   "ssd-vs-hdd.html"
+  ],
+  "inline": []
+ },
+ "cream-vs-whip.html": {
+  "cards": [
+   "butter-vs-margarine.html",
+   "mirin-vs-ryorizake.html",
+   "christmas-cake.html"
+  ],
+  "inline": []
+ },
+ "butter-vs-margarine.html": {
+  "cards": [
+   "cream-vs-whip.html",
+   "usukuchi-vs-koikuchi.html",
+   "mirin-vs-ryorizake.html"
+  ],
+  "inline": []
+ },
+ "sake-vs-shochu.html": {
+  "cards": [
+   "mirin-vs-ryorizake.html",
+   "usukuchi-vs-koikuchi.html",
+   "osechi.html"
+  ],
+  "inline": []
+ },
+ "airpods-vs-pro.html": {
+  "cards": [
+   "headphone-vs-earphone.html",
+   "ipad-air-vs-pro.html",
+   "oled-vs-lcd.html"
+  ],
+  "inline": []
+ },
+ "tarako-vs-mentaiko.html": {
+  "cards": [
+   "ikura-vs-sujiko.html",
+   "furusato-sites-2026.html",
+   "osechi.html"
+  ],
+  "inline": []
+ },
+ "ikura-vs-sujiko.html": {
+  "cards": [
+   "tarako-vs-mentaiko.html",
+   "furusato-sites-2026.html",
+   "osechi.html"
+  ],
+  "inline": []
+ },
+ "kotatsu.html": {
+  "cards": [
+   "heater-vs-stove.html",
+   "electric-blanket.html",
+   "wearable-blanket.html"
+  ],
+  "inline": [
+   [
+    "実質価格",
+    "point-up.html"
+   ]
+  ]
+ }
+}

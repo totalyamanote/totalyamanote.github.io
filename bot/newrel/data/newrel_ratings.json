@@ -1,0 +1,590 @@
+{
+ "9784087921083": {
+  "rating": 4.7,
+  "count": 47,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-26"
+ },
+ "9784088433318": {
+  "rating": 4.9,
+  "count": 42,
+  "source": "Kindle",
+  "volume_used": "別の巻（6巻）",
+  "date": "2026-11-26"
+ },
+ "9784301009016": {
+  "rating": 4.9,
+  "count": 144,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-26"
+ },
+ "9784301009023": {
+  "rating": 4.9,
+  "count": 74,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-26"
+ },
+ "9784301006657": {
+  "rating": 4.8,
+  "count": 191,
+  "source": "Kindle",
+  "volume_used": "別の巻（25巻）",
+  "date": "2026-11-26"
+ },
+ "9784041178775": {
+  "rating": 4.7,
+  "count": 251,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-26"
+ },
+ "9784065455395": {
+  "rating": 4.8,
+  "count": 29,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-26"
+ },
+ "9784065455531": {
+  "rating": 4.8,
+  "count": 362,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-26"
+ },
+ "9784065455548": {
+  "rating": 4.9,
+  "count": 76,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-26"
+ },
+ "9784065456743": {
+  "rating": 4.9,
+  "count": 612,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-26"
+ },
+ "9784065459331": {
+  "rating": 4.8,
+  "count": 149,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-26"
+ },
+ "9784824019455": {
+  "rating": 4.9,
+  "count": 1279,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-26"
+ },
+ "9784867209424": {
+  "rating": 4.6,
+  "count": 116,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-26"
+ },
+ "9784088944494": {
+  "rating": 4.6,
+  "count": 944,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-26"
+ },
+ "9784098548927": {
+  "rating": 4.8,
+  "count": 91,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-26"
+ },
+ "9784845871612": {
+  "rating": 4.9,
+  "count": 25,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-27"
+ },
+ "9784088433219": {
+  "rating": 5.0,
+  "count": 10,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-27"
+ },
+ "9784088433189": {
+  "rating": 5.0,
+  "count": 7,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-27"
+ },
+ "9784088852348": {
+  "rating": 4.7,
+  "count": 1485,
+  "source": "Kindle",
+  "volume_used": "別の巻（115巻）",
+  "date": "2026-12-04"
+ },
+ "9784088852928": {
+  "rating": 4.7,
+  "count": 962,
+  "source": "Kindle",
+  "volume_used": "別の巻（37巻）",
+  "date": "2026-12-04"
+ },
+ "9784088853765": {
+  "rating": 5.0,
+  "count": 36,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-04"
+ },
+ "9784065457153": {
+  "rating": 4.7,
+  "count": 168,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-27"
+ },
+ "9784065457092": {
+  "rating": 4.8,
+  "count": 50,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-27"
+ },
+ "9784253020770": {
+  "rating": 4.6,
+  "count": 18,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-27"
+ },
+ "9784253021173": {
+  "rating": 4.8,
+  "count": 174,
+  "source": "Kindle",
+  "volume_used": "別の巻（102巻）",
+  "date": "2026-11-27"
+ },
+ "9784065461587": {
+  "rating": 4.8,
+  "count": 133,
+  "source": "Kindle",
+  "volume_used": "別の巻（12巻）",
+  "date": "2026-11-27"
+ },
+ "9784091582546": {
+  "rating": 4.7,
+  "count": 1040,
+  "source": "Kindle",
+  "volume_used": "別の巻（22巻）",
+  "date": "2026-11-27"
+ },
+ "9784065461822": {
+  "rating": 4.9,
+  "count": 499,
+  "source": "Kindle",
+  "volume_used": "別の巻（24巻）",
+  "date": "2026-11-27"
+ },
+ "9784065457184": {
+  "rating": 4.9,
+  "count": 79,
+  "source": "Kindle",
+  "volume_used": "別の巻（27巻）",
+  "date": "2026-11-27"
+ },
+ "9784065460627": {
+  "rating": 4.8,
+  "count": 314,
+  "source": "Kindle",
+  "volume_used": "別の巻（14巻）",
+  "date": "2026-11-27"
+ },
+ "9784537174502": {
+  "rating": 4.6,
+  "count": 65,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-29"
+ },
+ "9784098641932": {
+  "rating": 4.2,
+  "count": 109,
+  "source": "Kindle",
+  "volume_used": "別の巻（80巻）",
+  "date": "2026-11-29"
+ },
+ "9784098641697": {
+  "rating": 4.8,
+  "count": 248,
+  "source": "Kindle",
+  "volume_used": "別の巻（20巻）",
+  "date": "2026-11-29"
+ },
+ "9784199510014": {
+  "rating": 4.7,
+  "count": 64,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-29"
+ },
+ "9784592167297": {
+  "rating": 4.9,
+  "count": 24,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-29"
+ },
+ "9784801991330": {
+  "rating": 4.8,
+  "count": 70,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-29"
+ },
+ "9784049525618": {
+  "rating": 4.8,
+  "count": 8,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-29"
+ },
+ "9784845871599": {
+  "rating": 4.8,
+  "count": 71,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-29"
+ },
+ "9784825102231": {
+  "rating": 4.6,
+  "count": 63,
+  "source": "Kindle",
+  "volume_used": "別の巻（34巻）",
+  "date": "2026-11-29"
+ },
+ "9784098641758": {
+  "rating": 4.9,
+  "count": 117,
+  "source": "Kindle",
+  "volume_used": "別の巻（13巻）",
+  "date": "2026-11-29"
+ },
+ "9784098641666": {
+  "rating": 4.5,
+  "count": 48,
+  "source": "Kindle",
+  "volume_used": "別の巻（17巻）",
+  "date": "2026-11-29"
+ },
+ "9784065454473": {
+  "rating": 4.8,
+  "count": 454,
+  "source": "Kindle",
+  "volume_used": "別の巻（13巻）",
+  "date": "2026-11-29"
+ },
+ "9784592161486": {
+  "rating": 4.7,
+  "count": 4,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-29"
+ },
+ "9784301009061": {
+  "rating": 4.7,
+  "count": 190,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-29"
+ },
+ "9784049525144": {
+  "rating": 4.9,
+  "count": 314,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-11-29"
+ },
+ "9784088853147": {
+  "rating": 4.9,
+  "count": 505,
+  "source": "Kindle",
+  "volume_used": "別の巻（10巻）",
+  "date": "2026-12-04"
+ },
+ "9784088850955": {
+  "rating": 4.8,
+  "count": 1136,
+  "source": "Kindle",
+  "volume_used": "別の巻（5巻）",
+  "date": "2026-12-04"
+ },
+ "9784088853123": {
+  "rating": 5.0,
+  "count": 2,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-04"
+ },
+ "9784065461174": {
+  "rating": 4.8,
+  "count": 102,
+  "source": "Kindle",
+  "volume_used": "別の巻（11巻）",
+  "date": "2026-12-04"
+ },
+ "9784065461150": {
+  "rating": 5.0,
+  "count": 1,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-04"
+ },
+ "9784088852768": {
+  "rating": 5.0,
+  "count": 2,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-05"
+ },
+ "9784592231820": {
+  "rating": 5.0,
+  "count": 1,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-04"
+ },
+ "9784046608109": {
+  "rating": 4.7,
+  "count": 519,
+  "source": "Kindle",
+  "volume_used": "別の巻（20巻）",
+  "date": "2026-12-04"
+ },
+ "9784046608369": {
+  "rating": 4.5,
+  "count": 54,
+  "source": "Kindle",
+  "volume_used": "別の巻（7巻）",
+  "date": "2026-12-04"
+ },
+ "9784088853383": {
+  "rating": 4.8,
+  "count": 111,
+  "source": "Kindle",
+  "volume_used": "別の巻（2巻）",
+  "date": "2026-12-04"
+ },
+ "9784065461112": {
+  "rating": 3.0,
+  "count": 1,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-04"
+ },
+ "9784088852997": {
+  "rating": 4.4,
+  "count": 6,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-05"
+ },
+ "9784065461082": {
+  "rating": 4.5,
+  "count": 42,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-05"
+ },
+ "9784845872596": {
+  "rating": 4.4,
+  "count": 43,
+  "source": "Kindle",
+  "volume_used": "別の巻（222巻）",
+  "date": "2026-12-04"
+ },
+ "9784041177587": {
+  "rating": 4.7,
+  "count": 27,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-04"
+ },
+ "9784041179451": {
+  "rating": 5.0,
+  "count": 3,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-04"
+ },
+ "9784041179574": {
+  "rating": 4.9,
+  "count": 37,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-04"
+ },
+ "9784434372186": {
+  "rating": 4.4,
+  "count": 16,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-04"
+ },
+ "9784434369803": {
+  "rating": 4.8,
+  "count": 44,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-04"
+ },
+ "9784434367083": {
+  "rating": 4.9,
+  "count": 120,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-04"
+ },
+ "9784065456972": {
+  "rating": 4.8,
+  "count": 278,
+  "source": "Kindle",
+  "volume_used": "別の巻（5巻）",
+  "date": "2026-12-04"
+ },
+ "9784301009375": {
+  "rating": 4.9,
+  "count": 2410,
+  "source": "Kindle",
+  "volume_used": "別の巻（2巻）",
+  "date": "2026-12-04"
+ },
+ "9784301009344": {
+  "rating": 4.9,
+  "count": 2678,
+  "source": "Kindle",
+  "volume_used": "別の巻（9巻）",
+  "date": "2026-12-04"
+ },
+ "9784301009337": {
+  "rating": 4.7,
+  "count": 265,
+  "source": "Kindle",
+  "volume_used": "別の巻（12巻）",
+  "date": "2026-12-04"
+ },
+ "9784867209479": {
+  "rating": 4.4,
+  "count": 116,
+  "source": "Kindle",
+  "volume_used": "別の巻（5巻）",
+  "date": "2026-12-04"
+ },
+ "9784301009429": {
+  "rating": 4.7,
+  "count": 498,
+  "source": "Kindle",
+  "volume_used": "別の巻（13巻）",
+  "date": "2026-12-04"
+ },
+ "9784065455463": {
+  "rating": 4.8,
+  "count": 77,
+  "source": "Kindle",
+  "volume_used": "別の巻（4巻）",
+  "date": "2026-12-04"
+ },
+ "9784088853321": {
+  "rating": 5.0,
+  "count": 13,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-05"
+ },
+ "9784088853697": {
+  "rating": 5.0,
+  "count": 22,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-05"
+ },
+ "9784088852416": {
+  "rating": 4.9,
+  "count": 23,
+  "source": "Kindle",
+  "volume_used": "別の巻（12巻）",
+  "date": "2026-12-05"
+ },
+ "9784088852744": {
+  "rating": 5.0,
+  "count": 1,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-05"
+ },
+ "9784088852782": {
+  "rating": 4.7,
+  "count": 7,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-05"
+ },
+ "9784088853352": {
+  "rating": 5.0,
+  "count": 4,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-05"
+ },
+ "9784868052470": {
+  "rating": 4.7,
+  "count": 42,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-05"
+ },
+ "9784046607645": {
+  "rating": 5.0,
+  "count": 3,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-05"
+ },
+ "9784046607614": {
+  "rating": 5.0,
+  "count": 1,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-05"
+ },
+ "9784868052487": {
+  "rating": 5.0,
+  "count": 8,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-05"
+ },
+ "9784065463765": {
+  "rating": 4.7,
+  "count": 8,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-05"
+ },
+ "9784868052456": {
+  "rating": 5.0,
+  "count": 2,
+  "source": "Kindle",
+  "volume_used": "この巻",
+  "date": "2026-12-05"
+ }
+}

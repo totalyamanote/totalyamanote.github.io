@@ -1,0 +1,470 @@
+{
+ "arcteryx-jackets__atom": {
+  "avg": 4.93,
+  "n": 29,
+  "src": "楽天市場のレビュー（同じ型を扱うほかの店を含む）",
+  "date": "2026/11/29"
+ },
+ "arcteryx-jackets__beta": {
+  "avg": 4.71,
+  "n": 114,
+  "src": "楽天市場のレビュー（同じ型を扱うほかの店を含む）",
+  "date": "2026/11/29"
+ },
+ "arcteryx-jackets__proton": {
+  "avg": 5.0,
+  "n": 1,
+  "src": "楽天市場のレビュー（同じ型を扱うほかの店を含む）",
+  "date": "2026/11/29"
+ },
+ "arcteryx-jackets__squamish": {
+  "avg": 4.87,
+  "n": 39,
+  "src": "楽天市場のレビュー（同じ型を扱うほかの店を含む）",
+  "date": "2026/11/29"
+ },
+ "asics-onitsuka__gel1130": {
+  "avg": 4.67,
+  "n": 3,
+  "src": "楽天市場のレビュー（同じ型を扱うほかの店を含む）",
+  "date": "2026/11/29"
+ },
+ "asics-onitsuka__japanpro": {
+  "avg": 4.0,
+  "n": 6,
+  "src": "楽天市場のレビュー（同じ型を扱うほかの店を含む）",
+  "date": "2026/11/29"
+ },
+ "asics-onitsuka__mexico": {
+  "avg": 4.8,
+  "n": 51,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "asics-onitsuka__serrano": {
+  "avg": 4.8,
+  "n": 165,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "asics-onitsuka__slipon": {
+  "avg": 4.7,
+  "n": 45,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "basketball-shoes__af1": {
+  "avg": 4.79,
+  "n": 173,
+  "src": "楽天市場とYahoo!ショッピングのレビュー（同じ型を扱うほかの店を含む）",
+  "date": "2026/11/29"
+ },
+ "basketball-shoes__allstar": {
+  "avg": 4.8,
+  "n": 6,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "basketball-shoes__bb550": {
+  "avg": 4.0,
+  "n": 7,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "basketball-shoes__dunk": {
+  "avg": 4.79,
+  "n": 72,
+  "src": "楽天市場とYahoo!ショッピングのレビュー（同じ型を扱うほかの店を含む）",
+  "date": "2026/11/29"
+ },
+ "basketball-shoes__forum": {
+  "avg": 4.6,
+  "n": 8,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "beer-mailorder-ranking__ichiban": {
+  "avg": 4.6,
+  "n": 481,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "beer-mailorder-ranking__kuro": {
+  "avg": 4.7,
+  "n": 763,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "beer-mailorder-ranking__premol": {
+  "avg": 4.6,
+  "n": 805,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "beer-mailorder-ranking__superdry": {
+  "avg": 4.6,
+  "n": 2195,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "christmas-cake__cozy": {
+  "avg": 4.2,
+  "n": 5,
+  "src": "Yahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "christmas-cake__lafamille": {
+  "avg": 4.6,
+  "n": 867,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "christmas-cake__lamaison": {
+  "avg": 4.7,
+  "n": 662,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "christmas-cake__letao": {
+  "avg": 4.7,
+  "n": 832,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "christmas-cake__tenshi": {
+  "avg": 4.6,
+  "n": 219,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "down-jackets__descente": {
+  "avg": 5.0,
+  "n": 4,
+  "src": "楽天市場のレビュー（同じ型を扱うほかの店を含む）",
+  "date": "2026/11/29"
+ },
+ "down-jackets__mammut": {
+  "avg": 5.0,
+  "n": 4,
+  "src": "楽天市場のレビュー（同じ型を扱うほかの店を含む）",
+  "date": "2026/11/29"
+ },
+ "down-jackets__nanga": {
+  "avg": 4.8,
+  "n": 20,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "down-jackets__nupse": {
+  "avg": 4.76,
+  "n": 17,
+  "src": "楽天市場とYahoo!ショッピングのレビュー（同じ型を扱うほかの店を含む）",
+  "date": "2026/11/29"
+ },
+ "ladies-down-jackets__commeca": {
+  "avg": 4.5,
+  "n": 2,
+  "src": "Yahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "ladies-down-jackets__sakishima": {
+  "avg": 4.5,
+  "n": 8,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "ladies-down-jackets__taion": {
+  "avg": 5.0,
+  "n": 1,
+  "src": "Yahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "ladies-down-jackets__todayful": {
+  "avg": 4.0,
+  "n": 4,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "ladies-nakawata-outer__etoll": {
+  "avg": 4.2,
+  "n": 10,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "ladies-nakawata-outer__java": {
+  "avg": 4.3,
+  "n": 738,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "ladies-nakawata-outer__monomart": {
+  "avg": 4.4,
+  "n": 23,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "ladies-sneakers__grandmule": {
+  "avg": 4.5,
+  "n": 10,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "ladies-sneakers__mexico66": {
+  "avg": 4.8,
+  "n": 51,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "ladies-sneakers__nb530": {
+  "avg": 4.87,
+  "n": 68,
+  "src": "楽天市場のレビュー（同じ型を扱うほかの店を含む）",
+  "date": "2026/11/29"
+ },
+ "tv-makers__hisense": {
+  "avg": 5.0,
+  "n": 1,
+  "src": "Yahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "tv-makers__panasonic": {
+  "avg": 5.0,
+  "n": 1,
+  "src": "楽天市場のレビュー（同じ型を扱うほかの店を含む）",
+  "date": "2026/11/29"
+ },
+ "tv-makers__sony": {
+  "avg": 5.0,
+  "n": 2,
+  "src": "Yahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "down-jackets__taion": {
+  "avg": 4.0,
+  "n": 3,
+  "src": "Yahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "ladies-sneakers__xtwhisper": {
+  "avg": 4.94,
+  "n": 18,
+  "src": "楽天市場とYahoo!ショッピングのレビュー（同じ型を扱うほかの店を含む）",
+  "date": "2026/11/29"
+ },
+ "ladies-sneakers__revolution8": {
+  "avg": 4.0,
+  "n": 2,
+  "src": "Yahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "outdoor-brands-2026__1": {
+  "avg": 4.69,
+  "n": 503,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "outdoor-brands-2026__2": {
+  "avg": 4.2,
+  "n": 5,
+  "src": "楽天市場のレビュー",
+  "date": "2026/11/29"
+ },
+ "outdoor-brands-2026__3": {
+  "avg": 4.44,
+  "n": 41,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "outdoor-brands-2026__4": {
+  "avg": 4.65,
+  "n": 20,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "outdoor-brands-2026__5": {
+  "avg": 4.59,
+  "n": 367,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "outdoor-brands-2026__6": {
+  "avg": 4.75,
+  "n": 8,
+  "src": "Yahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "laundry-auto-dosing__1": {
+  "avg": 4.33,
+  "n": 3,
+  "src": "Yahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "laundry-auto-dosing__2": {
+  "avg": 4.62,
+  "n": 63,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "laundry-auto-dosing__3": {
+  "avg": 4.72,
+  "n": 57,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "toilet-cleaning__1": {
+  "avg": 4.1,
+  "n": 31,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "toilet-cleaning__2": {
+  "avg": 4.59,
+  "n": 80,
+  "src": "楽天市場のレビュー",
+  "date": "2026/11/29"
+ },
+ "toilet-cleaning__3": {
+  "avg": 4.6,
+  "n": 319,
+  "src": "楽天市場のレビュー",
+  "date": "2026/11/29"
+ },
+ "basketball-shoes__book": {
+  "avg": 5.0,
+  "n": 1,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "cleansing-oil__s3": {
+  "avg": 4.76,
+  "n": 269,
+  "src": "楽天市場のレビュー",
+  "date": "2026/11/29"
+ },
+ "outdoor-brands-2026__7": {
+  "avg": 5.0,
+  "n": 3,
+  "src": "楽天市場のレビュー",
+  "date": "2026/11/29"
+ },
+ "outdoor-brands-2026__8": {
+  "avg": 4.29,
+  "n": 7,
+  "src": "楽天市場のレビュー（同じ型を扱うほかの店を含む）",
+  "date": "2026/11/29"
+ },
+ "drum-washer__lx127f": {
+  "avg": 4.67,
+  "n": 3,
+  "src": "楽天市場のレビュー（同じ型を扱うほかの店を含む）",
+  "date": "2026/11/29"
+ },
+ "drum-washer__sg110k": {
+  "avg": 4.5,
+  "n": 2,
+  "src": "楽天市場のレビュー",
+  "date": "2026/11/29"
+ },
+ "drum-washer__xp5": {
+  "avg": 4.57,
+  "n": 28,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "tv-makers__z870n": {
+  "avg": 4.79,
+  "n": 46,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "tv-makers__fn2": {
+  "avg": 4.75,
+  "n": 24,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "ladies-down-jackets__andhalf": {
+  "avg": 4.3,
+  "n": 23,
+  "src": "Yahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "ladies-nakawata-outer__nomine": {
+  "avg": 4.38,
+  "n": 8,
+  "src": "Yahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "ladies-nakawata-outer__emma": {
+  "avg": 4.25,
+  "n": 8,
+  "src": "Yahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "basketball-shoes__curry": {
+  "avg": 5.0,
+  "n": 5,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "basketball-shoes__giannis": {
+  "avg": 4.67,
+  "n": 6,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "basketball-shoes__luka77": {
+  "avg": 4.67,
+  "n": 9,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "basketball-shoes__harden9": {
+  "avg": 5.0,
+  "n": 4,
+  "src": "Yahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "basketball-shoes__gelhoop": {
+  "avg": 4.81,
+  "n": 47,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "arcteryx-jackets__atomsv": {
+  "avg": 4.84,
+  "n": 31,
+  "src": "楽天市場のレビュー（同じ型を扱うほかの店を含む）",
+  "date": "2026/11/29"
+ },
+ "laundry-auto-dosing__4": {
+  "avg": 5.0,
+  "n": 7,
+  "src": "楽天市場のレビュー",
+  "date": "2026/11/29"
+ },
+ "drum-washer__aqua": {
+  "avg": 4.24,
+  "n": 17,
+  "src": "楽天市場とYahoo!ショッピングのレビュー（同じ型を扱うほかの店を含む）",
+  "date": "2026/11/29"
+ },
+ "drum-washer__iris": {
+  "avg": 4.24,
+  "n": 151,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ },
+ "outdoor-brands-2026__arc": {
+  "avg": 4.71,
+  "n": 114,
+  "src": "楽天市場のレビュー（同じ型を扱うほかの店を含む）",
+  "date": "2026/11/29"
+ },
+ "beer-mailorder-ranking__yebisu": {
+  "avg": 4.7,
+  "n": 774,
+  "src": "楽天市場とYahoo!ショッピングのレビュー",
+  "date": "2026/11/29"
+ }
+}
