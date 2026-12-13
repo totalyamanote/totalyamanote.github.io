@@ -3,11 +3,9 @@
 # その push を合図に、ここで楽天・Yahoo!の鍵を使ってページを作り直し、公開する。
 name: video
 
+# 2026-12-14：U-NEXTの配信確認はGitHubから読めなかったため、動画の更新はMacで続ける。
+# ここのデータはMacより古くなるので、自動では動かさない（手動のときだけ）。
 on:
-  push:
-    branches: [main]
-    paths:
-      - "bot/video/data/**"
   workflow_dispatch:
 
 permissions:
