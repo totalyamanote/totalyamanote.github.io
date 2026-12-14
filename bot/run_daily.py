@@ -547,7 +547,7 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
                 break
 
         n_fresh = len(top)
-        if 1 <= n_fresh < 6:   # 新しい商品が6件に足りない分は、過去に出した商品で補う（2026-11-25 坂田さん「無洗米・日本酒…6個入れて」）
+        if n_fresh < 6:   # 新しい商品が6件に足りない分は、過去に出した商品で補う（2026-11-25 坂田さん「無洗米・日本酒…6個入れて」）
             for it in items_all:
                 if len(top) >= 6:
                     break
@@ -557,8 +557,8 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
                 if it["item_code"] in {t["item_code"] for t in top} or k in keys or k2 in keys or k3 in keys or is_dup(it, top + seen_all, w["name"] + " " + (w.get("keyword") or "")):
                     continue
                 keys.update([k, k2, k3]); shown.add(it["item_code"]); top.append(it)
-        if n_fresh < 1:
-            print(f"   ・{w['name']}：まだ出していない商品が{n_fresh}件なので、別のカテゴリに入れ替え")
+        if not top:   # 紹介済みで補っても1件も無い項目だけ外す（2026-12-14 持ち主「項目数を増やして豊かに」）
+            print(f"   ・{w['name']}：条件に合う商品が無いので今回は出さない")
             for it in top:
                 shown.discard(it["item_code"])
             continue
@@ -579,6 +579,10 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
                                 and not any(n in y["name"] for n in ng) and (w.get("allow_repeat") or not was_shown(sh, y))):
                             cand.append(y)
                 cand.sort(key=lambda y: -y["review_count"])
+                if not cand:   # 新しい商品が無ければ、紹介済みも含めて選ぶ
+                    cand = sorted((y for y in yahoo.search(q, MIN_PRICE, MAX_PRICE, results=50, sort="-review_count")
+                                   if y["review_count"] >= w.get("min_rev", MIN_REV) and relevant(y, w) and not OLD_NG.search(short_name(y["name"], 80))
+                                   and not ELEC_NG.search(y["name"]) and not any(n in y["name"] for n in ng)), key=lambda y: -y["review_count"])
                 ykeys = set()
                 for y in cand:
                     k2 = ("shop", y.get("shop", ""))
@@ -1031,6 +1035,13 @@ def kobo_section(api, cfg, today):
     return "".join(out)
 
 
+def cat_nav(results):
+    """項目が多いので、上に「項目へ移動」の札を並べる。"""
+    links = "".join(f"<a href='#c{i}' style='display:inline-block;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;margin:0 6px 8px 0;text-decoration:none;font-weight:700;font-size:13px'>{html.escape(r['name'])}</a>"
+                    for i, r in enumerate(results, 1))
+    return f"<nav aria-label='項目へ移動'>{links}</nav>" if links else ""
+
+
 def render_site(cfg, results, stamp, picks=None, books_html="", bottom_html="", yahoo=None):
     esc = html.escape
     if cfg.get("picks_from_watchlist"):   # ポイントの欄のYahoo!も、同じ「検索が多いジャンル」から（2026-12-09）
@@ -1039,6 +1050,7 @@ def render_site(cfg, results, stamp, picks=None, books_html="", bottom_html="", 
         global CFG_PICKS_WL
         CFG_PICKS_WL = True
     sections = []   # ZOZOTOWNの売れ筋はファッションページ（fashion_hub.py）へ移した（2026-12-09）
+    results = [r for r in results if len(r['items']) + len(r.get('yahoo', [])) >= 2]   # 1点だけの項目は出さない（寂しく見えるため）
     for r in results:
         rows = []
         for i, it in enumerate(r["items"], 1):
@@ -1063,7 +1075,7 @@ def render_site(cfg, results, stamp, picks=None, books_html="", bottom_html="", 
                 f"<span class=pts>{it['point']:,}pt付与（LINEヤフー連携時）</span>"
                 f"<span class=rv>⭐{it['review_avg']}（{it['review_count']:,}件）</span>"
                 f"<span class='go ygo'>Yahoo!で見る →</span></a>")
-        rows = [x for x in rows if "card yh" not in x][:2] + [x for x in rows if "card yh" in x][:1] if any("card yh" in x for x in rows) else rows[:3]   # 欄を増やしたので1欄3点（1列）
+        rows = [x for x in rows if "card yh" not in x][:3] + [x for x in rows if "card yh" in x][:3] if any("card yh" in x for x in rows) else rows[:6]   # 1項目6点（楽天3＋Yahoo!3・2026-12-14 持ち主「ファッションページぐらい豊かに」）
         badge = ""
         low = ""   # 「直近30日の実質最安」の表記は不要（2026-11-24 坂田さん「意味がわからない表記」）
         low = ""   # 検索の倍率など、選んだ理由はお客さんに見せない（2026-12-09 持ち主「消費者にとっては関係ない」）
@@ -1075,7 +1087,7 @@ def render_site(cfg, results, stamp, picks=None, books_html="", bottom_html="", 
         if r.get("alcohol"):
             low = (low + "　" if low else "") + "※お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。"
         sections.append(
-            f"<section><h2>{esc(r['name'])}の人気商品 {badge}</h2><p class=meta>{low}</p>{amz}"
+            f"<section id=c{len(sections) + 1}><h2>{esc(r['name'])}の人気商品 {badge}</h2><p class=meta>{low}</p>{amz}"
             f"<div class=cards>{''.join(rows) or '<p class=meta>該当なし</p>'}</div></section>"
         )
 
@@ -1123,6 +1135,7 @@ a{{color:inherit}}
 <p class=pr>🛒 <a href='sale.html'><b>ブラックフライデー・スーパーSALEの時期の目安と、買う前のチェックリスト</b></a>　📚 <a href='manga/index.html'><b>マンガ情報（無料の期限つき）</b></a>　📅 <a href='manga/new-releases.html'><b>マンガ新刊カレンダー</b></a></p>
 {picks_html(picks, yahoo)}
 {articles_html()}
+{cat_nav(results)}
 {''.join(sections)}
 {bottom_html}
 {books_html}
@@ -1165,7 +1178,7 @@ def main():
     yh = Yahoo(cfg)
     # トップの商品は3日間同じものを見せる（2026-11-24 坂田さん「全商品3日固定にしようか」）。同じ3日の間は、手動で更新を走らせても入れ替えない。
     _cf = DATA / "top_cache.json"
-    _key = datetime.now().toordinal() // (1 if BF_ON else 3)
+    _key = f"{datetime.now().toordinal() // (1 if BF_ON else 3)}-{len(cfg['watchlist'])}"   # 項目を足したらすぐ選び直す
     try:
         _c = json.loads(_cf.read_text(encoding="utf-8")) if _cf.exists() else {}
     except Exception:
