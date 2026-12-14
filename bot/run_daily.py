@@ -497,7 +497,8 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
     allc = cfg["watchlist"] + cfg.get("watchlist_pool", [])
     i = allc.index(todays[-1]) + 1 if todays else 0
     backups = [w for w in allc[i:] + allc[:i] if w not in todays]
-    for w in todays + backups:
+    queue = todays + backups
+    for qi, w in enumerate(queue):
         if len(results) >= len(todays):
             break
         # 安い順の上位はアクセサリーで埋まりがちなので、除外後に5件そろうまで最大3ページ見る
@@ -557,6 +558,9 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
                 if it["item_code"] in {t["item_code"] for t in top} or k in keys or k2 in keys or k3 in keys or is_dup(it, top + seen_all, w["name"] + " " + (w.get("keyword") or "")):
                     continue
                 keys.update([k, k2, k3]); shown.add(it["item_code"]); top.append(it)
+        if not top and w.get("min_rev") != 0:   # 0件も「3点以下」なので、件数の条件を外してやり直す
+            queue.insert(qi + 1, dict(w, min_rev=0))
+            continue
         if not top:   # 紹介済みで補っても1件も無い項目だけ外す（2026-12-14 持ち主「項目数を増やして豊かに」）
             print(f"   ・{w['name']}：条件に合う商品が無いので今回は出さない")
             for it in top:
@@ -594,6 +598,12 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
             except Exception as e:
                 print(f"   ⚠ Yahoo検索に失敗（{w['name']}）: {e}", file=sys.stderr)
         keep = max(3, 6 - len(ys))
+        if len(top[:keep]) + len(ys) <= 3 and w.get("min_rev") != 0:   # 3点以下の項目は、レビュー件数の条件を外して選び直す（2026-12-14 持ち主）
+            for it in top:
+                shown.discard(it["item_code"])
+            del seen_all[len(seen_all) - len(top):]
+            queue.insert(qi + 1, dict(w, min_rev=0))
+            continue
         for it in top[keep:]:
             shown.discard(it["item_code"])
         top = top[:keep]
