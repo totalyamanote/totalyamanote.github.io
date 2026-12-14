@@ -1300,8 +1300,8 @@
   },
   {
    "date": "2026-12-14",
-   "min_effective": 3546,
-   "min_price": 3582
+   "min_effective": 3582,
+   "min_price": 3672
   }
  ],
  "シャンプー 詰め替え": [
@@ -2343,8 +2343,8 @@
   },
   {
    "date": "2026-12-14",
-   "min_effective": 4752,
-   "min_price": 5280
+   "min_effective": 3910,
+   "min_price": 3949
   }
  ],
  "靴下（メンズ）": [
@@ -2900,6 +2900,11 @@
    "date": "2026-11-13",
    "min_effective": 4029,
    "min_price": 4070
+  },
+  {
+   "date": "2026-12-14",
+   "min_effective": 5781,
+   "min_price": 5899
   }
  ],
  "猫砂": [
@@ -3243,8 +3248,8 @@
   },
   {
    "date": "2026-12-14",
-   "min_effective": 3940,
-   "min_price": 3980
+   "min_effective": 4059,
+   "min_price": 4100
   }
  ],
  "レモンサワー": [
@@ -3484,8 +3489,8 @@
   },
   {
    "date": "2026-12-14",
-   "min_effective": 3528,
-   "min_price": 3600
+   "min_effective": 3445,
+   "min_price": 3480
   }
  ],
  "お歳暮": [
@@ -3520,7 +3525,7 @@
   },
   {
    "date": "2026-12-14",
-   "min_effective": 3267,
+   "min_effective": 3234,
    "min_price": 3300
   }
  ],
@@ -3585,8 +3590,8 @@
   },
   {
    "date": "2026-12-14",
-   "min_effective": 10977,
-   "min_price": 11088
+   "min_effective": 4455,
+   "min_price": 4950
   }
  ],
  "お菓子": [
@@ -3597,8 +3602,8 @@
   },
   {
    "date": "2026-12-14",
-   "min_effective": 2714,
-   "min_price": 3050
+   "min_effective": 2754,
+   "min_price": 3240
   }
  ],
  "コーヒー": [
@@ -3614,29 +3619,29 @@
   },
   {
    "date": "2026-12-14",
-   "min_effective": 3591,
-   "min_price": 3780
+   "min_effective": 5344,
+   "min_price": 5398
   }
  ],
  "洗剤": [
   {
    "date": "2026-12-14",
-   "min_effective": 3594,
-   "min_price": 3630
+   "min_effective": 4752,
+   "min_price": 4800
   }
  ],
  "化粧水・美容液": [
   {
    "date": "2026-12-14",
-   "min_effective": 3703,
-   "min_price": 3740
+   "min_effective": 3832,
+   "min_price": 3960
   }
  ],
  "チョコレート": [
   {
    "date": "2026-12-14",
-   "min_effective": 3462,
-   "min_price": 3497
+   "min_effective": 3186,
+   "min_price": 3218
   }
  ],
  "おもちゃ": [
@@ -3672,6 +3677,13 @@
    "date": "2026-12-14",
    "min_effective": 4247,
    "min_price": 4290
+  }
+ ],
+ "チューハイ・サワー缶": [
+  {
+   "date": "2026-12-14",
+   "min_effective": 4553,
+   "min_price": 4599
   }
  ]
 }
