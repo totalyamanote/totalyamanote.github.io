@@ -508,104 +508,102 @@
   "rating_date": "2026-12-04"
  },
  {
-  "title_id": "kB00C9DYZFC",
-  "title": "テラフォーマーズ",
-  "store": "kindle",
+  "title_id": "kobo25faeb088f753030abbd4f8a0c7c296c",
+  "store": "kobo",
+  "title": "黄泉のツガイ",
   "aliases": [
-   "TERRA FORMARS"
+   "ツガイ"
   ],
-  "author": "原作：貴家悠／漫画：橘賢一",
-  "magazine": "集英社（週刊ヤングジャンプ）",
-  "period": "2012年に1巻発売〜",
-  "volumes": "既刊24巻",
-  "fact": "テレビアニメ化（2014年・2016年）・実写映画化（2016年）",
-  "hook": "火星で待っていたのは、想定外の進化を遂げた生物でした🚀 1〜4巻が無料",
-  "synopsis": "西暦2599年。火星を人が住める星に変える計画が進み、地表は一面の苔と、ある生物に覆われていました。重要な任務を任された15人の若者は、宇宙船バグズ2号で火星へ向かいます。戦いの場面には激しい描写もあるSFアクションです。",
-  "characters": [
-   [
-    "小町小吉",
-    "後の「アネックス1号」の艦長（画像はアニメ版の後の時代の姿）",
-    "",
-    "img/chars/kB00C9DYZFC_f1.webp",
-    "TVアニメ『テラフォーマーズ リベンジ』公式サイト"
-   ],
-   [
-    "膝丸燈",
-    "後の「アネックス1号」編の主人公。正義感の強い青年",
-    "",
-    "img/chars/kB00C9DYZFC_f2.webp",
-    "TVアニメ『テラフォーマーズ リベンジ』公式サイト"
-   ],
-   [
-    "ミッシェル・K・デイヴス",
-    "アネックス1号で日米合同第二班の班長を務める女性",
-    "",
-    "img/chars/kB00C9DYZFC_f3.webp",
-    "TVアニメ『テラフォーマーズ リベンジ』公式サイト"
-   ]
-  ],
+  "author": "荒川弘",
+  "magazine": "スクウェア・エニックス（月刊少年ガンガン）",
+  "period": "2021年連載開始",
+  "volumes": "既刊14巻",
+  "fact": "テレビアニメ化（2026年）",
+  "hook": "夜と昼を分ける双子🏹 黄泉のツガイが1巻まで無料",
+  "synopsis": "山奥の村で暮らす少年ユルには、村で「おつとめ」をする双子の妹アサがいます。静かな村がある日突然襲われ、ユルは自分の運命を知ることに。『鋼の錬金術師』の荒川弘さんが描く、「ツガイ」をめぐるバトルファンタジーです。",
   "tags": [
-   "青年マンガ",
-   "SF",
-   "アクション",
-   "アニメ化",
-   "映画化"
+   "少年マンガ",
+   "ファンタジー",
+   "バトル",
+   "双子",
+   "アニメ化"
   ],
-  "free_until": "2026-12-31",
-  "free_label": "1〜4巻無料（Kindle）",
-  "free_store_name": "Kindle",
-  "free_url": "https://www.amazon.co.jp/dp/B00C9DYZFC?tag=shogo450e-22",
-  "free_note": "Kindleの1〜4巻の商品ページで「期間限定無料 2026/12/31 23:59まで」の表示（5巻は表示なし。12/4確認）。楽天Koboの無料版も12/31まで。 採用理由：アニメ化・映画化・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと4巻無料・公開日から期限まで5日以上。",
-  "note": "採用理由：アニメ化・映画化・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと4巻無料・公開日から期限まで5日以上。",
-  "release_on": "2026-12-17",
-  "free_ongoing": true,
+  "free_note": "楽天Koboの無料お試し版（1巻）の商品ページで「2026/12/24 22:59まで」の表示（12/14確認）。ebookjapanでも「1冊無料」の表示。Kindleは未確認（Amazonが開けないため）。",
+  "note": "採用理由：アニメ化・5巻以上・まるごと1巻無料・公開日から期限まで7日。検索の多さは基準の約100倍（12/14測定）。",
   "user_reviews": {
    "tags": [
-    "衝撃の展開",
-    "テンポがいい",
-    "グロい描写あり"
+    "夢中になる",
+    "ユーモア",
+    "ハラハラ"
    ],
    "top": [
     [
-     "1冊の密度が濃い",
-     "1巻だけで火星の計画から生物の進化、人間ドラマまで詰まっていて、テンポもよいという声。",
+     "最後まで夢中",
+     "スリリングな展開の中にも独特のユーモアがあり、最初から最後まで夢中で読めるという声。",
      0
     ],
     [
-     "引き込まれる緊張感",
-     "火星という舞台にわくわくし、絶望的な状況で戦う姿に引き込まれたという声。",
+     "荒川作品の面白さ",
+     "オリジナリティがあって、コマ割りもうまいという声。",
      0
     ],
     [
-     "描写は激しめ",
-     "面白いが、グロテスクな描写はあるという声。",
+     "アニメから原作へ",
+     "アニメを見始めたら予想以上に面白く、本もそろえたという声。",
      0
     ]
    ],
    "source": "ブックライブ",
-   "url": "https://booklive.jp/product/index/title_id/206769/vol_no/001",
-   "checked": "2026-12-04"
+   "url": "https://booklive.jp/product/index/title_id/20045746/vol_no/001",
+   "checked": "2026-12-14"
   },
+  "characters": [
+   [
+    "ユル",
+    "山奥の村で暮らす、弓を使う狩人の少年",
+    "",
+    "img/chars/kobo25faeb088f753030abbd4f8a0c7c296c_f1.webp",
+    "TVアニメ『黄泉のツガイ』公式サイト"
+   ],
+   [
+    "アサ",
+    "ユルの双子の妹。村で「おつとめ」をしている",
+    "",
+    "img/chars/kobo25faeb088f753030abbd4f8a0c7c296c_f2.webp",
+    "TVアニメ『黄泉のツガイ』公式サイト"
+   ],
+   [
+    "田寺リュウ（デラ）",
+    "村と下界の調整役で、ユルを助ける",
+    "",
+    "img/chars/kobo25faeb088f753030abbd4f8a0c7c296c_f3.webp",
+    "TVアニメ『黄泉のツガイ』公式サイト"
+   ]
+  ],
+  "free_ongoing": true,
+  "free_until": "2026-12-24",
+  "free_label": "1巻が無料（楽天Kobo）",
+  "free_store_name": "楽天Kobo",
+  "free_url": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F25faeb088f753030abbd4f8a0c7c296c%2F",
   "covers": {
-   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7498/2000000257498.jpg",
-   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9576/2000000129576.jpg",
-   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9877/2000000139877.jpg",
-   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9057/2000000169057.jpg",
-   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9411/2000000189411.jpg",
-   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9094/2000000209094.jpg",
-   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0402/2000001780402.jpg",
-   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5656/2000002015656.jpg"
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1906/2000011101906.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7078/2000011557078.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4782/2000012324782.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7830/2000012907830.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0720/2000013440720.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5408/2000014945408.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6254/2000015616254.jpg"
   },
   "buy": {
-   "vol": 5,
-   "kindle": "https://www.amazon.co.jp/dp/B00E7QLNT0?tag=shogo450e-22",
-   "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4o.dmbdn449.g00reb4o.dmbdo1b8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fc99e6c668d673f5e91bc53793a7b690b%2F",
-   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060153028.html"
+   "vol": 2,
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F4176c68ce3033e4d99bf93dd24e6172d%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00163294307.html"
   },
-  "rating": "4.1",
-  "reviews": "144",
+  "release_on": "2026-12-17",
+  "rating": "4.6",
+  "reviews": "101",
   "rating_src": "sum",
-  "rating_date": "2026-12-04"
+  "rating_date": "2026-12-14"
  },
  {
   "title_id": "kB01AT6UKK4",
@@ -707,186 +705,103 @@
   "rating_date": "2026-12-04"
  },
  {
-  "title_id": "kB009PL86IS",
-  "title": "ジョジョリオン",
-  "store": "kindle",
+  "title_id": "kobo906c3a25f41533a4b48d429ae4634c43",
+  "store": "kobo",
+  "title": "暗殺教室",
   "aliases": [
-   "ジョジョの奇妙な冒険 第8部 ジョジョリオン"
+   "暗殺"
   ],
-  "author": "荒木飛呂彦",
-  "magazine": "集英社（ウルトラジャンプ）",
-  "period": "2011年〜2021年（連載終了）",
-  "volumes": "全27巻",
-  "fact": "『ジョジョの奇妙な冒険』シリーズの第8部",
-  "hook": "町にあらわれた「壁の目」の近くで見つかった、謎の青年🌀 1巻が無料",
-  "synopsis": "震災のあと、S市杜王町に突然あらわれた「壁の目」と呼ばれる隆起物。その近くで、大学生の広瀬康穂は謎の青年を見つけます。身元を調べ始めた二人のまわりで、不可解な現象が起こり始めます。",
-  "characters": [
-   [
-    "東方定助",
-    "「壁の目」の近くで見つかった謎の青年",
-    "",
-    "img/chars/kB009PL86IS_f1.webp",
-    "『ジョジョリオン』2巻の表紙（©荒木飛呂彦／集英社）"
-   ],
-   [
-    "広瀬康穂",
-    "青年の身元を突き止めようとする大学生",
-    "",
-    "img/chars/kB009PL86IS_f2.webp",
-    "『ジョジョリオン』2巻の表紙（©荒木飛呂彦／集英社）"
-   ]
-  ],
+  "author": "松井優征",
+  "magazine": "集英社（週刊少年ジャンプ）",
+  "period": "2012年〜2016年",
+  "volumes": "全21巻",
+  "fact": "テレビアニメ化・実写映画化",
+  "hook": "先生を暗殺する教室🎯 暗殺教室が2巻まで無料",
+  "synopsis": "月の7割を破壊した謎の生物が、なぜか椚ヶ丘中学校3年E組の担任に。生徒たちに与えられた使命は、卒業までにこの「殺せんせー」を暗殺すること。暗殺と授業が同時に進む、にぎやかな学園マンガです。",
   "tags": [
-   "青年マンガ",
-   "サスペンス",
-   "アクション",
-   "ジョジョ"
-  ],
-  "free_until": "2026-12-31",
-  "free_label": "1巻無料（Kindle）",
-  "free_store_name": "Kindle",
-  "free_url": "https://www.amazon.co.jp/dp/B009PL86IS?tag=shogo450e-22",
-  "free_note": "Kindleの1巻の商品ページで「期間限定無料 2026/12/31 23:59まで」の表示（2巻は表示なし。12/4確認）。楽天Koboの1巻の無料版も12/31まで。 採用理由：Amazonレビュー500件以上★4.3以上・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
-  "note": "採用理由：Amazonレビュー500件以上★4.3以上・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
-  "release_on": "2026-12-18",
-  "free_ongoing": true,
-  "user_reviews": {
-   "tags": [
-    "続きが気になる",
-    "謎が多い",
-    "杜王町"
-   ],
-   "top": [
-    [
-     "先が読めない",
-     "続きが読めない展開に目が離せず、とても面白かったという声。",
-     0
-    ],
-    [
-     "4部好きにうれしい",
-     "第4部と同じ杜王町が舞台で、テンションが上がったという声。",
-     0
-    ],
-    [
-     "謎はこれから",
-     "まだ分からないところは多いが、この先の展開を期待して読むという声。",
-     0
-    ]
-   ],
-   "source": "ブックライブ",
-   "url": "https://booklive.jp/product/index/title_id/186580/vol_no/001",
-   "checked": "2026-12-04"
-  },
-  "covers": {
-   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9200/2000000219200.jpg",
-   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3317/2000000213317.jpg",
-   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4920/2000000214920.jpg",
-   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4550/2000000184550.jpg",
-   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4472/2000001644472.jpg",
-   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2667/2000002532667.jpg",
-   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2666/2000002532666.jpg",
-   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1111/2000002611111.jpg"
-  },
-  "buy": {
-   "vol": 2,
-   "kindle": "https://www.amazon.co.jp/dp/B009PL86JC?tag=shogo450e-22",
-   "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4o.dmbdn449.g00reb4o.dmbdo1b8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fcb268ebe1a274c4e9787bf66c32ca43f%2F",
-   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060079989.html"
-  },
-  "rating": "4.4",
-  "reviews": "221",
-  "rating_src": "sum",
-  "rating_date": "2026-12-04"
- },
- {
-  "title": "帝一の國",
-  "aliases": [],
-  "author": "古屋兎丸",
-  "magazine": "集英社（ジャンプスクエア）",
-  "period": "完結（2016年）",
-  "volumes": "全14巻",
-  "fact": "2017年に菅田将暉主演で実写映画化",
-  "hook": "名門校の生徒会長を目指す、昭和の学園政治バトル🔥 1巻が無料",
-  "synopsis": "時は昭和。官僚や政治家を数多く送り出してきた超名門校・海帝高校で、赤場帝一は頂点の生徒会長を目指します。政界さながらの派閥づくりと選挙戦が繰り広げられる学校で、帝一がまず狙うのはクラスのルーム長です。",
-  "characters": [
-   [
-    "赤場帝一",
-    "海帝高校で生徒会長の座を目指す新入生",
-    "",
-    "img/chars/kB00IYJ05XG_f1.webp",
-    "コミックナタリーの特集「帝一の國」掲載のカラーカット（©古屋兎丸／集英社）"
-   ],
-   [
-    "榊原光明",
-    "帝一の親友。選挙戦をそばで支える",
-    "",
-    "img/chars/kB00IYJ05XG_f2.webp",
-    "コミックナタリーの特集「帝一の國」掲載のカラーカット（©古屋兎丸／集英社）"
-   ]
-  ],
-  "tags": [
-   "青年マンガ",
+   "少年マンガ",
    "学園",
    "コメディ",
-   "実写映画化"
+   "アニメ化",
+   "映画化"
   ],
-  "free_until": "2026-12-31",
-  "free_note": "Kindleの1巻の商品ページで「期間限定無料 2026/12/31 23:59まで」の表示（2巻は表示なし。12/5確認）。楽天Koboの1巻の無料版も12/31 22:59まで。 採用理由：実写映画化（2017年）・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
-  "note": "採用理由：実写映画化（2017年）・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "free_note": "楽天Koboの期間限定無料（1・2巻）の商品ページで「2026/12/24 22:59まで」の表示（12/14確認）。ebookjapanでも「2冊無料」の表示。Kindleは未確認（Amazonが開けないため）。",
+  "note": "採用理由：アニメ化・映画化・5巻以上・まるごと2巻無料・公開日から期限まで6日。検索の多さは基準の約115倍（12/14測定）。",
   "user_reviews": {
    "tags": [
-    "アツい",
     "笑える",
-    "頭脳戦"
+    "ハラハラ",
+    "アツい"
    ],
    "top": [
     [
-     "気づけば一気読み",
-     "主人公の帝一のキャラが絶妙で応援したくなり、終盤は一気に読んだという声。",
+     "テンポの良さ",
+     "テンポが良くて飽きず、キャラの見せ方もうまいという声。",
      0
     ],
     [
-     "学校の中の政治劇",
-     "政治の縮図のような選挙が学校で描かれ、堅苦しくなく読みやすいという声。",
-     0
+     "引き込まれる",
+     "軽いようで重いような、不思議な感じに引き込まれるという声。",
+     1
     ],
     [
-     "癖はある",
-     "絵も物語も癖があるが、引き込まれる頭脳戦のマンガだという声。",
+     "心に残る物語",
+     "メッセージ性のある物語で、何度読んでも感動するという声。",
      0
     ]
    ],
    "source": "ブックライブ",
-   "url": "https://booklive.jp/product/index/title_id/254144/vol_no/001",
-   "checked": "2026-12-05"
+   "url": "https://booklive.jp/product/index/title_id/197745/vol_no/001",
+   "checked": "2026-12-14"
   },
-  "covers": {
-   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4112/2000001894112.jpg",
-   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4103/2000001894103.jpg",
-   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4105/2000001894105.jpg",
-   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4117/2000001894117.jpg",
-   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8087/2000001978087.jpg",
-   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8083/2000001978083.jpg",
-   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8081/2000001978081.jpg",
-   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4299/2000002114299.jpg"
-  },
-  "title_id": "kB00IYJ05XG",
-  "store": "kindle",
-  "free_store_name": "Kindle",
-  "free_label": "1巻無料（Kindle）",
-  "free_url": "https://www.amazon.co.jp/dp/B00IYJ05XG?tag=shogo450e-22",
-  "release_on": "2026-12-19",
+  "characters": [
+   [
+    "潮田渚",
+    "椚ヶ丘中学校3年E組の生徒",
+    "",
+    "img/chars/kobo906c3a25f41533a4b48d429ae4634c43_f1.webp",
+    "『暗殺教室』アニメ公式サイト"
+   ],
+   [
+    "殺せんせー",
+    "3年E組の担任になった、超高速で動く謎の生物",
+    "",
+    "img/chars/kobo906c3a25f41533a4b48d429ae4634c43_f2.webp",
+    "『暗殺教室』アニメ公式サイト"
+   ],
+   [
+    "赤羽業",
+    "3年E組の生徒",
+    "",
+    "img/chars/kobo906c3a25f41533a4b48d429ae4634c43_f3.webp",
+    "『暗殺教室』アニメ公式サイト"
+   ]
+  ],
   "free_ongoing": true,
-  "buy": {
-   "vol": 2,
-   "kindle": "https://www.amazon.co.jp/dp/B00IYJ05MC?tag=shogo450e-22",
-   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F5157a0920a8e3318933fad4ec2fc18f5%2F",
-   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060249370.html"
+  "free_until": "2026-12-24",
+  "free_label": "2巻まで無料（楽天Kobo）",
+  "free_store_name": "楽天Kobo",
+  "free_url": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F906c3a25f41533a4b48d429ae4634c43%2F",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0993/2000000120993.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4243/2000000224243.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6459/2000000206459.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7544/2000000117544.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5499/2000000135499.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5014/2000001645014.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2525/2000001832525.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4648/2000002064648.jpg"
   },
-  "rating": "4.4",
-  "reviews": "45",
+  "buy": {
+   "vol": 3,
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fb54bad02faaf3a50b2fdc912f6377358%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060137895.html"
+  },
+  "release_on": "2026-12-18",
+  "rating": "4.3",
+  "reviews": "228",
   "rating_src": "sum",
-  "rating_date": "2026-12-05"
+  "rating_date": "2026-12-14"
  },
  {
   "title": "田中くんはいつもけだるげ",
@@ -998,6 +913,105 @@
   "reviews": "24",
   "rating_src": "sum",
   "rating_date": "2026-12-05"
+ },
+ {
+  "title_id": "kobo8bf153c4934730679a5af5e80481341a",
+  "store": "kobo",
+  "title": "チェンソーマン",
+  "aliases": [
+   "チェンソー"
+  ],
+  "author": "藤本タツキ",
+  "magazine": "集英社（週刊少年ジャンプ／少年ジャンプ＋）",
+  "period": "2018年連載開始",
+  "volumes": "24巻まで刊行",
+  "fact": "テレビアニメ化（2022年）・劇場版アニメ化",
+  "hook": "胸のスターターで大変身⚡ チェンソーマンが2巻まで無料",
+  "synopsis": "借金を抱え、貧しい暮らしをする少年デンジは、チェンソーの悪魔ポチタと一緒にデビルハンターとして働いています。ある出来事をきっかけにチェンソーの力を手にし、公安のデビルハンターとして新しい生活が始まります。",
+  "tags": [
+   "少年マンガ",
+   "バトル",
+   "ダークファンタジー",
+   "アニメ化",
+   "映画化"
+  ],
+  "free_note": "楽天Koboの期間限定無料（1・2巻）の商品ページで「2026/12/24 22:59まで」の表示（12/14確認）。ebookjapanでも「2冊無料」の表示。Kindleは未確認（Amazonが開けないため）。",
+  "note": "採用理由：アニメ化・映画化・5巻以上・まるごと2巻無料・公開日から期限まで5日。検索の多さは基準の約240倍（12/14測定）。",
+  "user_reviews": {
+   "tags": [
+    "型破り",
+    "バトル",
+    "読みごたえ"
+   ],
+   "top": [
+    [
+     "壊して進む展開",
+     "積み上げたものを壊しながら進むタイプの作品で、そこが面白いという声。",
+     20
+    ],
+    [
+     "デンジの望み",
+     "6巻あたりは、デンジの望みと「普通の生活」が揺れるところが読みどころという声。",
+     2
+    ],
+    [
+     "物語が動く9巻",
+     "9巻は、個人の欲や復讐心が大きな脅威とぶつかる段階に進むという声。",
+     0
+    ]
+   ],
+   "source": "ebookjapan",
+   "url": "https://ebookjapan.yahoo.co.jp/books/527520/",
+   "checked": "2026-12-14"
+  },
+  "characters": [
+   [
+    "デンジ",
+    "チェンソーの悪魔の力を持つ少年",
+    "",
+    "img/chars/kobo8bf153c4934730679a5af5e80481341a_f1.webp",
+    "アニメ『チェンソーマン』公式サイト"
+   ],
+   [
+    "パワー",
+    "デンジと組んで悪魔と戦う、血の魔人",
+    "",
+    "img/chars/kobo8bf153c4934730679a5af5e80481341a_f2.webp",
+    "アニメ『チェンソーマン』公式サイト"
+   ],
+   [
+    "マキマ",
+    "デンジを公安に迎える、デビルハンターの女性",
+    "",
+    "img/chars/kobo8bf153c4934730679a5af5e80481341a_f3.webp",
+    "アニメ『チェンソーマン』公式サイト"
+   ]
+  ],
+  "free_ongoing": true,
+  "free_until": "2026-12-24",
+  "free_label": "2巻まで無料（楽天Kobo）",
+  "free_store_name": "楽天Kobo",
+  "free_url": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F8bf153c4934730679a5af5e80481341a%2F",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7691/2000007077691.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1257/2000007251257.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0974/2000007490974.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1320/2000007691320.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9816/2000007949816.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5771/2000008125771.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0815/2000008410815.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0623/2000008630623.jpg"
+  },
+  "buy": {
+   "vol": 3,
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fb07f11ef88733164a1c959ab39949663%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00162211532.html"
+  },
+  "release_on": "2026-12-19",
+  "rating": "4.3",
+  "reviews": "144",
+  "rating_src": "sum",
+  "rating_date": "2026-12-14"
  },
  {
   "title": "嘘喰い",
@@ -1681,101 +1695,6 @@
   "rating_date": "2026-12-10"
  },
  {
-  "title_id": "kobo1d2b1b1ee72738b0a1b8e32e46853980",
-  "store": "kobo",
-  "title": "薬屋のひとりごと",
-  "aliases": [
-   "薬屋のひとりごと（ねこクラゲ版）",
-   "薬屋のひとりごと ビッグガンガン",
-   "くすりやのひとりごと"
-  ],
-  "author": "原作：日向夏／作画：ねこクラゲ／構成：七緒一綺／キャラクター原案：しのとうこ",
-  "magazine": "スクウェア・エニックス（月刊ビッグガンガン）",
-  "period": "2017年9月に1巻・連載中",
-  "volumes": "既刊17巻",
-  "fact": "テレビアニメ化（2023年〜・第3期まで制作）。2026年12月に劇場版が公開",
-  "hook": "薬と毒の知識で後宮の謎を解く🌿 薬屋のひとりごと（ねこクラゲ版）が3巻まで無料",
-  "synopsis": "花街で薬師をしていた少女・猫猫（マオマオ）は、宮中で下働きをする身に。帝の子どもたちがみな幼くして亡くなるといううわさを聞き、薬の知識でその原因に気づいてしまいます。目立たずに過ごすつもりが、美しい宦官・壬氏に目をつけられて……。宮中で起きる出来事を、薬と毒の知識で解き明かしていく後宮ミステリーです。",
-  "tags": [
-   "後宮",
-   "ミステリー",
-   "薬",
-   "中華風",
-   "アニメ化",
-   "映画化"
-  ],
-  "free_label": "3巻まで無料（楽天Kobo）",
-  "free_note": "楽天Koboの無料お試し版（1〜3巻）の商品ページで「2027/01/31 22:59まで」「2026年12月9日〜2027年1月31日の無料お試し版」の表示（12/10確認）。ebookjapanでも1〜3巻が無料。Kindleは未確認（Chromeでamazon.co.jpが開けず）。同じ原作を倉田三ノ路さんが描いた『猫猫の後宮謎解き手帳』は別のマンガ版。",
-  "note": "採用理由：アニメ化・映画化・5巻以上・まるごと3巻無料・公開日から期限まで5日以上。",
-  "user_reviews": {
-   "tags": [
-    "後宮ミステリー",
-    "薬の知識",
-    "じれったい二人"
-   ],
-   "top": [
-    [
-     "巻き込まれていく面白さ",
-     "薬が大好きな地味な少女が、好奇心から宮中のたくらみに次々と巻き込まれていくのが楽しいという声。",
-     148
-    ],
-    [
-     "表情まで描かれる",
-     "原作の小説にない場面や、登場人物の表情が絵で見られるのがうれしいという声。",
-     40
-    ],
-    [
-     "まとめて読みたくなる",
-     "試し読みで気に入り、続きの巻をまとめて買って一気に読んだという声。",
-     12
-    ]
-   ],
-   "source": "ebookjapan",
-   "url": "https://ebookjapan.yahoo.co.jp/books/423421/",
-   "checked": "2026-12-10"
-  },
-  "characters": [
-   [
-    "猫猫（マオマオ）",
-    "花街で薬師をしていた少女。後宮で下働きをしながら、薬と毒の知識で宮中の謎を解いていく",
-    "",
-    "img/chars/kobo1d2b1b1ee72738b0a1b8e32e46853980_f1.webp",
-    "TVアニメ『薬屋のひとりごと』七夕ビジュアル（コミックナタリー掲載）"
-   ],
-   [
-    "壬氏（ジンシ）",
-    "後宮を取りしきる、美しい宦官。猫猫の知識に目をつけ、そばに置こうとする",
-    "",
-    "img/chars/kobo1d2b1b1ee72738b0a1b8e32e46853980_f2.webp",
-    "TVアニメ『薬屋のひとりごと』七夕ビジュアル（コミックナタリー掲載）"
-   ]
-  ],
-  "free_ongoing": true,
-  "free_until": "2027-01-31",
-  "free_store_name": "楽天Kobo",
-  "free_url": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F1d2b1b1ee72738b0a1b8e32e46853980%2F",
-  "covers": {
-   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1456/2000006731456.jpg",
-   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9959/2000006729959.jpg",
-   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0747/2000006730747.jpg",
-   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8430/2000007178430.jpg",
-   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1585/2000007581585.jpg",
-   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3375/2000008323375.jpg",
-   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8488/2000009088488.jpg",
-   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2272/2000009702272.jpg"
-  },
-  "buy": {
-   "vol": 4,
-   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Faf10ffff7ddc380995297e9711048049%2F",
-   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00162120856.html"
-  },
-  "release_on": "2026-12-24",
-  "rating": "4.4",
-  "reviews": "134",
-  "rating_src": "sum",
-  "rating_date": "2026-12-10"
- },
- {
   "title_id": "kobod348111a25e332f6a557bacf99366c02",
   "store": "kobo",
   "title": "不滅のあなたへ",
@@ -1873,6 +1792,101 @@
   "reviews": "41",
   "rating_src": "sum",
   "rating_date": "2026-12-11"
+ },
+ {
+  "title_id": "kobo1d2b1b1ee72738b0a1b8e32e46853980",
+  "store": "kobo",
+  "title": "薬屋のひとりごと",
+  "aliases": [
+   "薬屋のひとりごと（ねこクラゲ版）",
+   "薬屋のひとりごと ビッグガンガン",
+   "くすりやのひとりごと"
+  ],
+  "author": "原作：日向夏／作画：ねこクラゲ／構成：七緒一綺／キャラクター原案：しのとうこ",
+  "magazine": "スクウェア・エニックス（月刊ビッグガンガン）",
+  "period": "2017年9月に1巻・連載中",
+  "volumes": "既刊17巻",
+  "fact": "テレビアニメ化（2023年〜・第3期まで制作）。2026年12月に劇場版が公開",
+  "hook": "薬と毒の知識で後宮の謎を解く🌿 薬屋のひとりごと（ねこクラゲ版）が3巻まで無料",
+  "synopsis": "花街で薬師をしていた少女・猫猫（マオマオ）は、宮中で下働きをする身に。帝の子どもたちがみな幼くして亡くなるといううわさを聞き、薬の知識でその原因に気づいてしまいます。目立たずに過ごすつもりが、美しい宦官・壬氏に目をつけられて……。宮中で起きる出来事を、薬と毒の知識で解き明かしていく後宮ミステリーです。",
+  "tags": [
+   "後宮",
+   "ミステリー",
+   "薬",
+   "中華風",
+   "アニメ化",
+   "映画化"
+  ],
+  "free_label": "3巻まで無料（楽天Kobo）",
+  "free_note": "楽天Koboの無料お試し版（1〜3巻）の商品ページで「2027/01/31 22:59まで」「2026年12月9日〜2027年1月31日の無料お試し版」の表示（12/10確認）。ebookjapanでも1〜3巻が無料。Kindleは未確認（Chromeでamazon.co.jpが開けず）。同じ原作を倉田三ノ路さんが描いた『猫猫の後宮謎解き手帳』は別のマンガ版。",
+  "note": "採用理由：アニメ化・映画化・5巻以上・まるごと3巻無料・公開日から期限まで5日以上。",
+  "user_reviews": {
+   "tags": [
+    "後宮ミステリー",
+    "薬の知識",
+    "じれったい二人"
+   ],
+   "top": [
+    [
+     "巻き込まれていく面白さ",
+     "薬が大好きな地味な少女が、好奇心から宮中のたくらみに次々と巻き込まれていくのが楽しいという声。",
+     148
+    ],
+    [
+     "表情まで描かれる",
+     "原作の小説にない場面や、登場人物の表情が絵で見られるのがうれしいという声。",
+     40
+    ],
+    [
+     "まとめて読みたくなる",
+     "試し読みで気に入り、続きの巻をまとめて買って一気に読んだという声。",
+     12
+    ]
+   ],
+   "source": "ebookjapan",
+   "url": "https://ebookjapan.yahoo.co.jp/books/423421/",
+   "checked": "2026-12-10"
+  },
+  "characters": [
+   [
+    "猫猫（マオマオ）",
+    "花街で薬師をしていた少女。後宮で下働きをしながら、薬と毒の知識で宮中の謎を解いていく",
+    "",
+    "img/chars/kobo1d2b1b1ee72738b0a1b8e32e46853980_f1.webp",
+    "TVアニメ『薬屋のひとりごと』七夕ビジュアル（コミックナタリー掲載）"
+   ],
+   [
+    "壬氏（ジンシ）",
+    "後宮を取りしきる、美しい宦官。猫猫の知識に目をつけ、そばに置こうとする",
+    "",
+    "img/chars/kobo1d2b1b1ee72738b0a1b8e32e46853980_f2.webp",
+    "TVアニメ『薬屋のひとりごと』七夕ビジュアル（コミックナタリー掲載）"
+   ]
+  ],
+  "free_ongoing": true,
+  "free_until": "2027-01-31",
+  "free_store_name": "楽天Kobo",
+  "free_url": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F1d2b1b1ee72738b0a1b8e32e46853980%2F",
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1456/2000006731456.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9959/2000006729959.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0747/2000006730747.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8430/2000007178430.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1585/2000007581585.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3375/2000008323375.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8488/2000009088488.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2272/2000009702272.jpg"
+  },
+  "buy": {
+   "vol": 4,
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Faf10ffff7ddc380995297e9711048049%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00162120856.html"
+  },
+  "release_on": "2026-12-24",
+  "rating": "4.4",
+  "reviews": "134",
+  "rating_src": "sum",
+  "rating_date": "2026-12-10"
  },
  {
   "title_id": "kobo1e0f584f8f5934cdb18aba3f401f2212",
@@ -1973,6 +1987,96 @@
   "reviews": "66",
   "rating_src": "sum",
   "rating_date": "2026-12-11"
+ },
+ {
+  "title": "帝一の國",
+  "aliases": [],
+  "author": "古屋兎丸",
+  "magazine": "集英社（ジャンプスクエア）",
+  "period": "完結（2016年）",
+  "volumes": "全14巻",
+  "fact": "2017年に菅田将暉主演で実写映画化",
+  "hook": "名門校の生徒会長を目指す、昭和の学園政治バトル🔥 1巻が無料",
+  "synopsis": "時は昭和。官僚や政治家を数多く送り出してきた超名門校・海帝高校で、赤場帝一は頂点の生徒会長を目指します。政界さながらの派閥づくりと選挙戦が繰り広げられる学校で、帝一がまず狙うのはクラスのルーム長です。",
+  "characters": [
+   [
+    "赤場帝一",
+    "海帝高校で生徒会長の座を目指す新入生",
+    "",
+    "img/chars/kB00IYJ05XG_f1.webp",
+    "コミックナタリーの特集「帝一の國」掲載のカラーカット（©古屋兎丸／集英社）"
+   ],
+   [
+    "榊原光明",
+    "帝一の親友。選挙戦をそばで支える",
+    "",
+    "img/chars/kB00IYJ05XG_f2.webp",
+    "コミックナタリーの特集「帝一の國」掲載のカラーカット（©古屋兎丸／集英社）"
+   ]
+  ],
+  "tags": [
+   "青年マンガ",
+   "学園",
+   "コメディ",
+   "実写映画化"
+  ],
+  "free_until": "2026-12-31",
+  "free_note": "Kindleの1巻の商品ページで「期間限定無料 2026/12/31 23:59まで」の表示（2巻は表示なし。12/5確認）。楽天Koboの1巻の無料版も12/31 22:59まで。 採用理由：実写映画化（2017年）・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：実写映画化（2017年）・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "user_reviews": {
+   "tags": [
+    "アツい",
+    "笑える",
+    "頭脳戦"
+   ],
+   "top": [
+    [
+     "気づけば一気読み",
+     "主人公の帝一のキャラが絶妙で応援したくなり、終盤は一気に読んだという声。",
+     0
+    ],
+    [
+     "学校の中の政治劇",
+     "政治の縮図のような選挙が学校で描かれ、堅苦しくなく読みやすいという声。",
+     0
+    ],
+    [
+     "癖はある",
+     "絵も物語も癖があるが、引き込まれる頭脳戦のマンガだという声。",
+     0
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/254144/vol_no/001",
+   "checked": "2026-12-05"
+  },
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4112/2000001894112.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4103/2000001894103.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4105/2000001894105.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4117/2000001894117.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8087/2000001978087.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8083/2000001978083.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8081/2000001978081.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4299/2000002114299.jpg"
+  },
+  "title_id": "kB00IYJ05XG",
+  "store": "kindle",
+  "free_store_name": "Kindle",
+  "free_label": "1巻無料（Kindle）",
+  "free_url": "https://www.amazon.co.jp/dp/B00IYJ05XG?tag=shogo450e-22",
+  "release_on": "2026-12-25",
+  "free_ongoing": true,
+  "buy": {
+   "vol": 2,
+   "kindle": "https://www.amazon.co.jp/dp/B00IYJ05MC?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F5157a0920a8e3318933fad4ec2fc18f5%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060249370.html"
+  },
+  "rating": "4.4",
+  "reviews": "45",
+  "rating_src": "sum",
+  "rating_date": "2026-12-05"
  },
  {
   "title_id": "kobo555bda0be511379aa21fd63d59e55cc9",
@@ -2088,5 +2192,197 @@
   "reviews": "78",
   "rating_src": "sum",
   "rating_date": "2026-12-11"
+ },
+ {
+  "title_id": "kB00C9DYZFC",
+  "title": "テラフォーマーズ",
+  "store": "kindle",
+  "aliases": [
+   "TERRA FORMARS"
+  ],
+  "author": "原作：貴家悠／漫画：橘賢一",
+  "magazine": "集英社（週刊ヤングジャンプ）",
+  "period": "2012年に1巻発売〜",
+  "volumes": "既刊24巻",
+  "fact": "テレビアニメ化（2014年・2016年）・実写映画化（2016年）",
+  "hook": "火星で待っていたのは、想定外の進化を遂げた生物でした🚀 1〜4巻が無料",
+  "synopsis": "西暦2599年。火星を人が住める星に変える計画が進み、地表は一面の苔と、ある生物に覆われていました。重要な任務を任された15人の若者は、宇宙船バグズ2号で火星へ向かいます。戦いの場面には激しい描写もあるSFアクションです。",
+  "characters": [
+   [
+    "小町小吉",
+    "後の「アネックス1号」の艦長（画像はアニメ版の後の時代の姿）",
+    "",
+    "img/chars/kB00C9DYZFC_f1.webp",
+    "TVアニメ『テラフォーマーズ リベンジ』公式サイト"
+   ],
+   [
+    "膝丸燈",
+    "後の「アネックス1号」編の主人公。正義感の強い青年",
+    "",
+    "img/chars/kB00C9DYZFC_f2.webp",
+    "TVアニメ『テラフォーマーズ リベンジ』公式サイト"
+   ],
+   [
+    "ミッシェル・K・デイヴス",
+    "アネックス1号で日米合同第二班の班長を務める女性",
+    "",
+    "img/chars/kB00C9DYZFC_f3.webp",
+    "TVアニメ『テラフォーマーズ リベンジ』公式サイト"
+   ]
+  ],
+  "tags": [
+   "青年マンガ",
+   "SF",
+   "アクション",
+   "アニメ化",
+   "映画化"
+  ],
+  "free_until": "2026-12-31",
+  "free_label": "1〜4巻無料（Kindle）",
+  "free_store_name": "Kindle",
+  "free_url": "https://www.amazon.co.jp/dp/B00C9DYZFC?tag=shogo450e-22",
+  "free_note": "Kindleの1〜4巻の商品ページで「期間限定無料 2026/12/31 23:59まで」の表示（5巻は表示なし。12/4確認）。楽天Koboの無料版も12/31まで。 採用理由：アニメ化・映画化・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと4巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：アニメ化・映画化・Amazonレビュー500件以上★4.3以上・5巻以上・まるごと4巻無料・公開日から期限まで5日以上。",
+  "release_on": "2026-12-26",
+  "free_ongoing": true,
+  "user_reviews": {
+   "tags": [
+    "衝撃の展開",
+    "テンポがいい",
+    "グロい描写あり"
+   ],
+   "top": [
+    [
+     "1冊の密度が濃い",
+     "1巻だけで火星の計画から生物の進化、人間ドラマまで詰まっていて、テンポもよいという声。",
+     0
+    ],
+    [
+     "引き込まれる緊張感",
+     "火星という舞台にわくわくし、絶望的な状況で戦う姿に引き込まれたという声。",
+     0
+    ],
+    [
+     "描写は激しめ",
+     "面白いが、グロテスクな描写はあるという声。",
+     0
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/206769/vol_no/001",
+   "checked": "2026-12-04"
+  },
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7498/2000000257498.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9576/2000000129576.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9877/2000000139877.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9057/2000000169057.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9411/2000000189411.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9094/2000000209094.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0402/2000001780402.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5656/2000002015656.jpg"
+  },
+  "buy": {
+   "vol": 5,
+   "kindle": "https://www.amazon.co.jp/dp/B00E7QLNT0?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4o.dmbdn449.g00reb4o.dmbdo1b8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fc99e6c668d673f5e91bc53793a7b690b%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060153028.html"
+  },
+  "rating": "4.1",
+  "reviews": "144",
+  "rating_src": "sum",
+  "rating_date": "2026-12-04"
+ },
+ {
+  "title_id": "kB009PL86IS",
+  "title": "ジョジョリオン",
+  "store": "kindle",
+  "aliases": [
+   "ジョジョの奇妙な冒険 第8部 ジョジョリオン"
+  ],
+  "author": "荒木飛呂彦",
+  "magazine": "集英社（ウルトラジャンプ）",
+  "period": "2011年〜2021年（連載終了）",
+  "volumes": "全27巻",
+  "fact": "『ジョジョの奇妙な冒険』シリーズの第8部",
+  "hook": "町にあらわれた「壁の目」の近くで見つかった、謎の青年🌀 1巻が無料",
+  "synopsis": "震災のあと、S市杜王町に突然あらわれた「壁の目」と呼ばれる隆起物。その近くで、大学生の広瀬康穂は謎の青年を見つけます。身元を調べ始めた二人のまわりで、不可解な現象が起こり始めます。",
+  "characters": [
+   [
+    "東方定助",
+    "「壁の目」の近くで見つかった謎の青年",
+    "",
+    "img/chars/kB009PL86IS_f1.webp",
+    "『ジョジョリオン』2巻の表紙（©荒木飛呂彦／集英社）"
+   ],
+   [
+    "広瀬康穂",
+    "青年の身元を突き止めようとする大学生",
+    "",
+    "img/chars/kB009PL86IS_f2.webp",
+    "『ジョジョリオン』2巻の表紙（©荒木飛呂彦／集英社）"
+   ]
+  ],
+  "tags": [
+   "青年マンガ",
+   "サスペンス",
+   "アクション",
+   "ジョジョ"
+  ],
+  "free_until": "2026-12-31",
+  "free_label": "1巻無料（Kindle）",
+  "free_store_name": "Kindle",
+  "free_url": "https://www.amazon.co.jp/dp/B009PL86IS?tag=shogo450e-22",
+  "free_note": "Kindleの1巻の商品ページで「期間限定無料 2026/12/31 23:59まで」の表示（2巻は表示なし。12/4確認）。楽天Koboの1巻の無料版も12/31まで。 採用理由：Amazonレビュー500件以上★4.3以上・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：Amazonレビュー500件以上★4.3以上・5巻以上・まるごと1巻無料・公開日から期限まで5日以上。",
+  "release_on": "2026-12-26",
+  "free_ongoing": true,
+  "user_reviews": {
+   "tags": [
+    "続きが気になる",
+    "謎が多い",
+    "杜王町"
+   ],
+   "top": [
+    [
+     "先が読めない",
+     "続きが読めない展開に目が離せず、とても面白かったという声。",
+     0
+    ],
+    [
+     "4部好きにうれしい",
+     "第4部と同じ杜王町が舞台で、テンションが上がったという声。",
+     0
+    ],
+    [
+     "謎はこれから",
+     "まだ分からないところは多いが、この先の展開を期待して読むという声。",
+     0
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/186580/vol_no/001",
+   "checked": "2026-12-04"
+  },
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9200/2000000219200.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3317/2000000213317.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4920/2000000214920.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4550/2000000184550.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4472/2000001644472.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2667/2000002532667.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2666/2000002532666.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1111/2000002611111.jpg"
+  },
+  "buy": {
+   "vol": 2,
+   "kindle": "https://www.amazon.co.jp/dp/B009PL86JC?tag=shogo450e-22",
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4o.dmbdn449.g00reb4o.dmbdo1b8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fcb268ebe1a274c4e9787bf66c32ca43f%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060079989.html"
+  },
+  "rating": "4.4",
+  "reviews": "221",
+  "rating_src": "sum",
+  "rating_date": "2026-12-04"
  }
 ]
