@@ -2,26 +2,26 @@
  "kotatsu": [
   {
    "model": "PKC-70S",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "stores": []
   },
   {
    "model": "EKA-680AW",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "stores": []
   }
  ],
  "tv-makers": [
   {
    "model": "K-55XR70M2",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "stores": [
     {
      "store": "ビックカメラ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4548736177338%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15489211%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
      "price": 346500,
-     "title": "買替えで15000pt進呈(1/11まで) SONY｜ソニー 液晶テレビ True RGB BRAVIA(ブラビア) K-55XR70M2 [55V型 /4K対",
+     "title": "【エントリーで最大2万ポイント当たる｜12/25まで】 SONY｜ソニー 液晶テレビ True RGB BRAVIA(ブラビア) K-55XR70M2 [55V",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -60,7 +60,7 @@
      "store": "ケーズデンキ",
      "mall": "Yahoo!",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4548736177338.html",
-     "price": 348518,
+     "price": 351545,
      "title": "(長期無料保証/配送設置無料) SONY（ソニー） K-55XR70M2 55V型　4Kチューナー内蔵液晶テレビ　BRAVIA 7 II　XR70M2シリーズ（",
      "rate": 1,
      "postage": ""
@@ -78,7 +78,7 @@
   },
   {
    "model": "TV-55Z95C",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -101,6 +101,16 @@
      "postage": ""
     },
     {
+     "store": "コジマ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719161487%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11721479%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 419614,
+     "title": "パナソニック　Panasonic　有機ELテレビ VIERA ビエラ Z95C 55V型 4K対応 4Kチューナー内蔵 YouTube対応 Bluetooth対",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
      "store": "ケーズデンキ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00tit6o.dmbdn70a.g00tit6o.dmbdo1cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4550719161487%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fksdenki%2Fi%2F10535299%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
@@ -114,19 +124,19 @@
   },
   {
    "model": "55Z870N",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "stores": []
   },
   {
    "model": "4T-C55FN2",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "stores": [
     {
      "store": "ビックカメラ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4974019463490%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F14128245%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
      "price": 159800,
-     "title": "SHARP｜シャープ 液晶テレビ AQUOS(アクオス) 4T-C55FN2 [55V型 /4K対応 /120Hz /2番組同時録画対応 /YouTube対応]",
+     "title": "【エントリーで最大2万ポイント当たる｜12/25まで】 SHARP｜シャープ 液晶テレビ AQUOS(アクオス) 4T-C55FN2 [55V型 /4K対応 /",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -145,14 +155,14 @@
   },
   {
    "model": "55U9S",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "stores": [
     {
      "store": "ビックカメラ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4571637983883%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15573932%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
      "price": 221800,
-     "title": "買替えで10000pt進呈(1/11まで) Hisense｜ハイセンス 液晶テレビ ハイセンス RGB 55U9S [55V型 /4K対応 /144Hz /2番",
+     "title": "【エントリーで最大2万ポイント当たる｜12/25まで】 Hisense｜ハイセンス 液晶テレビ ハイセンス RGB 55U9S [55V型 /4K対応 /144",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -202,14 +212,14 @@
  "drum-washer": [
   {
    "model": "NA-LX127FL",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "stores": [
     {
      "store": "ビックカメラ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4550719165294%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15617432%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
      "price": 341686,
-     "title": "【無料設置料＆無料延長保証】 Panasonic｜パナソニック ななめドラム式洗濯乾燥機 LXシリーズ マットホワイト NA-LX127FL-W [洗濯12.0",
+     "title": "【無料延長保証】 Panasonic｜パナソニック ななめドラム式洗濯乾燥機 LXシリーズ マットホワイト NA-LX127FL-W [洗濯12.0kg /乾燥",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -258,12 +268,12 @@
   },
   {
    "model": "BD-SG110KL",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "stores": []
   },
   {
    "model": "TW-127XP5L",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "stores": [
     {
      "store": "ソフマップ",
@@ -278,14 +288,14 @@
   },
   {
    "model": "AQW-DMS10A",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "stores": [
     {
      "store": "ヤマダ",
      "mall": "楽天",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F404853028%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10673920%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 140800,
-     "title": "AQUA ドラム式洗濯機 左開き 洗濯10kg 乾燥5kg 幅59.5cm お湯洗い 泡フルウォッシュ まっ直ぐドラム AQW-DMS10A（LK） ブラック系",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F404853011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10673912%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 139800,
+     "title": "AQUA ドラム式洗濯機 左開き 洗濯10kg 乾燥5kg 幅59.5cm お湯洗い 泡フルウォッシュ まっ直ぐドラム AQW-DMS10A（LW) ホワイト系",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -313,7 +323,7 @@
   },
   {
    "model": "FLK842",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "stores": [
     {
      "store": "ケーズデンキ",
@@ -331,7 +341,7 @@
  "humidifier": [
   {
    "model": "FE-KX07D",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -396,14 +406,14 @@
   },
   {
    "model": "KKS1-B25E",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "stores": []
   }
  ],
  "electric-shaver": [
   {
    "model": "ES-RT2N-K",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -429,7 +439,7 @@
      "store": "コジマ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4549980676301%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11408780%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 6030,
+     "price": 5910,
      "title": "パナソニック　Panasonic　電気シェーバー エントリーシェーバー メンズ 3枚刃 AC100V-240V 充電・交流式 本体まるごと水洗い対応 黒　ES-",
      "rate": 2.0,
      "from": false,
@@ -478,7 +488,7 @@
   },
   {
    "model": "300s-B",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "stores": [
     {
      "store": "ヤマダ",
@@ -513,12 +523,12 @@
   },
   {
    "model": "S1133/41",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "stores": []
   },
   {
    "model": "RMH-F470B",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "stores": [
     {
      "store": "ジョーシン",
@@ -543,9 +553,9 @@
     {
      "store": "ケーズデンキ",
      "mall": "楽天",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tit6o.dmbdn70a.g00tit6o.dmbdo1cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4526044015085%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fksdenki%2Fi%2F10525903%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tit6o.dmbdn70a.g00tit6o.dmbdo1cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4526044015184%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fksdenki%2Fi%2F10525844%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
      "price": 11254,
-     "title": "日立（HITACHI） 4枚刃往復式シェーバー充交式（ケース付／日本製）　S-blade RMH-F470B-R レッド",
+     "title": "日立（HITACHI） 4枚刃往復式シェーバー充交式（ケース付／日本製）S-blade RMH-F470B-A ブルー",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -563,7 +573,7 @@
   },
   {
    "model": "IZF-V553W",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -640,7 +650,7 @@
  "hair-dryer": [
   {
    "model": "EH-NA0K",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -705,7 +715,7 @@
   },
   {
    "model": "IB-RP7",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "stores": []
   }
  ]
