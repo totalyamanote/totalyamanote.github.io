@@ -1300,8 +1300,8 @@
   },
   {
    "date": "2026-12-14",
-   "min_effective": 4534,
-   "min_price": 4580
+   "min_effective": 3546,
+   "min_price": 3582
   }
  ],
  "シャンプー 詰め替え": [
@@ -2343,8 +2343,8 @@
   },
   {
    "date": "2026-12-14",
-   "min_effective": 6425,
-   "min_price": 6490
+   "min_effective": 4752,
+   "min_price": 5280
   }
  ],
  "靴下（メンズ）": [
@@ -3243,8 +3243,8 @@
   },
   {
    "date": "2026-12-14",
-   "min_effective": 5425,
-   "min_price": 5480
+   "min_effective": 3940,
+   "min_price": 3980
   }
  ],
  "レモンサワー": [
@@ -3520,8 +3520,8 @@
   },
   {
    "date": "2026-12-14",
-   "min_effective": 3208,
-   "min_price": 3240
+   "min_effective": 3267,
+   "min_price": 3300
   }
  ],
  "フライパン": [
@@ -3585,8 +3585,8 @@
   },
   {
    "date": "2026-12-14",
-   "min_effective": 4356,
-   "min_price": 4400
+   "min_effective": 10977,
+   "min_price": 11088
   }
  ],
  "お菓子": [
@@ -3597,8 +3597,8 @@
   },
   {
    "date": "2026-12-14",
-   "min_effective": 3247,
-   "min_price": 3280
+   "min_effective": 2714,
+   "min_price": 3050
   }
  ],
  "コーヒー": [
@@ -3614,29 +3614,29 @@
   },
   {
    "date": "2026-12-14",
-   "min_effective": 5939,
-   "min_price": 5999
+   "min_effective": 3591,
+   "min_price": 3780
   }
  ],
  "洗剤": [
   {
    "date": "2026-12-14",
-   "min_effective": 3742,
-   "min_price": 3780
+   "min_effective": 3594,
+   "min_price": 3630
   }
  ],
  "化粧水・美容液": [
   {
    "date": "2026-12-14",
-   "min_effective": 5336,
-   "min_price": 5390
+   "min_effective": 3703,
+   "min_price": 3740
   }
  ],
  "チョコレート": [
   {
    "date": "2026-12-14",
-   "min_effective": 3186,
-   "min_price": 3218
+   "min_effective": 3462,
+   "min_price": 3497
   }
  ],
  "おもちゃ": [
@@ -3656,8 +3656,8 @@
  "枕": [
   {
    "date": "2026-12-14",
-   "min_effective": 4948,
-   "min_price": 4998
+   "min_effective": 4930,
+   "min_price": 4980
   }
  ],
  "サプリ": [
@@ -3665,6 +3665,13 @@
    "date": "2026-12-14",
    "min_effective": 2970,
    "min_price": 3000
+  }
+ ],
+ "ノート": [
+  {
+   "date": "2026-12-14",
+   "min_effective": 4247,
+   "min_price": 4290
   }
  ]
 }
