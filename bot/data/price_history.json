@@ -2343,8 +2343,8 @@
   },
   {
    "date": "2026-12-14",
-   "min_effective": 3910,
-   "min_price": 3949
+   "min_effective": 6425,
+   "min_price": 6490
   }
  ],
  "靴下（メンズ）": [
@@ -3248,8 +3248,8 @@
   },
   {
    "date": "2026-12-14",
-   "min_effective": 4059,
-   "min_price": 4100
+   "min_effective": 3931,
+   "min_price": 3971
   }
  ],
  "レモンサワー": [
@@ -3525,8 +3525,8 @@
   },
   {
    "date": "2026-12-14",
-   "min_effective": 3234,
-   "min_price": 3300
+   "min_effective": 3020,
+   "min_price": 3050
   }
  ],
  "フライパン": [
@@ -3590,8 +3590,8 @@
   },
   {
    "date": "2026-12-14",
-   "min_effective": 4455,
-   "min_price": 4950
+   "min_effective": 10652,
+   "min_price": 10760
   }
  ],
  "お菓子": [
@@ -3602,8 +3602,8 @@
   },
   {
    "date": "2026-12-14",
-   "min_effective": 2754,
-   "min_price": 3240
+   "min_effective": 3247,
+   "min_price": 3280
   }
  ],
  "コーヒー": [
@@ -3640,7 +3640,7 @@
  "チョコレート": [
   {
    "date": "2026-12-14",
-   "min_effective": 3186,
+   "min_effective": 3150,
    "min_price": 3218
   }
  ],
@@ -3684,6 +3684,48 @@
    "date": "2026-12-14",
    "min_effective": 4553,
    "min_price": 4599
+  }
+ ],
+ "香水": [
+  {
+   "date": "2026-12-14",
+   "min_effective": 3564,
+   "min_price": 3600
+  }
+ ],
+ "ラーメン": [
+  {
+   "date": "2026-12-14",
+   "min_effective": 3475,
+   "min_price": 3510
+  }
+ ],
+ "パン": [
+  {
+   "date": "2026-12-14",
+   "min_effective": 3168,
+   "min_price": 3200
+  }
+ ],
+ "うどん": [
+  {
+   "date": "2026-12-14",
+   "min_effective": 3564,
+   "min_price": 3600
+  }
+ ],
+ "アイス": [
+  {
+   "date": "2026-12-14",
+   "min_effective": 4063,
+   "min_price": 4104
+  }
+ ],
+ "ぬいぐるみ": [
+  {
+   "date": "2026-12-14",
+   "min_effective": 3544,
+   "min_price": 3580
   }
  ]
 }
