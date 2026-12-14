@@ -1,5 +1,5 @@
 {
- "at": "2026/12/14 07:22",
+ "at": "2026/12/14 11:13",
  "items": {
   "curry": {
    "r": {
@@ -23,8 +23,8 @@
   },
   "book": {
    "r": {
-    "state": "ok",
-    "price": 11600
+    "state": "none",
+    "price": null
    },
    "y": {
     "state": "ok",
@@ -75,8 +75,8 @@
     "price": 6589
    },
    "y": {
-    "state": "ok",
-    "price": 6589
+    "state": "error",
+    "price": null
    }
   },
   "allstar": {
@@ -85,8 +85,8 @@
     "price": 6490
    },
    "y": {
-    "state": "ok",
-    "price": 6490
+    "state": "error",
+    "price": null
    }
   },
   "bb550": {
@@ -95,7 +95,7 @@
     "price": null
    },
    "y": {
-    "state": "none",
+    "state": "error",
     "price": null
    }
   }
