@@ -90,7 +90,8 @@ def header(up=""):
     def grp(title, color, big, links, red=False):
         return (f"<div class=hgrp style='--c:{color}'><div class=hgt>{title}</div><div class=hlk>"
                 + f"<a class='{'redtxt' if red else 'big'}' href='{up}{big[0]}'>{big[1]}</a>" + "".join(f"<a href='{up}{u}'>{t}</a>" for u, t in links) + "</div></div>")
-    panel = (grp("買い物", "#e11d48", ("index.html", "🛒 やまのて物販"), [("compare/index.html", "📊 比較記事"), ("fashion/index.html", "👗 ファッション"), ("sale.html", "セール日程"), (_sale_url(), "🛍️ セール")], red=True)
+    panel = (grp("買い物", "#e11d48", ("index.html", "🛒 やまのて物販"), [("compare/index.html", "📊 比較記事"), ("sale.html", "セール日程"), (_sale_url(), "🛍️ セール")], red=True)
+             + grp("ファッション", "#b45309", ("fashion/index.html", "👗 やまのて ファッション"), [("fashion/outer.html", "アウター"), ("fashion/onepiece.html", "ワンピース"), ("fashion/knit.html", "ニット"), ("fashion/pants.html", "パンツ"), ("fashion/boots.html", "ブーツ"), ("fashion/sneaker.html", "スニーカー"), ("fashion/bag.html", "バッグ"), ("fashion/wallet.html", "財布")])
              + grp("動画", "#7c3aed", ("video/index.html", "🎬 やまのて動画"), [("video/movie.html", "映画"), ("video/drama.html", "ドラマ"), ("video/anime.html", "アニメ"), ("video/theme/mihoudai.html", "見放題"), ("video/faq.html", "Q&amp;A")])
              + grp("マンガ", "#be123c", ("manga/index.html", "📚 やまのてマンガ"), [("manga/theme/free-now.html", "いま無料"), ("manga/new-releases.html", "新刊"), ("manga/store-compare.html", "ストア比較"), ("manga/faq.html", "Q&amp;A")])
              + grp("ゲーム", "#0f766e", ("game/index.html", "🎮 やまのて ゲーム"), [("game/ps5.html", "PS5"), ("game/switch2.html", "Switch 2"), ("game/switch.html", "Switch")])

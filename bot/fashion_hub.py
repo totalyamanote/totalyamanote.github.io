@@ -582,7 +582,7 @@ def build_genre_page(index_html, lab, slug, its, src="rakuten"):
     head = re.sub(r"<meta property=og:url content='[^']*'>", f"<meta property=og:url content='{url}'>", head, 1)
     head = re.sub(r'<script type="?application/ld\+json"?>.*?</script>', "", head, flags=re.S)
     bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "トップ", "item": BASEURL}, {"@type": "ListItem", "position": 2, "name": "レディースファッション", "item": BASEURL + "fashion/index.html"},
+        {"@type": "ListItem", "position": 1, "name": "トップ", "item": BASEURL}, {"@type": "ListItem", "position": 2, "name": "やまのて ファッション", "item": BASEURL + "fashion/index.html"},
         {"@type": "ListItem", "position": 3, "name": lab, "item": url}]}
     il = {"@context": "https://schema.org", "@type": "ItemList", "name": f"{lab}の人気ランキング", "itemListElement": [
         {"@type": "ListItem", "position": i, "name": c["name"], "url": c["url"]} for i, c in enumerate(its, 1)]}
@@ -590,7 +590,7 @@ def build_genre_page(index_html, lab, slug, its, src="rakuten"):
     head = head.replace("</head>", ld + "</head>", 1) if "</head>" in head else head
     chips = "".join(f"<a href='{s}.html'>{esc(l)}</a>" for l, s, _ in all_genres() if s == slug or (SITE / "fashion" / f"{s}.html").exists())
     cards = "".join(card(c, f"<span class=rkn>{i}</span>") for i, c in enumerate(its, 1))
-    nav = (f"<nav class=bc aria-label='パンくず' style='font-size:12px;color:#665d55;margin:6px 0 4px'><a href='../index.html'>トップ</a> › <a href='index.html'>レディースファッション</a> › {esc(lab)}</nav>")
+    nav = (f"<nav class=bc aria-label='パンくず' style='font-size:12px;color:#665d55;margin:6px 0 4px'><a href='../index.html'>トップ</a> › <a href='index.html'>やまのて ファッション</a> › {esc(lab)}</nav>")
     head = re.sub(r"<nav class=bc.*?</nav>", lambda m: nav, head, 1, re.S)
     shop = "楽天市場" if src == "rakuten" else "ZOZOTOWN・Yahoo!ショッピング"
     link_mall = "楽天市場" if src == "rakuten" else "Yahoo!ショッピング"
