@@ -1,5 +1,5 @@
 {
- "at": "2026/12/14 11:13",
+ "at": "2026/12/14 11:49",
  "items": {
   "curry": {
    "r": {
@@ -75,8 +75,8 @@
     "price": 6589
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 6589
    }
   },
   "allstar": {
@@ -85,8 +85,8 @@
     "price": 6490
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 6490
    }
   },
   "bb550": {
@@ -95,7 +95,7 @@
     "price": null
    },
    "y": {
-    "state": "error",
+    "state": "none",
     "price": null
    }
   }
