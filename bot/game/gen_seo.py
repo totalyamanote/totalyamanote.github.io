@@ -66,7 +66,7 @@ def main():
             mods[rel] = [ch, page_date(t, today)]
         elif old[0] != ch:
             mods[rel] = [ch, today]
-        lastmod = mods[rel][1]
+        lastmod = today   # 2026-12-14 Shogoの指示「全部 毎日 その日の日付に」で、全ページ今日の日付にする（中身が変わった日は mods に残す）
         pri = "1.0" if rel == "index.html" else ("0.8" if rel.startswith(("articles/", "manga/index", "sale")) else "0.6")
         urls.append(f"<url><loc>{loc}</loc><lastmod>{lastmod}</lastmod><priority>{pri}</priority></url>")
         h = hashlib.md5(f.read_bytes()).hexdigest()

@@ -50,6 +50,9 @@ jobs:
           RAKUTEN_AFFILIATE_ID: ${{ secrets.RAKUTEN_AFFILIATE_ID }}
           YAHOO_APP_ID: ${{ secrets.YAHOO_APP_ID }}
         run: python bot/game/cloud.py
+      - name: Dates to today (bot/today_dates.py)
+        continue-on-error: true
+        run: python bot/today_dates.py .
       - name: Commit and push
         env:
           TZ: Asia/Tokyo
