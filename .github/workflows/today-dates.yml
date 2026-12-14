@@ -1,0 +1,56 @@
+# 全ページの「更新日：」【M/D更新】dateModified と sitemap.xml の lastmod を、その日（日本時間）の日付にそろえる。
+# Claudeは使わない（bot/today_dates.py が書き換えるだけ。鍵も使わない）。
+# - 毎日 00:07 JST に日付を切り替える（GitHubの都合で遅れることがある）
+# - ほかの更新（daily / manga / game-kaden / video / apply-buttons）が終わるたびに、もう一度そろえる
+# - Mac などからの push のあとにも、もう一度そろえる（このワークフロー自身の push では動かない）
+name: today-dates
+
+on:
+  schedule:
+    - cron: "7 15 * * *"    # 毎日 00:07 JST
+    - cron: "37 23 * * *"   # 毎日 08:37 JST（朝の更新が遅れたときの念のため）
+  workflow_run:
+    workflows: [daily, manga, game-kaden, video, apply-buttons]
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - "**.html"
+      - "sitemap.xml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# ほかの更新の順番待ちを消さないよう、別のグループにする
+concurrency:
+  group: today-dates
+  cancel-in-progress: false
+
+jobs:
+  dates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Set dates to today and publish
+        env:
+          TZ: Asia/Tokyo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python bot/today_dates.py .
+            git add -A -- '*.html' sitemap.xml
+            if git diff --cached --quiet; then echo "変更なし"; exit 0; fi
+            git commit -qm "日付をその日にそろえる $(date '+%Y-%m-%d')"
+            git push -q origin HEAD:main && exit 0
+            sleep $((i * 7))
+          done
+          exit 1

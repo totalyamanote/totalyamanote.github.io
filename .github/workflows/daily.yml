@@ -29,7 +29,11 @@ jobs:
       - name: Restore article mtimes
         run: |
           for f in articles/*.html; do
-            [ -f "$f" ] && touch -d "$(git log -1 --format=%cI -- "$f")" "$f"
+            # 毎日の「日付をその日にそろえる」コミットは数えない（全記事に入るので、並び順が崩れないように）
+            [ -f "$f" ] || continue
+            d="$(git log -1 --format=%cI --invert-grep --grep='^日付をその日にそろえる' -- "$f")"
+            [ -n "$d" ] || d="$(git log -1 --format=%cI -- "$f")"
+            [ -n "$d" ] && touch -d "$d" "$f"
           done
 
       - name: Run pipeline
