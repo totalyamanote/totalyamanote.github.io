@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-14",
  "genres": [
   {
    "cat": "バッグ",
-   "why": "「バッグ」の検索は「加湿器」の4.5倍。その前の2週間と比べると1.06倍です（Googleトレンド・直近2週間・12/9調べ）。",
+   "why": "「バッグ」の検索は「加湿器」の6.3倍（Googleトレンド・11/30〜12/13・12/14調べ）。",
    "items": [
     {
      "rank": 1,
@@ -15,7 +15,7 @@
      "code": "yahoo:zozo_98935482"
     },
     {
-     "rank": 3,
+     "rank": 2,
      "brand": "Chico",
      "name": "【WEB限定/5色展開】ポーチチャーム付きスエードコンビボストンバッグ",
      "price": 7700,
@@ -24,16 +24,16 @@
      "code": "yahoo:zozo_97268863"
     },
     {
-     "rank": 6,
-     "brand": "CHARLES & KEITH",
-     "name": "Duo ドゥオ ツーウェイフロントフラップバックパック",
-     "price": 14900,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F95337283.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_95337283",
-     "code": "yahoo:zozo_95337283"
+     "rank": 3,
+     "brand": "ARC'TERYX",
+     "name": "ARC’TERYX / MANTIS 26 BACKPACK",
+     "price": 27500,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F66945788.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_66945788",
+     "code": "yahoo:zozo_66945788"
     },
     {
-     "rank": 8,
+     "rank": 4,
      "brand": "GRAIN",
      "name": "【GRAIN/グレイン】スタッズリボン2WAYチェーンミニバッグ",
      "price": 9900,
@@ -42,31 +42,85 @@
      "code": "yahoo:zozo_108844525"
     },
     {
+     "rank": 5,
+     "brand": "one after another NICE CLAUP",
+     "name": "キルティングビジューフラップバニティバッグ",
+     "price": 8690,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F107702122.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_107702122",
+     "code": "yahoo:zozo_107702122"
+    },
+    {
+     "rank": 6,
+     "brand": "REMOON",
+     "name": "2wayアソートハンドバッグ",
+     "price": 5940,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F96496366.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_96496366",
+     "code": "yahoo:zozo_96496366"
+    },
+    {
+     "rank": 8,
+     "brand": "LEPSIM",
+     "name": "【お気に入り登録数5万突破】【500mlペットボトルも入る】フラップボディバッグ　574895",
+     "price": 5500,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F94876792.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_94876792",
+     "code": "yahoo:zozo_94876792"
+    },
+    {
      "rank": 9,
-     "brand": "POLO RALPH LAUREN",
-     "name": "2WAY ショルダーバッグ ポロベア刺繍",
-     "price": 10450,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F102124524.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_102124524",
-     "code": "yahoo:zozo_102124524"
+     "brand": "RAY CASSIN",
+     "name": "【A4サイズ収納可能 / 大容量】スエードトートバッグ",
+     "price": 7590,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F109479063.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_109479063",
+     "code": "yahoo:zozo_109479063"
     }
    ]
   },
   {
-   "cat": "コート",
-   "why": "「コート」の検索は「加湿器」の3.7倍。その前の2週間と比べると0.95倍です（Googleトレンド・直近2週間・12/9調べ）。",
+   "cat": "コート・アウター",
+   "why": "「コート」の検索は「加湿器」の4.8倍（Googleトレンド・11/30〜12/13・12/14調べ）。",
    "items": [
     {
      "rank": 1,
-     "brand": "classicalelf",
-     "name": "【26AW新色登場♪】かわいさも、大人っぽさも叶える。着こなし自在の2way仕様が嬉しい♪ミドル丈アレンジコート",
-     "price": 6999,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F92451528.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_92451528",
-     "code": "yahoo:zozo_92451528"
+     "brand": "REMOON",
+     "name": "ラメミディーコート",
+     "price": 14960,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F110644640.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_110644640",
+     "code": "yahoo:zozo_110644640"
     },
     {
-     "rank": 2,
+     "rank": 3,
+     "brand": "moment+",
+     "name": "【累計販売枚数2万枚突破！】2WAYカラーアレンジミドル丈トレンチコート",
+     "price": 6599,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F66363375.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_66363375",
+     "code": "yahoo:zozo_66363375"
+    },
+    {
+     "rank": 4,
+     "brand": "Sibra",
+     "name": "【秋冬新作】ベルト付き マルチウェイスタンドカラーコート",
+     "price": 9699,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F111813252.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_111813252",
+     "code": "yahoo:zozo_111813252"
+    },
+    {
+     "rank": 5,
+     "brand": "REMOON",
+     "name": "アーガイルニットジャケット",
+     "price": 7700,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F109477323.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_109477323",
+     "code": "yahoo:zozo_109477323"
+    },
+    {
+     "rank": 6,
      "brand": "RAY CASSIN",
      "name": "ウールライクトレンチコート（2WAYカラー / ショート丈）",
      "price": 14300,
@@ -75,16 +129,7 @@
      "code": "yahoo:zozo_110968720"
     },
     {
-     "rank": 3,
-     "brand": "FOLLOWIN",
-     "name": "【お気に入り登録者89,000人突破！】【新色追加/動画あり/FLW MADE/ファー取り外し可能/UNISEX】2WAYファー フードジャケット",
-     "price": 6270,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F98696678.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_98696678",
-     "code": "yahoo:zozo_98696678"
-    },
-    {
-     "rank": 4,
+     "rank": 7,
      "brand": "FTW",
      "name": "COMPACT P COAT",
      "price": 12980,
@@ -93,49 +138,40 @@
      "code": "yahoo:zozo_98520690"
     },
     {
-     "rank": 6,
-     "brand": "WHO'S WHO gallery",
-     "name": "【セットアップ可能/サイズ展開あり】2WAYナポレオンファーブルゾン",
-     "price": 16830,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F108884187.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_108884187",
-     "code": "yahoo:zozo_108884187"
+     "rank": 8,
+     "brand": "FOLLOWIN",
+     "name": "【お気に入り登録者92,000人突破！】【新色追加/動画あり/FLW MADE/ファー取り外し可能/UNISEX】2WAYファー フードジャケット",
+     "price": 6270,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F98696678.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_98696678",
+     "code": "yahoo:zozo_98696678"
     },
     {
-     "rank": 9,
-     "brand": "moment+",
-     "name": "【累計販売枚数10万枚突破！】ニットメルトンサイドスリットロングチェスターコート",
-     "price": 5999,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F52919268.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_52919268",
-     "code": "yahoo:zozo_52919268"
+     "rank": 10,
+     "brand": "Kastane",
+     "name": "【新色追加】ハイネックボンバージャケット",
+     "price": 16500,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F112555067.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_112555067",
+     "code": "yahoo:zozo_112555067"
     }
    ]
   },
   {
    "cat": "パンツ",
-   "why": "「パンツ」の検索は「加湿器」の2.9倍。その前の2週間と比べると1.02倍です（Googleトレンド・直近2週間・12/9調べ）。",
+   "why": "「パンツ」の検索は「加湿器」の3.8倍（Googleトレンド・11/30〜12/13・12/14調べ）。",
    "items": [
     {
      "rank": 2,
-     "brand": "MOUSSY",
-     "name": "【シリーズ累計24万本販売】MVS FLARE",
-     "price": 18480,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F106957439.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_106957439",
-     "code": "yahoo:zozo_106957439"
+     "brand": "Java",
+     "name": "《JaVaジャバ コラボ》この落ち感、クセになる。毎日履きたい主役級パンツ。 サイド 切り替え 裏使い オーバーサイズ スウェットパンツ",
+     "price": 2999,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F78871370.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_78871370",
+     "code": "yahoo:zozo_78871370"
     },
     {
      "rank": 3,
-     "brand": "CAPRICIEUX LE'MAGE",
-     "name": "【累計3.5万本！】2タックワイドパンツ",
-     "price": 12980,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F71068422.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_71068422",
-     "code": "yahoo:zozo_71068422"
-    },
-    {
-     "rank": 4,
      "brand": "Miniministore",
      "name": "【26AW新カラー追加】ワイドデニムパンツ ハイウエストジーンズ",
      "price": 3390,
@@ -144,85 +180,31 @@
      "code": "yahoo:zozo_102395653"
     },
     {
-     "rank": 5,
-     "brand": "CLOTHY",
-     "name": "【防寒あったかシリーズ☆】裏起毛 裏ボア タック デニムパンツ ストレート",
-     "price": 3160,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F111099611.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_111099611",
-     "code": "yahoo:zozo_111099611"
-    },
-    {
      "rank": 7,
-     "brand": "AZUL BY MOUSSY",
-     "name": "【累計25,000本突破！】AZUL DENIM フレアデニム【身長/骨格別着用画像あり】",
-     "price": 7990,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F106192818.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_106192818",
-     "code": "yahoo:zozo_106192818"
-    },
-    {
-     "rank": 8,
-     "brand": "classicalelf",
-     "name": "体型カバーも叶う♪ラクなのにきれい見え。２タックワイドスラックス（セットアップ可）",
-     "price": 2999,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F94911218.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_94911218",
-     "code": "yahoo:zozo_94911218"
-    },
-    {
-     "rank": 9,
-     "brand": "GAP",
-     "name": "ヴィンテージソフト バギー ワイド スウェットパンツ",
-     "price": 5394,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F90980702.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_90980702",
-     "code": "yahoo:zozo_90980702"
+     "brand": "CAPRICIEUX LE'MAGE",
+     "name": "【累計3.5万本！】2タックワイドパンツ",
+     "price": 12980,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F71068422.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_71068422",
+     "code": "yahoo:zozo_71068422"
     },
     {
      "rank": 10,
-     "brand": "Java",
-     "name": "《JaVaジャバ コラボ》この落ち感、クセになる。毎日履きたい主役級パンツ。 サイド 切り替え 裏使い オーバーサイズ スウェットパンツ",
+     "brand": "mily bilet",
+     "name": "《26AW新色登場！》【mily bilet】インして映える♪タック入りリボンストレートワイドパンツ",
      "price": 2999,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F78871370.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_78871370",
-     "code": "yahoo:zozo_78871370"
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F95404168.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_95404168",
+     "code": "yahoo:zozo_95404168"
     }
    ]
   },
   {
    "cat": "ワンピース",
-   "why": "「ワンピース」の検索は「加湿器」の2.8倍。その前の2週間と比べると1.05倍です（Googleトレンド・直近2週間・12/9調べ）。",
+   "why": "「ワンピース」の検索は「加湿器」の3.5倍（Googleトレンド・11/30〜12/13・12/14調べ）。",
    "items": [
     {
      "rank": 1,
-     "brand": "Louere",
-     "name": "ファスナースリットドレープロングスリーブワンピース【一部ペチスカートSET】[高身長サイズMT有り]",
-     "price": 5999,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F107152796.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_107152796",
-     "code": "yahoo:zozo_107152796"
-    },
-    {
-     "rank": 2,
-     "brand": "mily bilet",
-     "name": "【26AW新色登場！】【mily bilet】華やかさと上品さを纏う。パール使いレースカラーニットワンピース",
-     "price": 4499,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F94024795.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_94024795",
-     "code": "yahoo:zozo_94024795"
-    },
-    {
-     "rank": 4,
-     "brand": "mily bilet",
-     "name": "【新色ブラウン追加！】【mily bilet】オケージョンにも使える◎チュールと花柄ブークレーの異素材ワンピース",
-     "price": 5998,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F96095471.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_96095471",
-     "code": "yahoo:zozo_96095471"
-    },
-    {
-     "rank": 5,
      "brand": "Chico",
      "name": "4色/サイズ展開＜オケージョンドレス＞【SALON by Chico】配色シアーリボンベロアワンピース/お気に入り急上昇/ロングセラー/一部店舗限定再入荷",
      "price": 9900,
@@ -231,76 +213,58 @@
      "code": "yahoo:zozo_109721631"
     },
     {
-     "rank": 6,
-     "brand": "Louere",
-     "name": "ベロアドッキングフレアワンピース【一部ぺチスカートSET】",
-     "price": 8999,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F107422519.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_107422519",
-     "code": "yahoo:zozo_107422519"
+     "rank": 2,
+     "brand": "natural couture",
+     "name": "異素材ペプラムベスト×ニットワンピース",
+     "price": 9301,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F110357207.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_110357207",
+     "code": "yahoo:zozo_110357207"
     },
     {
-     "rank": 7,
-     "brand": "one way",
-     "name": "ファー付きレイヤード風ワンピース",
-     "price": 9790,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F111254177.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_111254177",
-     "code": "yahoo:zozo_111254177"
-    },
-    {
-     "rank": 8,
+     "rank": 3,
      "brand": "classicalelf",
-     "name": "きれいめにもカジュアルにも。着回し自在な万能ワンピ。サイドポケット付き前後2wayVネックワンピース（ロング丈）",
-     "price": 2999,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F105137318.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_105137318",
-     "code": "yahoo:zozo_105137318"
+     "name": "これでコーデ完成の優秀セット！カシュクールウール混ニット×キャミワンピース（セットアイテム）",
+     "price": 6999,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F95302708.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_95302708",
+     "code": "yahoo:zozo_95302708"
+    },
+    {
+     "rank": 4,
+     "brand": "apres jour",
+     "name": "フロントビジューリボンティアードキャミワンピース",
+     "price": 6995,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F111293409.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_111293409",
+     "code": "yahoo:zozo_111293409"
+    },
+    {
+     "rank": 5,
+     "brand": "classicalelf",
+     "name": "フリルを味方に、可愛くスタイルアップ♪ベロアツイル素材ウエストドロスト2段フリルVネックAラインロングワンピース 冬服",
+     "price": 3999,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F110395664.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_110395664",
+     "code": "yahoo:zozo_110395664"
     },
     {
      "rank": 9,
-     "brand": "OLUN",
-     "name": "mixed yarn polo knit onepiece/ミックスヤーンポロニットワンピース",
-     "price": 8800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F111299768.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_111299768",
-     "code": "yahoo:zozo_111299768"
-    },
-    {
-     "rank": 10,
-     "brand": "junoah",
-     "name": "レースベロアドレープキャミワンピース（裏地無し）",
-     "price": 7499,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F110071133.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_110071133",
-     "code": "yahoo:zozo_110071133"
+     "brand": "one after another NICE CLAUP",
+     "name": "【nono企画】ファー付きオフショルニットジャンスカセット",
+     "price": 15400,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F111813215.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_111813215",
+     "code": "yahoo:zozo_111813215"
     }
    ]
   },
   {
    "cat": "財布",
-   "why": "「財布」の検索は「加湿器」の1.8倍。その前の2週間と比べると1.22倍です（Googleトレンド・直近2週間・12/9調べ）。",
+   "why": "「財布」の検索は「加湿器」の2.6倍（Googleトレンド・11/30〜12/13・12/14調べ）。",
    "items": [
     {
      "rank": 2,
-     "brand": "GRAIN",
-     "name": "【GRAIN/グレイン】二つ折りバイカラーウォレット",
-     "price": 6600,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F87464092.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_87464092",
-     "code": "yahoo:zozo_87464092"
-    },
-    {
-     "rank": 3,
-     "brand": "GRAIN",
-     "name": "【GRAIN/グレイン】三つ折りスタッズリボンウォレット",
-     "price": 7700,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F109084904.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_109084904",
-     "code": "yahoo:zozo_109084904"
-    },
-    {
-     "rank": 4,
      "brand": "COACH",
      "name": "ミニ トライフォールド ウォレット",
      "price": 20900,
@@ -309,40 +273,178 @@
      "code": "yahoo:zozo_76601131"
     },
     {
-     "rank": 8,
-     "brand": "COACH",
-     "name": "エッセンシャル フラップ カード ケース（ミニ財布）",
-     "price": 19800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F108921395.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_108921395",
-     "code": "yahoo:zozo_108921395"
+     "rank": 4,
+     "brand": "GRAIN",
+     "name": "【GRAIN/グレイン】三つ折りスタッズリボンウォレット",
+     "price": 7700,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F109084904.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_109084904",
+     "code": "yahoo:zozo_109084904"
     },
     {
-     "rank": 9,
-     "brand": "kate spade new york",
-     "name": "キルテッド ミディアム バイフォールド ウォレット",
-     "price": 18315,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F103174533.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_103174533",
-     "code": "yahoo:zozo_103174533"
+     "rank": 5,
+     "brand": "MARC JACOBS",
+     "name": "SCENE SLIM COMPACT WALLET/シーン スリム コンパクト ウォレット",
+     "price": 20020,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F106348014.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_106348014",
+     "code": "yahoo:zozo_106348014"
     },
     {
-     "rank": 10,
+     "rank": 6,
+     "brand": "MARC JACOBS",
+     "name": "THE LEATHER MINI COMPACT WALLET/ザ レザー ミニ コンパクト ウォレット 二つ折り財布",
+     "price": 20020,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F78247471.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_78247471",
+     "code": "yahoo:zozo_78247471"
+    },
+    {
+     "rank": 7,
      "brand": "RANDA",
      "name": "ビジューパーツキルティング三つ折りウォレット",
      "price": 8910,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F101585826.html",
      "image": "https://item-shopping.c.yimg.jp/i/z/zozo_101585826",
      "code": "yahoo:zozo_101585826"
+    },
+    {
+     "rank": 9,
+     "brand": "tov",
+     "name": "《追加6》tov/トーヴ SLOBE別注 ミニウォレット",
+     "price": 15400,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F113883580.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_113883580",
+     "code": "yahoo:zozo_113883580"
+    },
+    {
+     "rank": 10,
+     "brand": "MARY QUANT",
+     "name": "シーリングデイジーレター ミニウォレット",
+     "price": 13750,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F72417730.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_72417730",
+     "code": "yahoo:zozo_72417730"
+    }
+   ]
+  },
+  {
+   "cat": "ニット・トップス",
+   "why": "「ニット」の検索は「加湿器」の2.4倍（Googleトレンド・11/30〜12/13・12/14調べ）。",
+   "items": [
+    {
+     "rank": 1,
+     "brand": "classicalelf",
+     "name": "【26AW新色４色登場！】ゆったりふわふわもっちりの癒しアイテム。コクーン シルエット ミックス カラー オーバーサイズニット 冬服",
+     "price": 2798,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F83040718.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_83040718",
+     "code": "yahoo:zozo_83040718"
+    },
+    {
+     "rank": 2,
+     "brand": "Java",
+     "name": "《JaVaジャバコラボ》着るだけでレイヤード上級者！配色刺繍レイヤード風オーバーサイズ裏起毛プルオーバー 冬服",
+     "price": 3499,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F107502829.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_107502829",
+     "code": "yahoo:zozo_107502829"
+    },
+    {
+     "rank": 4,
+     "brand": "classicalelf",
+     "name": "【新色2色追加♪】程よい肌魅せで「あざと可愛い」♪ 胸元ドレープデザイン きれいめニット（長袖）",
+     "price": 2999,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F86321515.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_86321515",
+     "code": "yahoo:zozo_86321515"
+    },
+    {
+     "rank": 7,
+     "brand": "Bonjour Sagan",
+     "name": "ディープVネックニット",
+     "price": 2999,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F59785438.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_59785438",
+     "code": "yahoo:zozo_59785438"
+    },
+    {
+     "rank": 8,
+     "brand": "MARY QUANT",
+     "name": "MARY QUANT × PUBLUX/マリークワント 別注 相良 ワッペン ボーダー シャギー ポロ ニット　限定展開",
+     "price": 6996,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F109123329.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_109123329",
+     "code": "yahoo:zozo_109123329"
+    },
+    {
+     "rank": 9,
+     "brand": "miune",
+     "name": "クラシカルレースカラーカーディガン",
+     "price": 6930,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F110068545.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_110068545",
+     "code": "yahoo:zozo_110068545"
+    },
+    {
+     "rank": 11,
+     "brand": "FREAK'S STORE",
+     "name": "限定展開　配色 ライン リブ ニット ハイネック プルオーバー",
+     "price": 3594,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F110555357.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_110555357",
+     "code": "yahoo:zozo_110555357"
+    }
+   ]
+  },
+  {
+   "cat": "シューズ",
+   "why": "「スニーカー」の検索は「加湿器」の2.0倍（Googleトレンド・11/30〜12/13・12/14調べ）。",
+   "items": [
+    {
+     "rank": 1,
+     "brand": "SUBU",
+     "name": "SUBU/スブ SUBU Permanent Collection 2026 ORIGINALS F-LINE パーマネント ウィンター サンダル モックシューズ",
+     "price": 5280,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F110720139.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_110720139",
+     "code": "yahoo:zozo_110720139"
+    },
+    {
+     "rank": 5,
+     "brand": "Heather",
+     "name": "【累計13万本】楽ちんなのに美脚！秋冬No.1ブーツ　インヒールストレッチロングブーツ　571563",
+     "price": 9900,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F95302871.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_95302871",
+     "code": "yahoo:zozo_95302871"
     }
    ]
   },
   {
    "cat": "アクセサリー",
-   "why": "「ネックレス」の検索は「加湿器」の1.2倍。その前の2週間と比べると1.11倍です（Googleトレンド・直近2週間・12/9調べ）。",
+   "why": "「ネックレス」の検索は「加湿器」の1.7倍（Googleトレンド・11/30〜12/13・12/14調べ）。",
    "items": [
     {
      "rank": 1,
+     "brand": "Pandora",
+     "name": "スパークリング ハギー フープ シルバー ピアス",
+     "price": 9900,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F77744501.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_77744501",
+     "code": "yahoo:zozo_77744501"
+    },
+    {
+     "rank": 2,
+     "brand": "ete",
+     "name": "[ONLINE Limited] クレセントムーン ネックレス",
+     "price": 16500,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F85075065.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_85075065",
+     "code": "yahoo:zozo_85075065"
+    },
+    {
+     "rank": 3,
      "brand": "muku",
      "name": "NC/CRESCENT MOON",
      "price": 3300,
@@ -351,25 +453,16 @@
      "code": "yahoo:zozo_96594470"
     },
     {
-     "rank": 2,
-     "brand": "SWAROVSKI",
-     "name": "【公式】【スワロフスキー】Constella ペンダント, クリスタル・パール, ラウンドカット, ホワイト, ローズゴールドトーン・プレーティング",
-     "price": 23650,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F94842862.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_94842862",
-     "code": "yahoo:zozo_94842862"
-    },
-    {
-     "rank": 3,
-     "brand": "ete",
-     "name": "【ZOZOTOWN限定】ペタルチェーン ブレスレット",
-     "price": 6600,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F78541502.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_78541502",
-     "code": "yahoo:zozo_78541502"
-    },
-    {
      "rank": 4,
+     "brand": "Pandora",
+     "name": "Pandora Moments プラチナプレーティング ミニバレル クラスプ スネークチェーン ブレスレット",
+     "price": 13200,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F111649264.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_111649264",
+     "code": "yahoo:zozo_111649264"
+    },
+    {
+     "rank": 5,
      "brand": "MARY QUANT",
      "name": "ハーフストーンデイジー ネックレス",
      "price": 2970,
@@ -378,40 +471,100 @@
      "code": "yahoo:zozo_33560388"
     },
     {
-     "rank": 5,
-     "brand": "ete",
-     "name": "[ONLINE Limited] クレセントムーン リング",
-     "price": 8800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F85075063.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_85075063",
-     "code": "yahoo:zozo_85075063"
-    },
-    {
-     "rank": 6,
-     "brand": "ete",
-     "name": "[レイヤード] ダイヤモンド ネックレス",
-     "price": 16500,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F83236481.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_83236481",
-     "code": "yahoo:zozo_83236481"
-    },
-    {
      "rank": 7,
-     "brand": "SWAROVSKI",
-     "name": "【公式】【スワロフスキー】Matrix Vittore リング, ラウンドカット, ホワイト, シルバー系仕上げ",
-     "price": 16500,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F92016329.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_92016329",
-     "code": "yahoo:zozo_92016329"
+     "brand": "CENE",
+     "name": "【CENE】セネ/ドロップフープピアス",
+     "price": 2500,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F75984027.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_75984027",
+     "code": "yahoo:zozo_75984027"
+    },
+    {
+     "rank": 8,
+     "brand": "va",
+     "name": "シルバー925 ゴールドカラー 馬 リング",
+     "price": 22000,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F100763482.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_100763482",
+     "code": "yahoo:zozo_100763482"
     },
     {
      "rank": 9,
-     "brand": "Pandora",
-     "name": "スプリット ソリティア シルバー リング",
-     "price": 5500,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F108722629.html",
-     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_108722629",
-     "code": "yahoo:zozo_108722629"
+     "brand": "les bonbon",
+     "name": "【les bonbon】sanctual baguette ring black onyx/サンクチュアル バゲットリング ブラックオニキス",
+     "price": 18700,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F111811238.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_111811238",
+     "code": "yahoo:zozo_111811238"
+    }
+   ]
+  },
+  {
+   "cat": "スカート",
+   "why": "「スカート」の検索は「加湿器」の1.3倍（Googleトレンド・11/30〜12/13・12/14調べ）。",
+   "items": [
+    {
+     "rank": 1,
+     "brand": "classicalelf",
+     "name": "ゆらりシルエットなびく。プリーツシアーティアードスカート",
+     "price": 2999,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F94024764.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_94024764",
+     "code": "yahoo:zozo_94024764"
+    },
+    {
+     "rank": 2,
+     "brand": "callautia",
+     "name": "ウールライク起毛ミニスカート（インナーパンツ付き）",
+     "price": 5759,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F84393218.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_84393218",
+     "code": "yahoo:zozo_84393218"
+    },
+    {
+     "rank": 3,
+     "brand": "callautia",
+     "name": "メルトンプリーツミニスカート（インパン付き）",
+     "price": 6710,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F94348160.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_94348160",
+     "code": "yahoo:zozo_94348160"
+    },
+    {
+     "rank": 4,
+     "brand": "moment+",
+     "name": "【累計販売枚数2万枚突破！】カットジョーゼットハイウエストボリュームフレアスカート",
+     "price": 2899,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F72660584.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_72660584",
+     "code": "yahoo:zozo_72660584"
+    },
+    {
+     "rank": 5,
+     "brand": "mily bilet",
+     "name": "【26AW新色追加！】【mily bilet】カジュアルに可愛く！美シルエットは譲らない！サイドフリンジメランジニットスカート(ロング丈)",
+     "price": 2999,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F83634935.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_83634935",
+     "code": "yahoo:zozo_83634935"
+    },
+    {
+     "rank": 7,
+     "brand": "VANNIE U",
+     "name": "タックデザインスカート/SMサイズ展開",
+     "price": 6584,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F92695743.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_92695743",
+     "code": "yahoo:zozo_92695743"
+    },
+    {
+     "rank": 8,
+     "brand": "yuue' ( wear )",
+     "name": "ラップデザインプリーツミニスカート インナーパンツ付き",
+     "price": 2890,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F99379995.html",
+     "image": "https://item-shopping.c.yimg.jp/i/z/zozo_99379995",
+     "code": "yahoo:zozo_99379995"
     }
    ]
   }
