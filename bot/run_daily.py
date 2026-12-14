@@ -504,6 +504,8 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
         # 安い順の上位はアクセサリーで埋まりがちなので、除外後に5件そろうまで最大3ページ見る
         # 美容・健康のように種類が多いものは sort=-reviewCount（人気順）で取り、その中で実質価格の安い順に並べる
         ng = w.get("ng_words", [])
+        # 缶のお酒はメーカーが数社だけ。same_maker_ok の項目は、同じメーカーでも別の商品なら並べる（2026-12-14）
+        dup = (lambda it, chosen, ignore="": any(same_product(it, c) for c in chosen)) if w.get("same_maker_ok") else is_dup
         items = []
         max_p = MAX_PRICE
         min_p = MIN_PRICE   # 項目ごとの価格帯より、全体の 1,980〜9,800円を優先
@@ -541,7 +543,7 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
             k = dedupe_key(it)
             k2 = ("shop", it.get("shop", ""))   # 1つの項目に同じショップは1件だけ（同じメーカーの出品違いを避ける）
             k3 = "".join(short_name(it["name"], 80).split()[:3])   # 別ショップの同じ商品（名前の最初の3語が同じ）
-            if it["item_code"] in shown or k in keys or k2 in keys or k3 in keys or is_dup(it, top + seen_all, w["name"] + " " + (w.get("keyword") or "")):
+            if it["item_code"] in shown or k in keys or k2 in keys or k3 in keys or dup(it, top + seen_all, w["name"] + " " + (w.get("keyword") or "")):
                 continue
             keys.update([k, k2, k3]); shown.add(it["item_code"]); top.append(it)
             if len(top) == 6:   # 6件（パソコン・スマホとも3列で、2行ちょうど並ぶ）（2026-11-25 坂田さん「1行3列にして、不足分は補って」）
@@ -555,7 +557,7 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
                 k = dedupe_key(it)
                 k2 = ("shop", it.get("shop", ""))
                 k3 = "".join(short_name(it["name"], 80).split()[:3])
-                if it["item_code"] in {t["item_code"] for t in top} or k in keys or k2 in keys or k3 in keys or is_dup(it, top + seen_all, w["name"] + " " + (w.get("keyword") or "")):
+                if it["item_code"] in {t["item_code"] for t in top} or k in keys or k2 in keys or k3 in keys or dup(it, top + seen_all, w["name"] + " " + (w.get("keyword") or "")):
                     continue
                 keys.update([k, k2, k3]); shown.add(it["item_code"]); top.append(it)
         if not top and w.get("min_rev") != 0:   # 0件も「3点以下」なので、件数の条件を外してやり直す
@@ -590,7 +592,7 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
                 ykeys = set()
                 for y in cand:
                     k2 = ("shop", y.get("shop", ""))
-                    if k2 in ykeys or is_dup(y, ys + top + seen_all):
+                    if k2 in ykeys or dup(y, ys + top + seen_all):
                         continue
                     ykeys.add(k2); ys.append(y)
                     if len(ys) == 3:
