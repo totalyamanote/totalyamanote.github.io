@@ -79,6 +79,11 @@ def main():
         rank_box.apply(Rakuten(cfg))
     except Exception as e:
         print("ランキングの段の更新に失敗", str(e)[:80])
+    try:   # 比較記事の「図で見る」段（2026-12-16。記事の表から毎回作り直す）。失敗してもセール記事の更新は続ける
+        import visual_box
+        print("図で見る:", visual_box.apply())
+    except Exception as e:
+        print("図で見る段の更新に失敗", str(e)[:80])
     items = collect(Rakuten(cfg), cfg)
     if len(items) < 6:
         print("商品が少ないので、入れ替えません", len(items)); return
