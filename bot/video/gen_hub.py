@@ -589,6 +589,7 @@ def instagram_page():
                       + (lines if lines else f"<span class=igst>{esc(sub + ' ›') if sub else esc(STORE.get(btn, btn)) + ' ›'}</span>") + "</a>")
         secs += (f"<div class='igsec k-{kind}' style='background:{bgc}'><h2 id={kind} class=igh style='border-bottom:0;color:{ac}'><span class=ige>{emo}</span>{lab}</h2><p class=igs>{esc(e['title'])}｜{esc(e['date'])}時点｜{'★は楽天・Yahoo!の合計｜' if kind == 'game' else ''}{'作品をタップすると作品ページが開きます' if kind == 'video' else '作品をタップすると読むページが開きます' if kind == 'manga' else '商品をタップすると各ストアの販売ページが開きます'}</p><div class=igg>{cards}</div>"
                  f"<a class=igmore style='border-color:{ac};color:{ac}!important' href='{esc(tag(e['more']))}'>{lab}をもっと見る（やまのて内のページ） ›</a></div>")
+    chips = ("<div class=igchips><b>見た動画の商品を選ぶ</b>" + "".join(f"<a href='#{k}'>{ACC[k][2]} {lab.replace('ファッション：', '')}</a>" for k, lab in KINDS) + "</div>")   # 見た動画と違う商品が最初に出て押されなかった（2026-12-16）→ 種類で飛べるボタンを一番上に
     nav = ("<div class=ign2><b>カテゴリから探す</b>"
            f"<a href='../fashion/index.html?{u}'>ファッション</a><a href='../game/index.html?{u}'>ゲーム</a><a href='../manga/index.html?{u}'>マンガ</a><a href='../video/index.html?{u}'>動画</a>"
            f"<a href='../index.html?noig=1&{u}'>物販・価格比較</a>"
@@ -603,9 +604,10 @@ def instagram_page():
              "<li><b>広告表示（PR）</b>：当サイトはアフィリエイト広告を利用しています。商品から購入されると、サイトに報酬が入ることがあります（価格は変わりません）。</li></ul></div>")
     hero = ("<div class=igh0><h1 class=igh1>Instagramからお越しの方へ</h1><div class=igh2>投稿で紹介した商品や作品のページへ、ここからご案内します</div></div>")
     body = ("<p style='margin:4px 0 8px;font-size:12px;color:var(--mut,#665d55)'>PR｜このページの商品リンクはアフィリエイト広告です</p>"   # 広告の表示は商品より上に（2026-11-27 点検で追加）
-            "<h1 style='position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden'>Instagramの投稿で紹介した商品</h1>" + secs + nav + about
+            "<h1 style='position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden'>Instagramの投稿で紹介した商品</h1>" + chips + secs + nav + about
             + f"<p class=igs style='margin-top:22px'>最終更新：{datetime.date.today().strftime('%Y年%m月%d日')}</p>")
-    css = ("<style>.igh0{background:linear-gradient(120deg,#fff1f2,#fff7ed 55%,#fefce8);border:1px solid #fed7aa;border-radius:14px;padding:16px 16px 14px;margin:2px 0 10px}"
+    css = ("<style>.igchips{display:flex;gap:8px;overflow-x:auto;white-space:nowrap;position:sticky;top:0;z-index:6;background:#fff;padding:8px 0;margin:0 0 6px;border-bottom:1px solid var(--line);align-items:center;-webkit-overflow-scrolling:touch}.igchips b{font-size:12px;color:var(--mut);flex:0 0 auto}.igchips a{flex:0 0 auto;border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:14px;font-weight:700;color:var(--fg)!important;text-decoration:none;background:#fff}.igsec{scroll-margin-top:56px}.igh{scroll-margin-top:56px}"
+           ".igh0{background:linear-gradient(120deg,#fff1f2,#fff7ed 55%,#fefce8);border:1px solid #fed7aa;border-radius:14px;padding:16px 16px 14px;margin:2px 0 10px}"
            ".igh0 .igh1{font-size:21px!important;font-weight:900;color:#9a1c1c;margin:0!important}.igh2{font-size:13px;color:#665d55;margin-top:4px}"
            ".igsec{border-radius:16px;padding:6px 12px 12px;margin:18px 0}.ige{margin-right:6px}.igsec .igh{margin-top:14px}.igsec{background:#fff!important}"
            "h1{font-size:22px!important;margin:6px 0 12px!important}.igi0{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 6px;font-size:14px;line-height:1.75}"
