@@ -84,6 +84,11 @@ def main():
         print("図で見る:", visual_box.apply())
     except Exception as e:
         print("図で見る段の更新に失敗", str(e)[:80])
+    try:   # 長い文章を、案内役キャラ＋図にした段（2026-12-16。data/mascot_blocks.json に指定がある記事だけ。何度回しても同じ）
+        import mascot_blocks
+        print("キャラの図:", mascot_blocks.apply_all())
+    except Exception as e:
+        print("キャラの図の更新に失敗", str(e)[:80])
     items = collect(Rakuten(cfg), cfg)
     if len(items) < 6:
         print("商品が少ないので、入れ替えません", len(items)); return
