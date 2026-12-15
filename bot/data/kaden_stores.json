@@ -2,19 +2,19 @@
  "kotatsu": [
   {
    "model": "PKC-70S",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "stores": []
   },
   {
    "model": "EKA-680AW",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "stores": []
   }
  ],
  "tv-makers": [
   {
    "model": "K-55XR70M2",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -60,7 +60,7 @@
      "store": "ケーズデンキ",
      "mall": "Yahoo!",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4548736177338.html",
-     "price": 351545,
+     "price": 346500,
      "title": "(長期無料保証/配送設置無料) SONY（ソニー） K-55XR70M2 55V型　4Kチューナー内蔵液晶テレビ　BRAVIA 7 II　XR70M2シリーズ（",
      "rate": 1,
      "postage": ""
@@ -78,7 +78,7 @@
   },
   {
    "model": "TV-55Z95C",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -124,12 +124,12 @@
   },
   {
    "model": "55Z870N",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "stores": []
   },
   {
    "model": "4T-C55FN2",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -155,13 +155,13 @@
   },
   {
    "model": "55U9S",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "stores": [
     {
      "store": "ビックカメラ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4571637983883%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15573932%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 221800,
+     "price": 213000,
      "title": "【エントリーで最大2万ポイント当たる｜12/25まで】 Hisense｜ハイセンス 液晶テレビ ハイセンス RGB 55U9S [55V型 /4K対応 /144",
      "rate": 2.0,
      "from": false,
@@ -171,7 +171,7 @@
      "store": "ヤマダ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F104535019%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10707270%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 221800,
+     "price": 213000,
      "title": "【無料長期保証】ハイセンス RGB 55U9S 55V型 RGB MiniLED 4K液晶テレビ ARコート低反射広視野角パネルPro 地上デジ・BS 4K／1",
      "rate": 2.0,
      "from": false,
@@ -181,7 +181,7 @@
      "store": "コジマ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4571637983883%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11750591%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 221800,
+     "price": 213000,
      "title": "ハイセンス　【買い替えで10000pt進呈 12/31まで】RGB MiniLED液晶テレビ U9S 55V型 4K対応 4Kチューナー内蔵　RGB 55U9S",
      "rate": 2.0,
      "from": false,
@@ -191,7 +191,7 @@
      "store": "ケーズデンキ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00tit6o.dmbdn70a.g00tit6o.dmbdo1cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4571637983883%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fksdenki%2Fi%2F10536429%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 221800,
+     "price": 213000,
      "title": "(配送設置無料) ハイセンス・ジャパン 55V型　4Kチューナー内蔵RGB Mini LED液晶テレビ RGB 55U9S",
      "rate": 2.0,
      "from": false,
@@ -201,7 +201,7 @@
      "store": "ソフマップ",
      "mall": "Yahoo!",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4571637983883.html",
-     "price": 221800,
+     "price": 216800,
      "title": "Hisense(ハイセンス) 液晶テレビ ハイセンス  RGB 55U9S ［55V型 /4K対応 /144Hz /2番組同時録画対応 /YouTube対応］ ",
      "rate": 1,
      "postage": ""
@@ -212,7 +212,7 @@
  "drum-washer": [
   {
    "model": "NA-LX127FL",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -268,12 +268,12 @@
   },
   {
    "model": "BD-SG110KL",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "stores": []
   },
   {
    "model": "TW-127XP5L",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "stores": [
     {
      "store": "ソフマップ",
@@ -288,7 +288,7 @@
   },
   {
    "model": "AQW-DMS10A",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "stores": [
     {
      "store": "ヤマダ",
@@ -323,7 +323,7 @@
   },
   {
    "model": "FLK842",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "stores": [
     {
      "store": "ケーズデンキ",
@@ -341,7 +341,7 @@
  "humidifier": [
   {
    "model": "FE-KX07D",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -406,14 +406,14 @@
   },
   {
    "model": "KKS1-B25E",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "stores": []
   }
  ],
  "electric-shaver": [
   {
    "model": "ES-RT2N-K",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -488,7 +488,7 @@
   },
   {
    "model": "300s-B",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "stores": [
     {
      "store": "ヤマダ",
@@ -523,12 +523,12 @@
   },
   {
    "model": "S1133/41",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "stores": []
   },
   {
    "model": "RMH-F470B",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "stores": [
     {
      "store": "ジョーシン",
@@ -573,7 +573,7 @@
   },
   {
    "model": "IZF-V553W",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -609,7 +609,7 @@
      "store": "ジョーシン",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00pukwo.dmbdna2f.g00pukwo.dmbdo6e5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4906274014865-23-18208-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14066580%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 8803,
+     "price": 8076,
      "title": "イズミ メンズシェーバー[電気シェーバー]【5枚刃】（レッド） IZF-V553W-R IZUMI ソリッドシリーズ [IZFV553WR]",
      "rate": 2.0,
      "from": false,
@@ -639,7 +639,7 @@
      "store": "ソフマップ",
      "mall": "Yahoo!",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4906274014872.html",
-     "price": 8778,
+     "price": 8076,
      "title": "IZUMI 往復式5枚刃シェーバー ソリッドモデル  ブラウン IZF-V553W-T ［5枚刃］ [振込不可]",
      "rate": 1,
      "postage": ""
@@ -650,7 +650,7 @@
  "hair-dryer": [
   {
    "model": "EH-NA0K",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -715,7 +715,7 @@
   },
   {
    "model": "IB-RP7",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "stores": []
   }
  ]

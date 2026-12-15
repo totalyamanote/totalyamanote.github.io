@@ -446,7 +446,7 @@
   "src": []
  },
  "manga/theme/free-now.html": {
-  "sig": "0dbdd01ffb182f16cb42697176690dd9",
+  "sig": "6904c9044515df10aef23bfd3a0e9aa6",
   "src": []
  },
  "manga/w/20206948.html": {
@@ -1832,14 +1832,13 @@
   ]
  },
  "articles/hair-iron.html": {
-  "sig": "a62964d3cc5f30799c8f8d005589dcb0",
+  "sig": "abcc30eae89941dd2595f54202b29bff",
   "src": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/kobe-beauty-labo/cabinet/1st_thum/main-salo6.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/fastep/cabinet/09581633/imgrc0120997484.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/salonmoon/cabinet/12522413/imgrc0107765862.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/areti/cabinet/i679bk/i679bk.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/tescom-japan/cabinet/06387187/nis500a/13753889/nis500a_img-smn2.jpg",
-   "https://thumbnail.image.rakuten.co.jp/@0_mall/tescom-japan/cabinet/thum/remove/nis500a-ec_sp_0_p10.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/tsurunishi/cabinet/salesamune/ctr/905b073w1637l.jpg"
   ]
  },
@@ -1854,13 +1853,14 @@
   ]
  },
  "articles/shampoo.html": {
-  "sig": "ecc2ea3d1c436ebd20d0a9bf38fd682b",
+  "sig": "8c7cdc5765762c967799b57596814d74",
   "src": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/tsurunishi/cabinet/salesamune/ctr/905b073w1637l.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/kimurasoap/cabinet/juni/pouch-set_a.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-azzuro-/cabinet/product_img7/10005882.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/b-hair/cabinet/00/718167.jpg",
-   "https://thumbnail.image.rakuten.co.jp/@0_mall/emikuru/cabinet/brand/clayge/13157523/imgrc0111979350.jpg"
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/emikuru/cabinet/brand/clayge/13157523/imgrc0111979350.jpg",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/tsurunishi/cabinet/salesamune/coupon/905b073w1637l-20.jpg"
   ]
  },
  "manga/w/kB00AMB4OC2.html": {
@@ -1879,6 +1879,12 @@
   "sig": "47449949cd4a502a85f8a34d1fa4c201",
   "src": [
    "https://totalyamanote.jp/img/posters/m-0204958.webp"
+  ]
+ },
+ "video/w/d-0287908.html": {
+  "sig": "dc9c03ec15be5216ffb12c25cf27073b",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0287908.webp"
   ]
  }
 }
