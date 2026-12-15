@@ -16,6 +16,19 @@ PAGES = {
     "electric-shaver": {"figs": ["bars", "dots", "matrix"], "unit_note": ""},
     "cleansing-oil": {"figs": ["bars", "dots", "matrix"], "unit_note": "容量や個数が違うので、安い順＝お得な順ではありません。"},
     "tv-makers": {"figs": ["tvbars", "tvpanel"], "unit_note": ""},
+    # 2026-12-16 広げた分（持ち主「他の比較記事にも図を広げて」）。容量・個数が商品ごとに違うものは、価格の棒は出さず「★×件数」の点の図だけ（単位がそろわない価格を並べると嘘になるため）
+    "humidifier": {"figs": ["bars", "dots", "matrix"], "unit_note": "方式（スチーム式・超音波式など）や容量が違うので、安い順＝お得な順ではありません。パナソニックは表に★・件数がないため、点の図には出ません。", "mmin": 2},
+    "hair-dryer": {"figs": ["bars", "dots", "matrix"], "unit_note": "価格帯が大きく違う商品が並びます。安い順＝よい順ではありません。", "mmin": 2},
+    "electric-blanket": {"figs": ["bars", "dots", "matrix"], "unit_note": "敷き毛布・ひざ掛けなど種類やサイズが違うので、安い順＝お得な順ではありません。", "mmin": 2},
+    "kotatsu": {"figs": ["bars", "dots"], "unit_note": "サイズ（60〜80cm）や形が違うので、安い順＝お得な順ではありません。", "mmin": 2},
+    "hair-iron": {"figs": ["bars", "dots"], "unit_note": "プレートの幅や素材が違うので、安い順＝お得な順ではありません。", "mmin": 2},
+    "mobile-battery": {"figs": ["bars", "dots"], "unit_note": "容量や出力が違うので、安い順＝お得な順ではありません。", "mmin": 2},
+    "wearable-blanket": {"figs": ["bars", "dots", "matrix"], "unit_note": "丈やサイズが違うので、安い順＝お得な順ではありません。", "mmin": 2},
+    "protein": {"figs": ["dots"], "unit_note": "", "mmin": 2},
+    "shampoo": {"figs": ["dots"], "unit_note": "", "mmin": 2},
+    "toilet-paper-bulk": {"figs": ["dots", "matrix"], "unit_note": "", "mmin": 2},
+    "water-filter-cartridge": {"figs": ["dots"], "unit_note": "", "mmin": 2},
+    "dishwasher-detergent": {"figs": ["dots"], "unit_note": "", "mmin": 2},
 }
 
 CSS = """<style>
@@ -131,14 +144,14 @@ def fig_dots(rows, d):
     return (f"<figure aria-label='評価とレビュー件数の点の図'><p class=ft>評価（横）× レビュー件数（縦）</p>{svg}<ul class=key>{key}</ul><figcaption>{esc(cap)}</figcaption></figure>")
 
 
-def fig_matrix(rows):
+def fig_matrix(rows, mmin=1):
     cnt = {}
     for r in rows:
         for t in dict.fromkeys(r["tags"]):
             if re.search(r"\d+\s*(mL|ml|g|個|本|枚|L)\b|×|\d個|セット", t):
                 continue
             cnt[t] = cnt.get(t, 0) + 1
-    cols = [t for t, _ in sorted(cnt.items(), key=lambda kv: (-kv[1], kv[0]))][:6]
+    cols = [t for t, _ in sorted(cnt.items(), key=lambda kv: (-kv[1], kv[0])) if cnt[t] >= mmin][:6]   # mmin=2：2商品以上に出る特徴だけ（1商品だけの仕様は列にしない）
     if len(cols) < 2:
         return ""
     th = "".join(f"<th scope=col>{esc(c)}</th>" for c in cols)
@@ -147,7 +160,8 @@ def fig_matrix(rows):
         body += f"<tr><td>{esc(short(r['name'], 20))}</td>" + "".join(
             ("<td class=on aria-label='あり'>●</td>" if c in r["tags"] else "<td class=off aria-label='表に記載なし'>－</td>") for c in cols) + "</tr>"
     cap = "出どころ：この記事の比較表にある特徴の表示。「－」は表に書いていないだけで、「ない」という意味ではありません。買う前に商品ページで確認してください。"
-    return (f"<figure aria-label='特徴の○×表'><p class=ft>特徴の一覧（●＝表に書いてある・左右に動かせます）</p><div class=vsc><table class=mx><thead><tr><th scope=col>商品</th>{th}</tr></thead><tbody>{body}</tbody></table></div>"
+    narrow = ' style="min-width:0"' if len(cols) <= 3 else ''   # 列が少ない表は、横に動かさなくても全部見える幅にする
+    return (f"<figure aria-label='特徴の○×表'><p class=ft>特徴の一覧（●＝表に書いてある{'' if narrow else '・左右に動かせます'}）</p><div class=vsc><table class=mx{narrow}><thead><tr><th scope=col>商品</th>{th}</tr></thead><tbody>{body}</tbody></table></div>"
             f"<figcaption>{esc(cap)}</figcaption></figure>")
 
 
@@ -222,7 +236,7 @@ def build(slug, t):
             return ""
         d = date_of(t)
         for f in cfg["figs"]:
-            parts.append(fig_bars(rows, d, cfg["unit_note"]) if f == "bars" else fig_dots(rows, d) if f == "dots" else fig_matrix(rows))
+            parts.append(fig_bars(rows, d, cfg["unit_note"]) if f == "bars" else fig_dots(rows, d) if f == "dots" else fig_matrix(rows, cfg.get("mmin", 1)))
     parts = [p for p in parts if p]
     if not parts:
         return ""
