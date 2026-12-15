@@ -20,7 +20,10 @@ import mascot  # noqa: E402
 BASE = Path(__file__).resolve().parent
 SITE = Path(os.environ.get("SITE_DIR") or BASE.parent).resolve()
 ROOT = BASE.parent.parent
-SPECS = ROOT / "data" / "mascot_blocks.json"
+# 指定ファイルはリポジトリの中（bot/data）に置く＝クラウドの毎朝の更新でも読める（2026-12-16）。昔の置き場所は予備
+SPECS = BASE / "data" / "mascot_blocks.json"
+if not SPECS.exists():
+    SPECS = ROOT / "data" / "mascot_blocks.json"
 esc = html.escape
 
 CSS = (

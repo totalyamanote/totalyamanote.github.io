@@ -27,7 +27,10 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent
 SITE = Path(os.environ.get("SITE_DIR") or BASE.parent).resolve()
 ROOT = BASE.parent.parent
-SPECS = ROOT / "data" / "mascot_specs.json"
+# 指定ファイルはリポジトリの中（bot/data）に置く＝クラウドの毎朝の更新でも読める（2026-12-16）。昔の置き場所は予備
+SPECS = BASE / "data" / "mascot_specs.json"
+if not SPECS.exists():
+    SPECS = ROOT / "data" / "mascot_specs.json"
 esc = html.escape
 
 OR, OR2, YE, CR, PE, INK = "#E86840", "#E87858", "#FFD200", "#FFFAF4", "#FFD4BA", "#3A2A22"

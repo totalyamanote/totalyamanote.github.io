@@ -1,0 +1,89 @@
+{
+ "whey-vs-soy-protein": {
+  "hook": "<b>ホエイは牛乳、ソイは大豆</b>が原料。ロイシンの量は、ホエイのほうが多めだよ。",
+  "hook_pose": "idea",
+  "fig": {
+   "kind": "protein"
+  },
+  "verdict": "<b>筋肉をしっかり増やしたいならホエイ、植物性・安さ・引き締めならソイ。</b>",
+  "verdict_pose": "recommend"
+ },
+ "iphone-pro-vs-pro-max": {
+  "hook": "ちがうのは<b>画面の大きさ・重さ・電池の時間</b>。Proは6.3インチ、Pro Maxは6.9インチだよ。",
+  "hook_pose": "idea",
+  "fig": {
+   "kind": "iphone"
+  },
+  "verdict": "<b>持ちやすさならPro、画面の大きさと電池ならPro Max。</b>",
+  "verdict_pose": "recommend"
+ },
+ "pasta-vs-spaghetti": {
+  "hook": "<b>パスタは麺の総称</b>。スパゲッティは、その中の<b>細長い棒状</b>の1種類だよ。",
+  "hook_pose": "idea",
+  "fig": {
+   "kind": "pasta"
+  },
+  "verdict": "<b>スパゲッティはパスタの仲間。パスタ＝スパゲッティではありません。</b>",
+  "verdict_pose": "recommend"
+ },
+ "treatment-vs-conditioner": {
+  "hook": "<b>表面を整えるのがコンディショナー</b>、内部にも働きかけるとされるのが<b>トリートメント</b>。ただし、メーカーごとに線引きは違うよ。",
+  "hook_pose": "idea",
+  "fig": {
+   "kind": "panels",
+   "title": "こんな人は、こっち",
+   "items": [
+    [
+     "🎨",
+     "カラー・パーマで髪が傷んでいる",
+     "<b>トリートメント</b>",
+     "recommend"
+    ],
+    [
+     "🌀",
+     "すすぎ後のきしみ・からまりをなくしたい",
+     "<b>コンディショナー</b>",
+     "point"
+    ],
+    [
+     "🌿",
+     "髪が細く、重くなるのがいやだ",
+     "<b>コンディショナー</b>（少量）",
+     "think"
+    ]
+   ]
+  },
+  "verdict": "<b>傷みが気になるならトリートメント、手触りを整えたいだけならコンディショナー。</b>両方使うなら順番はトリートメント→コンディショナーが目安だよ。",
+  "verdict_pose": "recommend"
+ },
+ "hair-oil-vs-hair-milk": {
+  "hook": "<b>ヘアオイルは油分</b>でつや・保護、<b>ヘアミルクは水分が多め</b>でうるおいを与えるよ。",
+  "hook_pose": "idea",
+  "fig": {
+   "kind": "panels",
+   "title": "こんな人は、こっち",
+   "items": [
+    [
+     "✨",
+     "つやを出したい",
+     "<b>ヘアオイル</b>",
+     "recommend"
+    ],
+    [
+     "💧",
+     "乾燥してパサつく・軽くまとめたい",
+     "<b>ヘアミルク</b>",
+     "point"
+    ],
+    [
+     "🍃",
+     "髪が細く、ぺたんとしやすい",
+     "<b>ヘアミルク</b>（軽い）",
+     "think"
+    ]
+   ]
+  },
+  "verdict": "<b>つやと広がり対策ならヘアオイル、軽いしっとり感ならヘアミルク。</b>乾燥が強い人は、ミルクで水分を与えてからオイルでふたをする方法もあるよ。",
+  "verdict_pose": "recommend"
+ }
+}

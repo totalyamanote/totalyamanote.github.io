@@ -89,6 +89,11 @@ def main():
         print("キャラの図:", mascot_blocks.apply_all())
     except Exception as e:
         print("キャラの図の更新に失敗", str(e)[:80])
+    try:   # 商品ごとの『3行まとめ』と、デジタル・家電の『しくみ』の図（2026-12-16。bot/data/mascot_blurb.json。何度回しても同じ）
+        import mascot_blurb
+        print("3行まとめ・しくみ:", mascot_blurb.apply_all())
+    except Exception as e:
+        print("3行まとめ・しくみの更新に失敗", str(e)[:80])
     items = collect(Rakuten(cfg), cfg)
     if len(items) < 6:
         print("商品が少ないので、入れ替えません", len(items)); return
