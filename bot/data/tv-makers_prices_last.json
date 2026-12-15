@@ -1,14 +1,14 @@
 {
- "at": "2026/12/15 07:30",
+ "at": "2026/12/15 11:07",
  "items": {
   "sony": {
    "r": {
-    "state": "none",
-    "price": null
+    "state": "ok",
+    "price": 275800
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 275800
    }
   },
   "panasonic": {
@@ -17,8 +17,8 @@
     "price": 419614
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 424660
    }
   },
   "z870n": {
@@ -27,8 +27,8 @@
     "price": 149800
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 150000
    }
   },
   "fn2": {
@@ -37,8 +37,8 @@
     "price": 127800
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 127800
    }
   },
   "hisense": {
@@ -47,8 +47,8 @@
     "price": 221800
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 216800
    }
   }
  }

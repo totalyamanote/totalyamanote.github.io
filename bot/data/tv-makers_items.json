@@ -2,15 +2,15 @@
  {
   "key": "sony",
   "rakuten": {
-   "code": "a-price:11415505",
-   "shop": "XPRICE 楽天市場店"
+   "code": "pc-bomber-shop:10140625",
+   "shop": "PCボンバー 楽天市場店"
   },
   "yahoo": {
-   "code": "aprice_4548736177338",
-   "shop": "XPRICE Yahoo!店",
+   "code": "pcbomber_254570011377600",
+   "shop": "PCボンバー Yahoo!店",
    "queries": [
     "K-55XR70M2",
-    "SONY K-55XR70M2"
+    "PCボンバー K-55XR70M2"
    ]
   },
   "note": "配送・設置の費用と条件、保証は、お店のページで確認してください。"
