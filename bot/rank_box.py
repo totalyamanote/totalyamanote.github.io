@@ -163,7 +163,9 @@ def box(items, word, now, slug=""):
 
 def top3(items, word, now):
     """ページの一番上に置く、今日の1〜3位（検索した人への答えを先に出す）。"""
-    li = "".join(f"<li><b>{it['rank']}位</b>　{esc(clean(it['name']))}<br>¥{it['price']:,}・★{it['review_avg']}（{it['review_count']:,}件）</li>" for it in items[:3])
+    # 見られても押されない（ドラム式は表示10・ボタン0）ので、一番上の3つにそのまま買えるボタンを付ける（2026-12-16 坂田さん「クリックした人を買わせる」）
+    li = "".join(f"<li style='margin:0 0 8px'><b>{it['rank']}位</b>　{esc(clean(it['name']))}<br>¥{it['price']:,}・★{it['review_avg']}（{it['review_count']:,}件）"
+                 f"<br><a href='{esc(it['url'])}' rel='sponsored nofollow noopener' target=_blank style='display:inline-block;margin-top:4px;padding:7px 14px;border-radius:999px;background:#bf0000;color:#fff!important;font-weight:700;text-decoration:none;font-size:13px'>楽天で見る ›</a></li>" for it in items[:3])
     return (f"<!--ranktop--><div style='border:1px solid var(--line,#e6dfd5);border-radius:12px;background:var(--card,#fff);padding:10px 14px;margin:10px 0;font-size:14px;line-height:1.7;overflow-wrap:anywhere'>"
             f"<p style='margin:0;font-weight:900;font-size:16px'>今日の楽天 {word}ランキングの上のほう3つ（{now.month}/{now.day}）</p>"
             f"<ul style='list-style:none;padding:0;margin:6px 0'>{li}</ul><a href='#rank'>続きを見る ↓</a></div><!--/ranktop-->")
