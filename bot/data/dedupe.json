@@ -1,0 +1,234 @@
+{
+ "butter-vs-margarine": [
+  {
+   "old": "<p>見た目は似ていますが、<b>もとになる材料</b>が違います。バターは牛乳から、マーガリンは主に植物の油から作ります。</p>",
+   "new": "",
+   "why": "冒頭の一文は、すぐ下の吹き出し（この違いだけ覚えればOK）と同じ内容"
+  },
+  {
+   "old": "<div class='rw rh'><b></b><span>バター</span><span>マーガリン</span></div><div class=rw><b>原料</b><span>牛乳</span><span>植物の油など</span></div><div class=rw><b>風味</b><span>コク</span><span>あっさり</span></div><div class=rw><b>塗りやすさ</b><span>かため</span><span>やわらかい</span></div>",
+   "new": "",
+   "why": "比較カードの下の小さな表は、上のカードと下の表（またはカード）に同じ内容がある"
+  },
+  {
+   "old": "<li><b>「マーガリンは低カロリー」</b>ではありません。脂質の量はバターと同じくらいです。</li>",
+   "new": "",
+   "why": "『よくある質問』に同じ答えがある"
+  }
+ ],
+ "circulator-vs-fan": [
+  {
+   "old": "<p>どちらも「羽根が回って風を出す」家電です。でも、<b>目的が違います</b>。<b>扇風機</b>は人に風を当てて涼しくなるもの。<b>サーキュレーター</b>は、部屋の空気をぐるぐる動かすものです。</p>",
+   "new": "",
+   "why": "冒頭の一文は、すぐ下の吹き出し（この違いだけ覚えればOK）と同じ内容"
+  },
+  {
+   "old": "<div class='rw rh'><b></b><span>サーキュレーター</span><span>扇風機</span></div><div class=rw><b>風の向き</b><span>まっすぐ・強い</span><span>ふわっと・広い</span></div><div class=rw><b>羽根の大きさ</b><span>約18cm</span><span>約30cm</span></div><div class=rw><b>おもな使い道</b><span>空気の入れ替え・乾燥</span><span>涼む</span></div>",
+   "new": "",
+   "why": "比較カードの下の小さな表は、上のカードと下の表（またはカード）に同じ内容がある"
+  },
+  {
+   "old": "<li>床などに置いて使う</li>",
+   "new": "<li>床などに置いて使う</li><li>羽根の大きさは約18cm</li>",
+   "why": "小さな表にだけあった事実をカードへ移す"
+  },
+  {
+   "old": "<li>自分の近くに置いて使う</li>",
+   "new": "<li>自分の近くに置いて使う</li><li>羽根の大きさは約30cm</li>",
+   "why": "小さな表にだけあった事実をカードへ移す"
+  }
+ ],
+ "cream-vs-whip": [
+  {
+   "old": "<p>お店のクリーム売り場には、よく似たパックが並びます。違いは<b>脂肪の中身</b>です。パックの<b>「種類別」の表示</b>を見れば分かります。</p>",
+   "new": "",
+   "why": "冒頭の一文は、すぐ下の吹き出し（この違いだけ覚えればOK）と同じ内容"
+  },
+  {
+   "old": "<div class='rw rh'><b></b><span>生クリーム</span><span>ホイップ</span></div><div class=rw><b>脂肪</b><span>牛乳の脂肪</span><span>植物性・混合など</span></div><div class=rw><b>味</b><span>コクがある</span><span>さっぱり</span></div><div class=rw><b>扱いやすさ</b><span>ていねいに</span><span>かんたん</span></div>",
+   "new": "",
+   "why": "比較カードの下の小さな表は、上のカードと下の表（またはカード）に同じ内容がある"
+  },
+  {
+   "old": "<li>液体のまま冷凍はしない。しっかり泡立てたものは冷凍できる</li>",
+   "new": "<li>液体のまま冷凍はしない</li>",
+   "why": "泡立てたものの冷凍は『よくある質問』に同じ答えがある"
+  }
+ ],
+ "hair-oil-vs-hair-milk": [
+  {
+   "old": "<p>洗い流さないトリートメントの定番、<b>ヘアオイル</b>と<b>ヘアミルク</b>。いちばんの違いは<b>油分と水分のバランス</b>です。</p>",
+   "new": "",
+   "why": "冒頭の一文は、すぐ下の吹き出し（この違いだけ覚えればOK）と同じ内容"
+  },
+  {
+   "old": "<div class='rw rh'><b></b><span>ヘアオイル</span><span>ヘアミルク</span></div><div class=rw><b>主成分</b><span>油分</span><span>水分＋油分</span></div><div class=rw><b>仕上がり</b><span>つや・サラサラ</span><span>しっとり・ふんわり</span></div><div class=rw><b>使うタイミング</b><span>乾かす前・乾かしたあとの仕上げ</span><span>タオルドライ後（乾かす前）</span></div><div class=rw><b>つけすぎたとき</b><span>べたつく</span><span>重く感じることがある</span></div>",
+   "new": "",
+   "why": "比較カードの下の小さな表は、上のカードと下の表（またはカード）に同じ内容がある"
+  },
+  {
+   "old": "<li>髪の表面をおおってつやを出す</li>",
+   "new": "<li>髪の表面をおおって、つや・サラサラに仕上げる</li>",
+   "why": "小さな表にだけあった『サラサラ』をカードへ移す"
+  },
+  {
+   "old": "<li>うるおいを与え、やわらかくまとめる</li>",
+   "new": "<li>うるおいを与え、しっとり・やわらかくまとめる</li>",
+   "why": "小さな表にだけあった『しっとり』をカードへ移す"
+  },
+  {
+   "old": "<li>つやは出にくく、コーティング力は弱め</li>",
+   "new": "<li>つやは出にくく、コーティング力は弱め</li><li>つけすぎると重く感じることがある</li>",
+   "why": "小さな表にだけあった事実をカードへ移す"
+  }
+ ],
+ "iphone-pro-vs-pro-max": [
+  {
+   "old": "<p><b>iPhone 18 Pro</b>と<b>iPhone 18 Pro Max</b>の違いは、おもに<b>大きさ</b>です。画面が大きいぶん、<b>重く</b>なり、<b>電池は長持ち</b>します。</p>",
+   "new": "",
+   "why": "冒頭の一文は、すぐ下の吹き出し（この違いだけ覚えればOK）と同じ内容"
+  },
+  {
+   "old": "<div class='rw rh'><b></b><span>iPhone 18 Pro</span><span>iPhone 18 Pro Max</span></div><div class=rw><b>画面</b><span>6.3インチ</span><span>6.9インチ</span></div><div class=rw><b>重さ</b><span>211g</span><span>249g</span></div><div class=rw><b>ビデオ再生</b><span>最大36時間</span><span>最大45時間</span></div>",
+   "new": "",
+   "why": "比較カードの下の小さな表は、上のカードと下の表（またはカード）に同じ内容がある"
+  }
+ ],
+ "pasta-vs-spaghetti": [
+  {
+   "old": "<p>「パスタ」と「スパゲッティ」は、同じものではありません。<b>パスタは全体の呼び名</b>で、<b>スパゲッティはその中の1つ</b>です。</p>",
+   "new": "",
+   "why": "冒頭の一文は、すぐ下の吹き出し（この違いだけ覚えればOK）と同じ内容"
+  },
+  {
+   "old": "<div class='rw rh'><b></b><span>パスタ</span><span>スパゲッティ</span></div><div class=rw><b>意味</b><span>麺の総称</span><span>その中の1種類</span></div><div class=rw><b>形</b><span>いろいろ</span><span>細長い棒状</span></div><div class=rw><b>例</b><span>スパゲッティ・マカロニ・ペンネ</span><span>ミートソース・ナポリタン</span></div>",
+   "new": "",
+   "why": "比較カードの下の小さな表は、上のカードと下の表（またはカード）に同じ内容がある"
+  }
+ ],
+ "tarako-vs-mentaiko": [
+  {
+   "old": "<p>赤いつぶつぶの2つは、<b>もとは同じ</b>です。違いは<b>唐辛子で味付けするかどうか</b>です。</p>",
+   "new": "",
+   "why": "冒頭の一文は、すぐ下の吹き出し（この違いだけ覚えればOK）と同じ内容"
+  },
+  {
+   "old": "<div class='rw rh'><b></b><span>たらこ</span><span>明太子</span></div><div class=rw><b>味付け</b><span>塩</span><span>唐辛子の調味液</span></div><div class=rw><b>辛さ</b><span>なし</span><span>あり</span></div><div class=rw><b>定番</b><span>焼きたらこ</span><span>ごはん・パスタ</span></div>",
+   "new": "",
+   "why": "比較カードの下の小さな表は、上のカードと下の表（またはカード）に同じ内容がある"
+  }
+ ],
+ "treatment-vs-conditioner": [
+  {
+   "old": "<p>シャンプーのあとに使う<b>トリートメント</b>と<b>コンディショナー</b>。見た目は似ていますが、一般には<b>狙う場所と成分の量</b>が違うと説明されます。</p>",
+   "new": "",
+   "why": "冒頭の一文は、すぐ下の吹き出し（この違いだけ覚えればOK）と同じ内容"
+  },
+  {
+   "old": "<div class='rw rh'><b></b><span>トリートメント</span><span>コンディショナー（リンス）</span></div><div class=rw><b>作用する場所</b><span>表面＋内部</span><span>主に表面</span></div><div class=rw><b>配合量</b><span>多めの商品が多い</span><span>やや軽め</span></div><div class=rw><b>向く髪</b><span>傷み・パサつき</span><span>ふつう〜軽い乾燥</span></div><div class=rw><b>統一の定義</b><span>メーカーごとに違う</span><span>メーカーごとに違う</span></div>",
+   "new": "",
+   "why": "比較カードの下の小さな表は、上のカードと下の表（またはカード）に同じ内容がある"
+  },
+  {
+   "old": "<li>日々のなめらかさ・ツヤ向き</li>",
+   "new": "<li>日々のなめらかさ・ツヤ向き（ふつう〜軽い乾燥の髪）</li><li>成分の配合量はトリートメントよりやや軽め</li>",
+   "why": "小さな表にだけあった事実をカードへ移す"
+  },
+  {
+   "old": "<li><b>毎日使ってはいけないわけではありません。</b>美的.comの専門家は、毎日使っても特に問題はなく、髪の状態と相談しながら使うのがよいとしています。</li>",
+   "new": "",
+   "why": "『よくある質問』に同じ答えがある"
+  }
+ ],
+ "whey-vs-soy-protein": [
+  {
+   "old": "<p>プロテインの定番は<b>ホエイ</b>と<b>ソイ</b>です。いちばんの違いは<b>原料</b>で、ホエイは<b>牛乳</b>、ソイは<b>大豆</b>から作ります。</p>",
+   "new": "",
+   "why": "冒頭の一文は、すぐ下の吹き出し（この違いだけ覚えればOK）と同じ内容"
+  },
+  {
+   "old": "<div class='rw rh'><b></b><span>ホエイプロテイン</span><span>ソイプロテイン</span></div><div class=rw><b>原料</b><span>牛乳</span><span>大豆</span></div><div class=rw><b>ロイシン（たんぱく質100g）</b><span>約10g</span><span>約7g</span></div><div class=rw><b>1食（28g）のたんぱく質</b><span>19.5g</span><span>20.0g</span></div>",
+   "new": "",
+   "why": "比較カードの下の小さな表は、上のカードと下の表（またはカード）に同じ内容がある"
+  }
+ ],
+ "ssd-vs-hdd": [
+  {
+   "old": "<p>パソコンやゲーム機の<b>データを入れる場所</b>には、<b>SSD</b>と<b>HDD</b>があります。<b>速さと静かさ</b>ならSSD、<b>たくさん安く入れたい</b>ならHDD。<b>何に使うか</b>で選ぶと、失敗しません。</p>",
+   "new": "",
+   "why": "冒頭の一文は、すぐ下の吹き出し（この違いだけ覚えればOK）と同じ内容"
+  },
+  {
+   "old": "<div class='rw rh'><b></b><span>SSD</span><span>HDD</span></div><div class=rw><b>速さ</b><span>とても速い</span><span>SSDより遅い</span></div><div class=rw><b>音</b><span>しない</span><span>回る音・振動がある</span></div><div class=rw><b>衝撃</b><span>強め</span><span>弱い</span></div><div class=rw><b>大容量の値段</b><span>高め</span><span>安い</span></div>",
+   "new": "",
+   "why": "比較カードの下の小さな表は、上のカードと下の表（またはカード）に同じ内容がある"
+  }
+ ],
+ "ai-agent-compare-2026": [
+  {
+   "op": "edgebox_dup",
+   "why": "各サービスの『他にない強み』の箱が、比較表の下の一覧と完全に同じ"
+  }
+ ],
+ "dslr-compare-2026": [
+  {
+   "op": "edgebox_dup",
+   "why": "各サービスの『他にない強み』の箱が、比較表の下の一覧と完全に同じ"
+  }
+ ],
+ "furusato-sites-2026": [
+  {
+   "op": "edgebox_dup",
+   "why": "各サービスの『他にない強み』の箱が、比較表の下の一覧と完全に同じ"
+  },
+  {
+   "old": "<li><b>12月31日23時59分までに、支払いまで終える</b>と今年の分です。<small class=c>銀行振込などは入金・受領の日が基準（ふるさとチョイス公式）</small></li>",
+   "new": "",
+   "why": "『年末までの流れ』の図に同じ文がある"
+  },
+  {
+   "old": "<li>年末の受付を早く締める自治体や、使えなくなる決済もあります。<small class=c>ふるさとチョイスの案内</small></li>",
+   "new": "",
+   "why": "『年末までの流れ』の図に同じ文がある"
+  },
+  {
+   "old": "<li><b>12月の最終週は、決済まで終わるかを申込画面で確認</b>してから寄付しましょう。</li>",
+   "new": "",
+   "why": "『年末までの流れ』の図に同じ文がある"
+  },
+  {
+   "old": "<li><b>ワンストップ特例</b>：確定申告が不要な給与所得者で、寄付先が5団体以内なら使えます（総務省）。<b>申請は2027年1月10日必着</b>です。<small class=c>オンライン申請も1/10までに完了（さとふる公式）</small></li>",
+   "new": "",
+   "why": "『年末までの流れ』の図に同じ文がある"
+  },
+  {
+   "old": "<li><b>確定申告</b>をする場合の期限は、2027年3月15日です。<small class=c>ふるさとチョイス公式</small></li>",
+   "new": "",
+   "why": "『年末までの流れ』の図に同じ文がある"
+  }
+ ],
+ "mirrorless-makers-compare-2026": [
+  {
+   "op": "edgebox_dup",
+   "why": "各サービスの『他にない強み』の箱が、比較表の下の一覧と完全に同じ"
+  }
+ ],
+ "mobile-ymobile-linemo-uq": [
+  {
+   "op": "edgebox_dup",
+   "why": "各サービスの『他にない強み』の箱が、比較表の下の一覧と完全に同じ"
+  }
+ ],
+ "smartphone-makers-compare-2026": [
+  {
+   "op": "edgebox_dup",
+   "why": "各サービスの『他にない強み』の箱が、比較表の下の一覧と完全に同じ"
+  }
+ ],
+ "travel-sites-compare-2026": [
+  {
+   "op": "edgebox_dup",
+   "why": "各サービスの『他にない強み』の箱が、比較表の下の一覧と完全に同じ"
+  }
+ ]
+}

@@ -94,6 +94,11 @@ def main():
         print("3行まとめ・しくみ:", mascot_blurb.apply_all())
     except Exception as e:
         print("3行まとめ・しくみの更新に失敗", str(e)[:80])
+    try:   # 重複した文の削除（2026-12-16。bot/data/dedupe.json。何度回しても同じ）
+        import dedupe
+        print("重複削除:", dedupe.apply_all())
+    except Exception as e:
+        print("重複削除の段に失敗", str(e)[:80])
     items = collect(Rakuten(cfg), cfg)
     if len(items) < 6:
         print("商品が少ないので、入れ替えません", len(items)); return

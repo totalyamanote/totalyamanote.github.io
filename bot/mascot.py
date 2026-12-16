@@ -322,6 +322,11 @@ def apply(slug, site=None):
         if m:
             t = t[:m.start()] + b["fig"] + t[m.start():]; n += 1
     path.write_text(t, encoding="utf-8")
+    try:   # 重複した文の削除（2026-12-16。bot/data/dedupe.json。作り直しのあとも毎回かける）
+        import dedupe
+        dedupe.apply(slug, site)
+    except Exception as e:
+        print("重複削除の段に失敗", str(e)[:80])
     return n
 
 

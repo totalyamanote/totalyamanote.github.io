@@ -183,7 +183,33 @@ def _apply_cards(t, cards):
         blk = f"{o_m}{_card_block(spec, ul, title, money, who_p, stars)}{c_m}"
         t = t[:start] + blk + t[stop:]
         n += 1
-    return t, n
+    return _drop_who_after(t, cards), n
+
+
+WHO_AFTER = re.compile(r"<p style='font-size:14px'>🙋 <b>向いている人：</b>.*?</p>", re.S)
+
+
+def _drop_who_after(t, cards):
+    """商品の最後にある『🙋 向いている人：…』の一文は、3行まとめの『向く人』『メモ』と同じ内容なので削除する（重複）。
+    3行まとめにない言葉を含むもの（spec に keep_who）は、削除せず『くわしい特徴』の折りたたみの中へ移す（事実は残す）"""
+    for key, spec in cards.items():
+        cm = f"<!--/mbl:{key}-->"
+        i = t.find(cm)
+        if i < 0:
+            continue
+        i += len(cm)
+        nxt = [x for x in (t.find("<!--mbl:", i), t.find("<h3", i)) if x >= 0]
+        m = WHO_AFTER.search(t, i, min(nxt) if nxt else len(t))
+        if not m:
+            continue
+        who = m.group(0)
+        t = t[:m.start()] + t[m.end():]
+        if spec.get("keep_who"):
+            s0 = t.find(f"<!--mbl:{key}-->")
+            k = t.rfind("</details>", s0, t.find(cm))
+            if k >= 0:
+                t = t[:k] + who + t[k:]
+    return t
 
 
 # ---------- ② しくみの図解 ----------
@@ -294,6 +320,11 @@ def apply(slug, site=None):
         t = re.sub(r"</head>", CSS + "</head>", t, count=1) if "</head>" in t else CSS + t
     if t != t0:
         path.write_text(t, encoding="utf-8")
+    try:   # 重複した文の削除（2026-12-16。bot/data/dedupe.json）
+        import dedupe
+        dedupe.apply(slug, site)
+    except Exception as e:
+        print("重複削除の段に失敗", str(e)[:80])
     return n
 
 

@@ -21,6 +21,11 @@ def main():
         print("mascot", {s: mascot.apply(s) for s in specs if not s.startswith("_")})
     except Exception as e:
         print("mascot 失敗", str(e)[:100])
+    try:   # 重複した文の削除（最後にかける。bot/data/dedupe.json。何度回しても同じ）
+        import dedupe
+        print("dedupe", dedupe.apply_all())
+    except Exception as e:
+        print("dedupe 失敗", str(e)[:100])
 
 
 if __name__ == "__main__":

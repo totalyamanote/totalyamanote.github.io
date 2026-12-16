@@ -37,6 +37,7 @@ CSS = (
     ".ymb-one{font-size:15px;line-height:1.7;min-width:0;overflow-wrap:anywhere}"
     ".ymb-q{background:#FFD4BA;color:#3A2A22;font-weight:800;font-size:15px;line-height:1.55;padding:8px 12px;border-radius:10px 10px 0 0}"
     ".ymb-rt li{border:2px solid var(--fg,#3A2A22);border-radius:12px;overflow:hidden;background:var(--card,#fff)}"
+    ".ymb-f{margin:0;padding:8px 12px 0;font-size:15px;line-height:1.7;overflow-wrap:anywhere}"
     ".ymb-go{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:9px 12px;font-size:15px}"
     ".ymb-go:before{content:'▼';font-size:13px;color:#E86840;flex:none}"
     ".ymb-go .ymb-chip{width:auto;min-width:0;padding:4px 10px;text-decoration:none;display:inline-block}"
@@ -91,12 +92,15 @@ def cards(items, title, intro, pose="point"):
 def route(items, title, intro, pose="point"):
     """items: [(こんな人, [(名前, 色, アンカー or None), ...])]"""
     lis = ""
-    for q, chips in items:
+    for it in items:
+        q, chips = it[0], it[1]
+        fact = it[2] if len(it) > 2 else ""
         cs = ""
         for name, col, anc in chips:
             c = f"<span class='ymb-chip' style='background:{esc(col)}'>{esc(name)}</span>"
             cs += f"<a href='#{anc}' style='text-decoration:none'>{c}</a>" if anc else c
-        lis += f"<li><div class='ymb-q'>{esc(q)}</div><div class='ymb-go'>{cs}</div></li>"
+        ft = f"<p class='ymb-f'>{fact}</p>" if fact else ""   # 元の目的別の段にあった説明の一文（事実はここに移した）
+        lis += f"<li><div class='ymb-q'>{esc(q)}</div>{ft}<div class='ymb-go'>{cs}</div></li>"
     return (f"<!--mb:route--><figure class='ym ymb ymb-rt' aria-label='{esc(title)}'><figcaption class='ym-tag'>{esc(title)}</figcaption>"
             f"{_head(intro, pose)}<ul class='ymb-ul'>{lis}</ul></figure><!--/mb:route-->")
 
@@ -158,8 +162,10 @@ def extract_route(t, h2_text="目的別の選び方"):
             col = re.search(r"border-left-color:([^;'\"]+)", m.group(0))
             for a in re.finditer(r"<a class='gobtn[^>]*background:([^;']+)[^>]*>(.*?)</a>", m.group(2), re.S):
                 chips.append((re.sub(r"を見る\s*›?$", "", _txt(a.group(2))).strip(), a.group(1), None))
+        fm = re.search(r"<p>(.*?)</p>", m.group(2), re.S)
+        fact = fm.group(1).strip() if fm else ""
         if q and chips:
-            out.append((q, chips))
+            out.append((q, chips, fact))
     return out
 
 
@@ -179,8 +185,43 @@ def _fold_after_h2(t, h2_text, summary):
     return t[:pos] + f"<details class='ymd'><summary>{esc(summary)}</summary>{bm.group(0)}</details>" + t[bm.end():]
 
 
+def _drop_box_after_h2(t, h2_text):
+    """図の直後の <div class=box>…</div>（元の説明）を削除する。くわしく（<details class=ymd>）にたたんである場合もまとめて削除"""
+    sp = _h2_span(t, h2_text)
+    if not sp:
+        return t
+    pos = sp[0]
+    m = re.compile(r"(?:<!--mb:\w+-->.*?<!--/mb:\w+-->\s*)*", re.S).match(t, pos)
+    pos = m.end() if m else pos
+    bm = re.compile(r"<div class=box>((?:(?!<div).)*?)</div>", re.S).match(t, pos)
+    if not bm:
+        return t
+    return t[:pos] + t[bm.end():]
+
+
 def _unfold(t):
     return re.sub(r"<details class='ymd'><summary>[^<]*</summary>(<div class=box>.*?</div>)</details>", r"\1", t, flags=re.S)
+
+
+PK_RE = re.compile(r"(<div id=pk\d+ id=pk\d+[^>]*>)(<span>.*?</span>)(.*?)(</div>)(?=<div id=pk|</div>|\s*$)", re.S)
+
+
+def _trim_pk(t, h2_text):
+    """元の目的別の段から、図（route）に移した部分を削除する：説明の一文（図へ移した）・同じ行き先のボタン（図に同じものがある）。
+    楽天のボタンなど、図にないものが残る行は、見出し（こんな人は）とそのボタンだけ残す。何も残らない行は消す"""
+    sp = _h2_span(t, h2_text)
+    if not sp:
+        return t
+    b = t[sp[0]:sp[1]]
+
+    def fix(m):
+        rest = re.sub(r"<p>.*?</p>", "", m.group(3), count=1, flags=re.S)
+        rest = re.sub(r"<a class='gobtn svcb'[^>]*href='#[^']*'[^>]*>.*?</a>\s*", "", rest, flags=re.S)
+        return "" if not rest.strip() else m.group(1) + m.group(2) + rest + m.group(4)
+
+    b2 = PK_RE.sub(fix, b)
+    b2 = re.sub(r"<div class=pk>\s*</div>", "", b2)
+    return t[:sp[0]] + b2 + t[sp[1]:]
 
 
 def build(slug, spec, t):
@@ -210,7 +251,7 @@ def apply(slug, site=None):
     if slug not in specs or not path.exists():
         return 0
     t = path.read_text(encoding="utf-8")
-    saved = {m.group(1): m.group(0) for m in re.finditer(r"<!--mb:(cards)-->.*?<!--/mb:\1-->", t, re.S)}
+    saved = {m.group(1): m.group(0) for m in re.finditer(r"<!--mb:(cards|route)-->.*?<!--/mb:\1-->", t, re.S)}
     t = re.sub(r"<!--mb:(\w+)-->.*?<!--/mb:\1-->", "", t, flags=re.S)
     t = re.sub(r"<!--mb:(\w+)-->.*?<!--/mb:\1-->", "", t, flags=re.S)
     t = _unfold(t)
@@ -218,6 +259,7 @@ def apply(slug, site=None):
     first = True
     for spec in specs[slug]:
         blk = build(slug, spec, t)
+        fresh_route = True
         if blk and spec["kind"] == "cards":
             # 各社の「ひとことで：」は一覧（cards）と同じ文なので、本文側を削除する（重複。文は一覧に残る）
             sp0 = _h2_span(t, spec["h2"])
@@ -226,6 +268,9 @@ def apply(slug, site=None):
                 t = t[:sp0[0]] + body + t[sp0[1]:]
         elif blk is None and spec["kind"] == "cards" and "cards" in saved:
             blk = saved["cards"]   # 前回、本文側の文を削除済み：前回の一覧をそのまま使う
+        elif blk is None and spec["kind"] == "route" and "route" in saved:
+            blk = saved["route"]   # 前回、元の目的別の段（説明・ボタン）は図に移して削除済み：前回の図をそのまま使う
+            fresh_route = False
         sp = _h2_span(t, spec["h2"]) if blk else None
         if not blk or not sp:
             continue
@@ -235,9 +280,18 @@ def apply(slug, site=None):
             first = False
         t = t[:sp[0]] + blk + t[sp[0]:]
         n += 1
-        if spec.get("fold"):
+        if spec["kind"] == "route" and fresh_route:
+            t = _trim_pk(t, spec["h2"])
+        if spec.get("drop_box"):
+            t = _drop_box_after_h2(t, spec["h2"])   # 元の説明は図に全部移したので削除（重複）
+        elif spec.get("fold"):
             t = _fold_after_h2(t, spec["h2"], spec["fold"])
     path.write_text(t, encoding="utf-8")
+    try:   # 重複した文の削除（2026-12-16。bot/data/dedupe.json）
+        import dedupe
+        dedupe.apply(slug, site)
+    except Exception as e:
+        print("重複削除の段に失敗", str(e)[:80])
     return n
 
 
