@@ -210,6 +210,7 @@ def apply(slug, site=None):
     if slug not in specs or not path.exists():
         return 0
     t = path.read_text(encoding="utf-8")
+    saved = {m.group(1): m.group(0) for m in re.finditer(r"<!--mb:(cards)-->.*?<!--/mb:\1-->", t, re.S)}
     t = re.sub(r"<!--mb:(\w+)-->.*?<!--/mb:\1-->", "", t, flags=re.S)
     t = re.sub(r"<!--mb:(\w+)-->.*?<!--/mb:\1-->", "", t, flags=re.S)
     t = _unfold(t)
@@ -217,6 +218,14 @@ def apply(slug, site=None):
     first = True
     for spec in specs[slug]:
         blk = build(slug, spec, t)
+        if blk and spec["kind"] == "cards":
+            # 各社の「ひとことで：」は一覧（cards）と同じ文なので、本文側を削除する（重複。文は一覧に残る）
+            sp0 = _h2_span(t, spec["h2"])
+            if sp0:
+                body = re.sub(r"<p class=one>(?:ひとことで：)?.*?</p>", "", t[sp0[0]:sp0[1]], flags=re.S)
+                t = t[:sp0[0]] + body + t[sp0[1]:]
+        elif blk is None and spec["kind"] == "cards" and "cards" in saved:
+            blk = saved["cards"]   # 前回、本文側の文を削除済み：前回の一覧をそのまま使う
         sp = _h2_span(t, spec["h2"]) if blk else None
         if not blk or not sp:
             continue

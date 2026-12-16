@@ -112,7 +112,19 @@ def _star_chips(seg_after_bp):
     return f"<span>★{m.group(1)}</span><span class=g>{m.group(2)}件</span>"
 
 
+def _norm(x):
+    return re.sub(r"\s+", "", _txt(x))
+
+
+def _drop_dup_li(ul, spec):
+    """3行まとめ（a/b/c）にそのまま同じ文がある一覧の行は、くわしくの中から削除する（重複。事実は3行まとめ側に残る）"""
+    lines = [_norm(spec.get(k, "")) for k in "abc"]
+    keep = [li for li in re.findall(r"<li>.*?</li>", ul, re.S) if not any(_norm(li) and _norm(li) in ln for ln in lines)]
+    return "<ul>" + "".join(keep) + "</ul>" if keep else ""
+
+
 def _card_block(spec, ul, title, money_ps, who_p, stars):
+    ul = _drop_dup_li(ul, spec)
     rows = [("特徴", spec["a"]), ("向く人", spec["b"])]
     if spec.get("c"):
         rows.append(("メモ", spec["c"]))
