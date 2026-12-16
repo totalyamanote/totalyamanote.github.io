@@ -2,25 +2,25 @@
  "kotatsu": [
   {
    "model": "PKC-70S",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "stores": []
   },
   {
    "model": "EKA-680AW",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "stores": []
   }
  ],
  "tv-makers": [
   {
    "model": "K-55XR70M2",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "stores": [
     {
      "store": "ビックカメラ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4548736177338%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15489211%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 346500,
+     "price": 385000,
      "title": "【エントリーで最大2万ポイント当たる｜12/25まで】 SONY｜ソニー 液晶テレビ True RGB BRAVIA(ブラビア) K-55XR70M2 [55V",
      "rate": 2.0,
      "from": false,
@@ -69,7 +69,7 @@
      "store": "ソフマップ",
      "mall": "Yahoo!",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4548736177338.html",
-     "price": 346500,
+     "price": 385000,
      "title": "液晶テレビ True RGB BRAVIA(ブラビア)  K-55XR70M2 ［55V型 /4K対応 /120Hz /RGB MiniLED液晶 /2番組同時",
      "rate": 1,
      "postage": ""
@@ -78,7 +78,7 @@
   },
   {
    "model": "TV-55Z95C",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -124,12 +124,12 @@
   },
   {
    "model": "55Z870N",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "stores": []
   },
   {
    "model": "4T-C55FN2",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -155,7 +155,7 @@
   },
   {
    "model": "55U9S",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -212,7 +212,7 @@
  "drum-washer": [
   {
    "model": "NA-LX127FL",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -268,12 +268,12 @@
   },
   {
    "model": "BD-SG110KL",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "stores": []
   },
   {
    "model": "TW-127XP5L",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "stores": [
     {
      "store": "ソフマップ",
@@ -288,7 +288,7 @@
   },
   {
    "model": "AQW-DMS10A",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "stores": [
     {
      "store": "ヤマダ",
@@ -304,7 +304,7 @@
      "store": "エディオン",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r9svo.dmbdndbd.g00r9svo.dmbdo596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4582678514196%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10888350%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 139800,
+     "price": 137800,
      "title": "AQUA 【左開き】10．0kgドラム式洗濯乾燥機 ホワイト AQW-DMS10A-L(W) [AQWDMS10ALW]【RNH】",
      "rate": 2.0,
      "from": false,
@@ -323,7 +323,7 @@
   },
   {
    "model": "FLK842",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "stores": [
     {
      "store": "ケーズデンキ",
@@ -341,7 +341,7 @@
  "humidifier": [
   {
    "model": "FE-KX07D",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -406,14 +406,14 @@
   },
   {
    "model": "KKS1-B25E",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "stores": []
   }
  ],
  "electric-shaver": [
   {
    "model": "ES-RT2N-K",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -488,7 +488,7 @@
   },
   {
    "model": "300s-B",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "stores": [
     {
      "store": "ヤマダ",
@@ -523,12 +523,12 @@
   },
   {
    "model": "S1133/41",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "stores": []
   },
   {
    "model": "RMH-F470B",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "stores": [
     {
      "store": "ジョーシン",
@@ -564,7 +564,7 @@
      "store": "ソフマップ",
      "mall": "Yahoo!",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4526044015085.html",
-     "price": 11144,
+     "price": 12270,
      "title": "HITACHI(日立) メンズシェーバー S-blade(エスブレード) S-blade(エスブレード) レッド RMH-F470B-R ［4枚刃 /AC100",
      "rate": 1,
      "postage": ""
@@ -573,7 +573,7 @@
   },
   {
    "model": "IZF-V553W",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -650,7 +650,7 @@
  "hair-dryer": [
   {
    "model": "EH-NA0K",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -715,7 +715,7 @@
   },
   {
    "model": "IB-RP7",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "stores": []
   }
  ]

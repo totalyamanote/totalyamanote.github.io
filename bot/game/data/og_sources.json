@@ -162,7 +162,7 @@
   "src": []
  },
  "compare/index.html": {
-  "sig": "ee97ae79f39c6441e823e569d72ccadb",
+  "sig": "f56bf4c25e0769cd0ffdcfad8e579053",
   "src": []
  },
  "fashion/cardigan.html": {
@@ -438,7 +438,7 @@
   "src": []
  },
  "manga/theme/adapted.html": {
-  "sig": "53f622cef8952199134f87c028f68997",
+  "sig": "50920a948aa074d052412d9f2746ab61",
   "src": []
  },
  "manga/theme/always-free.html": {
@@ -446,7 +446,7 @@
   "src": []
  },
  "manga/theme/free-now.html": {
-  "sig": "6904c9044515df10aef23bfd3a0e9aa6",
+  "sig": "de70e0153286ebff8d8a40e454b6a4a2",
   "src": []
  },
  "manga/w/20206948.html": {
@@ -1853,14 +1853,13 @@
   ]
  },
  "articles/shampoo.html": {
-  "sig": "8c7cdc5765762c967799b57596814d74",
+  "sig": "ecc2ea3d1c436ebd20d0a9bf38fd682b",
   "src": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/tsurunishi/cabinet/salesamune/ctr/905b073w1637l.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/kimurasoap/cabinet/juni/pouch-set_a.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-azzuro-/cabinet/product_img7/10005882.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/b-hair/cabinet/00/718167.jpg",
-   "https://thumbnail.image.rakuten.co.jp/@0_mall/emikuru/cabinet/brand/clayge/13157523/imgrc0111979350.jpg",
-   "https://thumbnail.image.rakuten.co.jp/@0_mall/tsurunishi/cabinet/salesamune/coupon/905b073w1637l-20.jpg"
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/emikuru/cabinet/brand/clayge/13157523/imgrc0111979350.jpg"
   ]
  },
  "manga/w/kB00AMB4OC2.html": {
@@ -1885,6 +1884,48 @@
   "sig": "dc9c03ec15be5216ffb12c25cf27073b",
   "src": [
    "https://totalyamanote.jp/img/posters/d-0287908.webp"
+  ]
+ },
+ "articles/hair-oil-vs-hair-milk.html": {
+  "sig": "9e7a8890797408c0dbb743f08a157f91",
+  "src": [
+   "57eccb4f45b5f86691fd9e1c38874819"
+  ]
+ },
+ "articles/iphone-pro-vs-pro-max.html": {
+  "sig": "182ca440b0199954038bbe7ca27dcb9b",
+  "src": [
+   "785e55dfddcfe7729c3a4df29f1d31a7"
+  ]
+ },
+ "articles/pasta-vs-spaghetti.html": {
+  "sig": "ebc1e3fda8717919433304e18e6e703b",
+  "src": [
+   "66683e26e623592a15773d132ca9412d"
+  ]
+ },
+ "articles/treatment-vs-conditioner.html": {
+  "sig": "f1a75ed48869ec157e4e40c275f18bdd",
+  "src": [
+   "4e53133873e0a62e8ff236ec8146d61d"
+  ]
+ },
+ "articles/whey-vs-soy-protein.html": {
+  "sig": "497f9e41c4dbda5f35659837885d70e0",
+  "src": [
+   "dfb444dfd7b997f982a2de462e324913"
+  ]
+ },
+ "manga/w/kB009UP2UPO.html": {
+  "sig": "c2ea80d60dd065cff06a1e11459844dd",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1485/2000006731485.jpg"
+  ]
+ },
+ "manga/w/kB07X25T546.html": {
+  "sig": "6a52b909d7df3d052c1c42c5848d4e55",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4539/2000007724539.jpg"
   ]
  }
 }
