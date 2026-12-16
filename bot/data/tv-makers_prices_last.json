@@ -1,10 +1,10 @@
 {
- "at": "2026/12/16 18:25",
+ "at": "2026/12/17 07:23",
  "items": {
   "sony": {
    "r": {
-    "state": "ok",
-    "price": 275800
+    "state": "none",
+    "price": null
    },
    "y": {
     "state": "error",
@@ -24,7 +24,7 @@
   "z870n": {
    "r": {
     "state": "ok",
-    "price": 149800
+    "price": 149400
    },
    "y": {
     "state": "error",
