@@ -230,33 +230,97 @@ def fig_scale(kind):
 def build_blocks(spec):
     out = {"hook": hook(spec["hook"], spec.get("hook_pose", "idea")), "verdict": verdict(spec["verdict"], spec.get("verdict_pose", "recommend"))}
     f = spec.get("fig") or {}
-    if f.get("kind") == "panels":
-        out["fig"] = panels(f["items"], f.get("title", "こんな人は、こっち"))
-    elif f.get("kind") in FIGS:
+    if f.get("kind") in FIGS:
         out["fig"] = fig_scale(f["kind"])
     return out
 
 
+SIT_RE = re.compile(r"<div class=sit>(?:<div class=r>.*?</div>)+</div>", re.S)
+HOOK_RE = re.compile(r"<!--mascot:hook-->.*?<!--/mascot:hook-->", re.S)
+PAN_RE = re.compile(r"<!--mascot:panels-->.*?<!--/mascot:panels-->", re.S)
+VER_RE = re.compile(r"<!--mascot:verdict-->.*?<!--/mascot:verdict-->", re.S)
+BOX_RE = re.compile(r"<div><p style='border:3px solid #ff0033;[^>]*><b>いちばん短い答え</b><br>.*?</p></div>", re.S)
+WHO_RE = re.compile(r"<h2 id=who[^>]*>.*?</table>", re.S)
+
+
+def _plain(x):
+    return html.unescape(re.sub(r"<[^>]+>", "", x)).strip()
+
+
+def sit_items(block):
+    """元の『こんなときは、どっち？』の行（絵文字・場面・答え）を全部そのまま取り出す（事実を落とさない）"""
+    poses = ["recommend", "point", "think"]
+    items = []
+    for i, r in enumerate(re.findall(r"<div class=r>(.*?)</div>", block, re.S)):
+        e = re.search(r"<span class=e>(.*?)</span>", r, re.S)
+        q = re.search(r"<span class=q>(.*?)</span>", r, re.S)
+        g = re.search(r"<span class='g[^']*'>(.*?)</span>", r, re.S)
+        if not (e and q and g):
+            continue
+        ans = _plain(g.group(1))
+        k = re.match(r"([^（(]+)(.*)", ans)
+        head, tail = (k.group(1), k.group(2)) if k else (ans, "")
+        ans_html = (f"<b>{esc(head)}</b>{esc(tail)}" if len(head) <= 14 else esc(ans))
+        items.append([_plain(e.group(1)), esc(_plain(q.group(1))), ans_html, poses[i % 3]])
+    return items
+
+
+def panels_inplace(items):
+    ks = ""
+    for e, q, a, p in items:
+        ks += (f"<li class='ym-k'><div class='ym-kq'><span class='e'>{e}</span>{q}</div>"
+               f"<div class='ym-ka'>{mascot(p)}<div class='ym-bub'>{a}</div></div></li>")
+    return f"<!--mascot:panels--><figure class='ym ym-panels' aria-label='こんなときは、どっち？'><ol class='ym-pn'>{ks}</ol></figure><!--/mascot:panels-->"
+
+
+def _put(t, marker_re, anchor_re, block, anchor_replace=True):
+    """既に入っている同じ目印の図は消して、元の文（anchor）の場所に置き換える。元の文が無ければ（前回置き換え済み）、前回の図の場所で入れ替える"""
+    m = anchor_re.search(t) if anchor_re else None
+    if m:
+        t = marker_re.sub("", t)
+        m = anchor_re.search(t)
+        return t[:m.start()] + block + t[m.end():], True
+    m = marker_re.search(t)
+    if m:
+        return t[:m.start()] + block + t[m.end():], True
+    return t, False
+
+
 def apply(slug, site=None):
-    """記事に入れる（何度回しても同じ）。指定が無い記事・ファイルが無いときは何もしない。戻り値＝入れた箇所の数"""
+    """記事に入れる（何度回しても同じ）。指定が無い記事・ファイルが無いときは何もしない。戻り値＝入れた箇所の数
+    2026-12-16 重複の削除：元の『いちばん短い答え』の箱は冒頭の吹き出しに、『こんなときは、どっち？』の行は全部コマに、
+    『どんな人に、どちらが向く？』の表は『結局どっち？』（表の中身を全部含む）に置き換える。事実は落とさない。"""
     site = Path(site) if site else SITE
     specs = json.loads(SPECS.read_text(encoding="utf-8")) if SPECS.exists() else {}
     path = site / "articles" / f"{slug}.html"
     if slug not in specs or not path.exists():
         return 0
     t = path.read_text(encoding="utf-8")
-    t = re.sub(r"<!--mascot:(\w+)-->.*?<!--/mascot:\1-->", "", t, flags=re.S)
     b = build_blocks(specs[slug])
     n = 0
-    m = re.search(r"いちばん短い答え</b><br>.*?</p></div>", t, re.S)
-    if m:
-        t = t[:m.end()] + b["hook"] + t[m.end():]; n += 1
-    m = re.search(r"<nav class=toc", t)
-    if m and "fig" in b:
-        t = t[:m.start()] + b["fig"] + t[m.start():]; n += 1
-    m = re.search(r"<h2 id=faq\s*>", t)
-    if m:
-        t = t[:m.start()] + b["verdict"] + t[m.start():]; n += 1
+    t = re.sub(r"<!--mascot:fig-->.*?<!--/mascot:fig-->", "", t, flags=re.S)  # 実物の絵・昔のコマ（毎回入れ直す）
+    t, ok = _put(t, HOOK_RE, BOX_RE, b["hook"]); n += ok
+    sm = SIT_RE.search(t)
+    if sm:
+        items = sit_items(sm.group(0))
+        t, ok = _put(t, PAN_RE, SIT_RE, panels_inplace(items)); n += ok
+    # 結論：表の段があればそこに（TOCの行も外す）、なければ前回の場所か『よくある質問』の前
+    if WHO_RE.search(t):
+        t = VER_RE.sub("", t)
+        m = WHO_RE.search(t)
+        t = t[:m.start()] + b["verdict"] + t[m.end():]
+        t = re.sub(r"<li><a href='#who'>[^<]*</a></li>", "", t)
+        n += 1
+    elif VER_RE.search(t):
+        t = VER_RE.sub(lambda _m: b["verdict"], t, count=1); n += 1
+    else:
+        m = re.search(r"<h2 id=faq\s*>", t)
+        if m:
+            t = t[:m.start()] + b["verdict"] + t[m.start():]; n += 1
+    if "fig" in b:
+        m = re.search(r"<nav class=toc", t)
+        if m:
+            t = t[:m.start()] + b["fig"] + t[m.start():]; n += 1
     path.write_text(t, encoding="utf-8")
     return n
 
