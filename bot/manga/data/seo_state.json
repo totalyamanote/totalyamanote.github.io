@@ -14,7 +14,7 @@
   "articles/wearable-blanket.html": "c7a0175227293f9b84978a94a6539e25",
   "booklive-free.html": "7b2d4587c65c806c3e8c532337d7a8c0",
   "index.html": "36227d8b5c7b8fbf18a7b0d776586e99",
-  "manga/index.html": "27e3c7126b5a0b438676ff930a8ea7fa",
+  "manga/index.html": "550d035f7aad8c61624f65ffa72db74b",
   "manga/theme/adapted.html": "1c9a8a10005d486ef197b67dad543e96",
   "manga/theme/free-now.html": "81d9704f0ae6587102364487bf5ebaf7",
   "manga/w/20206940.html": "b4791b1f0a18250eab06fcf574a2101f",
@@ -33,7 +33,7 @@
   "articles/booklive-guide.html": "03dcad86d83d37ace629a298315eed79",
   "manga/faq.html": "9b8af6a66e3c9cc12ad5565682595f82",
   "compare-method.html": "6b80a77429370cf9489f4a6841cb11fc",
-  "manga/new-releases.html": "ffc9f06bf1cd0df80735a25898413241",
+  "manga/new-releases.html": "5356479d2db9bc8c6ba3dfd144ac225a",
   "manga/store-compare.html": "75bebde03a139b59404a3fb6bf01bbe3",
   "manga/theme/always-free.html": "ff7a2e0beeff1413ec055dc37ca0597e",
   "manga/w/ebj516901.html": "4f75410a0287401cb673595b05432a35",
@@ -219,7 +219,7 @@
   "articles/kani.html": "1b9ebfdcef242739af0322ac6684937a",
   "articles/osechi.html": "f97fd75135f6a03903fa1a36082477b2",
   "articles/shinmai.html": "e8926a184e77cf219a27ece0aedffb58",
-  "instagram/index.html": "d973be2ef813ba689df7baebc5bf33a7",
+  "instagram/index.html": "3b8340067169191bf3a15379eaab492f",
   "manga/w/kB00MQOMZGA.html": "341a9b2581c4b93d2e4fdaf7feea464c",
   "manga/w/kB00DMU8KE8.html": "2511aac68948251a93d6a9ad803d1fb7",
   "manga/w/kB098337D7X.html": "439caaa199eeb0c6f3c094714136cef2",
@@ -348,7 +348,7 @@
   "articles/treatment-vs-conditioner.html": "40f67bb92e5c487abbecd6255fb3d3be",
   "articles/whey-vs-soy-protein.html": "e2d24232531f5ca5f5deb649f4aba04c"
  },
- "last_ping": "2026-12-16T18:44:13",
+ "last_ping": "2026-12-16T23:18:15",
  "lastmod": {
   "about.html": [
    "109689100fde569dceb4dbf52c6318b4",
@@ -743,7 +743,7 @@
    "2026-12-16"
   ],
   "instagram/index.html": [
-   "ef6879086138e063b1be1d1bb2abe8f3",
+   "8b0090412a8588f41d1ff50a961d06ea",
    "2026-12-16"
   ],
   "manga/faq.html": [
