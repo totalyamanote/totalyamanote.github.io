@@ -95,7 +95,7 @@ def fig_bars(rows, d, unit_note):
         body += (f"<div class=vr><div class=vn>{esc(short(r['name']))} {sub}</div>"
                  f"<div class=vl><span class=vbar><i style='width:{w}%'></i></span><b>¥{int(r['price']):,}〜</b></div></div>")
         spoken.append(f"{short(r['name'])} {int(r['price']):,}円")
-    cap = f"出どころ：この記事の比較表（楽天・Yahoo!の実質価格＝価格−ポイント。取得した時点の値で、毎朝取り直しています。価格は変わります）。{unit_note}"
+    cap = f"出どころ：この記事の比較表（楽天・Yahoo!の実質価格＝価格−ポイント。毎朝取り直し。価格は変わります）。{unit_note}"
     return (f"<figure aria-label='実質価格の安い順の棒グラフ'><p class=ft>実質価格の安い順（短い棒ほど安い）</p>"
             f"<div role=img aria-label='実質価格の比較。{esc('、'.join(spoken))}'>{body}</div><figcaption>{esc(cap)}</figcaption></figure>")
 
@@ -140,7 +140,7 @@ def fig_dots(rows, d):
         key += f"<li><b>{i}</b>{esc(short(p['name'], 34))}　★{p['star']}・{p['cnt']:,}件</li>"
         spoken.append(f"{short(p['name'])} ★{p['star']} {p['cnt']:,}件")
     svg = f"<svg viewBox='0 0 {W} {H}' role=img aria-label='評価とレビュー件数の点の図。{esc('、'.join(spoken))}'>{g}{dots}</svg>"
-    cap = "出どころ：この記事の比較表（楽天ほかのレビューの★と件数）。上にあるほどレビューが多く、右にあるほど評価が高い。件数が少ない商品は、★が少数の人の評価で決まっています。"
+    cap = "出どころ：この記事の比較表（楽天ほかの★と件数）。上ほどレビューが多く、右ほど評価が高い。件数が少ない商品は、少数の人の評価です。"
     return (f"<figure aria-label='評価とレビュー件数の点の図'><p class=ft>評価（横）× レビュー件数（縦）</p>{svg}<ul class=key>{key}</ul><figcaption>{esc(cap)}</figcaption></figure>")
 
 
@@ -159,7 +159,7 @@ def fig_matrix(rows, mmin=1):
     for r in rows:
         body += f"<tr><td>{esc(short(r['name'], 20))}</td>" + "".join(
             ("<td class=on aria-label='あり'>●</td>" if c in r["tags"] else "<td class=off aria-label='表に記載なし'>－</td>") for c in cols) + "</tr>"
-    cap = "出どころ：この記事の比較表にある特徴の表示。「－」は表に書いていないだけで、「ない」という意味ではありません。買う前に商品ページで確認してください。"
+    cap = "出どころ：この記事の比較表の特徴。「－」は表に書いていないだけで、「ない」という意味ではありません。買う前に商品ページで確認を。"
     narrow = ' style="min-width:0"' if len(cols) <= 3 else ''   # 列が少ない表は、横に動かさなくても全部見える幅にする
     return (f"<figure aria-label='特徴の○×表'><p class=ft>特徴の一覧（●＝表に書いてある{'' if narrow else '・左右に動かせます'}）</p><div class=vsc><table class=mx{narrow}><thead><tr><th scope=col>商品</th>{th}</tr></thead><tbody>{body}</tbody></table></div>"
             f"<figcaption>{esc(cap)}</figcaption></figure>")
@@ -198,7 +198,7 @@ def fig_tvbars(rows, t):
                  f"<div class=vl><span class=vbar><i class={k} style='width:{w}%'></i></span><b>¥{int(r['price']):,}</b></div></div>")
         spoken.append(f"{r['name']}（{lab}） {int(r['price']):,}円")
     lg = "".join(f"<span style='--c:{ {'k1': '#bf0000', 'k2': '#c27c0e', 'k3': '#2563a6', 'k4': '#5b7f3a'}[k] }'>{esc(v)}</span>" for k, v in used.items())
-    cap = "出どころ：この記事の比較表の実質価格（毎朝取り直し。各商品の欄に時刻あり）。画面の方式は表の記載どおり。価格は変わります。"
+    cap = "出どころ：この記事の比較表の実質価格（毎朝取り直し。各商品の欄に時刻あり）。方式は表の記載どおり。価格は変わります。"
     return (f"<figure aria-label='55型テレビの実質価格の棒グラフ'><p class=ft>5台の実質価格（色＝画面の方式）</p><div class=lg>{lg}</div>"
             f"<div role=img aria-label='実質価格の比較。{esc('、'.join(spoken))}'>{body}</div><figcaption>{esc(cap)}</figcaption></figure>")
 
@@ -219,7 +219,7 @@ def fig_tvpanel():
            + panel(124, "Mini LED液晶", "（液晶の一種）", mini, "区画ごとに調整")
            + panel(244, "有機EL", "（液晶ではない）", oled, "1画素ずつ光る")
            + "</svg>")
-    cap = "出どころ：一般的な技術解説をもとにした模式図（実物の大きさ・層の厚みではありません）。RGB Mini LEDなど、各社の独自の改良で細かい違いがあります。詳しくは各社の公式の説明を確認してください。"
+    cap = "出どころ：一般的な技術解説をもとにした模式図（実物の大きさ・層の厚みではありません）。RGB Mini LEDなど、各社の改良で細かい違いがあります。詳しくは各社の公式の説明で確認を。"
     return (f"<figure aria-label='画面の方式のしくみ図'><p class=ft>画面の方式は、光らせ方が違う</p>{svg}<figcaption>{esc(cap)}</figcaption></figure>")
 
 

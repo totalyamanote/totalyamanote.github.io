@@ -26,6 +26,11 @@ def main():
         print("dedupe", dedupe.apply_all())
     except Exception as e:
         print("dedupe 失敗", str(e)[:100])
+    try:   # 長い説明を端的に（言い回しの置き換え。bot/data/concise.json。何度回しても同じ）
+        import concise
+        print("concise", concise.apply_all())
+    except Exception as e:
+        print("concise 失敗", str(e)[:100])
 
 
 if __name__ == "__main__":
