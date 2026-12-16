@@ -37,6 +37,9 @@ jobs:
       - name: Dates to today (bot/today_dates.py)
         continue-on-error: true
         run: python bot/today_dates.py .
+      - name: Re-apply figures and mascot (keep them from disappearing)
+        continue-on-error: true
+        run: python bot/visual_apply.py
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
