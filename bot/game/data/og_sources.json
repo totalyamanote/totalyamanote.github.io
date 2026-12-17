@@ -438,7 +438,7 @@
   "src": []
  },
  "manga/theme/adapted.html": {
-  "sig": "50920a948aa074d052412d9f2746ab61",
+  "sig": "b8ceeb96e1f0e81ddb73cad1f44372f9",
   "src": []
  },
  "manga/theme/always-free.html": {
@@ -446,7 +446,7 @@
   "src": []
  },
  "manga/theme/free-now.html": {
-  "sig": "de70e0153286ebff8d8a40e454b6a4a2",
+  "sig": "1c0eb5602c84d2932a4e5abb6c6d98b0",
   "src": []
  },
  "manga/w/20206948.html": {
@@ -1926,6 +1926,18 @@
   "sig": "6a52b909d7df3d052c1c42c5848d4e55",
   "src": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4539/2000007724539.jpg"
+  ]
+ },
+ "manga/w/kB08BFW6GSV.html": {
+  "sig": "dcb1b0595728a144bcf958b8c4a54b34",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0607/2000008630607.jpg"
+  ]
+ },
+ "manga/w/kobo25faeb088f753030abbd4f8a0c7c296c.html": {
+  "sig": "b07c4c1e88fcb7c1eee8857e23f16796",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1906/2000011101906.jpg"
   ]
  }
 }
