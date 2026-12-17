@@ -1,5 +1,5 @@
 {
- "at": "2026/12/17 07:23",
+ "at": "2026/12/17 10:37",
  "items": {
   "curry": {
    "r": {
@@ -23,8 +23,8 @@
   },
   "book": {
    "r": {
-    "state": "ok",
-    "price": 12500
+    "state": "none",
+    "price": null
    },
    "y": {
     "state": "ok",
@@ -43,8 +43,8 @@
   },
   "harden9": {
    "y": {
-    "state": "ok",
-    "price": 16720
+    "state": "none",
+    "price": null
    }
   },
   "gelhoop": {
@@ -95,7 +95,7 @@
     "price": null
    },
    "y": {
-    "state": "none",
+    "state": "error",
     "price": null
    }
   }
