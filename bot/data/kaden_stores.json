@@ -2,25 +2,25 @@
  "kotatsu": [
   {
    "model": "PKC-70S",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "stores": []
   },
   {
    "model": "EKA-680AW",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "stores": []
   }
  ],
  "tv-makers": [
   {
    "model": "K-55XR70M2",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "stores": [
     {
      "store": "ビックカメラ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4548736177338%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15489211%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 385000,
+     "price": 346500,
      "title": "【エントリーで最大2万ポイント当たる｜12/25まで】 SONY｜ソニー 液晶テレビ True RGB BRAVIA(ブラビア) K-55XR70M2 [55V",
      "rate": 2.0,
      "from": false,
@@ -30,7 +30,7 @@
      "store": "ヤマダ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F104349012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10690788%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 385000,
+     "price": 349800,
      "title": "【無料長期保証】ソニー K-55XR70M2 55V型 4K液晶テレビ RGB Mini LEDバックライト採用 BRAVIA Google TV搭載",
      "rate": 2.0,
      "from": false,
@@ -40,7 +40,7 @@
      "store": "コジマ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4548736177338%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11731261%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 385000,
+     "price": 344800,
      "title": "ソニー　SONY　【買い替えで15000pt進呈 12/31まで】RGB Mini LED液晶テレビ BRAVIA 7 II XR70M2 55V型 4K対応 ",
      "rate": 2.0,
      "from": false,
@@ -50,8 +50,8 @@
      "store": "エディオン",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r9svo.dmbdndbd.g00r9svo.dmbdo596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4548736177338%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10910880%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 385000,
-     "title": "SONY 55型 RGB LED搭載 4K液晶テレビ BRAVIA 7II AK-55XR70M2 [AK55XR70M2]【RNH】",
+     "price": 346500,
+     "title": "SONY 55型 RGB LED搭載 4K液晶テレビ BRAVIA 7II AK-55XR70M2 [AK55XR70M2]【RNH】【DKSP】",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -69,7 +69,7 @@
      "store": "ソフマップ",
      "mall": "Yahoo!",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4548736177338.html",
-     "price": 385000,
+     "price": 349800,
      "title": "液晶テレビ True RGB BRAVIA(ブラビア)  K-55XR70M2 ［55V型 /4K対応 /120Hz /RGB MiniLED液晶 /2番組同時",
      "rate": 1,
      "postage": ""
@@ -78,7 +78,7 @@
   },
   {
    "model": "TV-55Z95C",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -124,12 +124,12 @@
   },
   {
    "model": "55Z870N",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "stores": []
   },
   {
    "model": "4T-C55FN2",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -155,7 +155,7 @@
   },
   {
    "model": "55U9S",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -171,7 +171,7 @@
      "store": "ヤマダ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F104535019%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10707270%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 208789,
+     "price": 213000,
      "title": "【無料長期保証】ハイセンス RGB 55U9S 55V型 RGB MiniLED 4K液晶テレビ ARコート低反射広視野角パネルPro 地上デジ・BS 4K／1",
      "rate": 2.0,
      "from": false,
@@ -201,7 +201,7 @@
      "store": "ソフマップ",
      "mall": "Yahoo!",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4571637983883.html",
-     "price": 216800,
+     "price": 207800,
      "title": "Hisense(ハイセンス) 液晶テレビ ハイセンス  RGB 55U9S ［55V型 /4K対応 /144Hz /2番組同時録画対応 /YouTube対応］ ",
      "rate": 1,
      "postage": ""
@@ -212,7 +212,7 @@
  "drum-washer": [
   {
    "model": "NA-LX127FL",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -268,12 +268,12 @@
   },
   {
    "model": "BD-SG110KL",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "stores": []
   },
   {
    "model": "TW-127XP5L",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "stores": [
     {
      "store": "ソフマップ",
@@ -288,24 +288,14 @@
   },
   {
    "model": "AQW-DMS10A",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "stores": [
-    {
-     "store": "ビックカメラ",
-     "mall": "楽天",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4582678514202%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15307322%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 189800,
-     "title": "【無料延長保証】 AQUA｜アクア ドラム式洗濯乾燥機 ホワイト AQW-DMS10A-R(W) [洗濯10.0kg /乾燥5.0kg /右開き /ヒートポンプ",
-     "rate": 2.0,
-     "from": false,
-     "postage": ""
-    },
     {
      "store": "ヤマダ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F404853028%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10673920%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 172386,
-     "title": "【無料長期保証】AQUA ドラム式洗濯機 左開き 洗濯10kg 乾燥5kg 幅59.5cm お湯洗い 泡フルウォッシュ まっ直ぐドラム AQW-DMS10A（L",
+     "price": 142800,
+     "title": "AQUA ドラム式洗濯機 左開き 洗濯10kg 乾燥5kg 幅59.5cm お湯洗い 泡フルウォッシュ まっ直ぐドラム AQW-DMS10A（LK） ブラック系",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -315,7 +305,7 @@
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r9svo.dmbdndbd.g00r9svo.dmbdo596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4582678514196%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10888350%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
      "price": 174306,
-     "title": "AQUA 【左開き】10．0kgドラム式洗濯乾燥機 ホワイト AQW-DMS10A-L(W) [AQWDMS10ALW]【RNH】",
+     "title": "AQUA 【左開き】10．0kgドラム式洗濯乾燥機 ホワイト AQW-DMS10A-L(W) [AQWDMS10ALW]【RNH】【DKSP】",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -323,9 +313,9 @@
     {
      "store": "ソフマップ",
      "mall": "Yahoo!",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F2000604709024.html",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F2000604710020.html",
      "price": 179980,
-     "title": "AQUA ドラム式洗濯乾燥機 サファイアブラック AQW-DMS10A-L(K) [洗濯10.0kg /乾燥5.0kg /左開き /ヒートポンプ乾燥]【生産完了",
+     "title": "AQUA ドラム式洗濯乾燥機 ホワイト AQW-DMS10A-L(W) [洗濯10.0kg /乾燥5.0kg /左開き /ヒートポンプ乾燥]【生産完了品】 【お",
      "rate": 1,
      "postage": ""
     }
@@ -333,7 +323,7 @@
   },
   {
    "model": "FLK842",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "stores": [
     {
      "store": "ケーズデンキ",
@@ -351,7 +341,7 @@
  "humidifier": [
   {
    "model": "FE-KX07D",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -388,7 +378,7 @@
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r9svo.dmbdndbd.g00r9svo.dmbdo596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4550719418161%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10919273%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
      "price": 29895,
-     "title": "パナソニック ヒーターレス気化式加湿機 クリスタルブラウン FE-KX07D-T [FEKX07DT]【RNH】",
+     "title": "パナソニック ヒーターレス気化式加湿機 クリスタルブラウン FE-KX07D-T [FEKX07DT]【RNH】【DKSP】",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -416,14 +406,14 @@
   },
   {
    "model": "KKS1-B25E",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "stores": []
   }
  ],
  "electric-shaver": [
   {
    "model": "ES-RT2N-K",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -470,7 +460,7 @@
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r9svo.dmbdndbd.g00r9svo.dmbdo596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4549980676301%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10815627%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
      "price": 5430,
-     "title": "パナソニック 3枚刃シェーバー 黒 ES-RT2N-K [ESRT2NK]【RNH】",
+     "title": "パナソニック 3枚刃シェーバー 黒 ES-RT2N-K [ESRT2NK]【RNH】【DKSP】",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -498,7 +488,7 @@
   },
   {
    "model": "300s-B",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "stores": [
     {
      "store": "ヤマダ",
@@ -533,12 +523,12 @@
   },
   {
    "model": "S1133/41",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "stores": []
   },
   {
    "model": "RMH-F470B",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "stores": [
     {
      "store": "ジョーシン",
@@ -555,7 +545,7 @@
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r9svo.dmbdndbd.g00r9svo.dmbdo596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4526044015085%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10660652%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
      "price": 11254,
-     "title": "日立 4枚刃シェーバー S-blade レッド RMH-F470B R [RMHF470BR]【RNH】",
+     "title": "日立 4枚刃シェーバー S-blade レッド RMH-F470B R [RMHF470BR]【RNH】【DKSP】",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -574,7 +564,7 @@
      "store": "ソフマップ",
      "mall": "Yahoo!",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4526044015085.html",
-     "price": 12270,
+     "price": 11144,
      "title": "HITACHI(日立) メンズシェーバー S-blade(エスブレード) S-blade(エスブレード) レッド RMH-F470B-R ［4枚刃 /AC100",
      "rate": 1,
      "postage": ""
@@ -583,7 +573,7 @@
   },
   {
    "model": "IZF-V553W",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -629,8 +619,8 @@
      "store": "エディオン",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r9svo.dmbdndbd.g00r9svo.dmbdo596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4906274014865%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10831294%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 9880,
-     "title": "IZUMI 5枚刃シェーバー Vシリーズ レッド IZF-V553W-R [IZFV553WR]",
+     "price": 8076,
+     "title": "IZUMI 5枚刃シェーバー Vシリーズ レッド IZF-V553W-R [IZFV553WR]【DKSP】",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -660,14 +650,14 @@
  "hair-dryer": [
   {
    "model": "EH-NA0K",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "stores": [
     {
      "store": "ビックカメラ",
      "mall": "楽天",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4549980975039%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15191596%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4549980975022%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15191595%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
      "price": 34967,
-     "title": "【無料延長保証】 Panasonic｜パナソニック ヘアードライヤー nanocare（ナノケア） さくらピンク EH-NA0K-P",
+     "title": "【無料延長保証】 Panasonic｜パナソニック ヘアードライヤー nanocare（ナノケア） チャコールブラック EH-NA0K-K",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -715,9 +705,9 @@
     {
      "store": "ソフマップ",
      "mall": "Yahoo!",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4549980975039.html",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4549980975022.html",
      "price": 36649,
-     "title": "Panasonic(パナソニック) ヘアードライヤー nanocare（ナノケア） さくらピンク EH-NA0K-P",
+     "title": "Panasonic(パナソニック) ヘアードライヤー nanocare（ナノケア） チャコールブラック EH-NA0K-K",
      "rate": 1,
      "postage": ""
     }
@@ -725,7 +715,7 @@
   },
   {
    "model": "IB-RP7",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "stores": []
   }
  ]
