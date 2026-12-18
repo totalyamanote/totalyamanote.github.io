@@ -1,0 +1,553 @@
+{
+ "_説明": "年末の言葉（おせち・クリスマスギフト・福袋・カレンダー）の買う枠の元データ。bot/yearend_top.py が価格・レビュー・リンクを取り直す。2026-12-18",
+ "checked": "2026-12-18",
+ "pages": {
+  "osechi": {
+   "file": "articles/osechi.html",
+   "h2": "2027年用おせち（9,800円まで・レビューが多い順）",
+   "sub_tail": "お届け日と注文の締め切りは各商品ページで確認してください。",
+   "items": [
+    {
+     "tag": "2人前・常温",
+     "title": "ヒダカラ商店 おせち 2人前 和風 年内配送",
+     "rakuten": {
+      "code": "hidakara:10000189",
+      "query": "おせち 2027 2人前 年内配送 和風 常温 予約 重箱なし",
+      "shop": "ヒダカラ商店",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00tos2o.dmbdnc26.g00tos2o.dmbdo3f8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhidakara%2Fbox06%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhidakara%2Fi%2F10000189%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hidakara/cabinet/osechi/osechi_2027/kansha/box06_kansha.jpg?_ex=300x300",
+      "price": 6780,
+      "reviews": 356,
+      "avg": 4.53
+     },
+     "yahoo": null
+    },
+    {
+     "tag": "1人前・常温",
+     "title": "ヒダカラ商店 おせち 一人用 厳選5品",
+     "rakuten": {
+      "code": "hidakara:10000370",
+      "query": "おせち 2027 一人用 予約 常温 個食 解凍不要 厳選5品 1人前",
+      "shop": "ヒダカラ商店",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00tos2o.dmbdnc26.g00tos2o.dmbdo3f8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhidakara%2Fbox14%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhidakara%2Fi%2F10000370%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hidakara/cabinet/osechi/osechi_2027/kansha/box14_kansha.jpg?_ex=300x300",
+      "price": 4680,
+      "reviews": 63,
+      "avg": 4.25
+     },
+     "yahoo": null
+    },
+    {
+     "tag": "洋風・日本橋",
+     "title": "美食サークル 東京 日本橋 おせち",
+     "rakuten": {
+      "code": "bishokucircle:10008673",
+      "query": "おせち 2027 予約 東京 日本橋",
+      "shop": "美食サークル",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00pyzyo.dmbdn01c.g00pyzyo.dmbdo0bb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbishokucircle%2Fgfc-0392%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbishokucircle%2Fi%2F10008673%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bishokucircle/cabinet/osechi2027/item2/osechi27oik2m1-218.jpg?_ex=300x300",
+      "price": 9000,
+      "reviews": 43,
+      "avg": 4.65
+     },
+     "yahoo": null
+    },
+    {
+     "tag": "3人前・京都",
+     "title": "ギフト百花 京都 三人前 おせち（12/29・30お届け）",
+     "rakuten": {
+      "code": "nattokushop:10004387",
+      "query": "おせち 2027 京都 ぎをんや 3人前 三段重 予約販売",
+      "shop": "ギフト百花",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00t924o.dmbdn419.g00t924o.dmbdo283/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnattokushop%2Fdoq41-3-75501%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnattokushop%2Fi%2F10004387%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/nattokushop/cabinet/images/osechi/dor41-3_sale.jpg?_ex=300x300",
+      "price": 8980,
+      "reviews": 70,
+      "avg": 4.4
+     },
+     "yahoo": null
+    },
+    {
+     "tag": "2〜3人前・三段重",
+     "title": "京都 閼伽井 監修 和洋おせち 吉松鶴 40品目",
+     "rakuten": {
+      "query": "京都 閼伽井 監修 和洋おせち 吉松鶴 2〜3人前 40品目 5.5寸 三段重",
+      "code": null,
+      "shop": null
+     },
+     "yahoo": {
+      "query": "京都 閼伽井 監修 和洋おせち 吉松鶴 約2〜3人前 40品目 5.5寸 三段重",
+      "shop": "満足良品館",
+      "key": "吉松鶴",
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmanzokuryohinkan%2F70893.html",
+      "image": "https://item-shopping.c.yimg.jp/i/n/manzokuryohinkan_70893",
+      "price": 9800,
+      "reviews": 43,
+      "avg": 4.33
+     }
+    },
+    {
+     "tag": "中華おせち",
+     "title": "チャイナノーヴァ 中華おせち 八坂 2〜3人前",
+     "rakuten": {
+      "query": "中華おせち 2027 予約 冷凍 八坂 2〜3人前 全7品",
+      "code": null,
+      "shop": "チャイナノーヴァ"
+     },
+     "yahoo": {
+      "query": "中華おせち 2027 予約 冷凍 八坂 2〜3人前 全7品 オードブル皿付き",
+      "shop": "チャイナノーヴァ",
+      "key": "八坂",
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanova%2Fosechi-yasaka.html",
+      "image": "https://item-shopping.c.yimg.jp/i/n/chanova_osechi-yasaka",
+      "price": 8000,
+      "reviews": 32,
+      "avg": 4.19
+     }
+    }
+   ]
+  },
+  "christmas-cake": {
+   "file": "articles/christmas-cake.html",
+   "h2": "クリスマスのプレゼント・ギフト（ケーキ以外・レビューが多い定番）",
+   "sub_tail": "お届け日・注文の締め切りは各商品ページで確認してください。",
+   "items": [
+    {
+     "tag": "チョコ",
+     "title": "バニラビーンズ ショーコラ＆パリトロ 4個入",
+     "rakuten": {
+      "code": "vanilla:10001278",
+      "query": "ショーコラ パリトロ 4個入",
+      "shop": "横浜チョコレートのバニラビーンズ",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00pjsxo.dmbdnab8.g00pjsxo.dmbdo66c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvanilla%2Fpch4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvanilla%2Fi%2F10001278%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/vanilla/cabinet/500/wintergift/uu/pch4-r_uu.jpg?_ex=300x300",
+      "price": 1987,
+      "reviews": 6114,
+      "avg": 4.57
+     },
+     "yahoo": {
+      "query": "バニラビーンズ ショーコラ＆パリトロ4個入",
+      "shop": "バニラビーンズ",
+      "key": "パリトロ4個入",
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvanillabeansyokohama%2Fpch4.html",
+      "image": "https://item-shopping.c.yimg.jp/i/n/vanillabeansyokohama_pch4",
+      "price": 1987,
+      "reviews": 1976,
+      "avg": 4.59
+     }
+    },
+    {
+     "tag": "チョコ",
+     "title": "リンツ リンドール テイスティングセット 16個入",
+     "rakuten": {
+      "code": "lindt-chocolate:10001570",
+      "query": "リンツ リンドール テイスティングセット 16個入",
+      "shop": "リンツ チョコレート 楽天市場店",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00sjjgo.dmbdn5a8.g00sjjgo.dmbdoe28/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flindt-chocolate%2F9800606%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flindt-chocolate%2Fi%2F10001570%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lindt-chocolate/cabinet/9800606_a.jpg?_ex=300x300",
+      "price": 2980,
+      "reviews": 3330,
+      "avg": 4.73
+     },
+     "yahoo": {
+      "query": "リンツ リンドール テイスティングセット",
+      "shop": "リンツ",
+      "key": "テイスティングセット",
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flindt%2F9800606.html",
+      "image": "https://item-shopping.c.yimg.jp/i/n/lindt_9800606",
+      "price": 2980,
+      "reviews": 1526,
+      "avg": 4.77
+     }
+    },
+    {
+     "tag": "焼き菓子",
+     "title": "アンリ・シャルパンティエ 焼き菓子 詰め合わせ",
+     "rakuten": {
+      "code": "henri-charpentier:10001037",
+      "query": "アンリ・シャルパンティエ お歳暮 クリスマス 焼き菓子 ギフト 個包装 詰め合わせ",
+      "shop": "アンリ・シャルパンティエ",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00qsfxo.dmbdn229.g00qsfxo.dmbdo501/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhenri-charpentier%2F771330%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhenri-charpentier%2Fi%2F10001037%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/henri-charpentier/cabinet/2026/campaign2026/p-thumbnail-26/hfm30_p10.jpg?_ex=300x300",
+      "price": 3240,
+      "reviews": 3369,
+      "avg": 4.75
+     },
+     "yahoo": {
+      "query": "アンリ・シャルパンティエ 焼き菓子 詰め合わせ ギフト",
+      "shop": "アンリ・シャルパンティエ",
+      "key": "焼き菓子",
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhenri-charpentier%2Fhfm-30n28.html",
+      "image": "https://item-shopping.c.yimg.jp/i/n/henri-charpentier_hfm-30n28",
+      "price": 3240,
+      "reviews": 695,
+      "avg": 4.77
+     }
+    },
+    {
+     "tag": "ワッフル",
+     "title": "ワッフル・ケーキの店R.L ワッフル ケーキ 10種10個",
+     "rakuten": {
+      "code": "rl-waffle:10000033",
+      "query": "ワッフル ケーキ 10種10個 お歳暮",
+      "shop": "ワッフル・ケーキの店R.L",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00pq4wo.dmbdnb0b.g00pq4wo.dmbdofdc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frl-waffle%2Fw0010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frl-waffle%2Fi%2F10000033%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rl-waffle/cabinet/600_kyoutu/11706881/imgrc0125322187.jpg?_ex=300x300",
+      "price": 3000,
+      "reviews": 7055,
+      "avg": 4.56
+     },
+     "yahoo": {
+      "query": "ワッフル・ケーキの店 R.L ワッフル 10種10個",
+      "shop": "ワッフル・ケーキの店",
+      "key": "10種10個"
+     }
+    },
+    {
+     "tag": "スイーツ",
+     "title": "神戸フランツ スイーツ ギフト（送料込み）",
+     "rakuten": {
+      "query": "神戸フランツ クリスマス スイーツ ギフト お菓子 お歳暮 プリン",
+      "code": "frantz:10000526",
+      "shop": null
+     },
+     "yahoo": {
+      "query": "神戸フランツ スイーツ ギフト 洋菓子 セット",
+      "shop": "神戸フランツ",
+      "key": "セット",
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffrantz%2Fset-050-f.html",
+      "image": "https://item-shopping.c.yimg.jp/i/n/frantz_set-050-f",
+      "price": 4180,
+      "reviews": 935,
+      "avg": 4.55
+     }
+    },
+    {
+     "tag": "和菓子",
+     "title": "胡蝶庵 生大福セット 8個入",
+     "rakuten": {
+      "code": "kochouan:10000354",
+      "query": "生大福セット 8個入",
+      "shop": "抹茶スイーツの胡蝶庵",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00ppggo.dmbdn8ec.g00ppggo.dmbdo2b2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkochouan%2Ftorokeru-016%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkochouan%2Fi%2F10000354%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kochouan/cabinet/torodaiset/shiawase08/shiawase26_sam.jpg?_ex=300x300",
+      "price": 2980,
+      "reviews": 6862,
+      "avg": 4.52
+     },
+     "yahoo": null
+    }
+   ]
+  },
+  "fukubukuro-2027": {
+   "file": "articles/fukubukuro-2027.html",
+   "h2": "福袋2027（9,800円まで・レビューが多い順）",
+   "sub_tail": "中身・お届け日は商品ページで確認してください。",
+   "items": [
+    {
+     "tag": "インナー",
+     "title": "三軒茶屋 三恵 選べるブラセット（レディース）",
+     "rakuten": {
+      "code": "sanchya:10011014",
+      "query": "選べるブラセット 三恵",
+      "shop": "三軒茶屋通信インナーウエア三恵",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00psauo.dmbdna5a.g00psauo.dmbdoa4e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsanchya%2Ff0042%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsanchya%2Fi%2F10011014%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sanchya/cabinet/f0042-101b.jpg?_ex=300x300",
+      "price": 3520,
+      "reviews": 24993,
+      "avg": 4.17
+     },
+     "yahoo": {
+      "query": "三軒茶屋 三恵 選べるブラセット 福袋 2027",
+      "shop": "三軒茶屋",
+      "key": "選べるブラセット",
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsancha%2Ff0042-218.html",
+      "image": "https://item-shopping.c.yimg.jp/i/n/sancha_f0042-218",
+      "price": 4995,
+      "reviews": 3600,
+      "avg": 4.25
+     }
+    },
+    {
+     "tag": "入浴剤",
+     "title": "YOU通販 入浴剤 福袋",
+     "rakuten": {
+      "code": "you2han:10001336",
+      "query": "YOU通販 入浴剤 福袋 テレビランキング番組1位",
+      "shop": "YOU通販",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r685o.dmbdnff8.g00r685o.dmbdoc37/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyou2han%2F10001336%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyou2han%2Fi%2F10001336%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/you2han/cabinet/nyzai/09359430/100-2026-0001.jpg?_ex=300x300",
+      "price": 3980,
+      "reviews": 9987,
+      "avg": 4.56
+     },
+     "yahoo": null
+    },
+    {
+     "tag": "美容",
+     "title": "エーキューブ シートマスク 100枚 福袋",
+     "rakuten": {
+      "code": "a-cueb:10000020",
+      "query": "シートマスク 大容量 100枚 ダーマル",
+      "shop": "a-cuebshop/エーキューブショップ",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r97bo.dmbdn86b.g00r97bo.dmbdo63e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-cueb%2Fdermal-100%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fa-cueb%2Fi%2F10000020%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/a-cueb/cabinet/dermal/dermal100_sn.jpg?_ex=300x300",
+      "price": 5380,
+      "reviews": 14865,
+      "avg": 4.71
+     },
+     "yahoo": null
+    },
+    {
+     "tag": "乳製品",
+     "title": "牧成舎 乳製品福袋 2027（飛騨の牛乳屋）",
+     "rakuten": {
+      "code": "bokuseisya:10000085",
+      "query": "乳製品福袋 2027",
+      "shop": "牧場ギフト 飛騨の牛乳屋・牧成舎",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00tgtyo.dmbdnf4c.g00tgtyo.dmbdo8cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbokuseisya%2Fmilk4000-3000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbokuseisya%2Fi%2F10000085%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bokuseisya/cabinet/sale4/3000-sin.jpg?_ex=300x300",
+      "price": 4520,
+      "reviews": 5783,
+      "avg": 4.73
+     },
+     "yahoo": null
+    },
+    {
+     "tag": "コーヒー",
+     "title": "澤井珈琲 コーヒー 福袋 160杯分",
+     "rakuten": {
+      "query": "澤井珈琲 コーヒー豆 金と銀のブレンド 福袋 160杯分",
+      "code": null,
+      "shop": null
+     },
+     "yahoo": {
+      "query": "澤井珈琲 コーヒー 金と銀のブレンド 福袋 160杯分",
+      "shop": "澤井珈琲",
+      "key": "福袋",
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsawaicoffee%2Fsolandluna.html",
+      "image": "https://item-shopping.c.yimg.jp/i/n/sawaicoffee_solandluna",
+      "price": 5354,
+      "reviews": 10666,
+      "avg": 4.64
+     }
+    },
+    {
+     "tag": "食品",
+     "title": "松屋フーズ 豪華全部盛り福袋（3種30食）",
+     "rakuten": {
+      "query": "松屋 豪華全部盛り福袋 全3種30食",
+      "code": null,
+      "shop": null
+     },
+     "yahoo": {
+      "query": "松屋 豪華全部盛り福袋 全3種30食 牛めし 豚めし カレー",
+      "shop": "松屋フーズ",
+      "key": "豪華全部盛り福袋",
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmatsuyafoods%2Fus10-buta10-kare10-takarakuji.html",
+      "image": "https://item-shopping.c.yimg.jp/i/n/matsuyafoods_us10-buta10-kare10-takarakuji",
+      "price": 6590,
+      "reviews": 2539,
+      "avg": 4.44
+     }
+    },
+    {
+     "tag": "キッチン",
+     "title": "みよし漆器 曲げわっぱ お弁当箱 福袋 4点セット",
+     "rakuten": {
+      "query": "曲げわっぱ 福袋 お弁当箱 選べる お試し デビューセット 4点セット",
+      "code": null,
+      "shop": null
+     },
+     "yahoo": {
+      "query": "曲げわっぱ 福袋 お弁当箱 デビューセット 4点セット",
+      "shop": "みよし漆器",
+      "key": "福袋",
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmiyoshi-ya%2Fsp-09.html",
+      "image": "https://item-shopping.c.yimg.jp/i/n/miyoshi-ya_sp-09",
+      "price": 2640,
+      "reviews": 2712,
+      "avg": 4.6
+     }
+    },
+    {
+     "tag": "はちみつ",
+     "title": "西澤養蜂場 はちみつ福袋 2027（3.4kg）",
+     "rakuten": {
+      "query": "はちみつガーデン 西澤養蜂場 福袋 2027 新春スーパープレミアムはちみつ福袋3.4kg",
+      "code": null,
+      "shop": null
+     },
+     "yahoo": {
+      "query": "西澤養蜂場 福袋 2027 新春スーパープレミアムはちみつ福袋3.4kg",
+      "shop": "西澤養蜂場",
+      "key": "福袋",
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhachibeikan%2Fwo-fuku.html",
+      "image": "https://item-shopping.c.yimg.jp/i/n/hachibeikan_wo-fuku",
+      "price": 8888,
+      "reviews": 2703,
+      "avg": 4.74
+     }
+    }
+   ]
+  },
+  "calendar-2027": {
+   "file": "articles/calendar-2027.html",
+   "h2": "2027年 壁掛けカレンダー（レビューが多い順）",
+   "sub_tail": "サイズ・在庫・お届け日は商品ページで確認してください。",
+   "items": [
+    {
+     "tag": "ファミリー",
+     "title": "ホールマーク ファミリーカレンダー 2027（キャラクター）",
+     "rakuten": {
+      "code": "ito-os:10029013",
+      "query": "ホールマーク 2027年 ファミリーカレンダー 壁掛け",
+      "shop": "ロコネコ",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00rto1o.dmbdn596.g00rto1o.dmbdoa3d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fito-os%2Fcal-hal-fa%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fito-os%2Fi%2F10029013%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ito-os/cabinet/shn/sumb/a034/cal-hal27-fa1.jpg?_ex=300x300",
+      "price": 1584,
+      "reviews": 445,
+      "avg": 4.82
+     },
+     "yahoo": null
+    },
+    {
+     "tag": "ポケット付き",
+     "title": "プレブ ポケット付き 実用カレンダー メモルダー 2027",
+     "rakuten": {
+      "code": "pourvous:10000017",
+      "query": "ポケット付きカレンダー メモルダー 実用タイプ 2027",
+      "shop": "プレブのネット通販",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00rwbyo.dmbdn2b2.g00rwbyo.dmbdo6ac/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpourvous%2Fclv001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpourvous%2Fi%2F10000017%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/pourvous/cabinet/03638173/14110422/imgrc0161589432.jpg?_ex=300x300",
+      "price": 1100,
+      "reviews": 177,
+      "avg": 4.88
+     },
+     "yahoo": null
+    },
+    {
+     "tag": "鳥",
+     "title": "CAP! 鳥どりカレンダー 2027（壁掛け）",
+     "rakuten": {
+      "code": "cap:10021202",
+      "query": "鳥どりカレンダー",
+      "shop": "CAP!",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00pnjeo.dmbdnd0f.g00pnjeo.dmbdof5a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcap%2F10021202%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcap%2Fi%2F10021202%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/cap/cabinet/06683145/2027cal1jpg.jpg?_ex=300x300",
+      "price": 1980,
+      "reviews": 170,
+      "avg": 4.95
+     },
+     "yahoo": null
+    },
+    {
+     "tag": "A3・デザイン",
+     "title": "Clothes-Pin A3 壁掛けカレンダー もんシリーズ 2027",
+     "rakuten": {
+      "code": "clothes-pin:10002616",
+      "query": "2027年度版 A3壁掛けカレンダー もんシリーズ",
+      "shop": "Clothes-Pin E-shop",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r98ro.dmbdn585.g00r98ro.dmbdo352/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fclothes-pin%2Fcl_mon_a3%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fclothes-pin%2Fi%2F10002616%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/clothes-pin/cabinet/cl/cl-95716-01.jpg?_ex=300x300",
+      "price": 2200,
+      "reviews": 149,
+      "avg": 4.99
+     },
+     "yahoo": null
+    },
+    {
+     "tag": "書き込み・大判",
+     "title": "きんぐる 匠の美 壁掛けカレンダー B3 2027",
+     "rakuten": {
+      "code": "kingle:10000617",
+      "query": "匠の美 壁掛けカレンダー B3",
+      "shop": "きんぐる",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00tvgto.dmbdn01f.g00tvgto.dmbdoed8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkingle%2F00000000000000000000000000000624%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkingle%2Fi%2F10000617%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kingle/cabinet/products/calendar/2027/kc20003.jpg?_ex=300x300",
+      "price": 616,
+      "reviews": 121,
+      "avg": 4.69
+     },
+     "yahoo": {
+      "query": "きんぐる 2027年 壁掛けカレンダー 匠の美 3色文字 B3",
+      "shop": "きんぐる",
+      "key": "匠の美",
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkingle%2Fkc20003.html",
+      "image": "https://item-shopping.c.yimg.jp/i/n/kingle_kc20003",
+      "price": 616,
+      "reviews": 96,
+      "avg": 4.59
+     }
+    },
+    {
+     "tag": "花",
+     "title": "ビューティフルボーイ フラワー カレンダー 2027（A3見開き）",
+     "rakuten": {
+      "code": "beautiful-boy:10000287",
+      "query": "オリジナル カレンダー 2027 壁掛け 花 フラワー",
+      "shop": "ビューティフルボーイ",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00q8gxo.dmbdn8b7.g00q8gxo.dmbdoeed/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeautiful-boy%2F10000287%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeautiful-boy%2Fi%2F10000287%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/beautiful-boy/cabinet/calendar/2027calender_f01.jpg?_ex=300x300",
+      "price": 1150,
+      "reviews": 105,
+      "avg": 4.59
+     },
+     "yahoo": {
+      "query": "ビューティフルボーイ カレンダー 2027 壁掛け 花 フラワー",
+      "shop": "ビューティフルボーイ",
+      "key": "フラワー",
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeautiful-boy%2F10000286.html",
+      "image": "https://item-shopping.c.yimg.jp/i/n/beautiful-boy_10000286",
+      "price": 1150,
+      "reviews": 87,
+      "avg": 4.24
+     }
+    },
+    {
+     "tag": "知育・キャラ",
+     "title": "ラガディ・アン＆アンディ 壁掛けカレンダー 2027",
+     "rakuten": {
+      "code": "geoland:10001339",
+      "query": "ラガディ アン アンディ カレンダー",
+      "shop": "知育玩具のENGAGING TOYS",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00s38co.dmbdn6ce.g00s38co.dmbdo943/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgeoland%2Faa179%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgeoland%2Fi%2F10001339%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/geoland/cabinet/ragady/2027calender_hyo.jpg?_ex=300x300",
+      "price": 2750,
+      "reviews": 135,
+      "avg": 4.91
+     },
+     "yahoo": {
+      "query": "ラガディ アン アンディ 2027年 壁掛けカレンダー ENGAGING TOYS",
+      "shop": "ENGAGING TOYS",
+      "key": "ラガディ",
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgeoland%2Faa179.html",
+      "image": "https://item-shopping.c.yimg.jp/i/n/geoland_aa179",
+      "price": 2750,
+      "reviews": 84,
+      "avg": 4.89
+     }
+    },
+    {
+     "tag": "ジャンボ・大きい文字",
+     "title": "ケイエスエスサービス ジャンボカレンダー 2027",
+     "rakuten": {
+      "query": "ケイエスエスサービス 壁掛けカレンダー 2027 ジャンボカレンダー",
+      "code": null,
+      "shop": null
+     },
+     "yahoo": {
+      "query": "ケイエスエスサービス 壁掛けカレンダー 2027 ジャンボカレンダー",
+      "shop": "ケイエスエスサービス",
+      "key": "ジャンボ",
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkss-s%2Fnk190-2017m.html",
+      "image": "https://item-shopping.c.yimg.jp/i/n/kss-s_nk190-2017m",
+      "price": 1235,
+      "reviews": 180,
+      "avg": 4.55
+     }
+    }
+   ]
+  }
+ }
+}

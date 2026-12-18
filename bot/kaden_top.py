@@ -10,6 +10,7 @@ import json
 import os
 import re
 import sys
+import urllib.parse
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -27,7 +28,7 @@ CSS = ("<style>.kdt{border:2px solid #bf0000;border-radius:14px;background:var(-
        ".kdt .t{font-size:13px;line-height:1.45;font-weight:800}.kdt .t small{display:inline-block;margin-right:6px;font-size:10px;font-weight:800;color:#bf0000;border:1px solid #bf0000;border-radius:99px;padding:0 6px}"
        ".kdt .p{margin-top:2px;font-size:12px;color:#444}.kdt .p b{font-size:17px;color:#bf0000}"
        ".kdt .b{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.kdt .b a{flex:1 1 104px;min-width:0;text-align:center;text-decoration:none;color:#fff!important;font-weight:900;font-size:12.5px;line-height:1.3;border-radius:14px;padding:6px 4px}"
-       ".kdt .b a.r{background:#bf0000}.kdt .b a.y{background:#e8590c}.kdt .b a small{display:block;font-size:10px;font-weight:700;opacity:.95}"
+       ".kdt .b a.r{background:#bf0000}.kdt .b a.y{background:#e8590c}.kdt .b a.a{background:#ff9900;color:#111!important}.kdt .b a small{display:block;font-size:10px;font-weight:700;opacity:.95}"
        ".kdt .pr{margin:8px 0 0;font-size:11px;color:#665d55}</style>")
 
 
@@ -77,12 +78,15 @@ def block(d):
         if y:
             btn += (f"<a class=y href='{esc(y['url'])}' rel='sponsored nofollow noopener' target=_blank aria-label='{esc(it['title'])}をYahoo!ショッピングで見る'>"
                     f"Yahoo!で見る ›<small>¥{y['price']:,}（税込）</small></a>")
+        q = urllib.parse.quote(it["title"])
+        btn += (f"<a class=a href='https://www.amazon.co.jp/s?k={q}&tag=shogo450e-22' rel='sponsored nofollow noopener' target=_blank aria-label='{esc(it['title'])}をAmazonで探す'>"
+                f"Amazonで探す ›<small>検索結果へ</small></a>")
         rows += (f"<li><img src='{esc(r['image'])}' alt='{esc(it['title'])}' width=72 height=72 loading=eager>"
                  f"<div><div class=t><small>{esc(it['tag'])}</small>{esc(it['title'])}</div>"
                  f"<div class=p>楽天 {rv}</div><div class=b>{btn}</div></div></li>")
     return (f"<!--kdtop-->{CSS}<section class=kdt id=kdtop><h2>寒い時期に買う家電（レビューが多い定番・9,800円まで）</h2>"
             f"<p class=sub>【PR】楽天市場のレビュー件数が多い商品から{len(d['items'])}点。価格・レビューは{day.month}/{day.day}時点です。</p>"
-            f"<ul>{rows}</ul><p class=pr>この枠の「楽天で見る」「Yahoo!で見る」は広告リンクです。価格・在庫は変わるので、商品ページで確認してください。店の比較は下の表へ ↓</p></section><!--/kdtop-->")
+            f"<ul>{rows}</ul><p class=pr>この枠の「楽天で見る」「Yahoo!で見る」「Amazonで探す」は広告リンクです（Amazonは商品名の検索結果に移ります）。価格・在庫は変わるので、商品ページで確認してください。店の比較は下の表へ ↓</p></section><!--/kdtop-->")
 
 
 def put(t, new):
