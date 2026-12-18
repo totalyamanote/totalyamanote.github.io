@@ -124,6 +124,17 @@ jobs:
         run: python bot/manga_archive.py
 
       # Googleのお作法の点検（title/description/h1/canonical/sitemap/alt/sponsored など）。結果を bot/data/audit_last.txt に残し、毎朝のタスクが直す
+      # 家電量販店比較の一番上の「買える家電」（価格・レビューを取り直して入れ替え。失敗したら前の値のまま）
+      - name: Kaden top buy block
+        continue-on-error: true
+        env:
+          TZ: Asia/Tokyo
+          RAKUTEN_APP_ID: ${{ secrets.RAKUTEN_APP_ID }}
+          RAKUTEN_ACCESS_KEY: ${{ secrets.RAKUTEN_ACCESS_KEY }}
+          RAKUTEN_AFFILIATE_ID: ${{ secrets.RAKUTEN_AFFILIATE_ID }}
+          YAHOO_APP_ID: ${{ secrets.YAHOO_APP_ID }}
+          SITE_DIR: .
+        run: python bot/kaden_top.py --refresh
       - name: GA4 tag on all pages
         run: python bot/ga.py .
       - name: Amazon tracking IDs per page

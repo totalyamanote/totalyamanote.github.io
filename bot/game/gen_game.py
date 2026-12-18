@@ -76,7 +76,7 @@ CSS = ("<style id=gcss>.gcrop{display:block;position:relative;overflow:hidden;ma
        ".gc{display:flex;flex-direction:column;background:var(--card,#fff);border:1px solid var(--line,#e7e5e4);border-radius:12px;overflow:hidden;text-decoration:none;color:inherit}.gc .im{aspect-ratio:1/1;background:#f4f4f5;display:flex;align-items:center;justify-content:center}.gc .im img{max-width:100%;max-height:100%;object-fit:contain}"
        ".gc .n{font-size:13px;font-weight:800;line-height:1.5;padding:8px 10px 0}.gc .m{font-size:12px;color:var(--mut,#665d55);padding:2px 10px}.gc .st{font-size:12px;padding:0 10px 4px;font-weight:400}.gc .st i{font-style:normal;color:#f59e0b}.gc .pr{font-size:15px;font-weight:400;color:#000;letter-spacing:.02em;padding:0 10px 4px}.gc .go{font-size:12px;color:#c2410c;font-weight:800;padding:0 10px 10px}"
        ".gh2{font-size:18px;margin:22px 0 4px;padding-left:10px;border-left:5px solid #2563eb}.gt{width:100%;border-collapse:collapse}.gt th{text-align:left;width:7.5em;padding:6px 8px;font-size:13px;color:var(--mut,#665d55);vertical-align:top}.gt td{padding:6px 8px;font-size:14px}.gt tr{border-top:1px solid var(--line,#e7e5e4)}"
-       ".gstar2{font-size:34px;line-height:1.2}.gstar2 .s{color:#f59e0b;letter-spacing:2px;font-size:28px}.gstar2 b{margin-left:8px}.gstar2 .mx{font-size:16px;opacity:.7;margin-left:4px}.gsrc{font-size:13px;opacity:.7;margin:0 0 10px}.gtagb{display:inline-block;background:var(--card,#fff);border:1px solid var(--line,#e7e5e4);border-radius:99px;padding:3px 12px;font-size:13px;margin:0 6px 6px 0}.gh3{font-size:15px;margin:14px 0 4px}.grv{margin:8px 0;padding:10px 14px;border-radius:10px;background:rgba(127,127,127,.08)}.grv b{display:block;font-size:15px}.grv p{margin:4px 0;font-size:15px;line-height:1.8}.grn{font-size:12px;opacity:.7}.chips2{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}.chips2 a{background:var(--card,#fff);border:1px solid var(--line,#e7e5e4);border-radius:99px;padding:5px 13px;font-weight:800;font-size:13px;text-decoration:none;color:var(--fg,#1c1917)}.gc.rk{position:relative}.rkn{position:absolute;top:6px;left:6px;z-index:2;background:#f59e0b;color:#111;font-weight:900;font-size:16px;min-width:28px;height:28px;border-radius:99px;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 4px rgba(0,0,0,.3)}.gchs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.gch{min-width:0;overflow-wrap:anywhere;background:var(--card,#fff);border:1px solid var(--line,#e7e5e4);border-radius:12px;padding:10px;text-align:center}.gch img{width:100%;max-width:160px;height:160px;object-fit:contain;background:#f4f4f5;border-radius:10px;display:block;margin:0 auto 6px}.gch b{display:block;font-size:15px}.gcr{display:block;font-size:10px;opacity:.7;margin-bottom:4px}.grl{display:block;font-size:13px;line-height:1.6;margin-top:2px}.gp{font-size:12px;background:#111;color:#fff;padding:5px 16px;margin:0 -16px 6px}</style>")
+       ".gstar2{font-size:34px;line-height:1.2}.gstar2 .s{color:#f59e0b;letter-spacing:2px;font-size:28px}.gstar2 b{margin-left:8px}.gstar2 .mx{font-size:16px;opacity:.7;margin-left:4px}.gsrc{font-size:13px;opacity:.7;margin:0 0 10px}.gtagb{display:inline-block;background:var(--card,#fff);border:1px solid var(--line,#e7e5e4);border-radius:99px;padding:3px 12px;font-size:13px;margin:0 6px 6px 0}.gh3{font-size:15px;margin:14px 0 4px}.grv{margin:8px 0;padding:10px 14px;border-radius:10px;background:rgba(127,127,127,.08)}.grv b{display:block;font-size:15px}.grv p{margin:4px 0;font-size:15px;line-height:1.8}.grn{font-size:12px;opacity:.7}.chips2{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}.chips2 a{background:var(--card,#fff);border:1px solid var(--line,#e7e5e4);border-radius:99px;padding:5px 13px;font-weight:800;font-size:13px;text-decoration:none;color:var(--fg,#1c1917)}.gc.rk{position:relative}.rkn{position:absolute;top:6px;left:6px;z-index:2;background:#f59e0b;color:#111;font-weight:900;font-size:16px;min-width:28px;height:28px;border-radius:99px;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 4px rgba(0,0,0,.3)}.gchs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.gch{min-width:0;overflow-wrap:anywhere;background:var(--card,#fff);border:1px solid var(--line,#e7e5e4);border-radius:12px;padding:10px;text-align:center}.gch img{width:100%;max-width:160px;height:160px;object-fit:contain;background:#f4f4f5;border-radius:10px;display:block;margin:0 auto 6px}.gch b{display:block;font-size:15px}.gcr{display:block;font-size:10px;opacity:.7;margin-bottom:4px}.grl{display:block;font-size:13px;line-height:1.6;margin-top:2px}.gp{font-size:12px;background:#111;color:#fff;padding:5px 16px;margin:0 -16px 6px}.gc2{display:flex;flex-direction:column;min-width:0;background:var(--card,#fff);border:1px solid var(--line,#e7e5e4);border-radius:12px;overflow:hidden}.gc2>.gc{border:0;border-radius:0;flex:1}.gcb{display:flex;gap:4px;flex-wrap:wrap;padding:0 8px 8px}.gcb a{flex:1 1 auto;min-width:0;text-align:center;text-decoration:none;color:#fff!important;font-weight:900;font-size:11.5px;line-height:1.3;border-radius:99px;padding:6px 4px;white-space:nowrap}.gcb a.r{background:#bf0000}.gcb a.y{background:#e8590c}.gcb a.a{background:#92400e}</style>")
 
 
 def big(u):
@@ -189,6 +189,24 @@ def card(x, up="../"):
     st = f"<div class=st><i>★</i>{x['rating']:.2f}<small style='font-weight:400'>（{x['reviews']:,}件）</small></div>" if x["reviews"] else ""
     return (f"<a class=gc href='{up}w/{x['slug']}.html'><div class=im>{pkg_img(x, big(x['image']), short(x['title']) + '（パッケージ）')}</div>"
             f"<div class=n>{esc(short(x['title']))}</div><div class=m>{HW[x['hw']][2]}｜{esc(ymd(x['sales_date']))}</div>{st}<div class=pr>¥{low_price(x):,}</div><div class=go>くわしく見る ›</div></a>")
+
+
+def buy_card(x, up=""):
+    """一覧用：カード（詳細ページへ）の下に、そのまま買えるボタン（楽天・Yahoo!・Amazon）を付ける（2026-12-18 一覧から買うボタンが押されていなかった）。
+    <a>の中に<a>は置けないので、外側をdivにする。Amazonの星・価格は出さない。"""
+    y = YAHOO.get(x["jan"])
+    btn = f"<a class=r href='{esc(x['url'])}' rel='sponsored nofollow noopener' target=_blank aria-label='{esc(short(x['title']))}を楽天で買う'>楽天</a>"
+    if y and y.get("price") and y.get("url"):
+        btn += f"<a class=y href='{esc(y['url'])}' rel='sponsored nofollow noopener' target=_blank aria-label='{esc(short(x['title']))}をYahoo!で買う'>Yahoo!</a>"
+    if x.get("asin"):
+        btn += f"<a class=a href='https://www.amazon.co.jp/dp/{x['asin']}?tag={gh._CFG.get('amazon_tag', '')}' rel='sponsored nofollow noopener' target=_blank aria-label='{esc(short(x['title']))}をAmazonで見る'>Amazon</a>"
+    return f"<div class=gc2>{card(x, up)}<div class=gcb>{btn}</div></div>"
+
+
+def score_key(x):
+    """一覧の並び：評価（★）とレビュー件数が多い順。★1.00・1件のように件数が少ないものが先頭に来ないよう、20件ぶんの平均点(4.2)で割り引く。"""
+    n, r = x["reviews"], x["rating"] if x["reviews"] else 0
+    return (-(r * n + 4.2 * 20) / (n + 20), -n)
 
 
 def page(rel, depth, title, desc, body, ld_extra=None, crumbs=()):
@@ -402,11 +420,11 @@ def hw_summary(xs):
 
 def hw_page(key):
     hwn, hf, hs, col = HW[key]
-    xs = sorted([x for x in GAMES if x["hw"] == key], key=fresh_key)
+    xs = sorted([x for x in GAMES if x["hw"] == key], key=score_key)   # 評価とレビュー件数が多い順（2026-12-18）
     title = f"{hwn}のおすすめソフト一覧（パッケージ版・価格・発売日）｜やまのて ゲーム"
     desc = f"{hwn}のパッケージ版ソフト{len(xs)}本を、発売日・価格・楽天・Yahoo!のレビュー評価つきで紹介。楽天・Amazon・Yahoo!ショッピングのどこで買うか選べます。"
-    body = (f"<h1 style='font-size:20px;margin:10px 0 6px'>{esc(hwn)}のソフト一覧</h1><p class=note>人気ランキングに入っている新しいソフトから順。{esc(hs)}のパッケージ版ソフト{len(xs)}本です。</p>{hw_summary(xs)}"
-            f"<div class=gg>{''.join(card(x, '') for x in xs)}</div>")
+    body = (f"<h1 style='font-size:20px;margin:10px 0 6px'>{esc(hwn)}のソフト一覧</h1><p class=note>評価が高く、レビュー件数が多いソフトから順。{esc(hs)}のパッケージ版ソフト{len(xs)}本です。</p>{hw_summary(xs)}"
+            f"<div class=gg>{''.join(buy_card(x, '') for x in xs)}</div>")
     page(hf, 0, title, desc, body, itemlist(xs), crumbs=((hs, gh.BASE + f"game/{hf}"),))
 
 
