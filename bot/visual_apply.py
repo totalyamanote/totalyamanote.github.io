@@ -15,6 +15,13 @@ def main():
             print(name, r)
         except Exception as e:
             print(name, "失敗", str(e)[:100])
+    try:   # 全ページ：最初の画面付近に買うボタン（2026-12-18。bot/topbtn.py・bot/data/topbtn.json。何度回しても同じ）
+        import topbtn
+        topbtn.main()
+    except SystemExit:
+        pass
+    except Exception as e:
+        print("topbtn 失敗", str(e)[:100])
     try:   # 違い型の案内役キャラ（吹き出し・図・まとめ）
         import mascot
         specs = json.loads(mascot.SPECS.read_text(encoding="utf-8")) if mascot.SPECS.exists() else {}

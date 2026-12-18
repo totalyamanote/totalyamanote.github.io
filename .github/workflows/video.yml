@@ -42,6 +42,11 @@ jobs:
       - name: Dates to today (bot/today_dates.py)
         continue-on-error: true
         run: python bot/today_dates.py .
+      - name: Top buy button (bot/topbtn.py)
+        continue-on-error: true
+        env:
+          SITE_DIR: .
+        run: python bot/topbtn.py
       - name: Commit and push
         env:
           TZ: Asia/Tokyo

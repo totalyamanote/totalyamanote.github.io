@@ -43,6 +43,9 @@ BY_PAGE = {
     "articles/heater-vs-stove.html": "ymnote-chigai-22",
     "articles/ih-vs-micom-rice-cooker.html": "ymnote-chigai-22",
     "articles/ikura-vs-sujiko.html": "ymnote-chigai-22",
+    "articles/iphone-pro-vs-pro-max.html": "ymnote-chigai-22",   # 2026-12-18 上部ボタン用
+    "articles/pasta-vs-spaghetti.html": "ymnote-chigai-22",
+    "articles/whey-vs-soy-protein.html": "ymnote-chigai-22",
     "articles/ipad-air-vs-pro.html": "ymnote-chigai-22",
     "articles/lotion-vs-emulsion.html": "ymnote-chigai-22",
     "articles/microwave-vs-oven-range.html": "ymnote-chigai-22",
