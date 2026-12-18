@@ -102,7 +102,8 @@ def usable(it):
     return r, y
 
 
-LINKS = (("osechi", "おせち比較"), ("christmas-cake", "クリスマスケーキ・ギフト"), ("fukubukuro-2027", "福袋2027"), ("calendar-2027", "2027年カレンダー"))
+LINKS = (("osechi", "おせち比較"), ("christmas-cake", "クリスマスケーキ・ギフト"), ("fukubukuro-2027", "福袋2027"))
+# calendar-2027 は目立たせない（2026-12-18 坂田さん「カレンダーいらね」）。リンクもしない・更新もしない（ページは残す）
 
 
 def block(pg, checked, me=""):
