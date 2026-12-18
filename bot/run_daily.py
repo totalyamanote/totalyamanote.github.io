@@ -600,11 +600,15 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
             except Exception as e:
                 print(f"   ⚠ Yahoo検索に失敗（{w['name']}）: {e}", file=sys.stderr)
         keep = max(3, 6 - len(ys))
-        if len(top[:keep]) + len(ys) <= 3 and w.get("min_rev") != 0:   # 3点以下の項目は、レビュー件数の条件を外して選び直す（2026-12-14 持ち主）
+        _tot = len(top[:keep]) + len(ys)
+        _mr = w.get("min_rev")
+        # 6点に足りない項目は、レビュー件数の条件をゆるめて選び直す（2026-12-14 3点以下は条件なし／2026-12-19 持ち主「4個とかやめて6個埋めて・チープに見える」で、5点以下は10件以上に）
+        _next = 0 if _tot <= 3 else 10
+        if _tot < 6 and _mr != 0 and (_mr is None or _mr > _next):
             for it in top:
                 shown.discard(it["item_code"])
             del seen_all[len(seen_all) - len(top):]
-            queue.insert(qi + 1, dict(w, min_rev=0))
+            queue.insert(qi + 1, dict(w, min_rev=_next))
             continue
         for it in top[keep:]:
             shown.discard(it["item_code"])
