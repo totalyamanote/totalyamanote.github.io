@@ -55,6 +55,23 @@ BY_PAGE = {
     "articles/ssd-vs-hdd.html": "ymnote-chigai-22",
     "articles/tarako-vs-mentaiko.html": "ymnote-chigai-22",
     "articles/usukuchi-vs-koikuchi.html": "ymnote-chigai-22",
+    "articles/dslr-compare-2026.html": "shogo450e-22",   # 2026-12-18 上部ボタンのAmazon（共通タグ）
+    "articles/mirrorless-makers-compare-2026.html": "shogo450e-22",   # 2026-12-18 上部ボタンのAmazon（共通タグ）
+    "articles/mobile-ymobile-linemo-uq.html": "shogo450e-22",   # 2026-12-18 上部ボタンのAmazon（共通タグ）
+    "articles/smartphone-makers-compare-2026.html": "shogo450e-22",   # 2026-12-18 上部ボタンのAmazon（共通タグ）
+    "articles/travel-sites-compare-2026.html": "shogo450e-22",   # 2026-12-18 上部ボタンのAmazon（共通タグ）
+    "articles/watch-makers-compare-2026.html": "shogo450e-22",   # 2026-12-18 上部ボタンのAmazon（共通タグ）
+    "compare/index.html": "shogo450e-22",   # 2026-12-18 上部ボタンのAmazon（共通タグ）
+    "game/index.html": "shogo450e-22",   # 2026-12-18 上部ボタンのAmazon（共通タグ）
+    "video/anime.html": "shogo450e-22",   # 2026-12-18 上部ボタンのAmazon（共通タグ）
+    "video/drama.html": "shogo450e-22",   # 2026-12-18 上部ボタンのAmazon（共通タグ）
+    "video/faq.html": "shogo450e-22",   # 2026-12-18 上部ボタンのAmazon（共通タグ）
+    "video/index.html": "shogo450e-22",   # 2026-12-18 上部ボタンのAmazon（共通タグ）
+    "video/movie.html": "shogo450e-22",   # 2026-12-18 上部ボタンのAmazon（共通タグ）
+    "video/theme/manga-origin.html": "shogo450e-22",   # 2026-12-18 上部ボタンのAmazon（共通タグ）
+    "video/theme/mihoudai.html": "shogo450e-22",   # 2026-12-18 上部ボタンのAmazon（共通タグ）
+    "fashion/onepiece.html": "shogo450e-22",   # 2026-12-18 上部ボタンのAmazon（共通タグ）
+    "fashion/tops.html": "shogo450e-22",   # 2026-12-18 上部ボタンのAmazon（共通タグ）
     "manga/new-releases.html": "ymnote-newrel-22",
     "manga/store-compare.html": "ymnote-store-22",
 }

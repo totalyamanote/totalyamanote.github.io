@@ -181,8 +181,31 @@ def render(spec):
     btns = f"<div style='display:flex;gap:8px;flex-wrap:wrap;margin-top:6px'>{btns}</div>"
     head = (f"<p style='margin:0;font-weight:900;font-size:15px;line-height:1.5;color:#111'>{esc(spec['head'])}</p>" if spec.get("head") else "")
     sub = (f"<p style='margin:2px 0 0;font-size:12px;color:#665d55'>{esc(spec['sub'])}</p>" if spec.get("sub") else "")
+    if any("amazon.co.jp" in b["href"] or "amzn.to" in b["href"] for b in spec["btns"]):
+        btns += "<p style='margin:6px 0 0;font-size:11px;color:#665d55'>Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</p>"
     return ("<!--topbtn:v1--><div class=topbtn style='border:2px solid #bf0000;border-radius:14px;background:var(--card,#fff);"
             f"padding:10px 12px;margin:10px 0;overflow-wrap:anywhere'>{head}{sub}{btns}</div><!--/topbtn-->")
+
+
+AMZ_DEFAULT_TAG = "shogo450e-22"   # サイト共通のタグ（ページ別・manga/ の表は amazon_tags.py が毎朝あとから置き換える）
+
+
+def amz_button(rel, h, spec, kw):
+    """Amazonの検索リンクのボタン（商品ページは開かない・星やレビュー数は載せない）。2026-12-18 持ち主「Amazonタグがないページにもつけなさい」
+    ZOZO専用のページ（上のボタンがZOZOTOWN）には置かない。すでにAmazonのボタンがあれば足さない。"""
+    if any("amazon" in b["href"] or "amzn.to" in b["href"] for b in spec["btns"]):
+        return None
+    if any("zozo" in b["href"].lower() or "ZOZO" in b["label"] or "ZOZO" in spec.get("head", "") for b in spec["btns"]):
+        return None
+    if not kw:
+        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", h, re.S)
+        kw = re.sub(r"[【】\[\]｜|（）()]|20\d\d年?|比較|徹底|おすすめ|最新|ランキング", " ", html.unescape(TAG.sub("", h1.group(1)))) if h1 else ""
+        kw = re.sub(r"\s+", " ", kw).strip()[:24]
+    if not kw:
+        return None
+    m = re.search(r"amazon\.co\.jp[^'\" >]*?tag=([A-Za-z0-9\-]+-22)", h)
+    tag = m.group(1) if m else ("ymnote-manga-22" if rel.startswith("manga/") else AMZ_DEFAULT_TAG)
+    return {"label": "Amazonで探す ›", "small": "", "href": f"https://www.amazon.co.jp/s?k={quote(kw)}&tag={tag}", "c": "#232f3e"}
 
 
 def put(h, block):
@@ -231,6 +254,9 @@ def main():
             print("要対応（上部ボタンの中身が作れない）:", rel)
             skipped += 1
             continue
+        amz = amz_button(rel, h, spec, (specs.get(rel) or {}).get("amz"))
+        if amz:
+            spec = dict(spec, btns=list(spec["btns"]) + [amz])
         h2 = put(h, render(spec))
         if h2 != h:
             changed += 1
