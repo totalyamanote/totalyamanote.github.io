@@ -1052,10 +1052,10 @@ def kobo_section(api, cfg, today):
 
 
 def cat_nav(results):
-    """項目が多いので、上に「項目へ移動」の札を並べる。"""
-    links = "".join(f"<a href='#c{i}' style='display:inline-block;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;margin:0 6px 8px 0;text-decoration:none;font-weight:700;font-size:13px'>{html.escape(r['name'])}</a>"
+    """項目が多いので、上に「項目へ移動」の文字リンクを並べる（丸ボタンの枠はやめた：2026-12-19 持ち主「見づらい・すっきり」）。"""
+    links = "".join(f"<a href='#c{i}' style='text-decoration:none;color:#44403c;font-size:13px;font-weight:600;padding:5px 0;white-space:nowrap'>{html.escape(r['name'])}</a>"
                     for i, r in enumerate(results, 1))
-    return f"<nav aria-label='項目へ移動'>{links}</nav>" if links else ""
+    return f"<nav aria-label='項目へ移動' style='display:flex;flex-wrap:wrap;gap:2px 16px;margin:6px 0 14px;padding:6px 0 8px;border-top:1px solid var(--line,#e7e5e4);border-bottom:1px solid var(--line,#e7e5e4)'>{links}</nav>" if links else ""
 
 
 def render_site(cfg, results, stamp, picks=None, books_html="", bottom_html="", yahoo=None):
