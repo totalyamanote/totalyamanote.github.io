@@ -30,7 +30,9 @@ CSS = ("<style>.yet{border:2px solid #bf0000;border-radius:14px;background:var(-
        ".yet .p{margin-top:2px;font-size:12px;color:#444}"
        ".yet .b{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.yet .b a{flex:1 1 104px;min-width:0;text-align:center;text-decoration:none;color:#fff!important;font-weight:900;font-size:12.5px;line-height:1.3;border-radius:14px;padding:6px 4px}"
        ".yet .b a.r{background:#bf0000}.yet .b a.y{background:#e8590c}.yet .b a.a{background:#ff9900;color:#111!important}.yet .b a small{display:block;font-size:11px;font-weight:700;opacity:1;color:#fff!important;margin:0;padding:0;background:none;border:0}.yet .b a.a small{color:#111!important}"
+       ".yet li.g{display:block;border-top:0;padding:6px 0 0;font-size:13px;font-weight:900;color:#bf0000}.yet li.g:first-child{padding-top:0}.yet .dl{margin-top:2px;font-size:11.5px;color:#665d55}"
        ".yet .pr{margin:8px 0 0;font-size:11px;color:#665d55}</style>")
+EGIFT = re.compile(r"ギフトカード|電子ギフト|ギフト券|eギフト|Amazonギフト|LINEギフト|デジタルギフト|ギフトコード")
 
 
 def jst():
@@ -108,11 +110,20 @@ LINKS = (("osechi", "おせち比較"), ("christmas-cake", "クリスマスケ�
 
 def block(pg, checked, me=""):
     day = datetime.strptime(checked, "%Y-%m-%d")
-    rows, n = "", 0
-    for it in pg["items"]:
+    rows, n, grp = "", 0, None
+    items = [it for it in pg["items"] if not EGIFT.search(it["title"] + it["tag"])]   # 電子ギフト・ギフトカードは載せない
+    order = list(dict.fromkeys(it.get("group", "") for it in items))
+    def _rv(it):
+        r_, y_ = usable(it)
+        return -max((x["reviews"] or 0) for x in (r_, y_) if x) if (r_ or y_) else 0
+    items = sorted(items, key=lambda it: (order.index(it.get("group", "")), _rv(it)))   # 区分ごとにレビューが多い順
+    for it in items:
         r, y = usable(it)
         if not (r or y):
             continue
+        if it.get("group") and it["group"] != grp:
+            grp = it["group"]
+            rows += f"<li class=g>{esc(grp)}</li>"
         main = r or y
         n += 1
         rv = "　".join(f"{lab} レビュー{x['reviews']:,}件 ★{x['avg']}" for lab, x in (("楽天", r), ("Yahoo!", y)) if x and x["reviews"])
@@ -128,12 +139,12 @@ def block(pg, checked, me=""):
                 f"Amazonで探す ›<small>検索結果へ</small></a>")
         rows += (f"<li><img src='{esc(main['image'])}' alt='{esc(it['title'])}' width=72 height=72 loading=eager>"
                  f"<div><div class=t><small>{esc(it['tag'])}</small>{esc(it['title'])}</div>"
-                 f"<div class=p>{rv}</div><div class=b>{btn}</div></div></li>")
+                 f"<div class=p>{rv}</div>" + (f"<div class=dl>お届け：{esc(it['deliver'])}</div>" if it.get("deliver") else "") + f"<div class=b>{btn}</div></div></li>")
     if not n:
         return ""
     rel = "<p class=pr>年末の買い物：" + "　".join(f"<a href='{a}.html'>{esc(n)}</a>" for a, n in LINKS if a != me) + "</p>"
     return (f"<!--yetop-->{CSS}<section class=yet id=yetop><h2>{esc(pg['h2'])}</h2>"
-            f"<p class=sub>【PR】楽天市場・Yahoo!ショッピングのレビュー件数が多い商品から{n}点。価格・レビューは{day.month}/{day.day}時点です。{esc(pg['sub_tail'])}</p>"
+            f"<p class=sub>【PR】楽天市場・Yahoo!ショッピングで買える{n}点（区分ごとにレビュー件数が多い順）。価格・レビューは{day.month}/{day.day}時点です。{esc(pg['sub_tail'])}</p>"
             f"<ul>{rows}</ul><p class=pr>この枠の「楽天で見る」「Yahoo!で見る」「Amazonで探す」は広告リンクです（Amazonは商品名の検索結果に移ります）。価格・在庫は変わります。</p>{rel}</section><!--/yetop-->")
 
 
