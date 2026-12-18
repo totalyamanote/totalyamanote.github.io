@@ -22,13 +22,13 @@ PAGE = SITE / "articles" / "kaden-ryohanten-compare-2026.html"
 esc = html.escape
 
 CSS = ("<style>.kdt{border:2px solid #bf0000;border-radius:14px;background:var(--card,#fff);padding:10px 12px;margin:12px 0;overflow-wrap:anywhere}"
-       ".kdt h2{margin:0 0 2px;font-size:17px;border:0;padding:0}.kdt .sub{margin:0 0 8px;font-size:12px;color:#665d55}"
+       ".kdt h2{margin:0 0 2px;font-size:17px;border:0;padding:0}.kdt .sub{margin:0 0 8px;font-size:12px;color:#665d55;border:0!important;padding:0!important;background:none!important}"
        ".kdt ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}.kdt li{display:grid;grid-template-columns:72px 1fr;gap:10px;align-items:start;border-top:1px solid var(--line,#e6dfd5);padding-top:10px}"
        ".kdt li:first-child{border-top:0;padding-top:0}.kdt img{width:72px;height:72px;object-fit:contain;background:#fff;border-radius:8px}"
        ".kdt .t{font-size:13px;line-height:1.45;font-weight:800}.kdt .t small{display:inline-block;margin-right:6px;font-size:10px;font-weight:800;color:#bf0000;border:1px solid #bf0000;border-radius:99px;padding:0 6px}"
        ".kdt .p{margin-top:2px;font-size:12px;color:#444}.kdt .p b{font-size:17px;color:#bf0000}"
        ".kdt .b{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.kdt .b a{flex:1 1 104px;min-width:0;text-align:center;text-decoration:none;color:#fff!important;font-weight:900;font-size:12.5px;line-height:1.3;border-radius:14px;padding:6px 4px}"
-       ".kdt .b a.r{background:#bf0000}.kdt .b a.y{background:#e8590c}.kdt .b a.a{background:#ff9900;color:#111!important}.kdt .b a small{display:block;font-size:10px;font-weight:700;opacity:.95}"
+       ".kdt .b a.r{background:#bf0000}.kdt .b a.y{background:#e8590c}.kdt .b a.a{background:#ff9900;color:#111!important}.kdt .b a small{display:block;font-size:11px;font-weight:700;opacity:1;color:#fff!important;margin:0;padding:0;background:none;border:0}.kdt .b a.a small{color:#111!important}"
        ".kdt .pr{margin:8px 0 0;font-size:11px;color:#665d55}</style>")
 
 

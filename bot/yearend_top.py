@@ -23,13 +23,13 @@ esc = html.escape
 MAXP = 9800
 
 CSS = ("<style>.yet{border:2px solid #bf0000;border-radius:14px;background:var(--card,#fff);padding:10px 12px;margin:12px 0;overflow-wrap:anywhere}"
-       ".yet h2{margin:0 0 2px;font-size:17px;border:0;padding:0}.yet .sub{margin:0 0 8px;font-size:12px;color:#665d55}"
+       ".yet h2{margin:0 0 2px;font-size:17px;border:0;padding:0}.yet .sub{margin:0 0 8px;font-size:12px;color:#665d55;border:0!important;padding:0!important;background:none!important}"
        ".yet ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}.yet li{display:grid;grid-template-columns:72px 1fr;gap:10px;align-items:start;border-top:1px solid var(--line,#e6dfd5);padding-top:10px}"
        ".yet li:first-child{border-top:0;padding-top:0}.yet img{width:72px;height:72px;object-fit:contain;background:#fff;border-radius:8px}"
        ".yet .t{font-size:13px;line-height:1.45;font-weight:800}.yet .t small{display:inline-block;margin-right:6px;font-size:10px;font-weight:800;color:#bf0000;border:1px solid #bf0000;border-radius:99px;padding:0 6px}"
        ".yet .p{margin-top:2px;font-size:12px;color:#444}"
        ".yet .b{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.yet .b a{flex:1 1 104px;min-width:0;text-align:center;text-decoration:none;color:#fff!important;font-weight:900;font-size:12.5px;line-height:1.3;border-radius:14px;padding:6px 4px}"
-       ".yet .b a.r{background:#bf0000}.yet .b a.y{background:#e8590c}.yet .b a.a{background:#ff9900;color:#111!important}.yet .b a small{display:block;font-size:10px;font-weight:700;opacity:.95}"
+       ".yet .b a.r{background:#bf0000}.yet .b a.y{background:#e8590c}.yet .b a.a{background:#ff9900;color:#111!important}.yet .b a small{display:block;font-size:11px;font-weight:700;opacity:1;color:#fff!important;margin:0;padding:0;background:none;border:0}.yet .b a.a small{color:#111!important}"
        ".yet .pr{margin:8px 0 0;font-size:11px;color:#665d55}</style>")
 
 
