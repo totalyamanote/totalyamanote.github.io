@@ -602,8 +602,8 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
         keep = max(3, 6 - len(ys))
         _tot = len(top[:keep]) + len(ys)
         _mr = w.get("min_rev")
-        # 6点に足りない項目は、レビュー件数の条件をゆるめて選び直す（2026-12-14 3点以下は条件なし／2026-12-19 持ち主「4個とかやめて6個埋めて・チープに見える」で、5点以下は10件以上に）
-        _next = 0 if _tot <= 3 else 10
+        # 6点に足りない項目は、レビュー件数の条件をゆるめて選び直す（2026-12-14 3点以下は条件なし／2026-12-19 持ち主「4個とかやめて6個埋めて・チープに見える」で、5点以下は100件以上に）
+        _next = 0 if _tot <= 3 else 100
         if _tot < 6 and _mr != 0 and (_mr is None or _mr > _next):
             for it in top:
                 shown.discard(it["item_code"])
