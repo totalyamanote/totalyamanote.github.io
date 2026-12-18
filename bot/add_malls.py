@@ -236,6 +236,120 @@ def add_amazon(tag):
     return n
 
 
+# ---- ファッションのタイル（楽天のみの商品）にYahoo!ボタンを足す（2026-12-18 持ち主「売りたい。全部やる」）----
+MAP_F = DATA / "mall_map_fashion.json"
+TILE_RE = re.compile(r"(?<!<div class=zw>)<a class=zc href='(?P<href>https://hb\.afl\.rakuten\.co\.jp[^']*)'[^>]*>.*?</a>", re.S)
+CSS_ZY = (".zw{display:flex;flex-direction:column;gap:6px;min-width:0}.zy{display:block;margin:0 8px;text-align:center;font-size:12px;font-weight:700;"
+          "color:#fff!important;background:#d4002a;border-radius:6px;padding:6px 4px;text-decoration:none}")
+SHOP_NOISE = re.compile(r"楽天市場店|楽天市場|Yahoo!?店|ヤフー店|公式|ショップ|ストア|shop|store|店", re.I)
+
+
+def shop_key(s):
+    return SHOP_NOISE.sub("", norm(s))
+
+
+def rcode_of(href):
+    """タイルの楽天リンクから (店コード, 商品番号)。m= の m.rakuten.co.jp/<店>/i/<番号>/ を使う（楽天APIのitemCodeと同じ）。"""
+    from urllib.parse import parse_qs, unquote, urlparse
+    mob = parse_qs(urlparse(html.unescape(href)).query).get("m", [""])[0]
+    m = re.match(r"https?://m\.rakuten\.co\.jp/([^/]+)/i/(\d+)", unquote(mob))
+    return (m.group(1), m.group(2)) if m else None
+
+
+def fashion_ok(r_name, r_price, y_name, y_price):
+    """ファッションは規格違い（セット・色違いで値段が変わる）を避けるため厳しめ：同じ値段、または価格差10%以内で商品名がほぼ同じ。"""
+    d = abs(y_price - r_price) / r_price if r_price else 1
+    return d == 0 or (d <= 0.10 and dice(norm(r_name)[:50], norm(y_name)[:50]) >= 0.6)
+
+
+def lookup_fashion(api, yh, shop, no):
+    """同じ店・同じ商品名（または型番）で価格も近いYahoo!の商品だけ。(url, 記録) / ('', 記録) / None（API失敗）。"""
+    try:
+        items = api._get(SEARCH_URL, {"itemCode": f"{shop}:{no}", "hits": 1}).get("Items", [])
+    except Exception as e:  # noqa: BLE001
+        print(f"  楽天API失敗 {shop}:{no} {e}")
+        return None
+    if not items:
+        return "", {"why": "楽天で取得できず"}
+    it = items[0]
+    it = it.get("Item", it)
+    r_price, r_name, shop_name = int(it["itemPrice"]), it["itemName"], it.get("shopName", "")
+    toks = core_tokens(r_name)
+    sk = shop_key(shop_name)
+    for q in queries(r_name):
+        for sid in (shop, None):
+            try:
+                time.sleep(1.2)
+                hits = yh.search(q, results=50, seller_id=sid)
+            except urllib.error.HTTPError as e:
+                if e.code == 429:
+                    time.sleep(30)
+                    continue
+                return None
+            except Exception as e:  # noqa: BLE001
+                print(f"  Yahoo API失敗 {shop}:{no} {e}")
+                return None
+            if sid is None:   # 店コードで絞れなかった場合は、店名が同じものだけ
+                hits = [h for h in hits if sk and (shop_key((h.get("shop") or "")) == sk)]
+            best, bs = None, None
+            for h in hits:
+                sc = judge(r_name, r_price, h, toks)
+                if sc is not None and fashion_ok(r_name, r_price, h["name"], h["price"]) and (bs is None or sc > bs):
+                    best, bs = h, sc
+            if best:
+                return best["url"], {"yname": best["name"][:60], "yprice": best["price"], "yshop": best.get("shop", ""), "rname": r_name[:60], "rprice": r_price, "rshop": shop_name, "q": q}
+    return "", {"rname": r_name[:60], "rprice": r_price, "rshop": shop_name, "why": "同じ店・同じ商品名で見つからず"}
+
+
+def add_fashion_tiles(cfg, api, yh, ready, today, max_new):
+    mp = {}
+    try:
+        mp = json.loads(MAP_F.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        pass
+    pages = sorted((SITE / "fashion").glob("*.html"))
+    texts = {f: f.read_text(encoding="utf-8") for f in pages}
+    codes = {}
+    for t in texts.values():
+        for m in TILE_RE.finditer(t):
+            c = rcode_of(m["href"])
+            if c:
+                codes[c] = 1
+    new = 0
+    for shop, no in (codes if ready else {}):
+        k = f"{shop}:{no}"
+        rec = mp.get(k)
+        if rec and (rec.get("y") or date.fromisoformat(rec["t"]) > today - timedelta(days=14)):
+            continue
+        if new >= max_new:
+            break
+        new += 1
+        r = lookup_fashion(api, yh, shop, no)
+        if r is None:
+            continue
+        mp[k] = {"y": r[0], "t": today.isoformat(), **r[1]}
+        print(f"  [fashion] {k}: {'Yahoo!あり' if r[0] else '見つからず'} {r[1].get('yname', r[1].get('why', ''))}")
+    if ready:
+        MAP_F.write_text(json.dumps(mp, ensure_ascii=False, indent=1), encoding="utf-8")
+    added = 0
+    for f, t in texts.items():
+        def sub(m):
+            nonlocal added
+            c = rcode_of(m["href"])
+            y = (mp.get(f"{c[0]}:{c[1]}") or {}).get("y") if c else ""
+            if not y:
+                return m.group(0)
+            added += 1
+            return (f"<div class=zw>{m.group(0)}<a class=zy href='{html.escape(y, quote=True)}' rel='sponsored nofollow noopener' target=_blank>Yahoo!で見る</a></div>")
+        n = TILE_RE.sub(sub, t)
+        if n != t:
+            if ".zy{" not in n:
+                i = n.rfind("</style>", 0, n.find("</head>"))
+                n = n[:i] + CSS_ZY + n[i:]
+            f.write_text(n, encoding="utf-8")
+    print(f"ファッションのYahoo!ボタン: 新規に調べた商品{new} / 追加したボタン{added}")
+
+
 def main():
     cfg = load_config(BASE) or {}
     na = add_amazon(cfg.get("amazon_tag") or "shogo450e-22")
@@ -297,6 +411,7 @@ def main():
         if n != t:
             f.write_text(ensure_css(n), encoding="utf-8")
     print(f"Yahoo!ボタン: 新規に調べた商品{new} / 追加したボタン{added}")
+    add_fashion_tiles(cfg, api, yh, ready, today, int(os.environ.get("FASHION_MAX_NEW", "20")))
     return 0
 
 
