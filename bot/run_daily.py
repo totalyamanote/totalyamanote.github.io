@@ -651,6 +651,13 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
             del seen_all[len(seen_all) - len(top):]
             queue.insert(qi + 1, dict(w, min_rev=_next))
             continue
+        if _tot < 6 and not w.get("allow_repeat"):
+            # 条件を最大にゆるめても6点に届かない＝紹介済みの商品が尽きている。この項目だけ、紹介済みの商品も出してよいことにして選び直す（空白を作らない・2026-12-20）
+            for it in top:
+                shown.discard(it["item_code"])
+            del seen_all[len(seen_all) - len(top):]
+            queue.insert(qi + 1, dict(w, allow_repeat=True, min_rev=100))
+            continue
         for it in top[keep:]:
             shown.discard(it["item_code"])
         top = top[:keep]
@@ -1235,7 +1242,7 @@ def main():
     yh = Yahoo(cfg)
     # トップの商品は3日間同じものを見せる（2026-11-24 坂田さん「全商品3日固定にしようか」）。同じ3日の間は、手動で更新を走らせても入れ替えない。
     _cf = DATA / "top_cache.json"
-    _key = f"{datetime.now().toordinal() if BF_ON else rotation_slot()}-{len(cfg['watchlist'])}-r5"   # 項目や選ぶ条件を変えたらすぐ選び直す（条件を変えたら r の数字を上げる）
+    _key = f"{datetime.now().toordinal() if BF_ON else rotation_slot()}-{len(cfg['watchlist'])}-r6"   # 項目や選ぶ条件を変えたらすぐ選び直す（条件を変えたら r の数字を上げる）
     try:
         _c = json.loads(_cf.read_text(encoding="utf-8")) if _cf.exists() else {}
     except Exception:

@@ -224,6 +224,8 @@ def pages():
         rel = p.relative_to(SITE).as_posix()
         if rel.startswith(SKIP_DIRS) or rel in SKIP_FILES or rel.startswith("google") or "/google" in rel:
             continue
+        if rel.startswith("fashion/") and rel != "fashion/index.html":   # ファッションのジャンルページは上の大きなボタンを置かない（2026-12-20 持ち主「このボタンよくわからない・いらない」）
+            continue
         yield rel, p
 
 
