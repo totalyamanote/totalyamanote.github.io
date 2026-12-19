@@ -603,6 +603,59 @@ def build_genre_page(index_html, lab, slug, its, src="rakuten"):
     (SITE / "fashion" / f"{slug}.html").write_text(head + body + tail, encoding="utf-8")
 
 
+# ---- 商品の入れ替えは週2回（火・土）。価格・レビューは毎朝取り直す（2026-12-20 持ち主「ファッションも週2回の入れ替えで、カードの形に」） ----
+HUB_CACHE = BASE / "data" / "fashion_hub_cache.json"
+
+
+def hub_slot():
+    from datetime import date, timedelta
+    n, d = 0, date(2026, 12, 20)
+    while d < date.today():
+        d += timedelta(days=1)
+        if d.weekday() in (1, 5):
+            n += 1
+    return f"w{n}"
+
+
+def ikey(c):
+    return re.sub(r"\?.*", "", c.get("img") or c.get("image") or "").rsplit("/", 1)[-1] or (c.get("name") or "")[:24]
+
+
+def hold(fresh, cached_keys):
+    """前に選んだ商品を同じ順で出す。価格などは今日取り直した値。買えなくなった商品の分だけ、新しい商品で埋める（空白は作らない）。"""
+    by = {ikey(c): c for c in fresh}
+    out = [by[k] for k in cached_keys if k in by]
+    used = {ikey(c) for c in out}
+    out += [c for c in fresh if ikey(c) not in used][: max(0, len(fresh) - len(out))]
+    return out[: len(fresh)] if len(fresh) else out
+
+
+def stabilize(rank5, gen, ys):
+    """入れ替えの日（火・土）以外は、前回の商品の顔ぶれを保つ。初回・入れ替えの日は、今日の選びを記録する。"""
+    slot = hub_slot()
+    try:
+        c = json.loads(HUB_CACHE.read_text(encoding="utf-8")) if HUB_CACHE.exists() else {}
+    except Exception:
+        c = {}
+    cur = {"key": slot, "rank5": [ikey(x) for x in rank5], "gen": {k: [ikey(x) for x in v] for k, v in gen.items()},
+           "ys": [[ikey(x) for x in it] for (_l, _t, _u, it) in ys]}
+    if c.get("key") != slot or not c.get("gen"):
+        HUB_CACHE.write_text(json.dumps(cur, ensure_ascii=False), encoding="utf-8")
+        print("   ファッションのジャンル：入れ替えの日（今日の選びを記録）")
+        return rank5, gen, ys
+    rank5 = hold(rank5, c.get("rank5", []))
+    for k in list(gen):
+        if c["gen"].get(k):
+            gen[k] = hold(gen[k], c["gen"][k])
+    ys2 = []
+    for i, (l, t, u, it) in enumerate(ys):
+        ck = (c.get("ys") or [])
+        ys2.append((l, t, u, hold(it, ck[i]) if i < len(ck) and ck[i] else it))
+    print("   ファッションのジャンル：前回の顔ぶれを保って価格だけ新しく")
+    return rank5, gen, ys2
+
+
+
 def main():
     cfg = load_config(Path(os.environ.get("CONFIG_BASE") or BASE))
     if not cfg:
@@ -631,6 +684,7 @@ def main():
         t = t.replace("<a href='#fashion'>楽天ファッション</a>", "<a href='#locondo'>ロコンド</a><a href='#fashion'>楽天ファッション</a>", 1)
     if "href='#zrank'" not in t:
         t = t.replace("<a href='#ranking'>人気ランキング</a>", "<a href='#zrank'>売れ筋ランキング</a><a href='#ranking'>人気ランキング</a>", 1)
+    rank5, gen, ys = stabilize(rank5, gen, ys)
     blk, blk2 = build_hub(rank5, gen, yh, cfg, ys, loco)
     if "<!--fhub-->" in t:
         t = re.sub(r"<!--fhub-->.*?<!--/fhub-->", lambda m: blk, t, 1, re.S)
