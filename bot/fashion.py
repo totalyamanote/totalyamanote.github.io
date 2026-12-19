@@ -341,12 +341,21 @@ def main():
         from run_daily import BF_ON as _bf
     except Exception:
         _bf = False
-    _key = datetime.now().toordinal() // (1 if _bf else 3)
+    # 商品の入れ替えは週2回（火曜・土曜）。価格・ポイントは毎日取り直す（2026-12-20 持ち主）。
+    from datetime import date as _d, timedelta as _td
+    _n, _dd = 0, _d(2026, 12, 20)
+    while _dd < _d.today():
+        _dd += _td(days=1)
+        if _dd.weekday() in (1, 5):
+            _n += 1
+    _key = datetime.now().toordinal() if _bf else f"w{_n}"
     try:
         _c = json.loads(_cf.read_text(encoding="utf-8")) if _cf.exists() else {}
     except Exception:
         _c = {}
     _now = datetime.now().strftime("%Y/%m/%d %H:%M")
+    if isinstance(_c.get("key"), int) and not _bf:
+        _c["key"] = _key   # 旧形式（3日ごと）の記録は、今の区切りの続きとして引き継ぐ（入れ替えを前倒ししない）
     if _c.get("key") == _key and _c.get("items"):
         items = _c["items"]
         _reused = True

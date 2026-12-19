@@ -290,7 +290,7 @@ def genre_of(text):
 
 
 def rotation_slot(today=None):
-    """商品の入れ替えは週2回（月曜・木曜。間は3日と4日）。2026-12-20 持ち主「価格は毎日、商品の入れ替えは週2回。中3日か4日あけて」。
+    """商品の入れ替えは週2回（物販は月曜・金曜。月→金は中3日）。2026-12-20 持ち主「価格は毎日、商品の入れ替えは週2回。物販は月金・ファッション火土・動画水日・ゲーム木月・マンガ金火」。
     2026-12-21（月）は、6個に揃える作り直しを前日にしたため区切りに数えない。"""
     from datetime import date, timedelta
     t = today or date.today()
@@ -298,7 +298,7 @@ def rotation_slot(today=None):
     n, d = 0, anchor
     while d < t:
         d += timedelta(days=1)
-        if d.weekday() in (0, 3):
+        if d.weekday() in (0, 4):
             n += 1
     return n
 
@@ -643,8 +643,9 @@ def price_watch(api, cfg, today, exclude=None, sh=None, picks_shown=None, yahoo=
         _tot = len(top[:keep]) + len(ys)
         _mr = w.get("min_rev")
         # 6点に足りない項目は、レビュー件数の条件をゆるめて選び直す（2026-12-14 3点以下は条件なし／2026-12-19 持ち主「4個とかやめて6個埋めて・チープに見える」で、5点以下は100件以上に）
-        _next = 0 if _tot <= 3 else 100
-        if _tot < 6 and _mr != 0 and (_mr is None or _mr > _next):
+        # 段階：標準(1000)→100→10→0。6点に届くまで、1段ずつゆるめる（2026-12-20 福袋・ワイン・タオル等が4点のまま残ったため）
+        _next = 100 if (_mr is None or _mr > 100) else (10 if _mr > 10 else 0)
+        if _tot < 6 and _mr != 0:
             for it in top:
                 shown.discard(it["item_code"])
             del seen_all[len(seen_all) - len(top):]
