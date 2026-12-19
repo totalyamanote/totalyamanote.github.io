@@ -45,6 +45,21 @@ def big_image(it):
     return u.replace("_ex=128x128", "_ex=300x300")
 
 
+def live_point_rate(it):
+    """APIの pointRate は『まだ始まっていない倍率』も返す（2026-12-14 SK-II：12/19開始の10倍を12/14に「10倍」と投稿した）。
+    開始日時が未来なら 1倍として扱う。"""
+    from datetime import datetime
+    rate = int(it.get("pointRate") or 1)
+    st = it.get("pointRateStartTime") or ""
+    if rate > 1 and st:
+        try:
+            if datetime.strptime(st[:16], "%Y-%m-%d %H:%M") > datetime.now():
+                return 1
+        except ValueError:
+            pass
+    return rate
+
+
 class Rakuten:
     def __init__(self, cfg, mock=False):
         self.cfg = cfg
@@ -96,7 +111,7 @@ class Rakuten:
                 "name": it["itemName"],
                 "price": int(it["itemPrice"]),
                 "url": it.get("affiliateUrl") or it["itemUrl"],
-                "point_rate": int(it.get("pointRate") or 1),
+                "point_rate": live_point_rate(it),
                 "review_count": int(it.get("reviewCount") or 0),
                 "review_avg": float(it.get("reviewAverage") or 0),
                 "shop": it.get("shopName", ""),
@@ -158,8 +173,8 @@ class Rakuten:
         it = items[0]
         return {
             "price": int(it["itemPrice"]),
-            "point_rate": int(it.get("pointRate") or 1),
-            "point_end": it.get("pointRateEndTime") or "",
+            "point_rate": live_point_rate(it),
+            "point_end": (it.get("pointRateEndTime") or "") if live_point_rate(it) > 1 else "",
             "review_count": int(it.get("reviewCount") or 0),
             "review_avg": float(it.get("reviewAverage") or 0),
             "postage_free": it.get("postageFlag") == 0,
@@ -188,7 +203,7 @@ class Rakuten:
                 "name": it["itemName"],
                 "price": int(it["itemPrice"]),
                 "url": it.get("affiliateUrl") or it["itemUrl"],
-                "point_rate": int(it.get("pointRate") or 1),
+                "point_rate": live_point_rate(it),
                 "review_count": int(it.get("reviewCount") or 0),
                 "review_avg": float(it.get("reviewAverage") or 0),
                 "shop": it.get("shopName", ""),
