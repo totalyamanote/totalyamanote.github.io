@@ -515,7 +515,7 @@ def build_hub(rank5, gen, yh=None, cfg=None, ys=None, loco=""):
         if sl is not None:
             items = items[sl]
         return f"<h2 id={hid}>{title}</h2>" + stores_cards_block([(lab, tag, top, items)])
-    first = f"<!--fhub-->{CSS}{SOFT}{stamp_html()}{zozo_official()}"
+    first = f"<!--fhub-->{CSS}{SOFT}{stamp_html()}"
     zz = by.get("ZOZOTOWN")
     if zz and len(zz[2]) >= 6:
         # 一番上＝ZOZOTOWNの人気商品の上位6（おすすめの中でレビューが多い順。2026-12-05）。下の段は7点目以降
@@ -530,10 +530,19 @@ def build_hub(rank5, gen, yh=None, cfg=None, ys=None, loco=""):
     chips = "".join(f"<a href='{s}.html'>{esc(l)}</a>" for l, s, _ in all_genres() if len(gen.get(s) or []) >= 6)
     second = "<!--fhub2-->" + sect("marui", "マルイ（Yahoo!ショッピング）", "マルイ（丸井）") + sect("takashimaya", "高島屋 ファッションスクエア（Yahoo!ショッピング）", "高島屋 ファッションスクエア")
     second += f"<h2 id=genres>ジャンル別ランキング</h2><div class=fgchips>{chips}</div>"
+    _shown = set()
+    for _l, _t, _tp, _it in (ys or []):
+        if _l in ("ZOZOTOWN", "マルイ（丸井）", "高島屋 ファッションスクエア"):
+            for _c in _it:
+                _shown |= pkeys(_c)
     for lab, slug, src in all_genres():
-        its = gen.get(slug) or []
+        its = [c for c in (gen.get(slug) or []) if not (pkeys(c) & _shown)]   # 上の段に出した商品は、ジャンル別では出さない（2026-12-20 重複なし）
+        if len(its) < 6:
+            its = gen.get(slug) or []
         if not its:
             continue
+        for _c in its[:6]:
+            _shown |= pkeys(_c)
         second += (f"<h3 id=g-{slug} style='font-size:16px;margin:18px 0 4px'>{esc(lab)}</h3><div class=zg>{''.join(card(c) for c in its[:6])}</div>"
                    f"<a class=fmore href='{slug}.html'>{esc(lab)}をもっと見る ›</a>")
     rest = [(l, t, tp, it) for l, t, tp, it in (ys or []) if l not in ("ZOZOTOWN", "マルイ（丸井）", "高島屋 ファッションスクエア")]
@@ -693,8 +702,7 @@ def main():
         loco = m.group(0) if m else ""
     if loco and "href='#locondo'" not in t:
         t = t.replace("<a href='#fashion'>楽天ファッション</a>", "<a href='#locondo'>ロコンド</a><a href='#fashion'>楽天ファッション</a>", 1)
-    if "href='#zrank'" not in t:
-        t = t.replace("<a href='#ranking'>人気ランキング</a>", "<a href='#zrank'>売れ筋ランキング</a><a href='#ranking'>人気ランキング</a>", 1)
+    t = t.replace("<a href='#zrank'>売れ筋ランキング</a>", "")   # 公式ランキングの段を外したので、行き先も外す
     rank5, gen, ys = stabilize(rank5, gen, ys)
     blk, blk2 = build_hub(rank5, gen, yh, cfg, ys, loco)
     if "<!--fhub-->" in t:
