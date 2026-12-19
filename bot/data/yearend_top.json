@@ -1,6 +1,6 @@
 {
  "_説明": "年末の言葉（おせち・クリスマスギフト・福袋・カレンダー）の買う枠の元データ。bot/yearend_top.py が価格・レビュー・リンクを取り直す。2026-12-18",
- "checked": "2026-12-19",
+ "checked": "2026-12-20",
  "pages": {
   "osechi": {
    "file": "articles/osechi.html",
@@ -118,7 +118,7 @@
       "shop": "食の達人森源商店",
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00r90mo.dmbdn732.g00r90mo.dmbdo509/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmorigen%2Foseti-005%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmorigen%2Fi%2F10000505%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/morigen/cabinet/syouhin/oseti/oseti-005.jpg?_ex=300x300",
-      "price": 5480,
+      "price": 6480,
       "reviews": 218,
       "avg": 4.48
      },
@@ -132,7 +132,7 @@
       "query": "おせち 2027 予約 東京 日本橋",
       "shop": "美食サークル",
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00pyzyo.dmbdn01c.g00pyzyo.dmbdo0bb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbishokucircle%2Fgfc-0392%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbishokucircle%2Fi%2F10008673%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bishokucircle/cabinet/osechi2027/item/osechi27oik2m1.jpg?_ex=300x300",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bishokucircle/cabinet/osechi2027/item2/osechi27oik2m1-220.jpg?_ex=300x300",
       "price": 9000,
       "reviews": 43,
       "avg": 4.65
@@ -224,7 +224,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00pjsxo.dmbdnab8.g00pjsxo.dmbdo66c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvanilla%2Fpch4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvanilla%2Fi%2F10001278%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/vanilla/cabinet/500/wintergift/uu/pch4-r_uu.jpg?_ex=300x300",
       "price": 1987,
-      "reviews": 6114,
+      "reviews": 6115,
       "avg": 4.57
      },
      "yahoo": {
@@ -248,7 +248,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00sjjgo.dmbdn5a8.g00sjjgo.dmbdoe28/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flindt-chocolate%2F9800606%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flindt-chocolate%2Fi%2F10001570%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lindt-chocolate/cabinet/9800606_a.jpg?_ex=300x300",
       "price": 2980,
-      "reviews": 3332,
+      "reviews": 3334,
       "avg": 4.73
      },
      "yahoo": {
@@ -272,7 +272,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00qsfxo.dmbdn229.g00qsfxo.dmbdo501/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhenri-charpentier%2F771330%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhenri-charpentier%2Fi%2F10001037%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/henri-charpentier/cabinet/2026/campaign2026/p-thumbnail-26/hfm30_p10.jpg?_ex=300x300",
       "price": 3240,
-      "reviews": 3371,
+      "reviews": 3374,
       "avg": 4.75
      },
      "yahoo": {
@@ -294,9 +294,9 @@
       "query": "ワッフル ケーキ 10種10個 お歳暮",
       "shop": "ワッフル・ケーキの店R.L",
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00pq4wo.dmbdnb0b.g00pq4wo.dmbdofdc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frl-waffle%2Fw0010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frl-waffle%2Fi%2F10000033%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rl-waffle/cabinet/600_kyoutu/11706881/imgrc0125322187.jpg?_ex=300x300",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rl-waffle/cabinet/600_kyoutu/11706881/imgrc0120426801.jpg?_ex=300x300",
       "price": 3000,
-      "reviews": 7057,
+      "reviews": 7059,
       "avg": 4.56
      },
      "yahoo": {
@@ -357,7 +357,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00r39vo.dmbdn361.g00r39vo.dmbdo271/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbuono-buono%2Fbuono-huku%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbuono-buono%2Fi%2F10001877%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/buono-buono/cabinet/samune/2027huku_thum4-6.jpg?_ex=300x300",
       "price": 2027,
-      "reviews": 21012,
+      "reviews": 21017,
       "avg": 4.38
      },
      "yahoo": null
@@ -383,7 +383,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00psauo.dmbdna5a.g00psauo.dmbdoa4e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsanchya%2Ff0042%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsanchya%2Fi%2F10011014%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sanchya/cabinet/f0042-101b.jpg?_ex=300x300",
       "price": 3520,
-      "reviews": 24993,
+      "reviews": 24994,
       "avg": 4.17
      },
      "yahoo": {
@@ -408,7 +408,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00r685o.dmbdnff8.g00r685o.dmbdoc37/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyou2han%2F10001336%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyou2han%2Fi%2F10001336%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/you2han/cabinet/nyzai/09359430/100-2026-0001.jpg?_ex=300x300",
       "price": 3980,
-      "reviews": 9987,
+      "reviews": 9988,
       "avg": 4.56
      },
      "yahoo": null,
@@ -447,9 +447,9 @@
       "query": "乳製品福袋 2027",
       "shop": "牧場ギフト 飛騨の牛乳屋・牧成舎",
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00tgtyo.dmbdnf4c.g00tgtyo.dmbdo8cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbokuseisya%2Fmilk4000-3000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbokuseisya%2Fi%2F10000085%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bokuseisya/cabinet/sale4/3000-sin.jpg?_ex=300x300",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bokuseisya/cabinet/rakuup/rakuup2/r2764_1219_0001.jpg?_ex=300x300",
       "price": 4520,
-      "reviews": 5785,
+      "reviews": 5788,
       "avg": 4.73
      },
      "yahoo": null,

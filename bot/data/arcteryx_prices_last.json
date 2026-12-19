@@ -1,5 +1,5 @@
 {
- "at": "2026/12/19 08:55",
+ "at": "2026/12/20 07:25",
  "items": {
   "beta": {
    "r": {
@@ -23,8 +23,8 @@
   },
   "atomsv": {
    "r": {
-    "state": "ok",
-    "price": 59400
+    "state": "none",
+    "price": null
    },
    "y": {
     "state": "none",
