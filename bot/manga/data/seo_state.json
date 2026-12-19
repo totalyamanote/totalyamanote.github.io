@@ -33,7 +33,7 @@
   "articles/booklive-guide.html": "91eeeea76998df0d43e2040ed711b77d",
   "manga/faq.html": "3f3c796f27ab4b489e901bfee343889a",
   "compare-method.html": "6b80a77429370cf9489f4a6841cb11fc",
-  "manga/new-releases.html": "4ce8e0dc6a9426fdade9c30d094f8869",
+  "manga/new-releases.html": "de810a84e3ed30636c2e6d6e5423b6ef",
   "manga/store-compare.html": "7a840f24493853cd1fed3d6b1049c345",
   "manga/theme/always-free.html": "71f2f5bf1174b974cc8fe5b301b18e61",
   "manga/w/ebj516901.html": "c4cebcc26de8ad01b9f876f33c2e8bad",
@@ -77,7 +77,7 @@
   "articles/mirrorless-makers-compare-2026.html": "6999241cb02864689a36080031f64609",
   "manga/w/ebj120481.html": "e57231469378c6633a9cff4d7bcb5285",
   "manga/w/ebj424599.html": "bbfe6a8039ea6906cbefe5b19a57c79c",
-  "video/index.html": "dff6a76d660ba37d7bcdfab3974d1680",
+  "video/index.html": "19d2d65c2b208fef9c1167c2393160c8",
   "video/w/blue-lock.html": "79b1d9a8ff02d6e13e99b830c15533cb",
   "video/w/boku-yaba.html": "1307f1c227e96ac779e1fda275547a6e",
   "video/w/haikyu.html": "8fdf56272619cae620ad431ff20bbf88",
@@ -94,7 +94,7 @@
   "video/w/the-fable.html": "9101152e5d7ac763be3f9cff76bbf793",
   "video/w/yakusoku-neverland.html": "02daad933962600ab9a83855990afe6b",
   "video/drama.html": "e16711b5e836fb2f78710b8a8c836f92",
-  "video/movie.html": "63287caca49a978958a1e2d85bb225ab",
+  "video/movie.html": "4ac930e5ed3ea941addff9ddb913bc62",
   "video/w/d-0002474.html": "17dbad94000f4eca897105d8718b1e03",
   "video/w/d-0013230.html": "4a81a3d72068ec89f7a85ffae7b0ddff",
   "video/w/d-0028118.html": "c16fc21b831cd71f448f9e65b9875338",
@@ -136,7 +136,7 @@
   "video/anime.html": "e30082a301668a6b32c9f9f0f6f4cddc",
   "video/faq.html": "dc66d732ca760cf32efab589b8359ca5",
   "video/theme/manga-origin.html": "60a06782550cfc060cc23b7253da523a",
-  "video/theme/mihoudai.html": "d6aece1d430bf8ad5a7cb2ffc0d266cd",
+  "video/theme/mihoudai.html": "2a778c3b469f5d1f7e9e09b802c714ed",
   "video/w/d-0059447.html": "2894c1e1e27600f093a8a31e2064352c",
   "video/w/d-0104839.html": "5a462a4df3e761bf76d6bddab5bb76af",
   "video/w/m-0021125.html": "24c6a01e17cf50cf56714855503b0942",
@@ -219,7 +219,7 @@
   "articles/kani.html": "18384d4b4823a9249190765201328351",
   "articles/osechi.html": "479ab46d3757a12d84b89722ee4d6d4d",
   "articles/shinmai.html": "447b65845a8c263acbac26ac43b2b19c",
-  "instagram/index.html": "708d4d6d98f564edb9405fd901e175b5",
+  "instagram/index.html": "a2336e9308a816e939c3ac945fc0e9a4",
   "manga/w/kB00MQOMZGA.html": "af78e11de820c2441c3bc21aa8a9c015",
   "manga/w/kB00DMU8KE8.html": "63c0de5d7479bedbae3e52e98aede7c8",
   "manga/w/kB098337D7X.html": "0cc2fb3164c60c958691e93245b2dbe9",
@@ -355,9 +355,10 @@
   "articles/calendar-2027.html": "a29dc45e13a894a0bb6e3c0cb9f90364",
   "articles/fukubukuro-2027.html": "d2c0eeb84a3bccd1239a0b70c269870c",
   "manga/w/kB00JFS6HUA.html": "39fbfcd11614b89fb82ee3c36a274023",
-  "manga/w/kobo8bf153c4934730679a5af5e80481341a.html": "88124bd8ed16a485bcb906c6493b3421"
+  "manga/w/kobo8bf153c4934730679a5af5e80481341a.html": "88124bd8ed16a485bcb906c6493b3421",
+  "video/w/m-0299598.html": "82210bc17a36e9da807b1426e1021afa"
  },
- "last_ping": "2026-12-19T10:00:41",
+ "last_ping": "2026-12-19T18:11:11",
  "lastmod": {
   "about.html": [
    "109689100fde569dceb4dbf52c6318b4",
@@ -752,7 +753,7 @@
    "2026-12-19"
   ],
   "instagram/index.html": [
-   "25106c5052e3e9df92d3a2cb73f60c9b",
+   "65c898595164877c8c1d019eb8e21dc1",
    "2026-12-19"
   ],
   "manga/faq.html": [
@@ -948,11 +949,11 @@
    "2026-12-19"
   ],
   "video/index.html": [
-   "b8121de4a6aefe9dfa7d9c449bac52b4",
+   "1c839315dbd82fd7f46218a7e89819f0",
    "2026-12-19"
   ],
   "video/movie.html": [
-   "494fe72786713275ec430f1532da8182",
+   "7db13a3ef739294cd676059e47b7714a",
    "2026-12-19"
   ],
   "video/theme/manga-origin.html": [
@@ -960,7 +961,7 @@
    "2026-12-19"
   ],
   "video/theme/mihoudai.html": [
-   "933fc8035eb418df4c9adbe99a8a4876",
+   "34f795d89527fa8853a0aacc62b788bf",
    "2026-12-19"
   ],
   "video/w/a-0056138.html": [
@@ -1741,6 +1742,10 @@
   ],
   "manga/w/kobo8bf153c4934730679a5af5e80481341a.html": [
    "9cf2e91d2672e0bb27342bc59963ce06",
+   "2026-12-19"
+  ],
+  "video/w/m-0299598.html": [
+   "0a302f85a1fcfacc58bdb890a6deb89f",
    "2026-12-19"
   ]
  }
