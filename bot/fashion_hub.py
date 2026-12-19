@@ -580,6 +580,41 @@ SEO_HEAD = {
 }
 
 
+def seo_blocks(lab, slug, its, src):
+    """ジャンルページの下に足す、検索に拾われやすい3つの段（価格帯の表・よくある質問・関連ジャンル）。数字はすべてこのページの商品から計算（2026-12-20 いい葬儀型）。"""
+    if len(its) < 3:
+        return {}, ""
+    pr = sorted(c["price"] for c in its)
+    lo, hi, mid = pr[0], pr[-1], pr[len(pr) // 2]
+    q1, q2 = pr[len(pr) // 3], pr[2 * len(pr) // 3]
+    bands = [(f"¥{lo:,}〜¥{q1:,}", [c for c in its if c["price"] <= q1]),
+             (f"¥{q1 + 1:,}〜¥{q2:,}", [c for c in its if q1 < c["price"] <= q2]),
+             (f"¥{q2 + 1:,}〜¥{hi:,}", [c for c in its if c["price"] > q2])]
+    rows = ""
+    for rng, xs in bands:
+        if not xs:
+            continue
+        best = max(xs, key=lambda c: c.get("rc", 0))
+        rows += (f"<tr><td style='padding:6px 8px;border-bottom:1px solid #eee'>{rng}</td><td style='padding:6px 8px;border-bottom:1px solid #eee'>{len(xs)}点</td>"
+                 f"<td style='padding:6px 8px;border-bottom:1px solid #eee'>{esc(((best.get('brand') or '') + ' ' + best['name'])[:28])}</td></tr>")
+    d = datetime.now()
+    bands_html = (f"<h2 id=kakaku>{esc(lab)}の価格帯別の目安<small>{d.month}/{d.day}時点</small></h2>"
+                  "<div style='overflow-x:auto'><table style='border-collapse:collapse;font-size:14px;width:100%'><tr style='text-align:left;color:#665d55'><th style='padding:6px 8px'>価格帯</th><th style='padding:6px 8px'>点数</th><th style='padding:6px 8px'>この価格帯でレビューが多い商品</th></tr>"
+                  + rows + "</table></div>")
+    mall = "楽天市場" if src == "rakuten" else "Yahoo!ショッピング（ZOZOTOWN）"
+    qa = [(f"レディースの{lab}の相場はいくらですか？", f"このページの人気{len(its)}点では、¥{lo:,}〜¥{hi:,}が目安で、真ん中は¥{mid:,}です（{d.month}/{d.day}時点）。"),
+          (f"{lab}はどこで買えますか？", f"{mall}の商品ページから買えます。各商品のボタンから、その時点の価格を確認できます。"),
+          (f"このランキングはどう決めていますか？", "ZOZOTOWNのおすすめの商品を、レビューの件数が多い順に並べています。価格とレビュー件数は毎朝取り直し、商品の入れ替えは週2回（火・土）です。")]
+    faq_html = f"<h2 id=faq>{esc(lab)}のよくある質問</h2>" + "".join(
+        f"<h3 style='font-size:15px;margin:14px 0 4px'>{esc(q)}</h3><p style='margin:0 0 6px;font-size:14px;line-height:1.8'>{esc(a)}</p>" for q, a in qa)
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}
+    others = [(l, sl) for l, sl, _ in all_genres() if sl != slug and (SITE / "fashion" / f"{sl}.html").exists()][:8]
+    rel = ("<h2 id=kanren>ほかのジャンルも見る</h2><div class=fgchips>" +
+           "".join(f"<a href='{sl}.html'>レディース{esc(l)}の人気ランキング</a>" for l, sl in others) + "</div>") if others else ""
+    return {"bands": bands_html, "faq": faq_html, "rel": rel}, f"<script type=application/ld+json>{json.dumps(ld, ensure_ascii=False)}</script>"
+
+
 def build_genre_page(index_html, lab, slug, its, src="rakuten"):
     """index.html の外枠（head・ヘッダー・フッター）を使って、ジャンルごとのページを作る。"""
     head = index_html[: index_html.index("<h1")]
@@ -591,6 +626,12 @@ def build_genre_page(index_html, lab, slug, its, src="rakuten"):
         desc = f"楽天市場のレディースファッション「{lab}」を、レビューが多い順に{len(its)}点。価格・レビューつき。{datetime.now().strftime('%m/%d')}時点。"
     else:
         desc = f"ZOZOTOWNの人気のレディース{lab}{len(its)}点を、レビューが多い順に（Yahoo!ショッピング内の店のおすすめから）。ブランド・価格・割引つき。{datetime.now().strftime('%m/%d')}時点。"
+    if its and slug not in SEO_HEAD:   # 全ジャンル：相場の数字と更新日を題名に（2026-12-20 いい葬儀型：数字入りの題名・説明）
+        _pr = sorted(c["price"] for c in its)
+        _d = f"{datetime.now().month}/{datetime.now().day}"
+        title = f"レディース{lab}の人気{len(its)}点｜相場¥{_pr[0]:,}〜¥{_pr[-1]:,}【{_d}更新】ZOZOTOWN"
+        desc = (f"ZOZOTOWNのレディース{lab}、人気{len(its)}点の相場は¥{_pr[0]:,}〜¥{_pr[-1]:,}（真ん中は¥{_pr[len(_pr) // 2]:,}）。"
+                f"レビューが多い順にブランド・価格・割引つき。毎朝更新、{_d}時点。")
     if slug in SEO_HEAD:   # 検索で表示されるのに押されないページだけ、検索の言葉と数字を先頭に（2026-12-06）
         pr = sorted(c["price"] for c in its)
         title, desc = (t.format(n=len(its), lo=f"{pr[0]:,}", hi=f"{pr[-1]:,}", d=f"{datetime.now().month}/{datetime.now().day}") for t in SEO_HEAD[slug])
@@ -616,10 +657,17 @@ def build_genre_page(index_html, lab, slug, its, src="rakuten"):
     link_mall = "楽天市場" if src == "rakuten" else "Yahoo!ショッピング"
     h1 = f"{esc(lab)}の人気ランキング（{shop}）" if src == "rakuten" else f"ZOZOTOWNの人気{esc(lab)}"
     basis = "" if src == "rakuten" else "<p style='font-size:12px;color:#665d55;margin:0 0 6px'>Yahoo!ショッピング内のZOZOTOWNのおすすめから、レビューが多い順に並べています。</p>"
+    extra, faq_ld = seo_blocks(lab, slug, its, src)
+    if faq_ld:
+        head = head.replace("</head>", faq_ld + "</head>", 1) if "</head>" in head else head
+    _n = len(its)
     body = (f"<h1 style='font-size:20px;margin:10px 0 6px'>{h1}</h1>{basis}"
-            f"{CSS}{SOFT}<div class=fgchips><a href='index.html'>ファッショントップ</a>{chips}</div>{genre_summary(its, src)}{stamp_html()}"
-            f"<section><div class=zg>{cards}</div>"
-            f"<p class=meta style='font-size:12px'>PR｜{link_mall}へのリンクはアフィリエイト広告です。商品ページで最新の価格をご確認ください。</p></section>")
+            f"{CSS}{SOFT}<div class=fgchips><a href='index.html'>ファッショントップ</a>{chips}</div>"
+            f"<h2 id=souba>{esc(lab)}の相場は？ 人気{_n}点の価格</h2>{genre_summary(its, src)}{stamp_html()}"
+            f"{extra.get('bands', '')}"
+            f"<section><h2 id=ranking>{esc(lab)}の人気ランキング{_n}点<small>レビューが多い順</small></h2><div class=zg>{cards}</div>"
+            f"<p class=meta style='font-size:12px'>PR｜{link_mall}へのリンクはアフィリエイト広告です。商品ページで最新の価格をご確認ください。</p></section>"
+            f"{extra.get('faq', '')}{extra.get('rel', '')}")
     (SITE / "fashion" / f"{slug}.html").write_text(head + body + tail, encoding="utf-8")
 
 
