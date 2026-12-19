@@ -82,6 +82,10 @@ jobs:
       - name: Re-apply figures and mascot (keep them from disappearing)
         continue-on-error: true
         run: python bot/visual_apply.py
+      - name: FAQ and related links (seo_faq, seo_boost)
+        run: |
+          python bot/seo_faq.py .
+          python bot/seo_boost.py .
       - name: Commit and push
         env:
           TZ: Asia/Tokyo

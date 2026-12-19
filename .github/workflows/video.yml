@@ -47,6 +47,10 @@ jobs:
         env:
           SITE_DIR: .
         run: python bot/topbtn.py
+      - name: FAQ and related links (seo_faq, seo_boost)
+        run: |
+          python bot/seo_faq.py .
+          python bot/seo_boost.py .
       - name: Commit and push
         env:
           TZ: Asia/Tokyo
