@@ -150,6 +150,8 @@ jobs:
         run: python bot/ga.py .
       - name: Amazon tracking IDs per page
         run: python bot/amazon_tags.py .
+      - name: Related links on all pages (seo_boost)
+        run: python bot/seo_boost.py .
       - name: SEO audit
         run: |
           python bot/seo_audit.py > /tmp/audit.txt 2>&1 || true
