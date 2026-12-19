@@ -2355,6 +2355,11 @@
    "date": "2026-12-18",
    "min_effective": 3402,
    "min_price": 3780
+  },
+  {
+   "date": "2026-12-20",
+   "min_effective": 5423,
+   "min_price": 5478
   }
  ],
  "靴下（メンズ）": [
@@ -2908,6 +2913,11 @@
    "date": "2026-12-18",
    "min_effective": 3752,
    "min_price": 3790
+  },
+  {
+   "date": "2026-12-20",
+   "min_effective": 3940,
+   "min_price": 3980
   }
  ],
  "ハイボール缶": [
@@ -3280,6 +3290,11 @@
    "date": "2026-12-18",
    "min_effective": 3958,
    "min_price": 3998
+  },
+  {
+   "date": "2026-12-20",
+   "min_effective": 3958,
+   "min_price": 3998
   }
  ],
  "レモンサワー": [
@@ -3531,6 +3546,11 @@
    "date": "2026-12-18",
    "min_effective": 3445,
    "min_price": 3480
+  },
+  {
+   "date": "2026-12-20",
+   "min_effective": 3445,
+   "min_price": 3480
   }
  ],
  "お歳暮": [
@@ -3565,6 +3585,11 @@
    "date": "2026-12-18",
    "min_effective": 3438,
    "min_price": 3820
+  },
+  {
+   "date": "2026-12-20",
+   "min_effective": 3438,
+   "min_price": 3820
   }
  ],
  "タオル": [
@@ -3585,6 +3610,11 @@
   },
   {
    "date": "2026-12-18",
+   "min_effective": 3267,
+   "min_price": 3300
+  },
+  {
+   "date": "2026-12-20",
    "min_effective": 3267,
    "min_price": 3300
   }
@@ -3626,6 +3656,11 @@
    "date": "2026-12-18",
    "min_effective": 3643,
    "min_price": 3680
+  },
+  {
+   "date": "2026-12-20",
+   "min_effective": 3643,
+   "min_price": 3680
   }
  ],
  "美容液": [
@@ -3660,6 +3695,11 @@
    "date": "2026-12-18",
    "min_effective": 3168,
    "min_price": 3520
+  },
+  {
+   "date": "2026-12-20",
+   "min_effective": 3168,
+   "min_price": 3520
   }
  ],
  "鍋": [
@@ -3682,6 +3722,11 @@
    "date": "2026-12-18",
    "min_effective": 7168,
    "min_price": 7240
+  },
+  {
+   "date": "2026-12-20",
+   "min_effective": 4356,
+   "min_price": 4400
   }
  ],
  "お菓子": [
@@ -3704,6 +3749,11 @@
    "date": "2026-12-18",
    "min_effective": 3208,
    "min_price": 3280
+  },
+  {
+   "date": "2026-12-20",
+   "min_effective": 2745,
+   "min_price": 3050
   }
  ],
  "コーヒー": [
@@ -3731,6 +3781,11 @@
    "date": "2026-12-18",
    "min_effective": 5344,
    "min_price": 5398
+  },
+  {
+   "date": "2026-12-20",
+   "min_effective": 3741,
+   "min_price": 3779
   }
  ],
  "洗剤": [
@@ -3762,6 +3817,11 @@
    "date": "2026-12-18",
    "min_effective": 3150,
    "min_price": 3218
+  },
+  {
+   "date": "2026-12-20",
+   "min_effective": 2970,
+   "min_price": 3300
   }
  ],
  "おもちゃ": [
@@ -3779,6 +3839,11 @@
    "date": "2026-12-18",
    "min_effective": 4751,
    "min_price": 4799
+  },
+  {
+   "date": "2026-12-20",
+   "min_effective": 4949,
+   "min_price": 4999
   }
  ],
  "布団": [
@@ -3817,6 +3882,11 @@
    "date": "2026-12-18",
    "min_effective": 4247,
    "min_price": 4290
+  },
+  {
+   "date": "2026-12-20",
+   "min_effective": 4247,
+   "min_price": 4290
   }
  ],
  "チューハイ・サワー缶": [
@@ -3841,6 +3911,11 @@
    "date": "2026-12-18",
    "min_effective": 3940,
    "min_price": 3980
+  },
+  {
+   "date": "2026-12-20",
+   "min_effective": 3940,
+   "min_price": 3980
   }
  ],
  "ラーメン": [
@@ -3858,6 +3933,11 @@
    "date": "2026-12-18",
    "min_effective": 3208,
    "min_price": 3240
+  },
+  {
+   "date": "2026-12-20",
+   "min_effective": 3470,
+   "min_price": 3505
   }
  ],
  "パン": [
@@ -3875,6 +3955,11 @@
    "date": "2026-12-18",
    "min_effective": 3455,
    "min_price": 3490
+  },
+  {
+   "date": "2026-12-20",
+   "min_effective": 3227,
+   "min_price": 3260
   }
  ],
  "うどん": [
@@ -3892,6 +3977,11 @@
    "date": "2026-12-18",
    "min_effective": 3940,
    "min_price": 3980
+  },
+  {
+   "date": "2026-12-20",
+   "min_effective": 3227,
+   "min_price": 3260
   }
  ],
  "アイス": [
@@ -3909,6 +3999,11 @@
    "date": "2026-12-18",
    "min_effective": 4217,
    "min_price": 4260
+  },
+  {
+   "date": "2026-12-20",
+   "min_effective": 3116,
+   "min_price": 3280
   }
  ],
  "ぬいぐるみ": [
@@ -3926,6 +4021,11 @@
    "date": "2026-12-18",
    "min_effective": 3594,
    "min_price": 3630
+  },
+  {
+   "date": "2026-12-20",
+   "min_effective": 3762,
+   "min_price": 3960
   }
  ]
 }
