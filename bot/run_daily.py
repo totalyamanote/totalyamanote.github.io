@@ -289,6 +289,46 @@ def genre_of(text):
     return None
 
 
+def rotation_slot(today=None):
+    """商品の入れ替えは週2回（月曜・木曜。間は3日と4日）。2026-12-20 持ち主「価格は毎日、商品の入れ替えは週2回。中3日か4日あけて」。
+    2026-12-21（月）は、6個に揃える作り直しを前日にしたため区切りに数えない。"""
+    from datetime import date, timedelta
+    t = today or date.today()
+    anchor = date(2026, 12, 21)
+    n, d = 0, anchor
+    while d < t:
+        d += timedelta(days=1)
+        if d.weekday() in (0, 3):
+            n += 1
+    return n
+
+
+def refresh_cached_prices(api, results, picks):
+    """入れ替えない日も、価格・ポイント・レビュー件数は毎日取り直す（楽天）。取れない商品は前回の値のまま。"""
+    n = 0
+    for grp in [picks or []] + [r.get("items", []) for r in results]:
+        for it in grp:
+            code = it.get("item_code")
+            if not code or it.get("mall") == "yahoo" or ":" not in str(code):
+                continue
+            try:
+                d = api.item_detail(code)
+            except Exception:
+                d = None
+            if not d:
+                continue
+            try:
+                if d["point_end"] and datetime.strptime(d["point_end"][:16], "%Y-%m-%d %H:%M") < datetime.now():
+                    d["point_rate"], d["point_end"] = 1, ""
+            except ValueError:
+                pass
+            it.update(d)
+            if "effective" in it:
+                it["effective"] = round(it["price"] * (1 - it["point_rate"] / 100))
+            n += 1
+    print(f"   価格・ポイントを取り直した商品：{n}")
+
+
 def todays_watchlist(cfg, today):
     """更新のたびにカテゴリを全部入れ替える（ユーザー指定「全入れ替え」）。
     watchlist と watchlist_pool を1つの輪にして、1日4回の更新ごとに次の9カテゴリへ進む。"""
@@ -1194,14 +1234,16 @@ def main():
     yh = Yahoo(cfg)
     # トップの商品は3日間同じものを見せる（2026-11-24 坂田さん「全商品3日固定にしようか」）。同じ3日の間は、手動で更新を走らせても入れ替えない。
     _cf = DATA / "top_cache.json"
-    _key = f"{datetime.now().toordinal() // (1 if BF_ON else 3)}-{len(cfg['watchlist'])}-r4"   # 項目や選ぶ条件を変えたらすぐ選び直す（条件を変えたら r の数字を上げる）
+    _key = f"{datetime.now().toordinal() if BF_ON else rotation_slot()}-{len(cfg['watchlist'])}-r5"   # 項目や選ぶ条件を変えたらすぐ選び直す（条件を変えたら r の数字を上げる）
     try:
         _c = json.loads(_cf.read_text(encoding="utf-8")) if _cf.exists() else {}
     except Exception:
         _c = {}
     if (not args.mock) and _c.get("key") == _key and _c.get("picks") is not None and _c.get("results") is not None:
         picks, results = _c["picks"], _c["results"]
-        print("   トップの商品：3日間の固定（前回の選び方を再利用）")
+        print("   トップの商品：入れ替えの日まで固定（価格だけ毎日取り直す）")
+        refresh_cached_prices(api, results, picks)
+        _cf.write_text(json.dumps({**_c, "picks": picks, "results": results}, ensure_ascii=False, default=str), encoding="utf-8")
     else:
         picks = fresh_picks(api, cfg, posts, sh)
         results = price_watch(api, cfg, today, exclude=[p["item_code"] for p in picks], sh=sh, picks_shown=picks, yahoo=yh)
