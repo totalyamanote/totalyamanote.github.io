@@ -128,11 +128,11 @@ def summary(items):
     ps = [x["price"] for x in items]
     many = max(items, key=lambda x: x["review_count"])
     out = [f"価格は<b>¥{min(ps):,}〜¥{max(ps):,}</b>",
-           f"レビューがいちばん多いのは<b>{many['rank']}位（{many['review_count']:,}件・★{many['review_avg']}）</b>"]
+           f"レビューがいちばん多いのは<b>{esc(clean(many['name']))}</b>（{many['rank']}位・{many['review_count']:,}件・★{many['review_avg']}）"]
     rated = [x for x in items if x["review_count"] >= 100]
     if rated:
         hi = max(rated, key=lambda x: (x["review_avg"], x["review_count"]))
-        out.append(f"レビュー100件以上で★がいちばん高いのは<b>{hi['rank']}位（★{hi['review_avg']}）</b>")
+        out.append(f"レビュー100件以上で★がいちばん高いのは<b>{esc(clean(hi['name']))}</b>（{hi['rank']}位・★{hi['review_avg']}）")
     kinds = {}
     for x in items:
         k = mist(x["name"])

@@ -16,6 +16,14 @@ SKIP_DIRS = ("bot/", ".git/", "instagram/", "img/", "drafts/", "data/", "out/")
 SKIP_FILES = {"404.html", "about.html", "privacy.html", "compare-method.html", "recent.html", "index.html"}
 MARK = re.compile(r"<!--seo-rel-->.*?<!--/seo-rel-->", re.S)
 # 比較記事の商品写真を大きく（2026-12-20 持ち主「画像が見づらい。大きめに全部」）。<!--imgboost-->…<!--/imgboost--> を head の最後に1つ。
+# 選び方ガイド ↔ 関連する商品・比較ページ（相互に内部リンク。2026-12-20）
+GUIDE_OF = {
+    "articles/fukubukuro-2027.html": "fukubukuro-erabikata", "articles/osechi.html": "osechi-erabikata", "articles/christmas-cake.html": "christmas-cake-erabikata",
+    "game/index.html": "switch2-soft-erabikata", "video/index.html": "unext-mihoudai-chigai", "manga/index.html": "manga-muryou-sagashikata",
+    "articles/down-jackets.html": "down-jacket-erabikata", "articles/ladies-down-jackets.html": "down-jacket-erabikata", "articles/humidifier.html": "humidifier-erabikata",
+    "articles/drum-washer.html": "drum-washer-erabikata", "fashion/knit.html": "knit-sozai-erabikata", "fashion/cardigan.html": "knit-sozai-erabikata",
+    "fashion/boots.html": "boots-erabikata", "fashion/wallet.html": "wallet-erabikata", "fashion/sneaker.html": "sneaker-size-erabikata", "sale.html": "super-sale-kaikata",
+}
 IMG = re.compile(r"<!--imgboost-->.*?<!--/imgboost-->", re.S)
 IMG_CSS = ("<!--imgboost--><style>"
            ".pkb img,.rkb img,.kdt img{width:116px!important;height:116px!important}"
@@ -73,6 +81,9 @@ def main(site, remove=False):
             pick = sc[:6]
             idx = (d + "/index.html") if d else None
             links = "".join(f"<li style='margin:4px 0'><a href='/{r}'>{info[r][0]}</a></li>" for r in pick)
+            gs = GUIDE_OF.get(rel)
+            if gs and (site / "guide" / f"{gs}.html").exists():
+                links = f"<li style='margin:4px 0'><a href='/guide/{gs}.html'><b>選び方ガイド：{info.get('guide/' + gs + '.html', (gs,))[0]}</b></a></li>" + links
             if idx and idx in info and idx != rel:
                 links += f"<li style='margin:4px 0'><a href='/{idx}'>{info[idx][0]}（一覧）</a></li>"
             if not pick:
