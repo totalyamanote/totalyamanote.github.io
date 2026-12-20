@@ -232,7 +232,13 @@ def pages():
         yield rel, p
 
 
+DISABLED = True   # 2026-12-20 持ち主「そのボタンは全ページいらない」。戻すときは False（外した分は topbtn.json から再生成）
+
+
 def main():
+    if DISABLED:
+        print("topbtn 停止中（持ち主の指示 2026-12-20）")
+        return
     dry = "--dry" in sys.argv
     specs = json.loads(SPEC.read_text(encoding="utf-8")) if SPEC.exists() else {}
     changed = auto = skipped = 0
