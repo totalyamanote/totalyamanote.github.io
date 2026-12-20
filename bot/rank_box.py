@@ -168,7 +168,8 @@ def top3(items, word, now):
                  f"<br><a href='{esc(it['url'])}' rel='sponsored nofollow noopener' target=_blank style='display:inline-block;margin-top:4px;padding:7px 14px;border-radius:999px;background:#bf0000;color:#fff!important;font-weight:700;text-decoration:none;font-size:13px'>楽天で見る ›</a></li>" for it in items[:3])
     return (f"<!--ranktop--><div style='border:1px solid var(--line,#e6dfd5);border-radius:12px;background:var(--card,#fff);padding:10px 14px;margin:10px 0;font-size:14px;line-height:1.7;overflow-wrap:anywhere'>"
             f"<p style='margin:0;font-weight:900;font-size:16px'>今日の楽天 {word}ランキングの上のほう3つ（{now.month}/{now.day}）</p>"
-            f"<ul style='list-style:none;padding:0;margin:6px 0'>{li}</ul><a href='#rank'>続きを見る ↓</a></div><!--/ranktop-->")
+            f"<ul style='list-style:none;padding:0;margin:6px 0'>{li}</ul>"
+            f"<div style='font-size:13px;line-height:1.7'>{summary(items)}</div></div><!--/ranktop-->")
 
 
 # 自動投入の洗剤・柔軟剤：楽天の商品検索から、商品名に「自動投入」とあるものをレビュー件数の多い順に（2026-12-04）
@@ -212,6 +213,16 @@ def auto_box(api, now):
             "価格・レビューは取得した時点のもので、毎朝更新します。お使いの洗濯機で使えるかは、取扱説明書と商品ページで確認してください。</p><!--/rank-->")
 
 
+def drop_rank(p):
+    """下のランキング段と、目次・案内リンクを外す（上の3つに1本化。何度回しても同じ）。"""
+    t = p.read_text(encoding="utf-8")
+    t2 = re.sub(r"<!--rank-->.*?<!--/rank-->", "", t, count=1, flags=re.S)
+    t2 = re.sub(r"<li><a href='#rank'>[^<]*</a></li>", "", t2)
+    t2 = re.sub(r"<a href='#rank'>続きを見る ↓</a>", "", t2)
+    if t2 != t:
+        p.write_text(t2, encoding="utf-8")
+
+
 def put(p, new):
     """段を入れ替える。はじめて入れる場所は「よくある質問」の前。"""
     t = p.read_text(encoding="utf-8")
@@ -253,8 +264,7 @@ def apply(api, now=None):
         time.sleep(1.1)
         if len(items) < N:
             print("商品が少ないので入れません", slug, len(items)); continue
-        if not put(p, box(items, word, now, slug)):
-            continue
+        drop_rank(p)   # 下の同じランキングは置かない（上の3つに1本化）
         t = p.read_text(encoding="utf-8")
         tp = top3(items, word, now)
         if "<!--ranktop-->" in t:
