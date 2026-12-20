@@ -1,17 +1,17 @@
 {
  "indexnow_key": "6eb3961a0730a36a8a0c4d037d144f0e",
  "hashes": {
-  "articles/cleansing-oil.html": "46616ed70e25afa88540c5a3bb246a68",
-  "articles/electric-blanket.html": "fa93e50782e3d7574f5489053d25d52f",
-  "articles/electric-shaver.html": "8827746e383d4c24d9242282b3c95d9d",
-  "articles/laundry-auto-dosing.html": "b148af4a8d23af49ae983fd13b866214",
-  "articles/pet-sheet.html": "b3a25f46bcd5804492b2f9d0229dc041",
-  "articles/point-up.html": "fe749646c55d4869f60ecb5cd8c3d42b",
-  "articles/toilet-cleaning.html": "812fd20f0105b9c1a19d7a07a58372da",
-  "articles/toilet-paper-bulk.html": "6690e420cfb5320f4382d39c1802e9d6",
-  "articles/washer-stand.html": "8cd02d3303e593b5f7369c4d2d5f2b69",
-  "articles/water-filter-cartridge.html": "6b94bd9882ea50dc7f5b362f7bf38522",
-  "articles/wearable-blanket.html": "c2eafe0f577fb15d293f0b375803b944",
+  "articles/cleansing-oil.html": "8f63009ac22b8ed7cce5850a389d574f",
+  "articles/electric-blanket.html": "ebc559d347ae5fcf1ec5c475635512cd",
+  "articles/electric-shaver.html": "2c2dd56f0d48c06992d92dd0155a50d8",
+  "articles/laundry-auto-dosing.html": "8154b4641bcf92f2fc1c8cef8f2e02fc",
+  "articles/pet-sheet.html": "eaff698f5135cbffe802aecfac35d848",
+  "articles/point-up.html": "2b6c475d7c426e519b501b81d357d031",
+  "articles/toilet-cleaning.html": "0e5af0771d98be3137625af63f2118b4",
+  "articles/toilet-paper-bulk.html": "9a35234e3dcea08f942cc876420071e4",
+  "articles/washer-stand.html": "bc73e7260477c5fa16eb77a2c131f6de",
+  "articles/water-filter-cartridge.html": "bc07f5a133bbae7bf7652de5930e69be",
+  "articles/wearable-blanket.html": "3f594633806441c7877edc1d4134bd41",
   "booklive-free.html": "7b2d4587c65c806c3e8c532337d7a8c0",
   "index.html": "ea29790c2e5206bdb85e958ab2278274",
   "manga/index.html": "8f834b284bc5798d579a69dfb2cb2605",
@@ -25,30 +25,30 @@
   "manga/w/2509734.html": "d04363ddb904f3c65ba9dfb7e3cc8d73",
   "recent.html": "9aa274f96fd4e79b176831769c905e2d",
   "sabon.html": "24532636e87273bfcf95bbdf7f0a5595",
-  "sale.html": "377cadfe582d46f81a58436e50dd1eb6",
+  "sale.html": "f34a0e21f72b71ece6af4c759cebeb4f",
   "secondstreet.html": "fe1e36e607c00a2f1b02fdae75c5299a",
-  "articles/black-friday-2026.html": "f4dbc9407def8b83a060ff995e1c1213",
+  "articles/black-friday-2026.html": "649d81ac6733c5f7872816aee5a4320b",
   "about.html": "919cef357c390b6a521874c4f691ee07",
   "privacy.html": "a61f6fe56dd38d350eee597356650469",
-  "articles/booklive-guide.html": "9a6c26b43c19d2cf14eb77870befc32a",
+  "articles/booklive-guide.html": "0f5bf9f5fc645a3fe6736b6e0d470d5f",
   "manga/faq.html": "235a38f9026b053f9681a47a1a7908a0",
   "compare-method.html": "6b80a77429370cf9489f4a6841cb11fc",
   "manga/new-releases.html": "b0b7ddc01c5ba41ebe334b8ad7239e0f",
   "manga/store-compare.html": "65d5144d26e9688f5f19132d792de373",
   "manga/theme/always-free.html": "57d7417de39f9cfd08e8d2df971a01a1",
   "manga/w/ebj516901.html": "2b5fde33683e9e972bbb3532420846a0",
-  "articles/dishwasher-detergent.html": "c9b07925938ae29799f1a4a91a33d63b",
+  "articles/dishwasher-detergent.html": "bdf59ca8e9212aff581d1507ddb5cd6e",
   "manga/w/kB0819V93V9.html": "6f5ea08f3049426afe7077c164623277",
   "manga/w/kB09TS9FHX1.html": "bfec91c9fbeb24b443ad06b6a6378732",
   "manga/w/kB09YYKLTW7.html": "dfc67361d1b0fa20c8a9b3a858c91070",
   "manga/w/kB0BKSR5555.html": "d0136750731d3f74c569f42572aa59ff",
-  "articles/mobile-ymobile-linemo-uq.html": "bf6238c814998952d296b77d6328b1ae",
-  "articles/rakuten-mobile-2026.html": "b470dd2419b2b132d897a6a669853709",
+  "articles/mobile-ymobile-linemo-uq.html": "850873497409a84a10fce7f6de04cade",
+  "articles/rakuten-mobile-2026.html": "d6f47d45cfa22d5a7a7bb8dd54440eec",
   "manga/w/kB0F3G6YCWB.html": "163c95ef32c848771063f9bf7aa5b4ba",
-  "articles/ai-agent-compare-2026.html": "63a3c00466a4e9be0bbae13fe74e0da9",
-  "articles/black-friday-ec-compare-2026.html": "7b97939432ea8342d499da55c4415993",
-  "articles/furusato-sites-2026.html": "db592b00c68a7688928cb4c151562f31",
-  "articles/outdoor-brands-2026.html": "9a955c1f5247b1b52fb955ba40482508",
+  "articles/ai-agent-compare-2026.html": "34b7cbeb4aa08d951f94c181c0440219",
+  "articles/black-friday-ec-compare-2026.html": "1aa126294a77293315a424573e8fc278",
+  "articles/furusato-sites-2026.html": "baa387c16c48ec87ddc73d32b243cd0b",
+  "articles/outdoor-brands-2026.html": "d689e5955c75d55c4d56546aae685fb6",
   "manga/w/kB0C9BSDSWZ.html": "65c1fe4e6e12ed62625e987b2fc4ab6c",
   "manga/w/kB0C13NM1ZK.html": "e1a268ee5fabf5f2170d159d937c2300",
   "manga/w/ebj132460.html": "38efa03e899a4db17a33affce659c8e4",
@@ -62,22 +62,22 @@
   "manga/w/ebj769663.html": "95d3c8b66cc5322089ee7a1fa3940afe",
   "manga/w/kobo153fa5036946361290bf7b7e58fed3b5.html": "c3fd39a6f00d9ca8d6193c2a115b679f",
   "manga/w/kobodcf484ebabcb385ca9f45621f968b76b.html": "a55142a13dc297d941a907877782e1d7",
-  "articles/humidifier.html": "b983e78fd1667cdfefc7852351b463a8",
-  "articles/hair-dryer.html": "9b0fc0b83cfd25fe38a8115b4d6ef8bb",
-  "articles/hair-oil.html": "68b0192892723113745eabb82afd8bbd",
-  "articles/protein.html": "c157c9d168732932be1895d4afcd052d",
-  "articles/toothpaste.html": "5e97c90679cd5027d0879fb077dbe855",
+  "articles/humidifier.html": "b429952a1a299cd618a9ac4b872ae220",
+  "articles/hair-dryer.html": "bfcb88038578406649811e672ea937f3",
+  "articles/hair-oil.html": "062786638a2f0addb7bb9cb8afec871c",
+  "articles/protein.html": "3ead0a5df1c285eae2d74c18d14eba85",
+  "articles/toothpaste.html": "18b151a786bdd3ab90580ab9683b0243",
   "manga/w/ebj495291.html": "4dba7d0de5296c0079ecd5de653d6400",
-  "compare/index.html": "9a82b8114214d84c0606885eaa234ab5",
-  "articles/travel-sites-compare-2026.html": "bcc70d66db176c1e7fed9b72aa40bfa9",
-  "articles/kaden-ryohanten-compare-2026.html": "ed43b086b57ee9a400a306500e801f3d",
-  "articles/smartphone-makers-compare-2026.html": "62c7768f6652d19a79cea7a8140d7293",
-  "articles/watch-makers-compare-2026.html": "10d49632d93b72fab9d5151fa0d31539",
-  "articles/dslr-compare-2026.html": "9a59b13e7bd92782e5a54bc96192886d",
-  "articles/mirrorless-makers-compare-2026.html": "c2ab5fe45b2388cb0b373b44d802ba93",
+  "compare/index.html": "7530b795d9153745791627fe01cf92d7",
+  "articles/travel-sites-compare-2026.html": "4021d992a24840feb69dcdeec0a32d59",
+  "articles/kaden-ryohanten-compare-2026.html": "62032b5637ca5cb85ad3a08ad82e557e",
+  "articles/smartphone-makers-compare-2026.html": "a451852f78fc528657afdeb1f5f28cff",
+  "articles/watch-makers-compare-2026.html": "4ccf8a60c38bfb20c1b593a8319c7964",
+  "articles/dslr-compare-2026.html": "8de2441bf4df7776a4708fc3f3f559e5",
+  "articles/mirrorless-makers-compare-2026.html": "99e22b565095e3fad18cc6414be8eb9c",
   "manga/w/ebj120481.html": "17a6d5f9fd529b6235cf9d88bc3088ef",
   "manga/w/ebj424599.html": "6fc11f297406339c6b056f4f13afe826",
-  "video/index.html": "ca790d3d3bbefc0031eb77960c9cbae8",
+  "video/index.html": "7402053fa0f094608ea75b2a0317923a",
   "video/w/blue-lock.html": "f00fbaf88821f5aeb1d4368c10b40fe8",
   "video/w/boku-yaba.html": "ff2e686d48bbece2415005a1b4fab210",
   "video/w/haikyu.html": "f424b6b4e617d1c82f89b89e38637bad",
@@ -160,7 +160,7 @@
   "video/w/m-0057314.html": "4f36d166d199fe67e7f6148f03d0c155",
   "video/w/m-0078613.html": "7bf5ecf7815969e0970e604ab5a58649",
   "video/w/m-0242285.html": "6e62b14ff8ad26abeea7a4b67558ea51",
-  "game/index.html": "6b860e44d9a95e7a332fd11b81d481a8",
+  "game/index.html": "bb7996153e588990afac156cbc9dbf53",
   "game/ps5.html": "40bdcff252cff3d50b642e8ed6dd0f36",
   "game/switch.html": "b814a518c4c7545e7443d1f0c1489a03",
   "game/switch2.html": "2ef1520426c265e923aa0ef9dc8e108e",
@@ -196,8 +196,8 @@
   "game/w/g-4988615211102.html": "a49dbdffd79e2fbd5fe200c9282f2a70",
   "fashion/index.html": "95a6032c53f94c155621ced686e2bf63",
   "furusato/index.html": "3c2c0ba24cf0874041b934f8aa416757",
-  "fashion/cardigan.html": "5f2ce05a45ebc2fc917750c741c6bda0",
-  "fashion/knit.html": "9e5703e7983d3eb5154d82f2da4db8bc",
+  "fashion/cardigan.html": "7d5c0aed054b53b642d7ca9fd34aedeb",
+  "fashion/knit.html": "b38474b2cd4770e1df7ac5f8a4a705f5",
   "fashion/onepiece.html": "1faf443dc890d0c53c89c7f88e2d6ec3",
   "fashion/outer.html": "aaa16db79789fa219d929f558d0e3179",
   "fashion/pants.html": "09aa7badf30ca578c9e886aff8c9b523",
@@ -216,9 +216,9 @@
   "video/w/d-0100802.html": "bcd2b1d3588942628601312504b69735",
   "video/w/m-0159292.html": "b89df10bef5b6dad97ca51dec7e20447",
   "video/w/m-0251822.html": "c5fe34a091eaf9466b3124a5659ee096",
-  "articles/kani.html": "33d196b803ea6a93602f3f8441854688",
-  "articles/osechi.html": "cd465b5dcdd8a18103143e6f51c586e4",
-  "articles/shinmai.html": "037fddf615a25f316286a063402e1845",
+  "articles/kani.html": "c2fe00a5b10e7329022a9ed16b6c92d5",
+  "articles/osechi.html": "4e601b6e0a9e820ee2bf27cec8063ae1",
+  "articles/shinmai.html": "4fdf5e485a07bbaccdda973767552e4a",
   "instagram/index.html": "3d6f3f2016a7c088d99cce4d54c96280",
   "manga/w/kB00MQOMZGA.html": "aef4b447bad5d7c82f632e1e0554dbba",
   "manga/w/kB00DMU8KE8.html": "2bf67af869ec545e498b233ba48ec664",
@@ -241,33 +241,33 @@
   "manga/w/kB01EJ7AK40.html": "b6cce1978ab784057b05a69c6a7b285b",
   "manga/w/kobod798a108acfd35e7abea5f8665176298.html": "0aaf27885358a5243e69835980cabeb4",
   "video/w/a-0282788.html": "d0a38352d7a7730320183a7a75fa6e1a",
-  "articles/basketball-shoes.html": "29b2d77b186160f7737c408a1364875e",
-  "articles/arcteryx-jackets.html": "48a08daf84c5f9adfa4556fa76b06241",
-  "articles/asics-onitsuka.html": "fd7bc5358baf486b2869409c42848ff3",
-  "articles/christmas-cake.html": "8ba26c027fe033f823398a27665df87e",
-  "articles/down-jackets.html": "ea1029da6ef5cfa488baa917203fae45",
-  "articles/drum-washer.html": "9cb8405b8d826d16aa55af3700dca450",
-  "articles/ladies-down-jackets.html": "1cf4eb7eac7e041e38f8738b9541fd82",
-  "articles/tv-makers.html": "89406eafa6a29ba3a88c85c089bde670",
+  "articles/basketball-shoes.html": "5b4a7e2e713c198121837924d166a903",
+  "articles/arcteryx-jackets.html": "d5b989b238d86dec4282bb68f22b66c5",
+  "articles/asics-onitsuka.html": "7b981ef085ca5fdaa7351a1e3bb60ab5",
+  "articles/christmas-cake.html": "8c71d8fdc025733b46dc53fbbe2ce93f",
+  "articles/down-jackets.html": "3c5e1507b8a77a0dc0b771855c82264a",
+  "articles/drum-washer.html": "62e4c0542442db506861b31f12b098ff",
+  "articles/ladies-down-jackets.html": "65851bdf3a371a93e1925a1ae0f95999",
+  "articles/tv-makers.html": "9c2dfa91a37cb2ad5f3c00844cfc0d0c",
   "manga/w/koboab33d6a89ae83d628803404787f16d66.html": "6b511047e1e61371b63111f59ef778d4",
   "manga/w/kobod64fc9d99be330ff89d98c01b0dac9f1.html": "0dd4d9e0eff5d84099cb5bce0d834812",
-  "articles/ladies-sneakers.html": "0a253ff8a514e15e3d2ce6882fafb963",
+  "articles/ladies-sneakers.html": "decc09e905483b14b1787444464de532",
   "video/w/a-0282460.html": "c534c0bad4a22096807a1375984c58bc",
-  "articles/beer-mailorder-ranking.html": "c726b5726139af12b23c4bb6da0db686",
-  "articles/ladies-nakawata-outer.html": "d1e697ecf99bcf4e358baba37a2c1a03",
-  "articles/rakuten-supersale-202612.html": "e281f49342f859c34c3dd4b8164e17ab",
-  "articles/yahoo-paypay-202612.html": "96cc687274308f620726c1b60428e04c",
+  "articles/beer-mailorder-ranking.html": "0781b0fe7e5ba481f86d4e99214c241f",
+  "articles/ladies-nakawata-outer.html": "b00c7dfc8019828eafc60c01b205db4d",
+  "articles/rakuten-supersale-202612.html": "4aa6a7b9a6a8cde543da21ed6e570089",
+  "articles/yahoo-paypay-202612.html": "54a688963f0ed5d4e350a9485343763e",
   "manga/w/kB00AU3M82U.html": "e4443db835b399586f5bbe87b9ee519e",
   "manga/w/kobo1c1727d6bf44333ba7bacff327144c4c.html": "ea37ea6f918a519b466fe8acbb51703e",
   "video/w/a-0305799.html": "cfb63ab44370dbdb7f9161417033bf4f",
   "fashion/bag.html": "f47edcbfb9ab87a879577c7dff34076c",
-  "fashion/boots.html": "32df9710dc6fb010153007c067130707",
+  "fashion/boots.html": "35f5823e7ee4198e33e8547743f1fa3a",
   "fashion/gloves.html": "fae92738e09855c5211a219251754e75",
   "fashion/loafer.html": "5121e705238c0dd322c90537b090d059",
   "fashion/muffler.html": "53b95b15733c982df81d47a9505fa3c5",
   "fashion/pumps.html": "32440a5f722f58518a6dd78fcc9f4f7d",
-  "fashion/sneaker.html": "7c33f0c9b480a7c9b13864f57bb07505",
-  "fashion/wallet.html": "6319afe0ed31fd58e4259795fd9d9c9f",
+  "fashion/sneaker.html": "91253c708cfbdbf69ef8adca2f0da984",
+  "fashion/wallet.html": "aa1eef9768610073491e567bb4c6c68d",
   "game/w/g-4902370554472.html": "cf4c20c537f44542ff0974065a22a0d2",
   "game/w/g-4988601012171.html": "7c3e1717c24f55a5b060b5cf6b82abc5",
   "manga/w/kobo5c69540362643c9e96002d1400ac9f0b.html": "f27f60b2b872d1144465f08fc0c11556",
@@ -290,31 +290,31 @@
   "manga/w/kB00L9QZIAG.html": "3241655bcf5ae41a86d88fb2542f1269",
   "manga/w/kB07HRQJ1WV.html": "5eab957c429141ecb4286a25455d4b42",
   "video/w/a-0163336.html": "5ceaefde6c8b8415c981decf16a39714",
-  "articles/airpods-vs-pro.html": "4aa09eea0725d5aef0f59f55b5e07d9c",
-  "articles/butter-vs-margarine.html": "95926487cfbf4ce45df6a92877fabb4a",
-  "articles/circulator-vs-fan.html": "99e4a179303f7d79ee5bb75c737cb688",
-  "articles/cream-vs-whip.html": "3f23c8e806e72e20161824ad1aeaf624",
-  "articles/down-vs-nakawata.html": "76e38f8232a42d8f4f5e091ef99a7a29",
-  "articles/drum-vs-tategata.html": "312b5ae5d0faece1171a2590a000deea",
-  "articles/headphone-vs-earphone.html": "0fcf20b60f2994a83b7f7e230883a8d7",
-  "articles/heater-vs-stove.html": "71086dfe967f532b8f5e82884d405b53",
-  "articles/ih-vs-micom-rice-cooker.html": "d588c175604a220da57da7f3476834db",
-  "articles/ikura-vs-sujiko.html": "ffd00d63260de56f48878cbafa1ac016",
-  "articles/ipad-air-vs-pro.html": "d4a5219efd908ac7ad3e19f7bdfe3d2c",
-  "articles/lotion-vs-emulsion.html": "5eeb927027c504f5e77e2ee89c2a5940",
-  "articles/microwave-vs-oven-range.html": "c885e0c98b4ccc387075cb7f882f7bcd",
-  "articles/mirin-vs-ryorizake.html": "9b7bfeee8838c1b578548fb83c5126f7",
-  "articles/oled-vs-lcd.html": "36581f1802a1331577ddd234c71fbf4f",
-  "articles/sake-vs-shochu.html": "3aebb7a348d2d866bc0d5701b7c407d5",
-  "articles/ssd-vs-hdd.html": "337279f3a9d9a9be36bb9c07351d760e",
-  "articles/tarako-vs-mentaiko.html": "61d9d4214d2998d32d0e14e8fa11a826",
-  "articles/usukuchi-vs-koikuchi.html": "2bf86b8f1a3b8a09330b2530c83ab56b",
+  "articles/airpods-vs-pro.html": "5841a88d94ea713393a2121709d8853d",
+  "articles/butter-vs-margarine.html": "b7ae5371ca57453557cde838189cbe7e",
+  "articles/circulator-vs-fan.html": "94c0afe624371aead90dbd9b00b6ee10",
+  "articles/cream-vs-whip.html": "48d98cb7051f2e7e2ea249fe9868cfe6",
+  "articles/down-vs-nakawata.html": "e78dbfb219a2ff3059969fa87822ddcc",
+  "articles/drum-vs-tategata.html": "40210a4672c9a628298369adc182fab7",
+  "articles/headphone-vs-earphone.html": "4cff4cfdd825c2a43afaee0fd66d0bd9",
+  "articles/heater-vs-stove.html": "548c3d9b753ad08641436af304050b11",
+  "articles/ih-vs-micom-rice-cooker.html": "6b5a35f752caa40008466a631baf0538",
+  "articles/ikura-vs-sujiko.html": "e674db05f6da76637b6aef42fd9191e0",
+  "articles/ipad-air-vs-pro.html": "b88c7c04ce3afb45fc29877e8af206d4",
+  "articles/lotion-vs-emulsion.html": "eae367161870b75d7687d1b0e40138f2",
+  "articles/microwave-vs-oven-range.html": "57aa9c5a3c1deec76c08f107001542d7",
+  "articles/mirin-vs-ryorizake.html": "338d0559bddeba644e01194eeff44d40",
+  "articles/oled-vs-lcd.html": "30f871f11f4930faff5a1eb12c218ed6",
+  "articles/sake-vs-shochu.html": "e98318ed3d82ffdc1c0ce2dcc9b448cc",
+  "articles/ssd-vs-hdd.html": "8b593bc31b51796bcb016a042bf8e2bd",
+  "articles/tarako-vs-mentaiko.html": "66e6ab073e5e2386865711909b208bb2",
+  "articles/usukuchi-vs-koikuchi.html": "7d75917aea61e23bcb2dda40eb13fe96",
   "manga/w/kB00BCY0GB6.html": "aebf6e7dc93ec64923ccbb33193088f5",
   "manga/w/kB00CSOKQZK.html": "be50129a2df873cb07fbdef993fcf31a",
   "video/w/a-0235257.html": "4e29d6c359941bf6e99d7e8b678d240a",
   "manga/w/kB009JZHQB8.html": "dc63036287419fe7841d37abb9c1f189",
   "manga/w/kB0DCGH3MMR.html": "548428fb34077a7dce65de2a9973dbb8",
-  "articles/kotatsu.html": "b80b288cc7d88e5bf79f070016f9b2e3",
+  "articles/kotatsu.html": "1d0f7dab19036de8f7f83499ceeb0359",
   "video/w/d-0195982.html": "754dd51dfff8c57dc1460bf9e15dd4ef",
   "manga/w/kB00CTEUGG8.html": "15b0f7c448d7c75d238974929ee6bb69",
   "manga/w/kB07BSZLR4X.html": "63c3861bef6a02e9d91250d024a23cf8",
@@ -333,34 +333,50 @@
   "manga/w/koboaae96468e59f352b9b4404340712e64b.html": "c4ec06515c2dd6feef2040edbdfb1993",
   "manga/w/kB00FB9HF6M.html": "7817411a096010a4f611c441111d0ff8",
   "manga/w/kB00YO9KECC.html": "3a1de99fcca4c8b018a4bbe5dacb7391",
-  "articles/hair-iron.html": "85fccb6972c768479a3530370558ceba",
-  "articles/mobile-battery.html": "895cc8435b2e649412c5a855fbd42358",
-  "articles/shampoo.html": "927151e4efb777441f53f023086ee0ba",
+  "articles/hair-iron.html": "6008a7951ca1b1c94845ff85a04ce47e",
+  "articles/mobile-battery.html": "5746d3b2a14fd634ea999cf2df928340",
+  "articles/shampoo.html": "ecfb6b10fbaea888a445715606139525",
   "video/w/m-0204958.html": "9dfde0e807159bfbb8b69030e747b1af",
   "manga/w/kB00AMB4OC2.html": "da7f72e932147a2cd02583a41b981531",
   "manga/w/kB0833TP633.html": "1d66809e6ccf161f0fe8418e8ee07ac5",
   "manga/w/kB009UP2UPO.html": "e13d09db3fca1d432cd087667c2781bd",
   "manga/w/kB07X25T546.html": "4dc82cd26ed1da89749fb89fa2c55451",
   "video/w/d-0287908.html": "cc3a902dfe08d2db680ab0bf30b619c1",
-  "articles/hair-oil-vs-hair-milk.html": "9d7a9a001e4f1c4c16985c608932fe12",
-  "articles/iphone-pro-vs-pro-max.html": "0ac2251ca8b55aef3a2e3f5e7ff90fd0",
-  "articles/pasta-vs-spaghetti.html": "e6c706fa7e48365470d130c67fd54d91",
-  "articles/treatment-vs-conditioner.html": "1167842d971859939783c4ba78f9b6b8",
-  "articles/whey-vs-soy-protein.html": "28d92009bb83dad64e95cf7a9877dccd",
+  "articles/hair-oil-vs-hair-milk.html": "6227900abe1eacebc46db9a46815bb3d",
+  "articles/iphone-pro-vs-pro-max.html": "def54b5e542fcbe2911f14e2020e37ae",
+  "articles/pasta-vs-spaghetti.html": "ec35f473471badd807020f1b018ac7c5",
+  "articles/treatment-vs-conditioner.html": "371a124f42d022086d3c55227875d3a3",
+  "articles/whey-vs-soy-protein.html": "ea16c43295f861a9c1f580e4a72ae54a",
   "game/w/g-4571237661280.html": "f535a3d88b92e56dc63b11cc850e580d",
   "manga/w/kB08BFW6GSV.html": "d3f2ed883503c229f154d10a8da9d632",
   "manga/w/kobo25faeb088f753030abbd4f8a0c7c296c.html": "4e759300b00b9ecc9fa6edd591634865",
   "manga/w/kB01AT6UKK4.html": "199364f77c48306053a7a19a0dc6743d",
   "manga/w/kobo906c3a25f41533a4b48d429ae4634c43.html": "0be6036f87975b1c8c5c8331c9b4cdf3",
   "articles/calendar-2027.html": "8bfb1bba180ec01a27d62302dfb4d8ed",
-  "articles/fukubukuro-2027.html": "c4a5090621ac46abcc0648139cf568b6",
+  "articles/fukubukuro-2027.html": "6de953bd983362730f14767fa09d979f",
   "manga/w/kB00JFS6HUA.html": "110b6d34157ca3dbad597dcd606156a0",
   "manga/w/kobo8bf153c4934730679a5af5e80481341a.html": "fc2ab783b7598ee89ed40e6a81168c00",
   "video/w/m-0299598.html": "40f5880df2ea23522082e4957af2c341",
   "manga/w/kobo32b6366e9c0f382d9a69879bbcfa918d.html": "b825d17f69f5033d0759260aa57aa280",
-  "manga/w/kobo9bbb3505d25236fcba104454a368e428.html": "394626a41a519675f41a012b02d547a9"
+  "manga/w/kobo9bbb3505d25236fcba104454a368e428.html": "394626a41a519675f41a012b02d547a9",
+  "guide/boots-erabikata.html": "99815de9092327eee86116f99e4a0c46",
+  "guide/christmas-cake-erabikata.html": "3b29034bee25127a5472bab11ccc3c56",
+  "guide/down-jacket-erabikata.html": "5f6afce1ee67a8728bfd905d42f844a6",
+  "guide/drum-washer-erabikata.html": "0dd5e0aa895111eda26e454d8c0e5cc4",
+  "guide/fukubukuro-erabikata.html": "8342628613d48bd59b98de6e2570b5ca",
+  "guide/furusato-nozei-erabikata.html": "768e5cde39ed3dd5add2d2714d9a9be1",
+  "guide/humidifier-erabikata.html": "d0997ab7044545e4b3b93295a5dd53f8",
+  "guide/index.html": "d22654e8539cb627824106883656fa1e",
+  "guide/knit-sozai-erabikata.html": "943cd6a5175f4bb605d1a4f231d6100a",
+  "guide/manga-muryou-sagashikata.html": "a22a78bc38ffa0a08e39f049cbc229fb",
+  "guide/osechi-erabikata.html": "f5408ca343a4cb6f8123078f1801dcbd",
+  "guide/sneaker-size-erabikata.html": "5bcd1298b5e7379fdbed39eb6843a22c",
+  "guide/super-sale-kaikata.html": "8f13c5226c485075b8c5e6bb477998d5",
+  "guide/switch2-soft-erabikata.html": "13b27ab97c51557c7dbe194d948cb1d5",
+  "guide/unext-mihoudai-chigai.html": "4091948674568a84abf7d466ac8880f7",
+  "guide/wallet-erabikata.html": "ecbfd7138ad318aba2bdb4e294cd875b"
  },
- "last_ping": "2026-12-20T09:04:48",
+ "last_ping": "2026-12-20T09:17:34",
  "lastmod": {
   "about.html": [
    "109689100fde569dceb4dbf52c6318b4",
@@ -379,7 +395,7 @@
    "2026-12-20"
   ],
   "articles/basketball-shoes.html": [
-   "cb768c97c2f5a8b1afced39858e7382d",
+   "48fd001243408da8b870e8cbc1509b13",
    "2026-12-20"
   ],
   "articles/beer-mailorder-ranking.html": [
@@ -399,23 +415,23 @@
    "2026-12-20"
   ],
   "articles/christmas-cake.html": [
-   "47b6ec167f2a56b9c7beb12e2e3ea61f",
+   "7e045d4e1d70197cc9000a5f011e9a21",
    "2026-12-20"
   ],
   "articles/cleansing-oil.html": [
-   "4abf7fb0bf02bfeee9980fc20d37059c",
+   "bd1fa45fa57b869dc9a338c8b0ff007f",
    "2026-12-20"
   ],
   "articles/dishwasher-detergent.html": [
-   "529c2f3955f9dfc19275ee865eed4ad8",
+   "f06e346fd5a61f44912385b1f376b18d",
    "2026-12-20"
   ],
   "articles/down-jackets.html": [
-   "f763b884a06eb8764ec4fa233c07e5fa",
+   "a8b47aa294f01336832e139bafdd3aab",
    "2026-12-20"
   ],
   "articles/drum-washer.html": [
-   "656dd2809da760ecb490558f49cfc732",
+   "e8c239b0de09d1e5f828ed09980bb2c8",
    "2026-12-20"
   ],
   "articles/dslr-compare-2026.html": [
@@ -423,11 +439,11 @@
    "2026-12-20"
   ],
   "articles/electric-blanket.html": [
-   "3f70acd3180b0073cc9d5768cf82f3b8",
+   "a4f766925c91f5cf72b1e68c6f2ee14f",
    "2026-12-20"
   ],
   "articles/electric-shaver.html": [
-   "7001dc2be308dd196d16bb0e64b6d8f4",
+   "f806e7f3ef47dc04af3123eb8ad2e7ef",
    "2026-12-20"
   ],
   "articles/furusato-sites-2026.html": [
@@ -435,15 +451,15 @@
    "2026-12-20"
   ],
   "articles/hair-dryer.html": [
-   "64f090c901808541136bcece4a3b611c",
+   "8cccc87018b4f28ce676d198bfc0d485",
    "2026-12-20"
   ],
   "articles/hair-oil.html": [
-   "4069428d1fe91e823233b9577bf52e0b",
+   "9a028956e5d90574bdb6b1b4052c83ec",
    "2026-12-20"
   ],
   "articles/humidifier.html": [
-   "d2d92e1e032fa0689006df9b10707639",
+   "59e563c373b71b050a90405606caf6ae",
    "2026-12-20"
   ],
   "articles/kaden-ryohanten-compare-2026.html": [
@@ -451,23 +467,23 @@
    "2026-12-20"
   ],
   "articles/kani.html": [
-   "909ad5f931a3ea4f9e734beb9ff9d552",
+   "675575149563da867c95008d9ad36912",
    "2026-12-20"
   ],
   "articles/ladies-down-jackets.html": [
-   "4db74bbe7949bc2d0e62419a68bf8b11",
+   "237132a80afdb0a02f60f9987aaa04ac",
    "2026-12-20"
   ],
   "articles/ladies-nakawata-outer.html": [
-   "fbedc5f2352ea03894b05931f83b01bb",
+   "9fd7e35ec25d0a7209005a73bcddb111",
    "2026-12-20"
   ],
   "articles/ladies-sneakers.html": [
-   "14e07272b1371c4f676587e4d2fc092d",
+   "d1eb3427959b4924162fea46aaeb01b8",
    "2026-12-20"
   ],
   "articles/laundry-auto-dosing.html": [
-   "b93e72797bc930e2c137c9ec5e53f048",
+   "c4c6b3c7cb9aabd2c1ce7cbfdc59ee3f",
    "2026-12-20"
   ],
   "articles/mirrorless-makers-compare-2026.html": [
@@ -479,7 +495,7 @@
    "2026-12-20"
   ],
   "articles/osechi.html": [
-   "7c1237b35f8081d697fe57c5dbd62f91",
+   "4d723be65f0206a1f41f93c6660fbe95",
    "2026-12-20"
   ],
   "articles/outdoor-brands-2026.html": [
@@ -487,7 +503,7 @@
    "2026-12-20"
   ],
   "articles/pet-sheet.html": [
-   "b316c82553645d1548fe9acea5ecf133",
+   "f0063a62f65f7faaade16cd2d68d8fc1",
    "2026-12-20"
   ],
   "articles/point-up.html": [
@@ -495,7 +511,7 @@
    "2026-12-20"
   ],
   "articles/protein.html": [
-   "494dd3c013d0dc785107455e2a138034",
+   "c88f942148f0ca4cd1c6e545e87806f0",
    "2026-12-20"
   ],
   "articles/rakuten-mobile-2026.html": [
@@ -507,7 +523,7 @@
    "2026-12-20"
   ],
   "articles/shinmai.html": [
-   "bc9122bbc23e3abd72d97bf973488f97",
+   "8777149156ec5ea204213aad2e641f9e",
    "2026-12-20"
   ],
   "articles/smartphone-makers-compare-2026.html": [
@@ -515,15 +531,15 @@
    "2026-12-20"
   ],
   "articles/toilet-cleaning.html": [
-   "e84b022055aa07b786e056fc0fe36cec",
+   "b01cf5698684adf64790ece4995d7749",
    "2026-12-20"
   ],
   "articles/toilet-paper-bulk.html": [
-   "2923996de59c13aa83aa2a719f296e0a",
+   "257bc1578eac3b9b232a546a5abb6318",
    "2026-12-20"
   ],
   "articles/toothpaste.html": [
-   "f63f68b8a88b531dfa454b222934682a",
+   "5eecd87447d0178ace6ef4c868bb7080",
    "2026-12-20"
   ],
   "articles/travel-sites-compare-2026.html": [
@@ -531,11 +547,11 @@
    "2026-12-20"
   ],
   "articles/tv-makers.html": [
-   "2961e05ff3f594ffdb8508794a2f28ef",
+   "61c0165a77e10fd471ff3734cbe463f4",
    "2026-12-20"
   ],
   "articles/washer-stand.html": [
-   "811d606b54b8dc7c82e684086be464aa",
+   "46a43e40cc8c04cc7c1bb13801ca6a73",
    "2026-12-20"
   ],
   "articles/watch-makers-compare-2026.html": [
@@ -543,11 +559,11 @@
    "2026-12-20"
   ],
   "articles/water-filter-cartridge.html": [
-   "b84224556e1b3cf78391d273bf7df4b8",
+   "0e11649e9129df9d7739ecad03b3f649",
    "2026-12-20"
   ],
   "articles/wearable-blanket.html": [
-   "5baae02141f54e0b235d4397da3680d8",
+   "ddba9475b1eae58bad5eb4a6a54a8f74",
    "2026-12-20"
   ],
   "articles/yahoo-paypay-202612.html": [
@@ -563,7 +579,7 @@
    "2026-11-29"
   ],
   "fashion/cardigan.html": [
-   "ff282c5a89273c9deebf96783a925040",
+   "964fc131e025c7418358d52a7e634d30",
    "2026-12-20"
   ],
   "fashion/index.html": [
@@ -571,7 +587,7 @@
    "2026-12-20"
   ],
   "fashion/knit.html": [
-   "507a028e46b17b19ec92dfb6a04d3246",
+   "5def30f087d5f38d3132ccf3a8cb26d4",
    "2026-12-20"
   ],
   "fashion/onepiece.html": [
@@ -595,7 +611,7 @@
    "2026-12-20"
   ],
   "game/index.html": [
-   "fe6dacafda97318e6d1220e9566235f0",
+   "9103e4df1569ec8979d23da5fc3be26c",
    "2026-12-20"
   ],
   "game/ps5.html": [
@@ -935,7 +951,7 @@
    "2026-11-29"
   ],
   "sale.html": [
-   "30d51345b47a05c36658db76893889ba",
+   "4bae2faf0cb01446b68b64ea35d5783c",
    "2026-12-20"
   ],
   "video/anime.html": [
@@ -951,7 +967,7 @@
    "2026-12-20"
   ],
   "video/index.html": [
-   "152b41c6c95cca79e5658284065329ef",
+   "48e84e22c3d1640b0df7c9635e537548",
    "2026-12-20"
   ],
   "video/movie.html": [
@@ -1367,7 +1383,7 @@
    "2026-12-20"
   ],
   "fashion/boots.html": [
-   "e70a355c8128702fc37f50fab159f086",
+   "bf1a760eef5e92aaa25375749867a9d4",
    "2026-12-20"
   ],
   "fashion/gloves.html": [
@@ -1387,11 +1403,11 @@
    "2026-12-20"
   ],
   "fashion/sneaker.html": [
-   "ea13afffd5a685133b5deb9547137bc5",
+   "17618c0850c5dc6057122e4d088dd34b",
    "2026-12-20"
   ],
   "fashion/wallet.html": [
-   "1eff618eaa05d8f4f3d1431c6ffe8bb5",
+   "0ed1675a8dccd3aca397a5c2aeb4b51d",
    "2026-12-20"
   ],
   "game/w/g-4902370554472.html": [
@@ -1491,7 +1507,7 @@
    "2026-12-20"
   ],
   "articles/circulator-vs-fan.html": [
-   "ebb9991f2193144f3c9aca06219d9052",
+   "d9699ff1997a779b290609babdd41a81",
    "2026-12-20"
   ],
   "articles/cream-vs-whip.html": [
@@ -1531,7 +1547,7 @@
    "2026-12-20"
   ],
   "articles/microwave-vs-oven-range.html": [
-   "16ce2485a5fdd338cc8c7f7722791806",
+   "7dfc8c67b3443f71b43f679c4f6f2d2d",
    "2026-12-20"
   ],
   "articles/mirin-vs-ryorizake.html": [
@@ -1735,7 +1751,7 @@
    "2026-12-20"
   ],
   "articles/fukubukuro-2027.html": [
-   "3a24737ecfadec4dc3b615e7869b7bc2",
+   "ba123b2b59185f34918df1ab13783e85",
    "2026-12-20"
   ],
   "manga/w/kB00JFS6HUA.html": [
@@ -1756,6 +1772,70 @@
   ],
   "manga/w/kobo9bbb3505d25236fcba104454a368e428.html": [
    "1ad48ee9032474dbab2fe3a8486584ce",
+   "2026-12-20"
+  ],
+  "guide/boots-erabikata.html": [
+   "2f1209d48768aa8360b8b42b966488a8",
+   "2026-12-20"
+  ],
+  "guide/christmas-cake-erabikata.html": [
+   "7b278a9f430643d70a7531c280b56555",
+   "2026-12-20"
+  ],
+  "guide/down-jacket-erabikata.html": [
+   "55186b5ff7d9b6639cfc815b7caca14d",
+   "2026-12-20"
+  ],
+  "guide/drum-washer-erabikata.html": [
+   "721928f99ca70b41f19563301d600387",
+   "2026-12-20"
+  ],
+  "guide/fukubukuro-erabikata.html": [
+   "345bc59e72896b7dda7c3fa36a691a17",
+   "2026-12-20"
+  ],
+  "guide/furusato-nozei-erabikata.html": [
+   "d0a8dedd3614779ea60fa0d8c0c3910e",
+   "2026-12-20"
+  ],
+  "guide/humidifier-erabikata.html": [
+   "3bb3917423ba68e9321b0c6aae87944d",
+   "2026-12-20"
+  ],
+  "guide/index.html": [
+   "8f7cc693578f359ff923df72e9fbfc2b",
+   "2026-12-20"
+  ],
+  "guide/knit-sozai-erabikata.html": [
+   "b52b4c48eb3359147efcb75888e4c10b",
+   "2026-12-20"
+  ],
+  "guide/manga-muryou-sagashikata.html": [
+   "3c48d4b2288e36d43990812f4af1e126",
+   "2026-12-20"
+  ],
+  "guide/osechi-erabikata.html": [
+   "a68f05d0af5ed883c77bb0e11ea6ff67",
+   "2026-12-20"
+  ],
+  "guide/sneaker-size-erabikata.html": [
+   "8335fa18be69c6f9b69b926147b8b78a",
+   "2026-12-20"
+  ],
+  "guide/super-sale-kaikata.html": [
+   "f2362ad729c65d18a8417a5b9eb1995b",
+   "2026-12-20"
+  ],
+  "guide/switch2-soft-erabikata.html": [
+   "3d6ec149742532e64d2fe553e0b5301d",
+   "2026-12-20"
+  ],
+  "guide/unext-mihoudai-chigai.html": [
+   "eeadbc9291d3df879767f9b9c9b033d3",
+   "2026-12-20"
+  ],
+  "guide/wallet-erabikata.html": [
+   "b85672d45edef6146bf86178fbca551e",
    "2026-12-20"
   ]
  }
