@@ -162,11 +162,11 @@
   "src": []
  },
  "compare/index.html": {
-  "sig": "f56bf4c25e0769cd0ffdcfad8e579053",
+  "sig": "0e7a59e181f562b58e07faf1114915e1",
   "src": []
  },
  "fashion/cardigan.html": {
-  "sig": "a20203996cb3e587fa6d00f0c5e0cf2c",
+  "sig": "eaf2758fdd8adf1e1adaebbc9c0c6e83",
   "src": []
  },
  "fashion/index.html": {
@@ -174,27 +174,27 @@
   "src": []
  },
  "fashion/knit.html": {
-  "sig": "30f019a55dcc0afd1e390791eff345aa",
+  "sig": "09d09374630e36293ef0ff69cbdfa46a",
   "src": []
  },
  "fashion/onepiece.html": {
-  "sig": "050e9856953e30d4c8a81e6d1673e83e",
+  "sig": "5409d5835767bae10b53c02e41b2e1ac",
   "src": []
  },
  "fashion/outer.html": {
-  "sig": "3964dc94db8f1c8293a629fd86350533",
+  "sig": "c1573963ec4c7f8ff23fbd0ed68e19f9",
   "src": []
  },
  "fashion/pants.html": {
-  "sig": "631885564f683680ddf48e2b4023fba6",
+  "sig": "061c9507d2419a18a59d495119ecdad3",
   "src": []
  },
  "fashion/skirt.html": {
-  "sig": "2847cd89968b3e0ffb7ef2b79de5ceba",
+  "sig": "c1d0f3ae977ba73a9f06e2337b607899",
   "src": []
  },
  "fashion/tops.html": {
-  "sig": "86ace778cf7507a2e66e96956faf5bbc",
+  "sig": "f90463f4c5c6219e07fa68761f4c11fc",
   "src": []
  },
  "game/index.html": {
@@ -438,7 +438,7 @@
   "src": []
  },
  "manga/theme/adapted.html": {
-  "sig": "b8ceeb96e1f0e81ddb73cad1f44372f9",
+  "sig": "f4f1abc21b51b0cf6fe58d9428f2bb04",
   "src": []
  },
  "manga/theme/always-free.html": {
@@ -446,7 +446,7 @@
   "src": []
  },
  "manga/theme/free-now.html": {
-  "sig": "1c0eb5602c84d2932a4e5abb6c6d98b0",
+  "sig": "e15b5b13d78840e8de87ac8ba06e3761",
   "src": []
  },
  "manga/w/20206948.html": {
@@ -1843,23 +1843,26 @@
   ]
  },
  "articles/mobile-battery.html": {
-  "sig": "d5ddccf8d4b3be357a5548a20a875b17",
+  "sig": "6c42a91c7a8b34bfea5b1b619b7a54ca",
   "src": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/anker/cabinet/tmb/a1/a1688_normal.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/ugreen-gear/cabinet/13868535/14253878/imgrc0156791044.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/machinoomise/cabinet/thumb/261119/imgrc0110548066.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/motteru/cabinet/shouhin/mot-mbss10002_thr01.jpg",
-   "https://thumbnail.image.rakuten.co.jp/@0_mall/elecom/cabinet/s500_24/ec-c03bk_03r.jpg"
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/elecom/cabinet/s500_24/ec-c03bk_03r.jpg",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/anker/cabinet/deal/202612m2/a1688_12m2.jpg",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/motteru/cabinet/shouhin/sale/mbss10002_5780.jpg"
   ]
  },
  "articles/shampoo.html": {
-  "sig": "ecc2ea3d1c436ebd20d0a9bf38fd682b",
+  "sig": "07d481d9b494da876d69b434f3312c29",
   "src": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/tsurunishi/cabinet/salesamune/ctr/905b073w1637l.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/kimurasoap/cabinet/juni/pouch-set_a.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-azzuro-/cabinet/product_img7/10005882.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/b-hair/cabinet/00/718167.jpg",
-   "https://thumbnail.image.rakuten.co.jp/@0_mall/emikuru/cabinet/brand/clayge/13157523/imgrc0111979350.jpg"
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/emikuru/cabinet/brand/clayge/13157523/imgrc0111979350.jpg",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/tsurunishi/cabinet/salesamune/ts/905b073w1637l-30.jpg"
   ]
  },
  "manga/w/kB00AMB4OC2.html": {
@@ -1938,6 +1941,140 @@
   "sig": "b07c4c1e88fcb7c1eee8857e23f16796",
   "src": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1906/2000011101906.jpg"
+  ]
+ },
+ "articles/calendar-2027.html": {
+  "sig": "cfd31afa5e74090beac60b6c99bd4a61",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/ito-os/cabinet/shn/sumb/a034/cal-hal27-fa1.jpg",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/pourvous/cabinet/03638173/14110422/imgrc0161589432.jpg",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/cap/cabinet/06683145/2027cal1jpg.jpg",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/clothes-pin/cabinet/cl/cl-95716-01.jpg",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/kingle/cabinet/products/calendar/2027/kc20003.jpg",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/beautiful-boy/cabinet/calendar/2027calender_f01.jpg",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/geoland/cabinet/ragady/2027calender_hyo.jpg",
+   "https://item-shopping.c.yimg.jp/i/n/kss-s_nk190-2017m"
+  ]
+ },
+ "articles/fukubukuro-2027.html": {
+  "sig": "d883cfa77ede4cfde3aae34d2d7e1019",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/buono-buono/cabinet/samune/2027huku_thum4-6.jpg",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/you2han/cabinet/nyzai/09359430/100-2026-0001.jpg",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/bokuseisya/cabinet/rakuup/rakuup2/r2764_1219_0001.jpg",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/oimoya/cabinet/kago/miwaku_kago01b.jpg",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/nagasaki-kasutera/cabinet/27hb/26hb_cart_bgj9.jpg",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/a-cueb/cabinet/dermal/dermal100_sn.jpg",
+   "https://item-shopping.c.yimg.jp/i/n/sawaicoffee_solandluna",
+   "https://item-shopping.c.yimg.jp/i/n/hachibeikan_wo-fuku"
+  ]
+ },
+ "guide/boots-erabikata.html": {
+  "sig": "ca5f769a5dd9c1bed4a6061677b5c825",
+  "src": []
+ },
+ "guide/down-jacket-erabikata.html": {
+  "sig": "551bdb8bb9e99b47ea08b7148e89fafe",
+  "src": []
+ },
+ "guide/drum-washer-erabikata.html": {
+  "sig": "eac3afd445d38c521f32c39cec8afb7a",
+  "src": []
+ },
+ "guide/fukubukuro-erabikata.html": {
+  "sig": "c9b91493b7d018efa49943b8e85e2006",
+  "src": []
+ },
+ "guide/furusato-nozei-erabikata.html": {
+  "sig": "e63b0a774b97ef3dbf7449299e67e50d",
+  "src": []
+ },
+ "guide/humidifier-erabikata.html": {
+  "sig": "f7366bbcbeb3696cedee740fdcb83e9a",
+  "src": []
+ },
+ "guide/index.html": {
+  "sig": "842b8dad36274f1c1e06414835013a53",
+  "src": []
+ },
+ "guide/knit-sozai-erabikata.html": {
+  "sig": "48dcc3308ae94a65f0939438661c3230",
+  "src": []
+ },
+ "guide/manga-muryou-sagashikata.html": {
+  "sig": "d75b30209136851fad1b52e9d0ccc9c0",
+  "src": []
+ },
+ "guide/osechi-erabikata.html": {
+  "sig": "8b2c9c1602b2dbe63d263189d4c73866",
+  "src": []
+ },
+ "guide/sneaker-size-erabikata.html": {
+  "sig": "c23f7cc04f680d8cc2e14e6bd0a215e8",
+  "src": []
+ },
+ "guide/super-sale-kaikata.html": {
+  "sig": "a6ee52fd0cbef49674c810f5c424d23d",
+  "src": []
+ },
+ "guide/switch2-soft-erabikata.html": {
+  "sig": "cd871430d05e32183d477ffd86b6dcc9",
+  "src": []
+ },
+ "guide/unext-mihoudai-chigai.html": {
+  "sig": "e59e55f78823dee7593afe7ee53d85e7",
+  "src": []
+ },
+ "guide/wallet-erabikata.html": {
+  "sig": "35fc3c49a0e8305f7923c7c56aa5a186",
+  "src": []
+ },
+ "manga/w/kB00JFS6HUA.html": {
+  "sig": "d31e8def4e5a14d9377b69f360ff94d7",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9271/2000006729271.jpg"
+  ]
+ },
+ "manga/w/kB01AT6UKK4.html": {
+  "sig": "b513e44431416d763afd8de6648ead81",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4650/2000003964650.jpg"
+  ]
+ },
+ "manga/w/kobo32b6366e9c0f382d9a69879bbcfa918d.html": {
+  "sig": "c82032ab5e3a83ae011ef8f65c39e407",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3944/2000000173944.jpg"
+  ]
+ },
+ "manga/w/kobo8bf153c4934730679a5af5e80481341a.html": {
+  "sig": "529c43c93984db32067189fd2f1007ad",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7691/2000007077691.jpg"
+  ]
+ },
+ "manga/w/kobo906c3a25f41533a4b48d429ae4634c43.html": {
+  "sig": "8cf92d6617d258d99c86dae67c8698af",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0993/2000000120993.jpg"
+  ]
+ },
+ "manga/w/kobo9bbb3505d25236fcba104454a368e428.html": {
+  "sig": "415dfd0bbbdbc396d59d1dda4bd66c63",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4882/2000000124882.jpg"
+  ]
+ },
+ "video/w/m-0190843.html": {
+  "sig": "c84fda9aa3b8c652e86d3665dfae90e7",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0190843.webp"
+  ]
+ },
+ "video/w/m-0299598.html": {
+  "sig": "0ab70abf6440f364076aca593bca5d94",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0299598.webp"
   ]
  }
 }
