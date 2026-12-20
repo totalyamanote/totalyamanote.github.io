@@ -1242,7 +1242,7 @@ def main():
     yh = Yahoo(cfg)
     # トップの商品は3日間同じものを見せる（2026-11-24 坂田さん「全商品3日固定にしようか」）。同じ3日の間は、手動で更新を走らせても入れ替えない。
     _cf = DATA / "top_cache.json"
-    _key = f"{datetime.now().toordinal() if BF_ON else rotation_slot()}-{len(cfg['watchlist'])}-r6"   # 項目や選ぶ条件を変えたらすぐ選び直す（条件を変えたら r の数字を上げる）
+    _key = f"{datetime.now().toordinal() if BF_ON else rotation_slot()}-{len(cfg['watchlist'])}-r7"   # 項目や選ぶ条件を変えたらすぐ選び直す（条件を変えたら r の数字を上げる）
     try:
         _c = json.loads(_cf.read_text(encoding="utf-8")) if _cf.exists() else {}
     except Exception:
