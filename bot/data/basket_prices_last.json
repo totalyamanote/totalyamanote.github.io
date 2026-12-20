@@ -1,5 +1,5 @@
 {
- "at": "2026/12/21 07:29",
+ "at": "2026/12/21 08:47",
  "items": {
   "curry": {
    "r": {
@@ -59,14 +59,14 @@
   },
   "af1": {
    "y": {
-    "state": "error",
+    "state": "none",
     "price": null
    }
   },
   "dunk": {
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 17050
    }
   },
   "forum": {
@@ -75,8 +75,8 @@
     "price": 6589
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 6589
    }
   },
   "allstar": {
@@ -85,8 +85,8 @@
     "price": 6490
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 6490
    }
   },
   "bb550": {
@@ -95,7 +95,7 @@
     "price": null
    },
    "y": {
-    "state": "error",
+    "state": "none",
     "price": null
    }
   }
