@@ -125,6 +125,10 @@ def main(remove=False):
         except Exception as e:
             print("読めない", f.name, e)
     out.mkdir(exist_ok=True)
+    keep = {g['slug'] + '.html' for g in gs} | {'index.html'}
+    for f in out.glob('*.html'):   # 元データから外した記事は、ページも消す
+        if f.name not in keep:
+            f.unlink()
     head, tail = skeleton()
     d = datetime.now().strftime("%Y-%m-%d")
     locs = []
