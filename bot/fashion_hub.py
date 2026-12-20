@@ -520,31 +520,33 @@ def build_hub(rank5, gen, yh=None, cfg=None, ys=None, loco=""):
     if zz and len(zz[2]) >= 6:
         # 一番上＝ZOZOTOWNの人気商品の上位6（おすすめの中でレビューが多い順。2026-12-05）。下の段は7点目以降
         first += "<h2 id=ranking>ZOZOTOWNの人気商品<small>おすすめの中でレビューが多い順（Yahoo!ショッピング内の店）</small></h2>" + stores_cards_block([("ZOZOTOWN", zz[0], zz[1], zz[2][:6])], ranked=True)
-        first += sect("zozo", "ZOZOTOWNの人気商品（つづき）", "ZOZOTOWN", slice(6, 12))
     else:
         rk = "".join(card(c, f"<span class=rkn>{i}</span>") for i, c in enumerate(rank5, 1))
         if rk:
             first += f"<h2 id=ranking>人気ランキング</h2><div class=zg>{rk}</div>"
         first += sect("zozo", "ZOZOTOWN（Yahoo!ショッピング）", "ZOZOTOWN")
-    first += loco + "<!--/fhub-->"
-    chips = "".join(f"<a href='{s}.html'>{esc(l)}</a>" for l, s, _ in all_genres() if len(gen.get(s) or []) >= 6)
-    second = "<!--fhub2-->" + sect("marui", "マルイ（Yahoo!ショッピング）", "マルイ（丸井）") + sect("takashimaya", "高島屋 ファッションスクエア（Yahoo!ショッピング）", "高島屋 ファッションスクエア")
-    second += f"<h2 id=genres>ジャンル別ランキング</h2><div class=fgchips>{chips}</div>"
+    chips = "".join(f"<a href='#g-{s_}'>{esc(l)}</a>" for l, s_, _ in all_genres() if len(gen.get(s_) or []) >= 6)
     _shown = set()
     for _l, _t, _tp, _it in (ys or []):
         if _l in ("ZOZOTOWN", "マルイ（丸井）", "高島屋 ファッションスクエア"):
             for _c in _it:
                 _shown |= pkeys(_c)
+    # 売れ筋とジャンル別を1本に統一（2026-12-20 持ち主「統合してくれ・ユーザーファーストに」）：ジャンルを選ぶ→そのジャンルの人気順1〜6位
+    first += (f"<h2 id=genres>ジャンル別の人気ランキング<small>レビューが多い順に1位から6位（ジャンルは検索の多い順）</small></h2>"
+              f"<div class=fgchips>{chips}</div>")
     for lab, slug, src in all_genres():
-        its = [c for c in (gen.get(slug) or []) if not (pkeys(c) & _shown)]   # 上の段に出した商品は、ジャンル別では出さない（2026-12-20 重複なし）
+        its = [c for c in (gen.get(slug) or []) if not (pkeys(c) & _shown)]   # 上の段に出した商品は出さない（重複なし）
         if len(its) < 6:
             its = gen.get(slug) or []
         if not its:
             continue
         for _c in its[:6]:
             _shown |= pkeys(_c)
-        second += (f"<h3 id=g-{slug} style='font-size:16px;margin:18px 0 4px'>{esc(lab)}</h3><div class=zg>{''.join(card(c) for c in its[:6])}</div>"
-                   f"<a class=fmore href='{slug}.html'>{esc(lab)}をもっと見る ›</a>")
+        first += (f"<h3 id=g-{slug} style='font-size:16px;margin:18px 0 4px'>{esc(lab)}の人気ランキング</h3>"
+                  f"<div class=zg>{''.join(card(c, f'<span class=rkn>{n}</span>') for n, c in enumerate(its[:6], 1))}</div>"
+                  f"<a class=fmore href='{slug}.html'>{esc(lab)}をもっと見る ›</a>")
+    first += loco + "<!--/fhub-->"
+    second = "<!--fhub2-->" + sect("marui", "マルイ（Yahoo!ショッピング）", "マルイ（丸井）") + sect("takashimaya", "高島屋 ファッションスクエア（Yahoo!ショッピング）", "高島屋 ファッションスクエア")
     rest = [(l, t, tp, it) for l, t, tp, it in (ys or []) if l not in ("ZOZOTOWN", "マルイ（丸井）", "高島屋 ファッションスクエア")]
     sb = stores_block(cfg)
     if rest or sb:
@@ -751,6 +753,9 @@ def main():
     if loco and "href='#locondo'" not in t:
         t = t.replace("<a href='#fashion'>楽天ファッション</a>", "<a href='#locondo'>ロコンド</a><a href='#fashion'>楽天ファッション</a>", 1)
     t = t.replace("<a href='#zrank'>売れ筋ランキング</a>", "")   # 公式ランキングの段を外したので、行き先も外す
+    t = t.replace("<a href='#zozo'>ZOZOTOWN</a>", "")
+    if "<a href='#genres'>ジャンル別</a>" in t and "<a href='#ranking'>人気ランキング</a>" in t:   # 目次：人気ランキング→ジャンル別→お店
+        t = t.replace("<a href='#genres'>ジャンル別</a>", "", 1).replace("<a href='#ranking'>人気ランキング</a>", "<a href='#ranking'>人気ランキング</a><a href='#genres'>ジャンル別</a>", 1)
     rank5, gen, ys = stabilize(rank5, gen, ys)
     blk, blk2 = build_hub(rank5, gen, yh, cfg, ys, loco)
     if "<!--fhub-->" in t:
