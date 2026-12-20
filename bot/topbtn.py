@@ -219,12 +219,15 @@ def put(h, block):
     return h[:i + 5] + block + h[i + 5:]
 
 
+NO_TOPBTN = {"compare/index.html", "video/anime.html", "video/drama.html", "video/faq.html", "video/index.html", "video/movie.html", "video/theme/manga-origin.html", "video/theme/mihoudai.html", "manga/faq.html", "manga/index.html", "manga/theme/free-now.html", "game/index.html"}   # 一覧・Q&Aページは上の大きなボタンを置かない（2026-12-20 持ち主OK）
+
+
 def pages():
     for p in sorted(SITE.rglob("*.html")):
         rel = p.relative_to(SITE).as_posix()
         if rel.startswith(SKIP_DIRS) or rel in SKIP_FILES or rel.startswith("google") or "/google" in rel:
             continue
-        if rel == "compare/index.html" or (rel.startswith("fashion/") and rel != "fashion/index.html"):   # ファッションのジャンルページは上の大きなボタンを置かない（2026-12-20 持ち主「このボタンよくわからない・いらない」）
+        if rel in NO_TOPBTN or (rel.startswith("fashion/") and rel != "fashion/index.html"):   # ファッションのジャンルページは上の大きなボタンを置かない（2026-12-20 持ち主「このボタンよくわからない・いらない」）
             continue
         yield rel, p
 
