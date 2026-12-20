@@ -15,6 +15,16 @@ from pathlib import Path
 SKIP_DIRS = ("bot/", ".git/", "instagram/", "img/", "drafts/", "data/", "out/")
 SKIP_FILES = {"404.html", "about.html", "privacy.html", "compare-method.html", "recent.html", "index.html"}
 MARK = re.compile(r"<!--seo-rel-->.*?<!--/seo-rel-->", re.S)
+# 比較記事の商品写真を大きく（2026-12-20 持ち主「画像が見づらい。大きめに全部」）。<!--imgboost-->…<!--/imgboost--> を head の最後に1つ。
+IMG = re.compile(r"<!--imgboost-->.*?<!--/imgboost-->", re.S)
+IMG_CSS = ("<!--imgboost--><style>"
+           ".pkb img,.rkb img,.kdt img{width:116px!important;height:116px!important}"
+           ".pkb a{grid-template-columns:116px 1fr!important}.rkb a{grid-template-columns:40px 116px 1fr!important}"
+           ".kdt li,.kdt .row{grid-template-columns:116px 1fr!important}"
+           ".tyrow img{width:84px!important;height:84px!important}"
+           ".wimg{width:120px!important;height:120px!important}.svgrid .wimg{width:96px!important;height:96px!important}"
+           ".item img{height:200px!important}"
+           "</style><!--/imgboost-->")
 
 
 def title_of(h):
@@ -48,7 +58,9 @@ def main(site, remove=False):
         info[rel] = (title_of(h), grams(title_of(h)))
     done = 0
     for rel, h in texts.items():
-        base = MARK.sub("", h)
+        base = IMG.sub("", MARK.sub("", h))
+        if not remove and (rel.startswith("articles/") or rel.startswith("compare/")) and "</head>" in base and "noindex" not in base[:4000]:
+            base = base.replace("</head>", IMG_CSS + "</head>", 1)
         if remove:
             new = base
         elif rel in SKIP_FILES or rel.rsplit("/", 1)[-1] == "index.html" and False or rel not in info or "</main>" not in base:
