@@ -79,6 +79,11 @@ def main():
         rank_box.apply(Rakuten(cfg))
     except Exception as e:
         print("ランキングの段の更新に失敗", str(e)[:80])
+    try:   # ふるさと納税・自動投入洗剤の記事の途中の購入入口（2026-12-22。値段は記事内の最新を読む。何度回しても同じ）
+        import cta_box
+        print("購入入口:", cta_box.apply())
+    except Exception as e:
+        print("購入入口の更新に失敗", str(e)[:80])
     try:   # 比較記事の「図で見る」段（2026-12-16。記事の表から毎回作り直す）。失敗してもセール記事の更新は続ける
         import visual_box
         print("図で見る:", visual_box.apply())
