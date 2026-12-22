@@ -30,7 +30,7 @@
      "store": "ヤマダ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F104349012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10690788%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 344300,
+     "price": 341170,
      "title": "【無料長期保証】ソニー K-55XR70M2 55V型 4K液晶テレビ RGB Mini LEDバックライト採用 BRAVIA Google TV搭載",
      "rate": 2.0,
      "from": false,
@@ -60,7 +60,7 @@
      "store": "ケーズデンキ",
      "mall": "Yahoo!",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4548736177338.html",
-     "price": 348946,
+     "price": 343900,
      "title": "(長期無料保証/配送設置無料) SONY（ソニー） K-55XR70M2 55V型　4Kチューナー内蔵液晶テレビ　BRAVIA 7 II　XR70M2シリーズ（",
      "rate": 1,
      "postage": ""
@@ -259,18 +259,7 @@
   {
    "model": "BD-SG110KL",
    "checked": "2026-12-22",
-   "stores": [
-    {
-     "store": "ビックカメラ",
-     "mall": "楽天",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4549873192345%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F14834568%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 169840,
-     "title": "【無料延長保証】 日立｜HITACHI ドラム式洗濯乾燥機 ビッグドラム ホワイト BD-SG110KL-W [洗濯11.0kg /乾燥6.0kg /左開き /",
-     "rate": 2.0,
-     "from": false,
-     "postage": ""
-    }
-   ]
+   "stores": []
   },
   {
    "model": "TW-127XP5L",
@@ -718,6 +707,548 @@
    "model": "IB-RP7",
    "checked": "2026-12-22",
    "stores": []
+  }
+ ],
+ "vs_oled-vs-lcd": [
+  {
+   "model": "K-55XR80M2",
+   "checked": "2026-12-22",
+   "stores": [
+    {
+     "store": "ビックカメラ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4548736170124%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15629568%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 419800,
+     "title": "【エントリーで最大2万ポイント当たる｜12/25まで】 SONY｜ソニー 有機ELテレビ K-55XR80M2 [55V型 /4K対応 /120Hz /2番組同",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ヤマダ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F104583010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10707430%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 419800,
+     "title": "【無料長期保証】ソニー K-55XR80M2 55V型 4K 量子ドット有機ELテレビ 低反射フィルム搭載 地デジ BS・110度CS BS4K・110度CS4",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "コジマ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4548736170124%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11752798%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 419800,
+     "title": "ソニー　SONY　有機ELテレビ BRAVIA 8 II XR80M2 55V型 4K対応 4Kチューナー内蔵 YouTube対応 Bluetooth対応　K-",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ケーズデンキ",
+     "mall": "Yahoo!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4548736170124.html",
+     "price": 419800,
+     "title": "(長期無料保証/配送設置無料) SONY（ソニー） K-55XR80M2 55V型　4Kチューナー内蔵有機ELテレビ　BRAVIA 8 II（Google TV",
+     "rate": 1,
+     "postage": ""
+    },
+    {
+     "store": "ソフマップ",
+     "mall": "Yahoo!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4548736170124.html",
+     "price": 419800,
+     "title": "SONY(ソニー) 有機ELテレビ   K-55XR80M2 ［55V型 /4K対応 /120Hz /2番組同時録画対応 /YouTube対応］ 【お届け日時指",
+     "rate": 1,
+     "postage": ""
+    }
+   ]
+  },
+  {
+   "model": "TV-55Z95C",
+   "checked": "2026-12-22",
+   "stores": [
+    {
+     "store": "ビックカメラ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4550719161487%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15487981%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 419614,
+     "title": "【無料延長保証】 Panasonic｜パナソニック 有機ELテレビ VIERA(ビエラ) TV-55Z95C [55V型 /4K対応 /144Hz /2番組同時",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ヤマダ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F104309016%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10690434%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 419614,
+     "title": "【無料長期保証】【期間限定ギフトプレゼント】パナソニック TV-55Z95C 55V型 4K有機ELテレビ プライマリーRGBタンデム 地デジ・BS4K／CS4",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "コジマ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719161487%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11721479%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 419614,
+     "title": "パナソニック　Panasonic　有機ELテレビ VIERA ビエラ Z95C 55V型 4K対応 4Kチューナー内蔵 YouTube対応 Bluetooth対",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ケーズデンキ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tit6o.dmbdn70a.g00tit6o.dmbdo1cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4550719161487%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fksdenki%2Fi%2F10535299%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 457380,
+     "title": "(長期無料保証/配送設置無料) Panasonic（パナソニック） 55V型　4Kチューナー内蔵有機ELテレビ　VIERA（ビエラ）（Fire TV） TV-5",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    }
+   ]
+  },
+  {
+   "model": "K-55XR70M2",
+   "checked": "2026-12-22",
+   "stores": [
+    {
+     "store": "ビックカメラ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4548736177338%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15489211%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 341170,
+     "title": "【エントリーで最大2万ポイント当たる｜12/25まで】 SONY｜ソニー 液晶テレビ True RGB BRAVIA(ブラビア) K-55XR70M2 [55V",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ヤマダ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F104349012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10690788%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 341170,
+     "title": "【無料長期保証】ソニー K-55XR70M2 55V型 4K液晶テレビ RGB Mini LEDバックライト採用 BRAVIA Google TV搭載",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "コジマ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4548736177338%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11731261%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 341170,
+     "title": "ソニー　SONY　【買い替えで15000pt進呈 12/31まで】RGB Mini LED液晶テレビ BRAVIA 7 II XR70M2 55V型 4K対応 ",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "エディオン",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r9svo.dmbdndbd.g00r9svo.dmbdo596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4548736177338%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10910880%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 341170,
+     "title": "SONY 55型 RGB LED搭載 4K液晶テレビ BRAVIA 7II AK-55XR70M2 [AK55XR70M2]【RNH】【DKSP】",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ケーズデンキ",
+     "mall": "Yahoo!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4548736177338.html",
+     "price": 343900,
+     "title": "(長期無料保証/配送設置無料) SONY（ソニー） K-55XR70M2 55V型　4Kチューナー内蔵液晶テレビ　BRAVIA 7 II　XR70M2シリーズ（",
+     "rate": 1,
+     "postage": ""
+    },
+    {
+     "store": "ソフマップ",
+     "mall": "Yahoo!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4548736177338.html",
+     "price": 343900,
+     "title": "液晶テレビ True RGB BRAVIA(ブラビア)  K-55XR70M2 ［55V型 /4K対応 /120Hz /RGB MiniLED液晶 /2番組同時",
+     "rate": 1,
+     "postage": ""
+    }
+   ]
+  }
+ ],
+ "vs_drum-vs-tategata": [
+  {
+   "model": "NA-LX127FL",
+   "checked": "2026-12-22",
+   "stores": [
+    {
+     "store": "ビックカメラ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4550719165294%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15617432%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 341686,
+     "title": "【無料延長保証】 Panasonic｜パナソニック ななめドラム式洗濯乾燥機 LXシリーズ マットホワイト NA-LX127FL-W [洗濯12.0kg /乾燥",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ヤマダ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F405005013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10707369%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 341686,
+     "title": "【無料長期保証】パナソニック ドラム式洗濯機 NA-LX127FL-W 左開き 洗濯12kg 乾燥6kg 乾燥長持ちユニット搭載 トリプル自動投入 ホワイト系",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "コジマ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719165294%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11769468%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 341686,
+     "title": "パナソニック　Panasonic　ななめドラム式洗濯乾燥機 (左開き) 洗濯12.0kg 乾燥6.0kg ヒートポンプ乾燥 LXシリーズ 温水スゴ落ち泡洗浄 洗",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "エディオン",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r9svo.dmbdndbd.g00r9svo.dmbdo596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4550719165294%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10921599%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 341686,
+     "title": "パナソニック 【左開き】ドラム式洗濯乾燥機 マットホワイト NA-LX127FL-W [NALX127FLW]【RNH】",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ケーズデンキ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tit6o.dmbdn70a.g00tit6o.dmbdo1cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4550719165294%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fksdenki%2Fi%2F10533287%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 372430,
+     "title": "(長期無料保証/配送設置無料) Panasonic（パナソニック） ななめドラム洗濯乾燥機　LXシリーズ NA-LX127FL-W マットホワイト",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    }
+   ]
+  },
+  {
+   "model": "NA-FA10K6",
+   "checked": "2026-12-22",
+   "stores": [
+    {
+     "store": "ビックカメラ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4550719154489%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15485930%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 129800,
+     "title": "【エントリーで最大2万ポイント当たる｜12/25まで】 Panasonic｜パナソニック 縦型洗濯機 FAシリーズ ホワイト NA-FA10K6-W [洗濯10",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ヤマダ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F404919021%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10683709%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 129800,
+     "title": "パナソニック 全自動洗濯機 洗濯：10kg 幅59.2cm ダウンジャケットコース スゴ落ち泡洗浄 パワフル立体水流 NA-FA10K6-W ホワイト系",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "コジマ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719154489%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11717833%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 129800,
+     "title": "パナソニック　Panasonic　全自動洗濯機 洗濯10.0kg FAシリーズ 洗剤自動投入 スゴ落ち泡洗浄 次亜除菌コース ホワイト　NA-FA10K6-W（",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "エディオン",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r9svo.dmbdndbd.g00r9svo.dmbdo596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4550719154472%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10899885%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 129800,
+     "title": "パナソニック 10.0kg全自動洗濯機 サンドグレージュ NA-FA10K6-C [NAFA10K6C]【RNH】【DKSP】",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ケーズデンキ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tit6o.dmbdn70a.g00tit6o.dmbdo1cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4550719154489%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fksdenki%2Fi%2F10533277%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 129800,
+     "title": "(長期無料保証/配送設置無料) Panasonic（パナソニック） 全自動洗濯機 NA-FA10K6-W ホワイト 洗濯容量：10.0kg",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ソフマップ",
+     "mall": "Yahoo!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4550719154489.html",
+     "price": 135110,
+     "title": "Panasonic(パナソニック) 縦型洗濯機 FAシリーズ ホワイト NA-FA10K6-W ［洗濯10.0kg /上開き /簡易乾燥(送風機能) /2026",
+     "rate": 1,
+     "postage": ""
+    }
+   ]
+  },
+  {
+   "model": "BW-V100P",
+   "checked": "2026-12-22",
+   "stores": [
+    {
+     "store": "ヤマダ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F404911018%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10684008%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 120000,
+     "title": "日立 全自動洗濯機 上開き 洗濯10kg 衣類長もち 高濃度洗浄 洗濯槽自動おそうじ つけおきプラス BW-V100P ホワイト系",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "コジマ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4549873218632%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11714654%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 120000,
+     "title": "日立　HITACHI　【買い替えで5000pt進呈 12/31まで】全自動洗濯機 洗濯10.0kg ビートウォッシュ ホワイト　BW-V100P-W（標準設置無",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "エディオン",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r9svo.dmbdndbd.g00r9svo.dmbdo596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4549873221236%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10900834%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 119890,
+     "title": "日立 10．0kgインバーター全自動洗濯機 e angle select ビートウォッシュ ホワイト BW-V100PE6 W [BWV100PE6W]【DKS",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ケーズデンキ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tit6o.dmbdn70a.g00tit6o.dmbdo1cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4549873218632%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fksdenki%2Fi%2F10555226%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 120000,
+     "title": "(長期無料保証/配送設置無料) 日立（HITACHI） 全自動洗濯機　ビートウォッシュ BW-V100P W ホワイト 洗濯容量：10.0kg",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ソフマップ",
+     "mall": "Yahoo!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4549873218632.html",
+     "price": 120000,
+     "title": "HITACHI(日立) 縦型洗濯機 ビートウォッシュ ホワイト BW-V100P-W ［洗濯10.0kg /上開き /乾燥機能無 /2026年］ 【お届け日時指",
+     "rate": 1,
+     "postage": ""
+    }
+   ]
+  }
+ ],
+ "vs_ih-vs-micom-rice-cooker": [
+  {
+   "model": "SR-N210E",
+   "checked": "2026-12-22",
+   "stores": [
+    {
+     "store": "ビックカメラ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4550719162675%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15408460%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 21979,
+     "title": "Panasonic｜パナソニック IHジャー炊飯器 ブラック SR-N210E-K [5.5合 /IH]",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ヤマダ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F6614620016%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10683396%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 21979,
+     "title": "【期間限定ギフトプレゼント】パナソニック SR-N210E-K IHジャー炊飯器 5.5合炊き IHの高火力でふっくらおいしく 備長炭釜 ブラック",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "コジマ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719162675%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11717606%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 21979,
+     "title": "パナソニック　Panasonic　炊飯器 5.5合 IHジャー 備長炭釜 ブラック　SR-N210E-K",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "エディオン",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r9svo.dmbdndbd.g00r9svo.dmbdo596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4550719162675%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10901148%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 21979,
+     "title": "パナソニック IHジャー炊飯器 ブラック SR-N210E-K [SRN210EK]【RNH】",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ケーズデンキ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tit6o.dmbdn70a.g00tit6o.dmbdo1cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4550719162675%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fksdenki%2Fi%2F10534762%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 23950,
+     "title": "Panasonic（パナソニック） IHジャー炊飯器 SR-N210E-K ブラック 炊飯容量：5.5合",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    }
+   ]
+  },
+  {
+   "model": "SR-A110D",
+   "checked": "2026-12-22",
+   "stores": [
+    {
+     "store": "ビックカメラ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4549980971635%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15116057%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 11060,
+     "title": "Panasonic｜パナソニック マイコン炊飯器 ホワイト SR-A110D-W [5.5合 /マイコン]",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ヤマダ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F6613813013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10650876%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 11060,
+     "title": "パナソニック SR-A110D-W 電子ジャー炊飯器 マイコンタイプ 5.5合 ホワイト SRA110DW",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "コジマ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4549980971635%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11601979%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 11060,
+     "title": "パナソニック　Panasonic　炊飯器 5.5合 マイコンジャー 黒角厚釜 ホワイト　SR-A110D-W",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ジョーシン",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00pukwo.dmbdna2f.g00pukwo.dmbdo6e5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4549980971635-24-11077-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14519087%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 11742,
+     "title": "パナソニック マイコン炊飯ジャー（5.5合炊き）　ホワイト SR-A110D-W Panasonic 炊飯器　5.5合 [SRA110DW]",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "エディオン",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r9svo.dmbdndbd.g00r9svo.dmbdo596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4549980971635%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10872381%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 11075,
+     "title": "パナソニック マイコン炊飯ジャー(5．5合炊き) ホワイト SR-A110D-W [SRA110DW]【RNH】【DKSP】",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ケーズデンキ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tit6o.dmbdn70a.g00tit6o.dmbdo1cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4549980971635%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fksdenki%2Fi%2F10533984%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 14080,
+     "title": "Panasonic（パナソニック） マイコン炊飯ジャー SR-A110D-W ホワイト 炊飯容量：5.5合",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ソフマップ",
+     "mall": "Yahoo!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4549980971635.html",
+     "price": 11742,
+     "title": "Panasonic(パナソニック) マイコン炊飯器  ホワイト SR-A110D-W ［5.5合 /マイコン］",
+     "rate": 1,
+     "postage": ""
+    }
+   ]
+  },
+  {
+   "model": "NL-DT10",
+   "checked": "2026-12-22",
+   "stores": [
+    {
+     "store": "ビックカメラ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4974305222640%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F14370983%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 12257,
+     "title": "象印マホービン｜ZOJIRUSHI マイコン炊飯ジャー 極め炊き ブラック NL-DT10 [5.5合 /マイコン]",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ヤマダ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F6612286016%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10594788%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 13483,
+     "title": "象印マホービン NL-DT10-BA マイコン炊飯ジャー 5.5合炊き ブラック",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "コジマ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4974305222640%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11428783%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 12257,
+     "title": "象印マホービン　ZOJIRUSHI　炊飯器 5.5合 極め炊き マイコン ブラック　NL-DT10-BA",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "エディオン",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r9svo.dmbdndbd.g00r9svo.dmbdo596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4974305222640%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10821894%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 12783,
+     "title": "象印 マイコン炊飯ジャー(5．5合炊き) 極め炊き ブラック NL-DT10-BA [NLDT10BA]【RNH】【DKSP】",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ケーズデンキ",
+     "mall": "楽天",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tit6o.dmbdn70a.g00tit6o.dmbdo1cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4974305222640%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fksdenki%2Fi%2F10551466%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "price": 21780,
+     "title": "象印マホービン マイコン炊飯ジャー　極め炊き NL-DT10 BA ブラック 炊飯容量：5.5合",
+     "rate": 2.0,
+     "from": false,
+     "postage": ""
+    },
+    {
+     "store": "ソフマップ",
+     "mall": "Yahoo!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4974305222640.html",
+     "price": 16800,
+     "title": "ZOJIRUSHI(象印マホービン) マイコン炊飯ジャー 極め炊き ブラック NL-DT10 ［5.5合 /マイコン］",
+     "rate": 1,
+     "postage": ""
+    }
+   ]
   }
  ]
 }

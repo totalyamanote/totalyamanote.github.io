@@ -1,7 +1,7 @@
 """「ふるさと納税」「自動投入洗剤」の記事の途中に、購入への入口を1ブロックだけ入れる（2026-12-22）。
 洗剤＝記事内の各商品の実質価格と楽天・Yahoo!ボタンを毎回読み直して作る（値段は毎朝の更新に追従）。
 ふるさと納税＝比較表の直下。年末の駆け込み（12/31）の一言＋楽天・ふるなび。何度回しても同じ。"""
-import html, os, re
+import datetime, html, json, os, re
 from pathlib import Path
 
 SITE = Path(os.environ.get("SITE_DIR") or Path(__file__).resolve().parent.parent).resolve()
@@ -65,8 +65,66 @@ def furusato():
     return "ふるさと: ok"
 
 
+
+# 違い型の記事：結論（冒頭の図）の直下に「買うならこの数点」。商品は kaden_stores.json（キー vs_<記事名>）＝型番一致・報酬あり・税込・毎朝更新（2026-12-22）
+VS = {
+    "oled-vs-lcd": [("K-55XR80M2", "有機EL", "ソニー BRAVIA 8 II K-55XR80M2（55V型）"), ("TV-55Z95C", "有機EL", "パナソニック VIERA TV-55Z95C（55V型）"),
+                    ("K-55XR70M2", "液晶", "ソニー BRAVIA 7 II K-55XR70M2（55V型）")],
+    "drum-vs-tategata": [("NA-LX127FL", "ドラム式", "パナソニック ななめドラム NA-LX127FL（洗濯12kg）"), ("NA-FA10K6", "縦型", "パナソニック FAシリーズ NA-FA10K6（洗濯10kg）"),
+                         ("BW-V100P", "縦型", "日立 ビートウォッシュ BW-V100P（洗濯10kg）")],
+    "ih-vs-micom-rice-cooker": [("SR-N210E", "IH", "パナソニック IHジャー炊飯器 SR-N210E（5.5合）"), ("SR-A110D", "マイコン", "パナソニック マイコン炊飯器 SR-A110D（5.5合）"),
+                                ("NL-DT10", "マイコン", "象印 極め炊き NL-DT10（5.5合）")],
+}
+VS_CSS = ("<style>.ctv{border:2px solid #1d4ed8;border-radius:14px;padding:12px 14px;margin:14px 0;background:#fff;color:#111}.ctv h3{margin:0 0 4px;font-size:16px}.ctv .sub{margin:0 0 8px;font-size:12px;color:#555}"
+          ".ctv .it{border-top:1px solid #e7e5e4;padding:8px 0}.ctv .it>b{display:block;font-size:14px;margin-bottom:6px;line-height:1.5}.ctv .it>b i{font-style:normal;font-size:11px;color:#fff;background:#1d4ed8;border-radius:6px;padding:1px 6px;margin-right:6px}"
+          ".ctv .bt{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}.ctv .bt a{display:flex;flex-direction:column;align-items:center;gap:1px;border:2px solid #1d4ed8;border-radius:14px;padding:7px 6px;"
+          "text-align:center;text-decoration:none;color:#1d4ed8;background:#fff;line-height:1.35}.ctv .bt a span{font-size:13px;font-weight:900}.ctv .bt a b{font-size:19px;color:#111}.ctv .bt small{font-size:11px;font-weight:700;color:#555}</style>")
+
+
+def vs_block(data, key, items, today):
+    fresh = (today - datetime.timedelta(days=2)).isoformat()   # 値段は2日以内に調べたものだけ。過ぎた商品は出さず、2点未満ならブロックごと出さない
+    rows, day = [], None
+    for model, tag, name in items:
+        p = next((x for x in data.get(key, []) if x["model"] == model), None)
+        if not p or p.get("checked", "") < fresh:
+            continue
+        st = sorted([x for x in p.get("stores", []) if x.get("price") and x.get("url")], key=lambda x: x["price"])[:2]
+        if not st:
+            continue
+        day = max(day or "", p["checked"])
+        btn = "".join(f"<a href='{html.escape(x['url'], quote=True)}' rel='sponsored nofollow noopener' target=_blank aria-label='{html.escape(model)}を{html.escape(x['store'])}（{x['mall']}）で見る'>"
+                      f"<span>{html.escape(x['store'])}<small>{x['mall']}</small></span><b>¥{x['price']:,}</b>"
+                      + (f"<small>{html.escape(x['postage'])}</small>" if x.get("postage") else "") + "</a>" for x in st)
+        rows.append(f"<div class=it><b><i>{html.escape(tag)}</i>{html.escape(name)}</b><div class=bt>{btn}</div></div>")
+    if len(rows) < 2 or not day:
+        return ""
+    d = datetime.date.fromisoformat(day)
+    return (f"<!--ctv-->{VS_CSS}<section class=ctv><h3>買うならこの{len(rows)}点</h3>"
+            f"<p class=sub>【PR】楽天市場・Yahoo!ショッピングの家電量販店ショップ（広告リンク）。同じ型番・税込・{d.month}/{d.day}時点・安い順。色は店により異なります。</p>{''.join(rows)}</section><!--/ctv-->")
+
+
+def vs_picks():
+    f = SITE / "bot/data/kaden_stores.json"
+    if not f.exists():
+        return "違い型: データなし"
+    data, out = json.loads(f.read_text(encoding="utf-8")), []
+    for slug, items in VS.items():
+        p = SITE / "articles" / f"{slug}.html"
+        if not p.exists():
+            continue
+        t0 = p.read_text(encoding="utf-8")
+        t = re.sub(r"<!--ctv-->.*?<!--/ctv-->", "", t0, flags=re.S)
+        b = vs_block(data, "vs_" + slug, items, datetime.date.today())
+        if b and "<!--/mascot:hook-->" in t:
+            t = t.replace("<!--/mascot:hook-->", "<!--/mascot:hook-->" + b, 1)
+        if t != t0:
+            p.write_text(t, encoding="utf-8")
+        out.append(f"{slug}:{'あり' if b else 'なし'}")
+    return "違い型 " + " ".join(out)
+
+
 def apply():
-    return [laundry(), furusato()]
+    return [laundry(), furusato(), vs_picks()]
 
 
 if __name__ == "__main__":
