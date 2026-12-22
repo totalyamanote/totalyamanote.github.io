@@ -100,6 +100,56 @@ def notice(t):
     return re.sub(r"(?:PR｜|【PR】)この記事は[^<]{0,200}?を利用しています。(?:（[^<）]{0,40}）)?", fix, t, count=1)
 
 
+# ノジマ・コジマ違いの記事（検索の着地点）：違いの表の直下に、楽天・Yahoo!の実店舗ショップで買える具体商品を3点（2026-12-22）
+NKP = re.compile(r"<!--nkp-->.*?<!--/nkp-->", re.S)
+NKP_PAGE = "articles/kaden-ryohanten-compare-2026.html"
+NKP_ITEMS = [("electric-shaver", "ES-RT2N-K", "パナソニック メンズシェーバー ES-RT2N-K（3枚刃）"),
+             ("humidifier", "FE-KX07D", "パナソニック ヒーターレス気化式加湿機 FE-KX07D"),
+             ("hair-dryer", "EH-NA0K", "パナソニック ヘアードライヤー ナノケア EH-NA0K")]
+NKP_CSS = ("<style>.nkp{border:2px solid #1d4ed8;border-radius:14px;padding:12px 14px;margin:14px 0;background:#fff;color:#111}.nkp h3{margin:0 0 4px;font-size:16px}"
+           ".nkp .sub{margin:0 0 8px;font-size:12px;color:#555}.nkp .it{border-top:1px solid #e7e5e4;padding:8px 0}.nkp .it>b{display:block;font-size:14px;margin-bottom:6px;line-height:1.5}"
+           ".nkp .bt{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}.nkp .bt a{display:flex;flex-direction:column;align-items:center;gap:1px;border:2px solid #1d4ed8;border-radius:14px;padding:7px 6px;"
+           "text-align:center;text-decoration:none;color:#1d4ed8;background:#fff;line-height:1.35}.nkp .bt a span{font-size:13px;font-weight:900}.nkp .bt a b{font-size:19px;color:#111}.nkp .bt small{font-size:11px;font-weight:700;color:#555}</style>")
+
+
+def nkp_block(data, today):
+    fresh = (today - datetime.timedelta(days=2)).isoformat()   # 値段は2日以内に調べたものだけ（過ぎたらブロックごと出さない）
+    rows, day = [], None
+    for art, model, name in NKP_ITEMS:
+        p = next((x for x in data.get(art, []) if x["model"] == model), None)
+        if not p or p.get("checked", "") < fresh:
+            continue
+        st = sorted([s for s in p.get("stores", []) if s.get("price") and s.get("url")], key=lambda s: s["price"])[:2]
+        if not st:
+            continue
+        day = max(day or "", p["checked"])
+        btn = "".join(f"<a href='{html.escape(s['url'], quote=True)}' rel='sponsored nofollow noopener' target=_blank aria-label='{html.escape(model)}を{html.escape(s['store'])}（{s['mall']}）で見る'>"
+                      f"<span>{html.escape(s['store'])}<small>{s['mall']}</small></span><b>¥{s['price']:,}</b>"
+                      + (f"<small>{html.escape(s['postage'])}</small>" if s.get("postage") else "") + "</a>" for s in st)
+        rows.append(f"<div class=it><b>{html.escape(name)}</b><div class=bt>{btn}</div></div>")
+    if len(rows) < 2 or not day:
+        return ""
+    d = datetime.date.fromisoformat(day)
+    return (f"<!--nkp-->{NKP_CSS}<section class=nkp><h3>実際に家電量販店のネットショップで買える売れ筋</h3>"
+            f"<p class=sub>【PR】楽天市場・Yahoo!ショッピングの各店（広告リンク）。同じ型番・税込・{d.month}/{d.day}時点・安い順。色は店により異なります。</p>{''.join(rows)}</section><!--/nkp-->")
+
+
+def apply_nkp(root):
+    page = Path(root) / NKP_PAGE
+    f = Path(root) / "bot/data/kaden_stores.json"
+    if not page.exists() or not f.exists():
+        return 0
+    t0 = page.read_text(encoding="utf-8")
+    t = NKP.sub("", t0)
+    b = nkp_block(json.loads(f.read_text(encoding="utf-8")), datetime.date.today())
+    if b and "<!--/nk-->" in t:
+        t = t.replace("<!--/nk-->", "<!--/nk-->" + b, 1)
+    if t != t0:
+        page.write_text(t, encoding="utf-8")
+        return 1
+    return 0
+
+
 def apply(root="."):
     root = Path(root)
     f = root / "bot/data/kaden_stores.json"
@@ -110,7 +160,7 @@ def apply(root="."):
     af = root / "bot/data/kaden_amazon.json"
     amazon = json.loads(af.read_text(encoding="utf-8")) if af.exists() else {}
     az_limit = (datetime.date.today() - datetime.timedelta(days=45)).isoformat()
-    n = 0
+    n = apply_nkp(root)
     for art, prods in data.items():
         page = root / "articles" / f"{art}.html"
         if not page.exists():
