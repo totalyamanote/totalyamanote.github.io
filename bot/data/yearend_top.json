@@ -1,6 +1,6 @@
 {
  "_説明": "年末の言葉（おせち・クリスマスギフト・福袋・カレンダー）の買う枠の元データ。bot/yearend_top.py が価格・レビュー・リンクを取り直す。2026-12-18",
- "checked": "2026-12-22",
+ "checked": "2026-12-23",
  "pages": {
   "osechi": {
    "file": "articles/osechi.html",
@@ -272,7 +272,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00qsfxo.dmbdn229.g00qsfxo.dmbdo501/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhenri-charpentier%2F771330%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhenri-charpentier%2Fi%2F10001037%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/henri-charpentier/cabinet/2026/campaign2026/p-thumbnail-26/hfm30_p10.jpg?_ex=300x300",
       "price": 3240,
-      "reviews": 3384,
+      "reviews": 3386,
       "avg": 4.75
      },
      "yahoo": {
@@ -296,7 +296,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00pq4wo.dmbdnb0b.g00pq4wo.dmbdofdc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frl-waffle%2Fw0010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frl-waffle%2Fi%2F10000033%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rl-waffle/cabinet/600_kyoutu/11706881/imgrc0120426801.jpg?_ex=300x300",
       "price": 3000,
-      "reviews": 7065,
+      "reviews": 7066,
       "avg": 4.56
      },
      "yahoo": {
@@ -334,7 +334,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00ppggo.dmbdn8ec.g00ppggo.dmbdo2b2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkochouan%2Ftorokeru-016%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkochouan%2Fi%2F10000354%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kochouan/cabinet/torodaiset/shiawase08/shiawase26_sam.jpg?_ex=300x300",
       "price": 2980,
-      "reviews": 6862,
+      "reviews": 6863,
       "avg": 4.52
      },
      "yahoo": null
@@ -357,7 +357,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00r39vo.dmbdn361.g00r39vo.dmbdo271/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbuono-buono%2Fbuono-huku%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbuono-buono%2Fi%2F10001877%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/buono-buono/cabinet/samune/2027huku_thum4-6.jpg?_ex=300x300",
       "price": 2027,
-      "reviews": 21031,
+      "reviews": 21034,
       "avg": 4.38
      },
      "yahoo": null
@@ -424,7 +424,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00tgtyo.dmbdnf4c.g00tgtyo.dmbdo8cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbokuseisya%2Fmilk4000-3000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbokuseisya%2Fi%2F10000085%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bokuseisya/cabinet/rakuup/rakuup3/r2787_1221_0001.jpg?_ex=300x300",
       "price": 4520,
-      "reviews": 5789,
+      "reviews": 5794,
       "avg": 4.73
      },
      "yahoo": null,

@@ -1,2 +1,5 @@
-2026-12-22 10:06
---- 297ページ中 問題あり 0
+2026-12-22 22:28
+articles/drum-vs-tategata.html → 見出し飛び h1→h3
+articles/ih-vs-micom-rice-cooker.html → 見出し飛び h1→h3
+articles/oled-vs-lcd.html → 見出し飛び h1→h3
+--- 297ページ中 問題あり 3
