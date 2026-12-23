@@ -1,6 +1,6 @@
 {
  "_説明": "年末の言葉（おせち・クリスマスギフト・福袋・カレンダー）の買う枠の元データ。bot/yearend_top.py が価格・レビュー・リンクを取り直す。2026-12-18",
- "checked": "2026-12-23",
+ "checked": "2026-12-24",
  "pages": {
   "osechi": {
    "file": "articles/osechi.html",
@@ -246,9 +246,9 @@
       "query": "リンツ リンドール テイスティングセット 16個入",
       "shop": "リンツ チョコレート 楽天市場店",
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00sjjgo.dmbdn5a8.g00sjjgo.dmbdoe28/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flindt-chocolate%2F9800606%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flindt-chocolate%2Fi%2F10001570%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lindt-chocolate/cabinet/9800606_a.jpg?_ex=300x300",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lindt-chocolate/cabinet/9702280_1r.jpg?_ex=300x300",
       "price": 2980,
-      "reviews": 3340,
+      "reviews": 3344,
       "avg": 4.73
      },
      "yahoo": {
@@ -272,7 +272,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00qsfxo.dmbdn229.g00qsfxo.dmbdo501/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhenri-charpentier%2F771330%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhenri-charpentier%2Fi%2F10001037%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/henri-charpentier/cabinet/2026/campaign2026/p-thumbnail-26/hfm30_p10.jpg?_ex=300x300",
       "price": 3240,
-      "reviews": 3386,
+      "reviews": 3390,
       "avg": 4.75
      },
      "yahoo": {
@@ -296,7 +296,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00pq4wo.dmbdnb0b.g00pq4wo.dmbdofdc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frl-waffle%2Fw0010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frl-waffle%2Fi%2F10000033%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rl-waffle/cabinet/600_kyoutu/11706881/imgrc0120426801.jpg?_ex=300x300",
       "price": 3000,
-      "reviews": 7067,
+      "reviews": 7071,
       "avg": 4.56
      },
      "yahoo": {
@@ -357,7 +357,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00r39vo.dmbdn361.g00r39vo.dmbdo271/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbuono-buono%2Fbuono-huku%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbuono-buono%2Fi%2F10001877%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/buono-buono/cabinet/samune/2027huku_thum4-6.jpg?_ex=300x300",
       "price": 2027,
-      "reviews": 21035,
+      "reviews": 21039,
       "avg": 4.38
      },
      "yahoo": null
@@ -383,7 +383,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00r685o.dmbdnff8.g00r685o.dmbdoc37/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyou2han%2F10001336%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyou2han%2Fi%2F10001336%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/you2han/cabinet/nyzai/09359430/100-2026-0001.jpg?_ex=300x300",
       "price": 3980,
-      "reviews": 9991,
+      "reviews": 9992,
       "avg": 4.56
      },
      "yahoo": null,
@@ -424,7 +424,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00tgtyo.dmbdnf4c.g00tgtyo.dmbdo8cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbokuseisya%2Fmilk4000-3000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbokuseisya%2Fi%2F10000085%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bokuseisya/cabinet/rakuup/rakuup3/r2787_1221_0001.jpg?_ex=300x300",
       "price": 4520,
-      "reviews": 5794,
+      "reviews": 5798,
       "avg": 4.73
      },
      "yahoo": null,
