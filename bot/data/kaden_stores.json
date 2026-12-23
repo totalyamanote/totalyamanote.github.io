@@ -2,25 +2,25 @@
  "kotatsu": [
   {
    "model": "PKC-70S",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "stores": []
   },
   {
    "model": "EKA-680AW",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "stores": []
   }
  ],
  "tv-makers": [
   {
    "model": "K-55XR70M2",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "stores": [
     {
      "store": "ビックカメラ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4548736177338%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15489211%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 341170,
+     "price": 385000,
      "title": "【エントリーで最大2万ポイント当たる｜12/25まで】 SONY｜ソニー 液晶テレビ True RGB BRAVIA(ブラビア) K-55XR70M2 [55V",
      "rate": 2.0,
      "from": false,
@@ -40,7 +40,7 @@
      "store": "コジマ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4548736177338%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11731261%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 341170,
+     "price": 385000,
      "title": "ソニー　SONY　【買い替えで15000pt進呈 12/31まで】RGB Mini LED液晶テレビ BRAVIA 7 II XR70M2 55V型 4K対応 ",
      "rate": 2.0,
      "from": false,
@@ -69,7 +69,7 @@
      "store": "ソフマップ",
      "mall": "Yahoo!",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4548736177338.html",
-     "price": 343900,
+     "price": 385000,
      "title": "液晶テレビ True RGB BRAVIA(ブラビア)  K-55XR70M2 ［55V型 /4K対応 /120Hz /RGB MiniLED液晶 /2番組同時",
      "rate": 1,
      "postage": ""
@@ -78,7 +78,7 @@
   },
   {
    "model": "TV-55Z95C",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -124,12 +124,12 @@
   },
   {
    "model": "55Z870N",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "stores": []
   },
   {
    "model": "4T-C55FN2",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -145,13 +145,13 @@
   },
   {
    "model": "55U9S",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "stores": [
     {
      "store": "ビックカメラ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4571637983883%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15573932%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 202405,
+     "price": 266200,
      "title": "【エントリーで最大2万ポイント当たる｜12/25まで】 Hisense｜ハイセンス 液晶テレビ ハイセンス RGB 55U9S [55V型 /4K対応 /144",
      "rate": 2.0,
      "from": false,
@@ -171,7 +171,7 @@
      "store": "コジマ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4571637983883%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11750591%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 202405,
+     "price": 266200,
      "title": "ハイセンス　【買い替えで10000pt進呈 12/31まで】RGB MiniLED液晶テレビ U9S 55V型 4K対応 4Kチューナー内蔵　RGB 55U9S",
      "rate": 2.0,
      "from": false,
@@ -191,7 +191,7 @@
      "store": "ソフマップ",
      "mall": "Yahoo!",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4571637983883.html",
-     "price": 202405,
+     "price": 266200,
      "title": "Hisense(ハイセンス) 液晶テレビ ハイセンス  RGB 55U9S ［55V型 /4K対応 /144Hz /2番組同時録画対応 /YouTube対応］ ",
      "rate": 1,
      "postage": ""
@@ -202,7 +202,7 @@
  "drum-washer": [
   {
    "model": "NA-LX127FL",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -258,12 +258,12 @@
   },
   {
    "model": "BD-SG110KL",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "stores": []
   },
   {
    "model": "TW-127XP5L",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "stores": [
     {
      "store": "ソフマップ",
@@ -278,7 +278,7 @@
   },
   {
    "model": "AQW-DMS10A",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "stores": [
     {
      "store": "ヤマダ",
@@ -313,7 +313,7 @@
   },
   {
    "model": "FLK842",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "stores": [
     {
      "store": "ケーズデンキ",
@@ -331,7 +331,7 @@
  "humidifier": [
   {
    "model": "FE-KX07D",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -396,14 +396,14 @@
   },
   {
    "model": "KKS1-B25E",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "stores": []
   }
  ],
  "electric-shaver": [
   {
    "model": "ES-RT2N-K",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -478,7 +478,7 @@
   },
   {
    "model": "300s-B",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "stores": [
     {
      "store": "ヤマダ",
@@ -494,7 +494,7 @@
      "store": "コジマ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4210201163435%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F10878406%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 7360,
+     "price": 7359,
      "title": "ブラウン　BRAUN　電気シェーバー シリーズ3 メンズ 3枚刃 AC100V-240V 充電・交流式 まるごと水洗い対応 ブラック　300S-B",
      "rate": 2.0,
      "from": false,
@@ -513,12 +513,12 @@
   },
   {
    "model": "S1133/41",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "stores": []
   },
   {
    "model": "RMH-F470B",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "stores": [
     {
      "store": "ジョーシン",
@@ -554,7 +554,7 @@
      "store": "ソフマップ",
      "mall": "Yahoo!",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4526044015085.html",
-     "price": 11144,
+     "price": 12270,
      "title": "HITACHI(日立) メンズシェーバー S-blade(エスブレード) S-blade(エスブレード) レッド RMH-F470B-R ［4枚刃 /AC100",
      "rate": 1,
      "postage": ""
@@ -563,7 +563,7 @@
   },
   {
    "model": "IZF-V553W",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -640,7 +640,7 @@
  "hair-dryer": [
   {
    "model": "EH-NA0K",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -705,7 +705,7 @@
   },
   {
    "model": "IB-RP7",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "stores": []
   }
  ]
