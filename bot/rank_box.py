@@ -234,6 +234,7 @@ def put(p, new):
         if not m:
             print("入れる場所がありません", p.name); return False
         t2 = t[:m.start()] + new + t[m.start():]
+    t2 = re.sub(r"(<a href='#rank-(?:soft|det)'>[^<]*?)・\d+/\d+）", r"\1）", t2)   # 目次に日付を残さない（古くなる）
     if t2 != t:
         p.write_text(t2, encoding="utf-8")
     return True

@@ -50,16 +50,8 @@
  {
   "key": "fn2",
   "rakuten": {
-   "code": "a-price:11054412",
-   "shop": "XPRICE 楽天市場店"
-  },
-  "yahoo": {
-   "code": "aprice_4974019463490",
-   "shop": "XPRICE Yahoo!店",
-   "queries": [
-    "4T-C55FN2 XPRICE",
-    "4T-C55FN2"
-   ]
+   "code": "select-rainbow:10024970",
+   "shop": "セレクトストアレインボー"
   },
   "note": "配送・設置の費用と条件、保証は、お店のページで確認してください。"
  },

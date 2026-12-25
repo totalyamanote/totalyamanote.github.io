@@ -59,6 +59,7 @@ YAHOO = re.compile(r"""src=(['"])(https://item-shopping\.c\.yimg\.jp/i)/([ln])/(
 POSTER = re.compile(r"""src=(['"])((?:\.\./)*(?:/|https://totalyamanote\.jp/)?img/posters/)([\w.-]+\.webp)\1""")
 HERO = re.compile(r"""src=(['"])((?:https://totalyamanote\.jp/|(?:\.\./)+)?img/articles/card-[\w-]+?)(?<!-s)(?<!-m)\.jpg(\?v=\w+)?\1""")
 
+ARTPIC = re.compile(r"""src=(['"])((?:https://totalyamanote\.jp/|(?:\.\./)+)?img/articles/[\w-]+?)(?<!-s)(?<!-m)\.jpg(\?v=\w+)?\1""")
 
 def _sizes(tag, before, rel):
     """この写真が画面に出る横幅（広めに見積もる）。None なら何もしない。"""
@@ -98,10 +99,15 @@ def _srcset(tag, before, rel, root):
         if (Path(root) / "img/articles" / f"{name}-m.jpg").exists():
             return h.end(), f"{u}-s.jpg 640w, {u}-m.jpg 800w, {u}.jpg{v} 1200w", "(max-width:760px) 93vw, 760px"
         return None
-    if h and rel == "index.html":   # トップの記事の小さい写真（携帯で横166）は軽い版を選べるようにする（2026-12-01）
+    if h and rel in ("index.html", "compare/index.html"):   # トップと比較一覧の記事の小さい写真（携帯で横166）は軽い版を選べるようにする（2026-12-01）
         u, v = h.group(2), h.group(3) or ""
         if (Path(root) / "img/articles" / f"{u.rsplit('/', 1)[1]}-s.jpg").exists():
             return h.end(), f"{u}-s.jpg 640w, {u}.jpg{v} 1200w", "(max-width:700px) 46vw, 380px"
+    a = ARTPIC.search(tag)
+    if a and rel == "compare/index.html":   # 比較一覧の card- 以外の写真も、軽い版があれば使う（2026-12-25）
+        u = a.group(2)
+        if (Path(root) / "img/articles" / f"{u.rsplit('/', 1)[1]}-s.jpg").exists():
+            return a.end(), f"{u}-s.jpg 640w, {u}.jpg{a.group(3) or ''} 1200w", "(max-width:700px) 46vw, 380px"
     q = POSTER.search(tag)
     if q:
         f = Path(root) / "img/posters/s/sizes.json"
