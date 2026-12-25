@@ -1,5 +1,5 @@
 {
- "at": "2026/12/25 09:36",
+ "at": "2026/12/26 07:29",
  "items": {
   "letao": {
    "r": {
@@ -7,8 +7,8 @@
     "price": 6380
    },
    "y": {
-    "state": "ok",
-    "price": 6380
+    "state": "error",
+    "price": null
    }
   },
   "lamaison": {
@@ -23,8 +23,8 @@
   },
   "lafamille": {
    "r": {
-    "state": "ok",
-    "price": 6280
+    "state": "none",
+    "price": null
    },
    "y": {
     "state": "error",
