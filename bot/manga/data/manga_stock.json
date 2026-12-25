@@ -395,5 +395,501 @@
   "reviews": "221",
   "rating_src": "sum",
   "rating_date": "2026-12-04"
+ },
+ {
+  "title": "桜蘭高校ホスト部",
+  "aliases": [
+   "桜蘭高校ホスト部(クラブ)",
+   "ホスト部"
+  ],
+  "author": "葉鳥ビスコ",
+  "magazine": "白泉社（LaLa）",
+  "period": "完結",
+  "volumes": "全18巻",
+  "fact": "2006年にテレビアニメ化、その後ドラマ化・実写映画化",
+  "hook": "借金はホストで返済🌹 桜蘭高校ホスト部が3巻まで無料",
+  "synopsis": "超お金持ち学校・桜蘭学院に通う特待生の藤岡ハルヒは、第三音楽室で美男子ぞろいの「ホスト部」に出会います。部室の800万円の花瓶を割ってしまい、借金を返すためにホスト部員として働くことに。個性の強い部員たちとのにぎやかな毎日が始まります。",
+  "characters": [
+   [
+    "藤岡ハルヒ",
+    "庶民の特待生。借金返済のためホスト部員になる",
+    "",
+    "img/chars/kobo78d8b51ab428395da473baa85cc97868_f1.webp",
+    "バンダイチャンネル「桜蘭高校ホスト部」作品ページの場面写真"
+   ],
+   [
+    "須王環",
+    "ホスト部の部長。指名No.1の王子キャラ",
+    "",
+    "img/chars/kobo78d8b51ab428395da473baa85cc97868_f2.webp",
+    "バンダイチャンネル「桜蘭高校ホスト部」作品ページの場面写真"
+   ],
+   [
+    "埴之塚光邦",
+    "通称ハニー先輩。甘いものとかわいいものが大好き",
+    "",
+    "img/chars/kobo78d8b51ab428395da473baa85cc97868_f3.webp",
+    "バンダイチャンネル「桜蘭高校ホスト部」作品ページの場面写真"
+   ]
+  ],
+  "tags": [
+   "少女マンガ",
+   "学園",
+   "ラブコメ",
+   "アニメ化",
+   "ドラマ化",
+   "実写映画化"
+  ],
+  "free_until": "2027-01-11",
+  "free_note": "楽天Koboの無料版（1〜3巻）の商品ページで「2027/01/11 22:59まで」の表示（1巻のページで確認、2・3巻は商品説明の期限。12/25確認）。ebookjapanでも3冊無料の表示。Kindleは未確認（Amazonが開けなかったため）。 採用理由：アニメ化・ドラマ化・映画化・5巻以上・まるごと3巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：アニメ化・ドラマ化・映画化・5巻以上・まるごと3巻無料・公開日から期限まで5日以上。",
+  "user_reviews": {
+   "tags": [
+    "笑える",
+    "胸キュン",
+    "読み返したくなる"
+   ],
+   "top": [
+    [
+     "何度も読み返せる",
+     "10年以上前から何度も読み返していて、年を重ねるほど登場人物の新しい魅力に気づくという声。",
+     0
+    ],
+    [
+     "ハルヒが頼もしい",
+     "守られるだけでない、芯の強いハルヒに励まされるという声。",
+     0
+    ],
+    [
+     "ギャグがにぎやか",
+     "ハルヒの冷静なツッコミと環のまっすぐさが笑えるという声。",
+     0
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/172954/vol_no/001",
+   "checked": "2026-12-25"
+  },
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3591/2000000213591.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8446/2000000108446.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7978/2000000247978.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2458/2000000152458.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0384/2000000150384.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1667/2000000181667.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4340/2000000104340.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4844/2000000234844.jpg"
+  },
+  "title_id": "kobo78d8b51ab428395da473baa85cc97868",
+  "store": "kobo",
+  "free_store_name": "楽天Kobo",
+  "free_label": "3巻まで無料（楽天Kobo）",
+  "free_url": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F78d8b51ab428395da473baa85cc97868%2F",
+  "release_on": "2027-01-01",
+  "free_ongoing": true,
+  "buy": {
+   "vol": 4,
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4o.dmbdn449.g00reb4o.dmbdo1b8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F272545ff8f88385abfc7237479c8966e%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060065350.html"
+  },
+  "rating": "4.4",
+  "reviews": "255",
+  "rating_src": "sum",
+  "rating_date": "2026-12-25"
+ },
+ {
+  "title": "会長はメイド様！",
+  "aliases": [
+   "会長はメイド様!"
+  ],
+  "author": "藤原ヒロ",
+  "magazine": "白泉社（LaLa）",
+  "period": "完結",
+  "volumes": "全18巻",
+  "fact": "2010年にテレビアニメ化",
+  "hook": "鬼の生徒会長はメイド喫茶でバイト中☕ 3巻まで無料",
+  "synopsis": "元男子校の星華高校で初の女子生徒会長になった鮎沢美咲は、荒れた学校を厳しく取り締まる毎日。実は内緒でメイド喫茶でアルバイトをしています。その秘密を、校内一モテる男子・碓氷拓海に知られてしまいます。",
+  "characters": [
+   [
+    "鮎沢美咲",
+    "星華高校初の女子生徒会長。放課後はメイド喫茶で働く",
+    "",
+    "img/chars/kobob19b809dd06c3c5a8daf148eec2d3b60_f1.webp",
+    "バンダイチャンネル「会長はメイド様！」作品ページの場面写真"
+   ],
+   [
+    "碓氷拓海",
+    "美咲の秘密を知る、校内一モテる男子",
+    "",
+    "img/chars/kobob19b809dd06c3c5a8daf148eec2d3b60_f2.webp",
+    "バンダイチャンネル「会長はメイド様！」作品ページの場面写真"
+   ]
+  ],
+  "tags": [
+   "少女マンガ",
+   "学園",
+   "ラブコメ",
+   "アニメ化"
+  ],
+  "free_until": "2027-01-11",
+  "free_note": "楽天Koboの無料版（1〜3巻）の商品ページで「2027/01/11 22:59まで」の表示（1巻のページで確認、2・3巻は商品説明の期限。12/25確認）。ebookjapanでも3冊無料の表示。Kindleは未確認（Amazonが開けなかったため）。 採用理由：アニメ化・5巻以上・まるごと3巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：アニメ化・5巻以上・まるごと3巻無料・公開日から期限まで5日以上。",
+  "user_reviews": {
+   "tags": [
+    "胸キュン",
+    "笑える",
+    "ギャップ"
+   ],
+   "top": [
+    [
+     "ギャップがかわいい",
+     "鬼の会長がメイド喫茶で働くギャップと、碓氷が惹かれていく様子がかわいいという声。",
+     0
+    ],
+    [
+     "一気に読める",
+     "まじめな頑張り屋の主人公が気持ちよく、テンポよく一気に読めるという声。",
+     0
+    ],
+    [
+     "じれったさが楽しい",
+     "くっつきそうでくっつかない二人が丁寧に描かれ、続きが読みたくなるという声。",
+     0
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/181525/vol_no/001",
+   "checked": "2026-12-25"
+  },
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0001/2000000230001.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6729/2000000166729.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1104/2000000201104.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2341/2000000242341.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0524/2000000150524.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7798/2000000197798.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6750/2000000116750.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8363/2000000208363.jpg"
+  },
+  "title_id": "kobob19b809dd06c3c5a8daf148eec2d3b60",
+  "store": "kobo",
+  "free_store_name": "楽天Kobo",
+  "free_label": "3巻まで無料（楽天Kobo）",
+  "free_url": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fb19b809dd06c3c5a8daf148eec2d3b60%2F",
+  "release_on": "2027-01-01",
+  "free_ongoing": true,
+  "buy": {
+   "vol": 4,
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4o.dmbdn449.g00reb4o.dmbdo1b8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Ffaafa7d586163e86a863fc823b611f77%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060065338.html"
+  },
+  "rating": "4.2",
+  "reviews": "107",
+  "rating_src": "sum",
+  "rating_date": "2026-12-25"
+ },
+ {
+  "title": "ヴァンパイア騎士",
+  "aliases": [
+   "ヴァンパイア騎士(ナイト)",
+   "ヴァンパイアナイト"
+  ],
+  "author": "樋野まつり",
+  "magazine": "白泉社（LaLa）",
+  "period": "完結",
+  "volumes": "全19巻",
+  "fact": "2008年にテレビアニメ化（2期）",
+  "hook": "夜の学園の秘密を守るのは、二人の風紀委員🌙 3巻まで無料",
+  "synopsis": "名門・黒主学園には、昼に学ぶ普通科と、夜に学ぶ夜間部があります。夜間部の美しい生徒たちの正体はヴァンパイア。風紀委員の黒主優姫と錐生零は、その秘密を守る学園守護係です。優姫は10年前、純血種の玖蘭枢に命を助けられました。",
+  "characters": [
+   [
+    "黒主優姫",
+    "普通科の1年生。学園の秘密を守る風紀委員",
+    "",
+    "img/chars/kobo52e9e5153fa53c6183f56e4e57d7860b_f1.webp",
+    "テレビ東京「ヴァンパイア騎士」公式サイト"
+   ],
+   [
+    "錐生零",
+    "優姫の幼なじみで、ともに守護係を務める",
+    "",
+    "img/chars/kobo52e9e5153fa53c6183f56e4e57d7860b_f2.webp",
+    "テレビ東京「ヴァンパイア騎士」公式サイト"
+   ],
+   [
+    "玖蘭枢",
+    "夜間部のクラス長。幼い優姫を助けた純血種",
+    "",
+    "img/chars/kobo52e9e5153fa53c6183f56e4e57d7860b_f3.webp",
+    "テレビ東京「ヴァンパイア騎士」公式サイト"
+   ]
+  ],
+  "tags": [
+   "少女マンガ",
+   "学園",
+   "吸血鬼",
+   "ファンタジー",
+   "アニメ化"
+  ],
+  "free_until": "2027-01-11",
+  "free_note": "楽天Koboの無料版（1〜3巻）の商品ページで「2027/01/11 22:59まで」の表示（1巻のページで確認、2・3巻は商品説明の期限。12/25確認）。ebookjapanでも3冊無料の表示。Kindleは未確認（Amazonが開けなかったため）。 採用理由：アニメ化・5巻以上・まるごと3巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：アニメ化・5巻以上・まるごと3巻無料・公開日から期限まで5日以上。",
+  "user_reviews": {
+   "tags": [
+    "胸キュン",
+    "ドキドキ",
+    "絵がきれい"
+   ],
+   "top": [
+    [
+     "謎に引き込まれる",
+     "優姫・枢・零それぞれの謎がどう絡むのか楽しみになるという声。",
+     0
+    ],
+    [
+     "作り込まれた物語と絵",
+     "物語も絵も背景までしっかり作り込まれていて、中身に集中できるという声。",
+     0
+    ],
+    [
+     "伏線がすごい",
+     "結末を知ってから1巻を読むと、伏線の張り方に驚くという声。",
+     0
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/208976/vol_no/001",
+   "checked": "2026-12-25"
+  },
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6870/2000000246870.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2009/2000000142009.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0950/2000000200950.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6117/2000000126117.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8930/2000000168930.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5681/2000000205681.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1008/2000000161008.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3421/2000000113421.jpg"
+  },
+  "title_id": "kobo52e9e5153fa53c6183f56e4e57d7860b",
+  "store": "kobo",
+  "free_store_name": "楽天Kobo",
+  "free_label": "3巻まで無料（楽天Kobo）",
+  "free_url": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F52e9e5153fa53c6183f56e4e57d7860b%2F",
+  "release_on": "2027-01-01",
+  "free_ongoing": true,
+  "buy": {
+   "vol": 4,
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4o.dmbdn449.g00reb4o.dmbdo1b8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F738591a1428f3e9e94c417ede109a9ff%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060096508.html"
+  },
+  "rating": "4.4",
+  "reviews": "68",
+  "rating_src": "sum",
+  "rating_date": "2026-12-25"
+ },
+ {
+  "title": "彼氏彼女の事情",
+  "aliases": [
+   "カレカノ"
+  ],
+  "author": "津田雅美",
+  "magazine": "白泉社（LaLa）",
+  "period": "完結",
+  "volumes": "全21巻",
+  "fact": "1998年にテレビアニメ化（監督：庵野秀明）",
+  "hook": "完璧な優等生の素顔がばれた📚 カレカノが3巻まで無料",
+  "synopsis": "宮沢雪野は、誰もがうらやむ優等生。でもそれは、ほめられたくて必死に演じている姿でした。高校で出会った完璧な優等生・有馬総一郎に、その素顔を知られてしまいます。ライバルだった二人の関係が少しずつ変わっていきます。",
+  "characters": [
+   [
+    "宮沢雪野",
+    "優等生を演じる見栄っぱりの高校1年生",
+    "",
+    "img/chars/kobo5f212ac1d30734e1833e61f4d5c0e9ce_f1.webp",
+    "バンダイチャンネル「彼氏彼女の事情」作品ページの場面写真"
+   ],
+   [
+    "有馬総一郎",
+    "成績も容姿もそろった雪野のクラスメート",
+    "",
+    "img/chars/kobo5f212ac1d30734e1833e61f4d5c0e9ce_f2.webp",
+    "バンダイチャンネル「彼氏彼女の事情」作品ページの場面写真"
+   ],
+   [
+    "井沢真秀",
+    "雪野のクラスメート。人気者の雪野をライバル視する",
+    "",
+    "img/chars/kobo5f212ac1d30734e1833e61f4d5c0e9ce_f3.webp",
+    "バンダイチャンネル「彼氏彼女の事情」作品ページの場面写真"
+   ]
+  ],
+  "tags": [
+   "少女マンガ",
+   "学園",
+   "恋愛",
+   "アニメ化"
+  ],
+  "free_until": "2027-01-11",
+  "free_note": "楽天Koboの無料版（1〜3巻）の商品ページで「2027/01/11 22:59まで」の表示（1巻のページで確認、2・3巻は商品説明の期限。12/25確認）。ebookjapanでも3冊無料の表示。Kindleは未確認（Amazonが開けなかったため）。 採用理由：アニメ化・5巻以上・まるごと3巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：アニメ化・5巻以上・まるごと3巻無料・公開日から期限まで5日以上。",
+  "user_reviews": {
+   "tags": [
+    "恋愛",
+    "笑える",
+    "胸キュン"
+   ],
+   "top": [
+    [
+     "1話の勢いがすごい",
+     "連載第1話の強烈なインパクトに驚き、今も覚えているという声。",
+     0
+    ],
+    [
+     "二人が変わっていく",
+     "雪野と出会って有馬が良い方向に変わっていくのがまぶしいという声。",
+     0
+    ],
+    [
+     "後半は重め",
+     "明るいラブコメから、後半はシリアスなテーマに踏み込むという声。",
+     0
+    ]
+   ],
+   "source": "ブックライブ",
+   "url": "https://booklive.jp/product/index/title_id/172958/vol_no/001",
+   "checked": "2026-12-25"
+  },
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6909/2000000146909.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4985/2000000114985.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5266/2000000205266.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4842/2000000214842.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6566/2000000166566.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5575/2000000105575.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7381/2000000187381.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3820/2000000153820.jpg"
+  },
+  "title_id": "kobo5f212ac1d30734e1833e61f4d5c0e9ce",
+  "store": "kobo",
+  "free_store_name": "楽天Kobo",
+  "free_label": "3巻まで無料（楽天Kobo）",
+  "free_url": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F5f212ac1d30734e1833e61f4d5c0e9ce%2F",
+  "release_on": "2027-01-01",
+  "free_ongoing": true,
+  "buy": {
+   "vol": 4,
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4o.dmbdn449.g00reb4o.dmbdo1b8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F4425848efc39319abc2c4f312440849d%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060065386.html"
+  },
+  "rating": "4.2",
+  "reviews": "134",
+  "rating_src": "sum",
+  "rating_date": "2026-12-25"
+ },
+ {
+  "title": "金色のコルダ",
+  "aliases": [
+   "La Corda d'Oro"
+  ],
+  "author": "呉由姫（原案：ルビー・パーティー）",
+  "magazine": "白泉社（LaLa）",
+  "period": "完結",
+  "volumes": "全17巻",
+  "fact": "2006年にテレビアニメ化（ゲームが原案）",
+  "hook": "魔法のヴァイオリンで学内コンクールへ🎻 3巻まで無料",
+  "synopsis": "星奏学院の普通科に通う日野香穂子は、音楽の妖精から「魔法のヴァイオリン」を託されます。音楽経験のないまま学内コンクールに出ることになり、音楽科の実力者たちと競い合います。演奏を重ねるなかで、仲間との距離も近づいていきます。",
+  "characters": [
+   [
+    "日野香穂子",
+    "普通科の生徒。魔法のヴァイオリンでコンクールに挑む",
+    "",
+    "img/chars/koboda1fee7cf89b322796b5e01d8a2eaf26_f1.webp",
+    "テレビ東京「金色のコルダ」公式サイト"
+   ],
+   [
+    "月森蓮",
+    "音楽科2年のヴァイオリニスト",
+    "",
+    "img/chars/koboda1fee7cf89b322796b5e01d8a2eaf26_f2.webp",
+    "テレビ東京「金色のコルダ」公式サイト"
+   ],
+   [
+    "土浦梁太郎",
+    "コンクールで競い合う参加者の一人",
+    "",
+    "img/chars/koboda1fee7cf89b322796b5e01d8a2eaf26_f3.webp",
+    "テレビ東京「金色のコルダ」公式サイト"
+   ],
+   [
+    "志水桂一",
+    "コンクールで競い合う参加者の一人",
+    "",
+    "img/chars/koboda1fee7cf89b322796b5e01d8a2eaf26_f4.webp",
+    "テレビ東京「金色のコルダ」公式サイト"
+   ]
+  ],
+  "tags": [
+   "少女マンガ",
+   "学園",
+   "音楽",
+   "恋愛",
+   "アニメ化"
+  ],
+  "free_until": "2027-01-11",
+  "free_note": "楽天Koboの無料版（1〜3巻）の商品ページで「2027/01/11 22:59まで」の表示（1巻のページで確認、2・3巻は商品説明の期限。12/25確認）。ebookjapanでも3冊無料の表示。Kindleは未確認（Amazonが開けなかったため）。 採用理由：アニメ化・5巻以上・まるごと3巻無料・公開日から期限まで5日以上。",
+  "note": "採用理由：アニメ化・5巻以上・まるごと3巻無料・公開日から期限まで5日以上。",
+  "user_reviews": {
+   "tags": [
+    "胸キュン",
+    "音楽",
+    "学園"
+   ],
+   "top": [
+    [
+     "どのキャラも魅力的",
+     "普通科の女子が学内コンクールに挑む話で、どのキャラクターも魅力的という声。",
+     0
+    ],
+    [
+     "月森の変化がいい",
+     "つんつんしていた月森が素直になっていくのがたまらないという声。",
+     15
+    ],
+    [
+     "ゲーム原作らしい着地",
+     "乙女ゲームのコミカライズとして、うまい終わり方だったという声。",
+     17
+    ]
+   ],
+   "source": "ebookjapan",
+   "url": "https://ebookjapan.yahoo.co.jp/books/132409/",
+   "checked": "2026-12-25"
+  },
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2498/2000000252498.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5302/2000000175302.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5578/2000000185578.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7482/2000000217482.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9139/2000000189139.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5211/2000000165211.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0827/2000000220827.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5506/2000000245506.jpg"
+  },
+  "title_id": "koboda1fee7cf89b322796b5e01d8a2eaf26",
+  "store": "kobo",
+  "free_store_name": "楽天Kobo",
+  "free_label": "3巻まで無料（楽天Kobo）",
+  "free_url": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fda1fee7cf89b322796b5e01d8a2eaf26%2F",
+  "release_on": "2027-01-05",
+  "free_ongoing": true,
+  "buy": {
+   "vol": 4,
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4o.dmbdn449.g00reb4o.dmbdo1b8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F33dae6485c5d3ceebca4f6272f183a24%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00060080012.html"
+  },
+  "rating": "4.4",
+  "reviews": "60",
+  "rating_src": "sum",
+  "rating_date": "2026-12-25"
  }
 ]
