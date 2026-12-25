@@ -1988,5 +1988,564 @@
     "page": "https://www.dragonquest.jp/monsters4/characters/"
    }
   ]
+ },
+ "g-4571237661280": {
+  "characters": [
+   {
+    "name": "エルシャール・レイトン",
+    "role": "ロンドンで名の知れたナゾトキの名人で、考古学者の教授。声は大泉洋",
+    "img": "img/gchars/g-4571237661280_layton.webp",
+    "credit": "『レイトン教授と蒸気の新世界』公式サイト ©2026 LEVEL5 Inc.",
+    "page": "https://www.layton.jp/jouki/"
+   },
+   {
+    "name": "ルーク・トライトン",
+    "role": "レイトンと数々のナゾを解いてきた少年。いまはアメリカで暮らし『名探偵ルーク』と呼ばれる。声は今田美桜",
+    "img": "img/gchars/g-4571237661280_luke.webp",
+    "credit": "『レイトン教授と蒸気の新世界』公式サイト ©2026 LEVEL5 Inc.",
+    "page": "https://www.layton.jp/jouki/"
+   },
+   {
+    "name": "エリノア・アリンストン",
+    "role": "大富豪の家の双子の妹。やさしいお嬢様だが、機械を直せるほどの発明好き。声は吉岡里帆",
+    "img": "img/gchars/g-4571237661280_elinor.webp",
+    "credit": "『レイトン教授と蒸気の新世界』公式サイト ©2026 LEVEL5 Inc.",
+    "page": "https://www.layton.jp/jouki/"
+   },
+   {
+    "name": "エリーダ・アリンストン",
+    "role": "双子の姉。物知りでしっかり者、舞台女優を目指して演技を学ぶ。声は吉岡里帆",
+    "img": "img/gchars/g-4571237661280_elida.webp",
+    "credit": "『レイトン教授と蒸気の新世界』公式サイト ©2026 LEVEL5 Inc.",
+    "page": "https://www.layton.jp/jouki/"
+   },
+   {
+    "name": "エッグマフィン・ソンダー",
+    "role": "町の発展を支えてきた町一番の発明家。声は高杉真宙",
+    "img": "img/gchars/g-4571237661280_eggmuffin.webp",
+    "credit": "『レイトン教授と蒸気の新世界』公式サイト ©2026 LEVEL5 Inc.",
+    "page": "https://www.layton.jp/jouki/"
+   },
+   {
+    "name": "ボブスレイ保安官",
+    "role": "正義感の強い町の保安官。考えるより先に体が動くタイプ。声は山寺宏一",
+    "img": "img/gchars/g-4571237661280_bobsley.webp",
+    "credit": "『レイトン教授と蒸気の新世界』公式サイト ©2026 LEVEL5 Inc.",
+    "page": "https://www.layton.jp/jouki/"
+   }
+  ]
+ },
+ "g-4549767386478": {
+  "characters": [
+   {
+    "name": "しろくま",
+    "role": "さむがりでひとみしりのくま。",
+    "img": "img/gchars/g-4549767386478_shirokuma.webp",
+    "credit": "『すみっコぐらし ぽかぽか温泉にようこそ』公式サイト ©2026 San-X Co., Ltd. ©Nippon Columbia",
+    "page": "https://sgo.columbia-games.jp/"
+   },
+   {
+    "name": "ぺんぎん？",
+    "role": "自分はぺんぎん？自信がない。",
+    "img": "img/gchars/g-4549767386478_penguin.webp",
+    "credit": "『すみっコぐらし ぽかぽか温泉にようこそ』公式サイト ©2026 San-X Co., Ltd. ©Nippon Columbia",
+    "page": "https://sgo.columbia-games.jp/"
+   },
+   {
+    "name": "とんかつ",
+    "role": "とんかつのはじっこ。",
+    "img": "img/gchars/g-4549767386478_tonkatsu.webp",
+    "credit": "『すみっコぐらし ぽかぽか温泉にようこそ』公式サイト ©2026 San-X Co., Ltd. ©Nippon Columbia",
+    "page": "https://sgo.columbia-games.jp/"
+   },
+   {
+    "name": "ねこ",
+    "role": "はずかしがりやで体型を気にしている。",
+    "img": "img/gchars/g-4549767386478_neko.webp",
+    "credit": "『すみっコぐらし ぽかぽか温泉にようこそ』公式サイト ©2026 San-X Co., Ltd. ©Nippon Columbia",
+    "page": "https://sgo.columbia-games.jp/"
+   },
+   {
+    "name": "とかげ",
+    "role": "じつは、きょうりゅうの生きのこり。",
+    "img": "img/gchars/g-4549767386478_tokage.webp",
+    "credit": "『すみっコぐらし ぽかぽか温泉にようこそ』公式サイト ©2026 San-X Co., Ltd. ©Nippon Columbia",
+    "page": "https://sgo.columbia-games.jp/"
+   }
+  ]
+ },
+ "g-4549767386492": {
+  "characters": [
+   {
+    "name": "ライオン",
+    "role": "素早いステップと近距離攻撃のスピードキャラ。",
+    "img": "img/gchars/g-4549767386492_lion.webp",
+    "credit": "『最強王図鑑 クラッシュバトルキングス』公式サイト",
+    "page": "https://cbk.columbia-games.jp/"
+   },
+   {
+    "name": "ホッキョクグマ",
+    "role": "氷を投げる、中距離攻撃タイプ。",
+    "img": "img/gchars/g-4549767386492_polarbear.webp",
+    "credit": "『最強王図鑑 クラッシュバトルキングス』公式サイト",
+    "page": "https://cbk.columbia-games.jp/"
+   },
+   {
+    "name": "ヘラクレスオオカブト",
+    "role": "ダイブ攻撃を使う、奇襲タイプ。",
+    "img": "img/gchars/g-4549767386492_hercules.webp",
+    "credit": "『最強王図鑑 クラッシュバトルキングス』公式サイト",
+    "page": "https://cbk.columbia-games.jp/"
+   },
+   {
+    "name": "ティラノサウルス",
+    "role": "連続攻撃と咆哮で押すパワータイプ。",
+    "img": "img/gchars/g-4549767386492_trex.webp",
+    "credit": "『最強王図鑑 クラッシュバトルキングス』公式サイト",
+    "page": "https://cbk.columbia-games.jp/"
+   },
+   {
+    "name": "応龍",
+    "role": "2段階の溜めで遠距離攻撃もできるオールラウンダー。",
+    "img": "img/gchars/g-4549767386492_ouryu.webp",
+    "credit": "『最強王図鑑 クラッシュバトルキングス』公式サイト",
+    "page": "https://cbk.columbia-games.jp/"
+   },
+   {
+    "name": "ファイヤー・ドレイク",
+    "role": "遠距離の火球を放つシュータータイプ。",
+    "img": "img/gchars/g-4549767386492_firedrake.webp",
+    "credit": "『最強王図鑑 クラッシュバトルキングス』公式サイト",
+    "page": "https://cbk.columbia-games.jp/"
+   }
+  ]
+ },
+ "g-4902370554441": {
+  "characters": [
+   {
+    "name": "カグヤ",
+    "role": "Switch 2 Editionで加わる新ヒーロー。素早い連撃と強力な一撃のアタッカーで、未来を視る力で味方が敵の攻撃をかわしやすくなる。声は下地紫野",
+    "img": "img/gchars/g-4902370554441_kaguya.webp",
+    "credit": "『ゼノブレイド3 Nintendo Switch 2 Edition』公式サイト",
+    "page": "https://www.nintendo.com/jp/games/switch2/az3hg/"
+   }
+  ]
+ },
+ "g-4571237661297": {
+  "characters": [
+   {
+    "name": "エルシャール・レイトン",
+    "role": "ロンドンで名の知れたナゾトキの名人で、考古学者の教授。声は大泉洋",
+    "img": "img/gchars/g-4571237661297_layton.webp",
+    "credit": "『レイトン教授と蒸気の新世界』公式サイト ©2026 LEVEL5 Inc.",
+    "page": "https://www.layton.jp/jouki/"
+   },
+   {
+    "name": "ルーク・トライトン",
+    "role": "レイトンと数々のナゾを解いてきた少年。いまはアメリカで暮らし『名探偵ルーク』と呼ばれる。声は今田美桜",
+    "img": "img/gchars/g-4571237661297_luke.webp",
+    "credit": "『レイトン教授と蒸気の新世界』公式サイト ©2026 LEVEL5 Inc.",
+    "page": "https://www.layton.jp/jouki/"
+   },
+   {
+    "name": "エリノア・アリンストン",
+    "role": "大富豪の家の双子の妹。やさしいお嬢様だが、機械を直せるほどの発明好き。声は吉岡里帆",
+    "img": "img/gchars/g-4571237661297_elinor.webp",
+    "credit": "『レイトン教授と蒸気の新世界』公式サイト ©2026 LEVEL5 Inc.",
+    "page": "https://www.layton.jp/jouki/"
+   },
+   {
+    "name": "エリーダ・アリンストン",
+    "role": "双子の姉。物知りでしっかり者、舞台女優を目指して演技を学ぶ。声は吉岡里帆",
+    "img": "img/gchars/g-4571237661297_elida.webp",
+    "credit": "『レイトン教授と蒸気の新世界』公式サイト ©2026 LEVEL5 Inc.",
+    "page": "https://www.layton.jp/jouki/"
+   },
+   {
+    "name": "エッグマフィン・ソンダー",
+    "role": "町の発展を支えてきた町一番の発明家。声は高杉真宙",
+    "img": "img/gchars/g-4571237661297_eggmuffin.webp",
+    "credit": "『レイトン教授と蒸気の新世界』公式サイト ©2026 LEVEL5 Inc.",
+    "page": "https://www.layton.jp/jouki/"
+   },
+   {
+    "name": "ボブスレイ保安官",
+    "role": "正義感の強い町の保安官。考えるより先に体が動くタイプ。声は山寺宏一",
+    "img": "img/gchars/g-4571237661297_bobsley.webp",
+    "credit": "『レイトン教授と蒸気の新世界』公式サイト ©2026 LEVEL5 Inc.",
+    "page": "https://www.layton.jp/jouki/"
+   }
+  ]
+ },
+ "g-4902370554328": {
+  "characters": [
+   {
+    "name": "フォックス・マクラウド",
+    "role": "新生スターフォックスのリーダー。若く才能あるパイロットだが、リーダーとしてはまだ未熟な一面も。",
+    "img": "img/gchars/g-4902370554328_c0.webp",
+    "credit": "『Star Fox』任天堂公式サイト © Nintendo",
+    "page": "https://www.nintendo.com/jp/games/switch2/abgwa/character/index.html",
+    "full": "img/gchars/g-4902370554328_1.webp"
+   },
+   {
+    "name": "ファルコ・ランバルディ",
+    "role": "新生スターフォックスのエースパイロット。口が悪く皮肉屋だが、裏には情の厚さがうかがえる。",
+    "img": "img/gchars/g-4902370554328_c1.webp",
+    "credit": "『Star Fox』任天堂公式サイト © Nintendo",
+    "page": "https://www.nintendo.com/jp/games/switch2/abgwa/character/index.html",
+    "full": "img/gchars/g-4902370554328_2.webp"
+   },
+   {
+    "name": "ペッピー・ヘア",
+    "role": "チーム最年長のベテランパイロット。初代スターフォックスを結成したメンバーの1人。",
+    "img": "img/gchars/g-4902370554328_c2.webp",
+    "credit": "『Star Fox』任天堂公式サイト © Nintendo",
+    "page": "https://www.nintendo.com/jp/games/switch2/abgwa/character/index.html",
+    "full": "img/gchars/g-4902370554328_3.webp"
+   },
+   {
+    "name": "スリッピー・トード",
+    "role": "パイロット兼メカニックで、チームのムードメーカー。ミッション中は敵のデータを分析して支援する。",
+    "img": "img/gchars/g-4902370554328_c3.webp",
+    "credit": "『Star Fox』任天堂公式サイト © Nintendo",
+    "page": "https://www.nintendo.com/jp/games/switch2/abgwa/character/index.html",
+    "full": "img/gchars/g-4902370554328_4.webp"
+   }
+  ]
+ },
+ "g-4902370553932": {
+  "characters": [
+   {
+    "name": "マリオ",
+    "role": "すべての能力が高く、どんな相手やコートでも有利に戦えるオールラウンドなスタープレイヤー。",
+    "img": "img/gchars/g-4902370553932_c0.webp",
+    "credit": "『マリオテニス フィーバー』任天堂公式サイト © Nintendo",
+    "page": "https://www.nintendo.com/jp/games/switch2/aaaea/character/index.html",
+    "full": "img/gchars/g-4902370553932_1.webp"
+   },
+   {
+    "name": "ルイージ",
+    "role": "ボレーが得意な万能プレイヤー。ネット際につめるクセがある。",
+    "img": "img/gchars/g-4902370553932_c1.webp",
+    "credit": "『マリオテニス フィーバー』任天堂公式サイト © Nintendo",
+    "page": "https://www.nintendo.com/jp/games/switch2/aaaea/character/index.html",
+    "full": "img/gchars/g-4902370553932_2.webp"
+   },
+   {
+    "name": "ピーチ",
+    "role": "コート端ぎりぎりに入る精度の高いショットで、最高のボールコントロールと評判。",
+    "img": "img/gchars/g-4902370553932_c2.webp",
+    "credit": "『マリオテニス フィーバー』任天堂公式サイト © Nintendo",
+    "page": "https://www.nintendo.com/jp/games/switch2/aaaea/character/index.html",
+    "full": "img/gchars/g-4902370553932_3.webp"
+   },
+   {
+    "name": "デイジー",
+    "role": "パワーとコントロールのバランスがよく、安定したプレイが評価されている。ボレーが特に強い。",
+    "img": "img/gchars/g-4902370553932_c3.webp",
+    "credit": "『マリオテニス フィーバー』任天堂公式サイト © Nintendo",
+    "page": "https://www.nintendo.com/jp/games/switch2/aaaea/character/index.html",
+    "full": "img/gchars/g-4902370553932_4.webp"
+   },
+   {
+    "name": "ロゼッタ",
+    "role": "力強いショットとスピンで圧倒する。ロブは曲がる軌道で流れ星のように落ちる。",
+    "img": "img/gchars/g-4902370553932_c4.webp",
+    "credit": "『マリオテニス フィーバー』任天堂公式サイト © Nintendo",
+    "page": "https://www.nintendo.com/jp/games/switch2/aaaea/character/index.html",
+    "full": "img/gchars/g-4902370553932_5.webp"
+   }
+  ]
+ },
+ "g-4988602180015": {
+  "characters": [
+   {
+    "name": "主人公",
+    "role": "キミの分身となるパワプロシリーズのメインキャラクター。野球が大好きで、野球がなくなるのを止めるため時空を冒険する。",
+    "img": "img/gchars/g-4988602180015_pawapuro.webp",
+    "credit": "『パワフルプロ野球2026-2027』公式サイト（KONAMI）",
+    "page": "https://www.konami.com/pawa/2026-2027/mode/success_chara"
+   },
+   {
+    "name": "矢部 明雄",
+    "role": "足は速いがチャンスに弱い、毎度おなじみの主人公のチームメイト。主人公とともに時空を移動する旅へ。",
+    "img": "img/gchars/g-4988602180015_yabe.webp",
+    "credit": "『パワフルプロ野球2026-2027』公式サイト（KONAMI）",
+    "page": "https://www.konami.com/pawa/2026-2027/mode/success_chara"
+   },
+   {
+    "name": "憧堂 景",
+    "role": "主人公が憧れている青年。現在は海外のプロ野球で活躍している。",
+    "img": "img/gchars/g-4988602180015_shodo.webp",
+    "credit": "『パワフルプロ野球2026-2027』公式サイト（KONAMI）",
+    "page": "https://www.konami.com/pawa/2026-2027/mode/success_chara"
+   },
+   {
+    "name": "ガブリエッラ",
+    "role": "素直でおてんばな女の子。時空を移動してきたらしく、なぜか主人公のことを知っている。",
+    "img": "img/gchars/g-4988602180015_gab.webp",
+    "credit": "『パワフルプロ野球2026-2027』公式サイト（KONAMI）",
+    "page": "https://www.konami.com/pawa/2026-2027/mode/success_chara"
+   },
+   {
+    "name": "ボスドン教授",
+    "role": "時空を歪めて主人公の存在を消そうとしている張本人。",
+    "img": "img/gchars/g-4988602180015_bossdon.webp",
+    "credit": "『パワフルプロ野球2026-2027』公式サイト（KONAMI）",
+    "page": "https://www.konami.com/pawa/2026-2027/mode/success_chara"
+   }
+  ]
+ },
+ "g-4988601012218": {
+  "characters": [
+   {
+    "name": "ビアンカ",
+    "role": "アルカパの町から来た、明るくて気さくな主人公。面倒見がよく、行動力でみんなを引っ張る",
+    "img": "img/gchars/g-4988601012218_bianca.webp",
+    "credit": "『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』公式サイト ©SQUARE ENIX",
+    "page": "https://www.dragonquest.jp/monsters4/characters/"
+   },
+   {
+    "name": "フローラ",
+    "role": "サラボナの町から来た、つつましく心やさしい主人公。そっと手を差し伸べる性格",
+    "img": "img/gchars/g-4988601012218_flora.webp",
+    "credit": "『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』公式サイト ©SQUARE ENIX",
+    "page": "https://www.dragonquest.jp/monsters4/characters/"
+   },
+   {
+    "name": "デボラ",
+    "role": "フローラの姉。気持ちに正直でマイペースだが、ときどき妹を気づかう",
+    "img": "img/gchars/g-4988601012218_debora.webp",
+    "credit": "『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』公式サイト ©SQUARE ENIX",
+    "page": "https://www.dragonquest.jp/monsters4/characters/"
+   },
+   {
+    "name": "わたぼう",
+    "role": "ふたりにモンスターマスターの心得を教える不思議な精霊。困ったときの頼れる相棒",
+    "img": "img/gchars/g-4988601012218_watabou.webp",
+    "credit": "『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』公式サイト ©SQUARE ENIX",
+    "page": "https://www.dragonquest.jp/monsters4/characters/"
+   },
+   {
+    "name": "ワルぼう",
+    "role": "マルタの国生まれの、いたずら好きな精霊",
+    "img": "img/gchars/g-4988601012218_warubou.webp",
+    "credit": "『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』公式サイト ©SQUARE ENIX",
+    "page": "https://www.dragonquest.jp/monsters4/characters/"
+   }
+  ]
+ },
+ "g-4976219137751": {
+  "characters": [
+   {
+    "name": "宮本 武蔵",
+    "role": "主人公。剣の道を極めようと京都に現れた、血気盛んな武芸者",
+    "img": "img/gchars/g-4976219137751_musashi.webp",
+    "credit": "カプコンのプレスリリース（PR TIMES）『鬼武者 Way of the Sword』©CAPCOM",
+    "page": "https://prtimes.jp/main/html/rd/p/000005329.000013450.html",
+    "cv": "細谷佳正"
+   },
+   {
+    "name": "鬼の佳人",
+    "role": "武蔵の鬼の篭手に宿る、鬼の一族の女性。必要なときに姿を現して支える",
+    "img": "img/gchars/g-4976219137751_kajin.webp",
+    "credit": "カプコンのプレスリリース（PR TIMES）『鬼武者 Way of the Sword』©CAPCOM",
+    "page": "https://prtimes.jp/main/html/rd/p/000005329.000013450.html",
+    "cv": "遠藤綾"
+   },
+   {
+    "name": "小野 篁",
+    "role": "老いてなお幻魔を圧倒する剣の使い手。武蔵と同じ鬼の篭手を身につけているようす",
+    "img": "img/gchars/g-4976219137751_takamura.webp",
+    "credit": "カプコンのプレスリリース（PR TIMES）『鬼武者 Way of the Sword』©CAPCOM",
+    "page": "https://prtimes.jp/main/html/rd/p/000005329.000013450.html",
+    "cv": "石住昭彦"
+   },
+   {
+    "name": "出雲 阿国",
+    "role": "かぶき踊りで人気の踊り手。幻魔を倒す力を求めて小野篁のもとに身を寄せている",
+    "img": "img/gchars/g-4976219137751_okuni.webp",
+    "credit": "カプコンのプレスリリース（PR TIMES）『鬼武者 Way of the Sword』©CAPCOM",
+    "page": "https://prtimes.jp/main/html/rd/p/000005329.000013450.html",
+    "cv": "千春"
+   }
+  ],
+  "source": "https://www.capcom-games.com/onimusha/ws/ja-jp/",
+  "source_name": "鬼武者 Way of the Sword 公式サイト"
+ },
+ "g-4974365838775": {
+  "characters": [
+   {
+    "name": "桐生 一馬",
+    "role": "「極3」の主人公。沖縄で児童養護施設「アサガオ」を営む元極道",
+    "img": "img/gchars/g-4974365838775_kiryu.webp",
+    "credit": "『龍が如く 極3 / 龍が如く3外伝 Dark Ties』公式サイト ©SEGA",
+    "page": "https://ryu-ga-gotoku.com/kiwami3/",
+    "cv": "黒田崇矢"
+   },
+   {
+    "name": "峯 義孝",
+    "role": "「Dark Ties」の主人公。元ベンチャー企業の会長で、東城会の幹部へ",
+    "img": "img/gchars/g-4974365838775_mine.webp",
+    "credit": "『龍が如く 極3 / 龍が如く3外伝 Dark Ties』公式サイト ©SEGA",
+    "page": "https://ryu-ga-gotoku.com/kiwami3/",
+    "cv": "中村獅童"
+   },
+   {
+    "name": "真島 吾朗",
+    "role": "「嶋野の狂犬」と恐れられる武闘派。桐生に勝負を挑み続ける",
+    "img": "img/gchars/g-4974365838775_majima.webp",
+    "credit": "『龍が如く 極3 / 龍が如く3外伝 Dark Ties』公式サイト ©SEGA",
+    "page": "https://ryu-ga-gotoku.com/kiwami3/",
+    "cv": "宇垣秀成"
+   },
+   {
+    "name": "澤村 遥",
+    "role": "桐生と沖縄で暮らし、アサガオの子どもたちを支える少女",
+    "img": "img/gchars/g-4974365838775_haruka.webp",
+    "credit": "『龍が如く 極3 / 龍が如く3外伝 Dark Ties』公式サイト ©SEGA",
+    "page": "https://ryu-ga-gotoku.com/kiwami3/",
+    "cv": "釘宮理恵"
+   },
+   {
+    "name": "島袋 力也",
+    "role": "琉道一家の若頭。沖縄と仁義を愛する熱い男",
+    "img": "img/gchars/g-4974365838775_rikiya.webp",
+    "credit": "『龍が如く 極3 / 龍が如く3外伝 Dark Ties』公式サイト ©SEGA",
+    "page": "https://ryu-ga-gotoku.com/kiwami3/",
+    "cv": "笠松将"
+   }
+  ],
+  "source": "https://ryu-ga-gotoku.com/kiwami3/",
+  "source_name": "龍が如く 極3 公式サイト"
+ },
+ "g-4902370554151": {
+  "characters": [
+   {
+    "name": "ヨッシー",
+    "role": "図鑑の中へ入り、アクションを生かして生き物を調べる主人公",
+    "img": "img/gchars/g-4902370554151_yoshi.webp",
+    "credit": "『ヨッシーとフカシギの図鑑』任天堂公式サイト ©Nintendo",
+    "page": "https://www.nintendo.com/jp/games/switch2/aakga/index.html"
+   },
+   {
+    "name": "フカシギ",
+    "role": "空から落ちてきた、しゃべる図鑑。ヨッシーに生き物の調査を頼む",
+    "img": "img/gchars/g-4902370554151_fukashigi.webp",
+    "credit": "『ヨッシーとフカシギの図鑑』任天堂公式サイト ©Nintendo",
+    "page": "https://www.nintendo.com/jp/games/switch2/aakga/index.html"
+   }
+  ],
+  "source": "https://www.nintendo.com/jp/games/switch2/aakga/index.html",
+  "source_name": "ヨッシーとフカシギの図鑑 公式サイト"
+ },
+ "g-4956027133039": {
+  "characters": [
+   {
+    "name": "エステル・ブライト",
+    "role": "主人公の正遊撃士。ヨシュアを探し出すために旅立つ",
+    "img": "img/gchars/g-4956027133039_estelle.webp",
+    "credit": "『空の軌跡 the 2nd』公式サイト ©Nihon Falcom Corporation",
+    "page": "https://www.falcom.co.jp/sora2/character/",
+    "cv": "高柳知葉"
+   },
+   {
+    "name": "ヨシュア・アストレイ",
+    "role": "双剣を使う少年。エステルとともに育ち、生誕祭の夜に姿を消した",
+    "img": "img/gchars/g-4956027133039_joshua.webp",
+    "credit": "『空の軌跡 the 2nd』公式サイト ©Nihon Falcom Corporation",
+    "page": "https://www.falcom.co.jp/sora2/character/",
+    "cv": "藤原夏海"
+   },
+   {
+    "name": "シェラザード・ハーヴェイ",
+    "role": "鞭と導力魔法を使う正遊撃士。エステルの姉のような存在",
+    "img": "img/gchars/g-4956027133039_scherazard.webp",
+    "credit": "『空の軌跡 the 2nd』公式サイト ©Nihon Falcom Corporation",
+    "page": "https://www.falcom.co.jp/sora2/character/",
+    "cv": "安済知佳"
+   },
+   {
+    "name": "クローゼ・リンツ",
+    "role": "ジェニス王立学園の生徒。細剣と導力魔法の使い手",
+    "img": "img/gchars/g-4956027133039_klose.webp",
+    "credit": "『空の軌跡 the 2nd』公式サイト ©Nihon Falcom Corporation",
+    "page": "https://www.falcom.co.jp/sora2/character/",
+    "cv": "羊宮妃那"
+   },
+   {
+    "name": "アガット・クロスナー",
+    "role": "大きな剣で敵を圧倒する若手の遊撃士",
+    "img": "img/gchars/g-4956027133039_agate.webp",
+    "credit": "『空の軌跡 the 2nd』公式サイト ©Nihon Falcom Corporation",
+    "page": "https://www.falcom.co.jp/sora2/character/",
+    "cv": "八代拓"
+   },
+   {
+    "name": "ティータ・ラッセル",
+    "role": "ラッセル博士の孫娘。自作の導力砲を使う技術者見習い",
+    "img": "img/gchars/g-4956027133039_tita.webp",
+    "credit": "『空の軌跡 the 2nd』公式サイト ©Nihon Falcom Corporation",
+    "page": "https://www.falcom.co.jp/sora2/character/",
+    "cv": "飯田ヒカル"
+   }
+  ],
+  "source": "https://www.falcom.co.jp/sora2/character/",
+  "source_name": "空の軌跡 the 2nd 公式サイト"
+ },
+ "g-4995506005825": {
+  "characters": [
+   {
+    "name": "リン",
+    "role": "若くして彼ヶ津村の村長を務める少女。責任感が強い",
+    "img": "img/gchars/g-4995506005825_rin.webp",
+    "credit": "『ほの暮しの庭』公式サイト ©Nippon Ichi Software, Inc.",
+    "page": "https://nippon1.jp/consumer/honogurashi/character.html"
+   },
+   {
+    "name": "コマコ",
+    "role": "穏やかで気弱な少女。主人公が最初に出会う村人",
+    "img": "img/gchars/g-4995506005825_komako.webp",
+    "credit": "『ほの暮しの庭』公式サイト ©Nippon Ichi Software, Inc.",
+    "page": "https://nippon1.jp/consumer/honogurashi/character.html"
+   },
+   {
+    "name": "シロージ",
+    "role": "寡黙で大柄な木こりの青年。話すと親しみやすい",
+    "img": "img/gchars/g-4995506005825_shiroji.webp",
+    "credit": "『ほの暮しの庭』公式サイト ©Nippon Ichi Software, Inc.",
+    "page": "https://nippon1.jp/consumer/honogurashi/character.html"
+   },
+   {
+    "name": "キスケ",
+    "role": "大工の仕事に誇りを持つ男性。自由奔放で面倒見がいい",
+    "img": "img/gchars/g-4995506005825_kisuke.webp",
+    "credit": "『ほの暮しの庭』公式サイト ©Nippon Ichi Software, Inc.",
+    "page": "https://nippon1.jp/consumer/honogurashi/character.html"
+   },
+   {
+    "name": "ユータ",
+    "role": "都会から移り住んだらしい、人当たりのよい青年",
+    "img": "img/gchars/g-4995506005825_yuta.webp",
+    "credit": "『ほの暮しの庭』公式サイト ©Nippon Ichi Software, Inc.",
+    "page": "https://nippon1.jp/consumer/honogurashi/character.html"
+   },
+   {
+    "name": "ハスミ",
+    "role": "薬の調合が得意な、物静かな女性。普段は診療所にいる",
+    "img": "img/gchars/g-4995506005825_hasumi.webp",
+    "credit": "『ほの暮しの庭』公式サイト ©Nippon Ichi Software, Inc.",
+    "page": "https://nippon1.jp/consumer/honogurashi/character.html"
+   },
+   {
+    "name": "チナナ",
+    "role": "どこかつかみどころのない露天商の女性",
+    "img": "img/gchars/g-4995506005825_chinana.webp",
+    "credit": "『ほの暮しの庭』公式サイト ©Nippon Ichi Software, Inc.",
+    "page": "https://nippon1.jp/consumer/honogurashi/character.html"
+   }
+  ],
+  "source": "https://nippon1.jp/consumer/honogurashi/character.html",
+  "source_name": "ほの暮しの庭 公式サイト"
  }
 }

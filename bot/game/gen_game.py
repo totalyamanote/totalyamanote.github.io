@@ -340,6 +340,8 @@ def work(x):
     _n = nm
     if len(_n + base) > 50:
         base = base.replace("｜やまのて ゲーム", "")   # 長いときは先にサイト名を外し、ソフト名は切らない（2026-11-30「Nintendo Switch」で切れた）
+    if len(_n + base) > 50:
+        base = base.replace("｜価格・評価", "")   # ソフト名を切る前に後ろの言葉を外す（2026-12-25）
     while len(_n + base) > 50 and " " in _n:
         _n = _n.rsplit(" ", 1)[0]          # 長い題名は単語の途中で切らず、後ろの語から外す
     if len(_n + base) > 50:
