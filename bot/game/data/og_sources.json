@@ -446,7 +446,7 @@
   "src": []
  },
  "manga/theme/free-now.html": {
-  "sig": "ebabe121380fff0486bfbfcef869a501",
+  "sig": "891d937ea1bbe23bc04205650afaf651",
   "src": []
  },
  "manga/w/20206948.html": {
@@ -1316,9 +1316,9 @@
   ]
  },
  "articles/ladies-sneakers.html": {
-  "sig": "0b113b3ed7186379e04b3e71c712a6ba",
+  "sig": "72eba1f1a1dc5c81f6d3c231047f7aae",
   "src": [
-   "64d238e1e36b466eb599fe055f248c88"
+   "65946b95791d75a002764e6c5ec9a373"
   ]
  },
  "manga/w/koboab33d6a89ae83d628803404787f16d66.html": {
@@ -1843,14 +1843,13 @@
   ]
  },
  "articles/mobile-battery.html": {
-  "sig": "4ab550c893c618ac7e9847391516297d",
+  "sig": "d5ddccf8d4b3be357a5548a20a875b17",
   "src": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/anker/cabinet/tmb/a1/a1688_normal.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/ugreen-gear/cabinet/13868535/14253878/imgrc0156791044.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/machinoomise/cabinet/thumb/261119/imgrc0110548066.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/motteru/cabinet/shouhin/mot-mbss10002_thr01.jpg",
-   "https://thumbnail.image.rakuten.co.jp/@0_mall/elecom/cabinet/s500_24/ec-c03bk_03r.jpg",
-   "https://thumbnail.image.rakuten.co.jp/@0_mall/anker/cabinet/deal/202612m2/a1688_12m2.jpg"
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/elecom/cabinet/s500_24/ec-c03bk_03r.jpg"
   ]
  },
  "articles/shampoo.html": {
@@ -2206,6 +2205,24 @@
   "sig": "ed67973a25e1d329f34db64f595b6242",
   "src": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6943/2000007836943.jpg"
+  ]
+ },
+ "game/w/g-4580891498385.html": {
+  "sig": "1140586f53a3fa83cb5ed905af065d2a",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8385/4580891498385.jpg"
+  ]
+ },
+ "game/w/g-4902370554113.html": {
+  "sig": "a62d33bb15c0562cca9c47ac6e97e2c2",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4113/4902370554113_1_3.jpg"
+  ]
+ },
+ "game/w/g-4948872017367.html": {
+  "sig": "0c6d83fb3480de4bea9c43b02ac061d0",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7367/4948872017367.jpg"
   ]
  }
 }
