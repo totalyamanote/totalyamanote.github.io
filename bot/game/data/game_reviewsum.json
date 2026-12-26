@@ -210,10 +210,10 @@
   "checked": "2026-12-26"
  },
  "g-4902370554892": {
-  "count": 119,
-  "rating": 4.72,
-  "rakuten": 65,
-  "yahoo": 54,
+  "count": 121,
+  "rating": 4.73,
+  "rakuten": 63,
+  "yahoo": 58,
   "checked": "2026-12-26"
  },
  "g-4902370554298": {
@@ -329,16 +329,16 @@
   "checked": "2026-12-26"
  },
  "g-4902370553932": {
-  "count": 33,
-  "rating": 4.51,
+  "count": 39,
+  "rating": 4.54,
   "rakuten": 14,
-  "yahoo": 19,
+  "yahoo": 25,
   "checked": "2026-12-26"
  },
  "g-4988602180015": {
-  "count": 78,
-  "rating": 4.81,
-  "rakuten": 37,
+  "count": 79,
+  "rating": 4.8,
+  "rakuten": 38,
   "yahoo": 41,
   "checked": "2026-12-26"
  },
@@ -382,6 +382,27 @@
   "rating": 4.31,
   "rakuten": 13,
   "yahoo": 0,
+  "checked": "2026-12-26"
+ },
+ "g-4580891498385": {
+  "count": 4,
+  "rating": 4.5,
+  "rakuten": 4,
+  "yahoo": 0,
+  "checked": "2026-12-26"
+ },
+ "g-4902370554113": {
+  "count": 24,
+  "rating": 4.42,
+  "rakuten": 9,
+  "yahoo": 15,
+  "checked": "2026-12-26"
+ },
+ "g-4948872017367": {
+  "count": 3,
+  "rating": 4.67,
+  "rakuten": 0,
+  "yahoo": 3,
   "checked": "2026-12-26"
  }
 }

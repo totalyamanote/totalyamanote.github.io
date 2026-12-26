@@ -2547,5 +2547,137 @@
   ],
   "source": "https://nippon1.jp/consumer/honogurashi/character.html",
   "source_name": "ほの暮しの庭 公式サイト"
+ },
+ "g-4580891498385": {
+  "characters": [
+   {
+    "name": "リッド・ハーシェル",
+    "role": "インフェリアのラシュアン村で猟師として暮らす青年",
+    "img": "img/gchars/g-4580891498385_reid.webp",
+    "credit": "『テイルズ オブ エターニア リマスター』公式サイト ©Bandai Namco Entertainment Inc. ©いのまたむつみ",
+    "page": "https://bond.tales-ch.jp/character/rid.html",
+    "cv": "石田彰"
+   },
+   {
+    "name": "ファラ・エルステッド",
+    "role": "「イケる、イケる」が口癖の明るい少女",
+    "img": "img/gchars/g-4580891498385_farah.webp",
+    "credit": "『テイルズ オブ エターニア リマスター』公式サイト ©Bandai Namco Entertainment Inc. ©いのまたむつみ",
+    "page": "https://bond.tales-ch.jp/character/rid.html",
+    "cv": "皆口裕子"
+   },
+   {
+    "name": "キール・ツァイベル",
+    "role": "リッドとファラの幼なじみで、ミンツ大学で学ぶ",
+    "img": "img/gchars/g-4580891498385_keele.webp",
+    "credit": "『テイルズ オブ エターニア リマスター』公式サイト ©Bandai Namco Entertainment Inc. ©いのまたむつみ",
+    "page": "https://bond.tales-ch.jp/character/rid.html",
+    "cv": "保志総一朗"
+   },
+   {
+    "name": "メルディ",
+    "role": "世界の衝突を防ぐため、セレスティアから助けを求めて来た少女",
+    "img": "img/gchars/g-4580891498385_meredy.webp",
+    "credit": "『テイルズ オブ エターニア リマスター』公式サイト ©Bandai Namco Entertainment Inc. ©いのまたむつみ",
+    "page": "https://bond.tales-ch.jp/character/rid.html",
+    "cv": "南央美"
+   },
+   {
+    "name": "チャット",
+    "role": "大海賊アイフリードのひ孫。船で一行の旅を助ける",
+    "img": "img/gchars/g-4580891498385_chat.webp",
+    "credit": "『テイルズ オブ エターニア リマスター』公式サイト ©Bandai Namco Entertainment Inc. ©いのまたむつみ",
+    "page": "https://bond.tales-ch.jp/character/rid.html",
+    "cv": "野田順子"
+   }
+  ],
+  "source": "https://bond.tales-ch.jp/character/rid.html"
+ },
+ "g-4902370554113": {
+  "characters": [
+   {
+    "name": "マリオ",
+    "role": "フラワー王国を冒険する主人公",
+    "img": "img/gchars/g-4902370554113_mario.webp",
+    "credit": "任天堂公式サイト ©Nintendo",
+    "page": "https://www.nintendo.com/jp/switch/aqmxa/everyone/index.html"
+   },
+   {
+    "name": "ルイージ",
+    "role": "マリオと一緒に冒険する仲間",
+    "img": "img/gchars/g-4902370554113_luigi.webp",
+    "credit": "任天堂公式サイト ©Nintendo",
+    "page": "https://www.nintendo.com/jp/switch/aqmxa/everyone/index.html"
+   },
+   {
+    "name": "ピーチ",
+    "role": "操作できる仲間のひとり",
+    "img": "img/gchars/g-4902370554113_peach.webp",
+    "credit": "任天堂公式サイト ©Nintendo",
+    "page": "https://www.nintendo.com/jp/switch/aqmxa/everyone/index.html"
+   },
+   {
+    "name": "デイジー",
+    "role": "操作できる仲間のひとり",
+    "img": "img/gchars/g-4902370554113_daisy.webp",
+    "credit": "任天堂公式サイト ©Nintendo",
+    "page": "https://www.nintendo.com/jp/switch/aqmxa/everyone/index.html"
+   },
+   {
+    "name": "ヨッシー",
+    "role": "ダメージを受けないので、初めての人にも遊びやすい",
+    "img": "img/gchars/g-4902370554113_yoshi.webp",
+    "credit": "任天堂公式サイト ©Nintendo",
+    "page": "https://www.nintendo.com/jp/switch/aqmxa/everyone/index.html"
+   },
+   {
+    "name": "ロゼッタ",
+    "role": "Switch 2版で新たに仲間入り",
+    "img": "img/gchars/g-4902370554113_rosetta.webp",
+    "credit": "任天堂公式サイト ©Nintendo",
+    "page": "https://www.nintendo.com/jp/switch/aqmxa/everyone/index.html"
+   }
+  ],
+  "source": "https://www.nintendo.com/jp/switch/aqmxa/everyone/index.html"
+ },
+ "g-4948872017367": {
+  "characters": [
+   {
+    "name": "篤（あつ）",
+    "role": "家族の仇を追う主人公の武芸者",
+    "img": "img/gchars/g-4948872017367_atsu.webp",
+    "credit": "PlayStation公式サイト ©Sony Interactive Entertainment LLC",
+    "page": "https://www.playstation.com/ja-jp/games/ghost-of-yotei/characters-and-combat/"
+   },
+   {
+    "name": "斎藤",
+    "role": "羊蹄六人衆の頭。蝦夷地の支配を狙う剣士",
+    "img": "img/gchars/g-4948872017367_saito.webp",
+    "credit": "PlayStation公式サイト ©Sony Interactive Entertainment LLC",
+    "page": "https://www.playstation.com/ja-jp/games/ghost-of-yotei/characters-and-combat/"
+   },
+   {
+    "name": "狐",
+    "role": "謀りごとに長けた忍び。「九尾組」を率いる",
+    "img": "img/gchars/g-4948872017367_kitsune.webp",
+    "credit": "PlayStation公式サイト ©Sony Interactive Entertainment LLC",
+    "page": "https://www.playstation.com/ja-jp/games/ghost-of-yotei/characters-and-combat/"
+   },
+   {
+    "name": "鬼",
+    "role": "大太刀を使い、「鬼面隊」を束ねる大柄な男",
+    "img": "img/gchars/g-4948872017367_oni.webp",
+    "credit": "PlayStation公式サイト ©Sony Interactive Entertainment LLC",
+    "page": "https://www.playstation.com/ja-jp/games/ghost-of-yotei/characters-and-combat/"
+   },
+   {
+    "name": "蛇",
+    "role": "口の達者な刀の達人",
+    "img": "img/gchars/g-4948872017367_snake.webp",
+    "credit": "PlayStation公式サイト ©Sony Interactive Entertainment LLC",
+    "page": "https://www.playstation.com/ja-jp/games/ghost-of-yotei/characters-and-combat/"
+   }
+  ],
+  "source": "https://www.playstation.com/ja-jp/games/ghost-of-yotei/characters-and-combat/"
  }
 }
