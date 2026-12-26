@@ -2,15 +2,15 @@
  {
   "key": "nb530",
   "rakuten": {
-   "code": "stylife:15988582",
-   "shop": "Rakuten Fashion（グリーンレーベル リラクシング）"
+   "code": "abc-mart:10119234",
+   "shop": "ABC-MART楽天市場店"
   },
   "yahoo": {
-   "code": "zozo_112711552",
-   "shop": "ZOZOTOWN Yahoo!店",
+   "code": "abc-martnet_6277480001044",
+   "shop": "ABC-MART Yahoo!店",
    "queries": [
-    "New Balance 530 スニーカー",
-    "ニューバランス 530 スニーカー レディース"
+    "MR530KA ABC-MART",
+    "ニューバランス MR530KA"
    ]
   },
   "note": "色とサイズごとの在庫は、お店のページで確認してください。"
@@ -18,14 +18,14 @@
  {
   "key": "grandmule",
   "rakuten": {
-   "code": "adidas:10239418",
-   "shop": "アディダス公式 楽天市場店"
+   "code": "abc-mart:10149805",
+   "shop": "ABC-MART楽天市場店"
   },
   "yahoo": {
-   "code": "zozo_111010773",
-   "shop": "ZOZOTOWN Yahoo!店",
+   "code": "abc-martnet_7148760001043",
+   "shop": "ABC-MART Yahoo!店（JS4998）",
    "queries": [
-    "グランドコート ミュール JS4997",
+    "グランドコート ミュール JS4998",
     "アディダス グランドコート ミュール"
    ]
   },
@@ -42,15 +42,15 @@
  {
   "key": "revolution8",
   "rakuten": {
-   "code": "abc-mart:10148315",
-   "shop": "ABC-MART楽天市場店"
+   "code": "alpen:10496369",
+   "shop": "アルペン楽天市場店"
   },
   "yahoo": {
-   "code": "zozo_107744959",
-   "shop": "ZOZOTOWN Yahoo!店",
+   "code": "alpen-group_4321563125",
+   "shop": "アルペングループヤフー店",
    "queries": [
-    "レボリューション 8 プリント WIR0208",
-    "NIKE W REVOLUTION 8 PRINT"
+    "ナイキ REVOLUTION 8 ウィメンズ HJ8485-001",
+    "レボリューション 8 ウィメンズ"
    ]
   },
   "note": "色とサイズごとの在庫は、お店のページで確認してください。"

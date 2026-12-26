@@ -1,5 +1,5 @@
 {
- "at": "2026/12/26 09:14",
+ "at": "2026/12/26 10:39",
  "items": {
   "nb530": {
    "r": {
@@ -7,7 +7,7 @@
     "price": null
    },
    "y": {
-    "state": "error",
+    "state": "none",
     "price": null
    }
   },
@@ -17,7 +17,7 @@
     "price": null
    },
    "y": {
-    "state": "error",
+    "state": "none",
     "price": null
    }
   },
@@ -33,14 +33,14 @@
     "price": 5489
    },
    "y": {
-    "state": "error",
+    "state": "none",
     "price": null
    }
   },
   "xtwhisper": {
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 13629
    }
   }
  }

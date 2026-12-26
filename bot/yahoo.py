@@ -7,6 +7,7 @@
 import json
 import os
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -14,11 +15,12 @@ API = "https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch"
 
 
 class Yahoo:
+    _last = 0.0   # 記事ごとに作り直しても、呼び出しの間隔は全体で守る（2026-12-26 クラウドで後ろの記事の取得が全部失敗した）
+
     def __init__(self, cfg):
         y = (cfg or {}).get("yahoo", {})
         self.appid = os.environ.get("YAHOO_APP_ID") or y.get("app_id", "")
         self.sid, self.pid = str(y.get("vc_sid", "")), str(y.get("vc_pid", ""))
-        self._last = 0.0
 
     @property
     def ready(self):
@@ -27,7 +29,7 @@ class Yahoo:
     def search(self, query, price_from=None, price_to=None, results=20, sort="-score", seller_id=None):
         if not self.ready:
             return []
-        wait = 1.0 - (time.time() - self._last)
+        wait = 1.0 - (time.time() - Yahoo._last)
         if wait > 0:
             time.sleep(wait)
         vc = f"https://ck.jp.ap.valuecommerce.com/servlet/referral?sid={self.sid}&pid={self.pid}&vc_url="
@@ -40,9 +42,16 @@ class Yahoo:
         if price_to and price_to < 99999999:   # 上限なし（999999999）は送らない
             q["price_to"] = price_to
         req = urllib.request.Request(API + "?" + urllib.parse.urlencode(q), headers={"User-Agent": "yamanote/1.0"})
-        with urllib.request.urlopen(req, timeout=20) as r:
-            self._last = time.time()
-            data = json.load(r)
+        for attempt in range(4):
+            Yahoo._last = time.time()
+            try:
+                with urllib.request.urlopen(req, timeout=20) as r:
+                    data = json.load(r)
+                break
+            except urllib.error.HTTPError as e:   # 回数制限（429）や一時的な不調は、間をあけて取り直す
+                if attempt == 3 or e.code not in (429, 500, 502, 503):
+                    raise
+                time.sleep(5 * (attempt + 1))
         out = []
         for h in data.get("hits", []):
             # アフィリエイトリンクにならない商品（LOHACO等）は載せない

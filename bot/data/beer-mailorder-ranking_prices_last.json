@@ -1,5 +1,5 @@
 {
- "at": "2026/12/26 09:14",
+ "at": "2026/12/26 10:39",
  "items": {
   "superdry": {
    "r": {
@@ -7,8 +7,8 @@
     "price": 4708
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 4478
    }
   },
   "premol": {
@@ -17,8 +17,8 @@
     "price": 4747
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 5980
    }
   },
   "kuro": {
@@ -27,8 +27,8 @@
     "price": 4748
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 4608
    }
   },
   "yebisu": {
@@ -37,8 +37,8 @@
     "price": 5003
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 4868
    }
   },
   "ichiban": {
@@ -47,8 +47,8 @@
     "price": 5007
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 5208
    }
   }
  }
