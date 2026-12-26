@@ -1,5 +1,5 @@
 {
- "at": "2026/12/26 10:37",
+ "at": "2026/12/27 07:26",
  "items": {
   "nupse": {
    "r": {
@@ -17,8 +17,8 @@
     "price": 18700
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 18700
    }
   },
   "descente": {

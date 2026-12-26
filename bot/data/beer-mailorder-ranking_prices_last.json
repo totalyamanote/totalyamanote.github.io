@@ -1,5 +1,5 @@
 {
- "at": "2026/12/26 10:39",
+ "at": "2026/12/27 07:27",
  "items": {
   "superdry": {
    "r": {
@@ -37,8 +37,8 @@
     "price": 5003
    },
    "y": {
-    "state": "ok",
-    "price": 4868
+    "state": "none",
+    "price": null
    }
   },
   "ichiban": {

@@ -1,14 +1,14 @@
 {
- "at": "2026/12/26 10:39",
+ "at": "2026/12/27 07:26",
  "items": {
   "nb530": {
    "r": {
-    "state": "none",
-    "price": null
+    "state": "ok",
+    "price": 12980
    },
    "y": {
-    "state": "none",
-    "price": null
+    "state": "ok",
+    "price": 12980
    }
   },
   "grandmule": {
@@ -30,10 +30,10 @@
   "revolution8": {
    "r": {
     "state": "ok",
-    "price": 5489
+    "price": 4230
    },
    "y": {
-    "state": "none",
+    "state": "error",
     "price": null
    }
   },
