@@ -2,19 +2,19 @@
  "kotatsu": [
   {
    "model": "PKC-70S",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "stores": []
   },
   {
    "model": "EKA-680AW",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "stores": []
   }
  ],
  "tv-makers": [
   {
    "model": "K-55XR70M2",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -60,7 +60,7 @@
      "store": "ケーズデンキ",
      "mall": "Yahoo!",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4548736177338.html",
-     "price": 354845,
+     "price": 349800,
      "title": "(長期無料保証/配送設置無料) SONY（ソニー） K-55XR70M2 55V型　4Kチューナー内蔵液晶テレビ　BRAVIA 7 II　XR70M2シリーズ（",
      "rate": 1,
      "postage": ""
@@ -78,7 +78,7 @@
   },
   {
    "model": "TV-55Z95C",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -124,12 +124,12 @@
   },
   {
    "model": "55Z870N",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "stores": []
   },
   {
    "model": "4T-C55FN2",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -145,13 +145,13 @@
   },
   {
    "model": "55U9S",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "stores": [
     {
      "store": "ビックカメラ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4571637983883%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15573932%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 242000,
+     "price": 221798,
      "title": "Hisense｜ハイセンス 液晶テレビ ハイセンス RGB 55U9S [55V型 /4K対応 /144Hz /2番組同時録画対応 /YouTube対応]【無料",
      "rate": 2.0,
      "from": false,
@@ -161,7 +161,7 @@
      "store": "ヤマダ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F104535019%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10707270%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 242000,
+     "price": 221798,
      "title": "【無料長期保証】ハイセンス RGB 55U9S 55V型 RGB MiniLED 4K液晶テレビ ARコート低反射広視野角パネルPro 地上デジ・BS 4K／1",
      "rate": 2.0,
      "from": false,
@@ -181,7 +181,7 @@
      "store": "ケーズデンキ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00tit6o.dmbdn70a.g00tit6o.dmbdo1cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4571637983883%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fksdenki%2Fi%2F10536429%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 263770,
+     "price": 221798,
      "title": "(配送設置無料) ハイセンス・ジャパン 55V型　4Kチューナー内蔵RGB Mini LED液晶テレビ RGB 55U9S",
      "rate": 2.0,
      "from": false,
@@ -191,7 +191,7 @@
      "store": "ソフマップ",
      "mall": "Yahoo!",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4571637983883.html",
-     "price": 266200,
+     "price": 221798,
      "title": "Hisense(ハイセンス) 液晶テレビ ハイセンス  RGB 55U9S ［55V型 /4K対応 /144Hz /2番組同時録画対応 /YouTube対応］ ",
      "rate": 1,
      "postage": ""
@@ -202,7 +202,7 @@
  "drum-washer": [
   {
    "model": "NA-LX127FL",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -258,12 +258,12 @@
   },
   {
    "model": "BD-SG110KL",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "stores": []
   },
   {
    "model": "TW-127XP5L",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "stores": [
     {
      "store": "ソフマップ",
@@ -278,7 +278,7 @@
   },
   {
    "model": "AQW-DMS10A",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "stores": [
     {
      "store": "ヤマダ",
@@ -293,9 +293,9 @@
     {
      "store": "エディオン",
      "mall": "楽天",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r9svo.dmbdndbd.g00r9svo.dmbdo596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4582678515001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10888357%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r9svo.dmbdndbd.g00r9svo.dmbdo596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4582678514202%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10888351%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
      "price": 134800,
-     "title": "AQUA 【左開き】10．0kgドラム式洗濯乾燥機 サファイアブラック AQW-DMS10A-L(K) [AQWDMS10ALK]【RNH】",
+     "title": "AQUA 【右開き】10．0kgドラム式洗濯乾燥機 ホワイト AQW-DMS10A-R(W) [AQWDMS10ARW]【RNH】",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -303,9 +303,9 @@
     {
      "store": "ソフマップ",
      "mall": "Yahoo!",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F2000604711027.html",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F2000604712024.html",
      "price": 179980,
-     "title": "AQUA ドラム式洗濯乾燥機 サファイアブラック AQW-DMS10A-R(K) [洗濯10.0kg /乾燥5.0kg /右開き /ヒートポンプ乾燥]【生産完了",
+     "title": "AQUA ドラム式洗濯乾燥機 ホワイト AQW-DMS10A-R(W) [洗濯10.0kg /乾燥5.0kg /右開き /ヒートポンプ乾燥]【生産完了品】 【お",
      "rate": 1,
      "postage": ""
     }
@@ -313,7 +313,7 @@
   },
   {
    "model": "FLK842",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "stores": [
     {
      "store": "ケーズデンキ",
@@ -331,13 +331,13 @@
  "humidifier": [
   {
    "model": "FE-KX07D",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "stores": [
     {
      "store": "ビックカメラ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4550719418154%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15574357%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 29476,
+     "price": 29207,
      "title": "Panasonic｜パナソニック ヒーターレス気化式加湿機（中小容量タイプ） ミスティホワイト FE-KX07D-W [気化式]",
      "rate": 2.0,
      "from": false,
@@ -377,7 +377,7 @@
      "store": "ソフマップ",
      "mall": "Yahoo!",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4550719418161.html",
-     "price": 30990,
+     "price": 30319,
      "title": "Panasonic(パナソニック) ヒーターレス気化式加湿機（中小容量タイプ）  クリスタルブラウン FE-KX07D-T ［気化式］",
      "rate": 1,
      "postage": ""
@@ -386,14 +386,14 @@
   },
   {
    "model": "KKS1-B25E",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "stores": []
   }
  ],
  "electric-shaver": [
   {
    "model": "ES-RT2N-K",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -468,7 +468,7 @@
   },
   {
    "model": "300s-B",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "stores": [
     {
      "store": "ヤマダ",
@@ -503,12 +503,12 @@
   },
   {
    "model": "S1133/41",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "stores": []
   },
   {
    "model": "RMH-F470B",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "stores": [
     {
      "store": "ジョーシン",
@@ -553,7 +553,7 @@
   },
   {
    "model": "IZF-V553W",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -630,7 +630,7 @@
  "hair-dryer": [
   {
    "model": "EH-NA0K",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -695,7 +695,7 @@
   },
   {
    "model": "IB-RP7",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "stores": []
   }
  ]
