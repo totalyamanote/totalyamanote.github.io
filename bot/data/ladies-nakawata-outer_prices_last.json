@@ -1,5 +1,5 @@
 {
- "at": "2026/12/27 08:56",
+ "at": "2026/12/28 07:32",
  "items": {
   "nomine": {
    "y": {
@@ -9,8 +9,8 @@
   },
   "etoll": {
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 9350
    }
   },
   "java": {
@@ -28,7 +28,7 @@
   "emma": {
    "y": {
     "state": "ok",
-    "price": 15840
+    "price": 16830
    }
   }
  }

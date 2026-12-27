@@ -1,6 +1,6 @@
 {
  "_説明": "年末の言葉（おせち・クリスマスギフト・福袋・カレンダー）の買う枠の元データ。bot/yearend_top.py が価格・レビュー・リンクを取り直す。2026-12-18",
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "pages": {
   "osechi": {
    "file": "articles/osechi.html",
@@ -248,7 +248,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00sjjgo.dmbdn5a8.g00sjjgo.dmbdoe28/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flindt-chocolate%2F9800606%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flindt-chocolate%2Fi%2F10001570%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lindt-chocolate/cabinet/9702280_1r.jpg?_ex=300x300",
       "price": 2980,
-      "reviews": 3346,
+      "reviews": 3348,
       "avg": 4.73
      },
      "yahoo": {
@@ -258,7 +258,7 @@
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flindt%2F9800606.html",
       "image": "https://item-shopping.c.yimg.jp/i/n/lindt_9800606",
       "price": 2980,
-      "reviews": 1563,
+      "reviews": 1564,
       "avg": 4.77
      }
     },
@@ -357,7 +357,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00r39vo.dmbdn361.g00r39vo.dmbdo271/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbuono-buono%2Fbuono-huku%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbuono-buono%2Fi%2F10001877%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/buono-buono/cabinet/samune/2027huku_thum4-6.jpg?_ex=300x300",
       "price": 2027,
-      "reviews": 21047,
+      "reviews": 21053,
       "avg": 4.38
      },
      "yahoo": null
@@ -501,7 +501,7 @@
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhachibeikan%2Fwo-fuku.html",
       "image": "https://item-shopping.c.yimg.jp/i/n/hachibeikan_wo-fuku",
       "price": 8888,
-      "reviews": 2710,
+      "reviews": 2712,
       "avg": 4.74
      },
      "group": "5,000〜9,800円"
