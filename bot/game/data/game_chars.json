@@ -2679,5 +2679,124 @@
    }
   ],
   "source": "https://www.playstation.com/ja-jp/games/ghost-of-yotei/characters-and-combat/"
+ },
+ "g-4988615217708": {
+  "characters": [
+   {
+    "name": "エレン・イェーガー",
+    "role": "巨人を一匹残らず駆逐すると誓った少年。声は梶裕貴",
+    "img": "img/gchars/g-4988615217692_eren.webp",
+    "credit": "『進撃の巨人３』公式サイト ©諫山創・講談社／「進撃の巨人」The Final Season製作委員会 ©2026 コーエーテクモゲームス",
+    "page": "https://www.gamecity.ne.jp/shingeki3/jp/characters/"
+   },
+   {
+    "name": "ミカサ・アッカーマン",
+    "role": "エレンと共に育った、ずば抜けた腕前の兵士。声は石川由依",
+    "img": "img/gchars/g-4988615217692_mikasa.webp",
+    "credit": "『進撃の巨人３』公式サイト ©諫山創・講談社／「進撃の巨人」The Final Season製作委員会 ©2026 コーエーテクモゲームス",
+    "page": "https://www.gamecity.ne.jp/shingeki3/jp/characters/"
+   },
+   {
+    "name": "アルミン・アルレルト",
+    "role": "エレンとミカサの幼なじみ。頭の切れで仲間を支える。声は井上麻里奈",
+    "img": "img/gchars/g-4988615217692_armin.webp",
+    "credit": "『進撃の巨人３』公式サイト ©諫山創・講談社／「進撃の巨人」The Final Season製作委員会 ©2026 コーエーテクモゲームス",
+    "page": "https://www.gamecity.ne.jp/shingeki3/jp/characters/"
+   },
+   {
+    "name": "リヴァイ",
+    "role": "調査兵団の兵士長。人類最強と呼ばれる。声は神谷浩史",
+    "img": "img/gchars/g-4988615217692_levi.webp",
+    "credit": "『進撃の巨人３』公式サイト ©諫山創・講談社／「進撃の巨人」The Final Season製作委員会 ©2026 コーエーテクモゲームス",
+    "page": "https://www.gamecity.ne.jp/shingeki3/jp/characters/"
+   }
+  ]
+ },
+ "g-4988615217609": {
+  "characters": [
+   {
+    "name": "趙雲",
+    "role": "蜀の陣営で戦う、槍の使い手。",
+    "cv": "小野坂昌也",
+    "img": "img/gchars/g-4988615217609_choun.webp",
+    "credit": "『真・三國無双2 with 猛将伝 Remastered』公式サイト ©コーエーテクモゲームス",
+    "page": "https://www.gamecity.ne.jp/smusou2-re/jp/characters/"
+   },
+   {
+    "name": "曹操",
+    "role": "魏の陣営を率いる武将。",
+    "cv": "岸野幸正",
+    "img": "img/gchars/g-4988615217609_sousou.webp",
+    "credit": "『真・三國無双2 with 猛将伝 Remastered』公式サイト ©コーエーテクモゲームス",
+    "page": "https://www.gamecity.ne.jp/smusou2-re/jp/characters/"
+   },
+   {
+    "name": "呂布",
+    "role": "長い冠の羽根が目印の猛将。『猛将伝』では新しい物語が加わる。",
+    "cv": "稲田徹",
+    "img": "img/gchars/g-4988615217609_ryofu.webp",
+    "credit": "『真・三國無双2 with 猛将伝 Remastered』公式サイト ©コーエーテクモゲームス",
+    "page": "https://www.gamecity.ne.jp/smusou2-re/jp/characters/"
+   },
+   {
+    "name": "孫尚香",
+    "role": "呉の陣営で戦う、輪の形の武器を持つ女性武将。",
+    "cv": "宇和川恵美",
+    "img": "img/gchars/g-4988615217609_sonshoko.webp",
+    "credit": "『真・三國無双2 with 猛将伝 Remastered』公式サイト ©コーエーテクモゲームス",
+    "page": "https://www.gamecity.ne.jp/smusou2-re/jp/characters/"
+   },
+   {
+    "name": "貂蝉",
+    "role": "舞うように戦う女性武将。",
+    "cv": "小松里歌",
+    "img": "img/gchars/g-4988615217609_chosen.webp",
+    "credit": "『真・三國無双2 with 猛将伝 Remastered』公式サイト ©コーエーテクモゲームス",
+    "page": "https://www.gamecity.ne.jp/smusou2-re/jp/characters/"
+   }
+  ],
+  "source": "https://www.gamecity.ne.jp/smusou2-re/jp/characters/",
+  "source_name": "公式サイト"
+ },
+ "g-4988601012119": {
+  "characters": [
+   {
+    "name": "クラウド・ストライフ",
+    "role": "元ソルジャーを名乗る傭兵。大きな剣で戦う主人公。",
+    "img": "img/gchars/g-4988601012119_cloud.webp",
+    "credit": "『FINAL FANTASY VII REBIRTH』公式サイト © SQUARE ENIX",
+    "page": "https://www.jp.square-enix.com/ffvii_rebirth/character/"
+   },
+   {
+    "name": "ティファ・ロックハート",
+    "role": "クラウドの幼なじみ。格闘を得意とする。",
+    "img": "img/gchars/g-4988601012119_tifa.webp",
+    "credit": "『FINAL FANTASY VII REBIRTH』公式サイト © SQUARE ENIX",
+    "page": "https://www.jp.square-enix.com/ffvii_rebirth/character/"
+   },
+   {
+    "name": "エアリス・ゲインズブール",
+    "role": "花を売って暮らしていた女性。仲間とともに旅に出る。",
+    "img": "img/gchars/g-4988601012119_aerith.webp",
+    "credit": "『FINAL FANTASY VII REBIRTH』公式サイト © SQUARE ENIX",
+    "page": "https://www.jp.square-enix.com/ffvii_rebirth/character/"
+   },
+   {
+    "name": "バレット・ウォーレス",
+    "role": "神羅に立ち向かう、情に厚い男。",
+    "img": "img/gchars/g-4988601012119_barret.webp",
+    "credit": "『FINAL FANTASY VII REBIRTH』公式サイト © SQUARE ENIX",
+    "page": "https://www.jp.square-enix.com/ffvii_rebirth/character/"
+   },
+   {
+    "name": "ユフィ・キサラギ",
+    "role": "ウータイの忍。明るく抜け目のない性格。",
+    "img": "img/gchars/g-4988601012119_yuffie.webp",
+    "credit": "『FINAL FANTASY VII REBIRTH』公式サイト © SQUARE ENIX",
+    "page": "https://www.jp.square-enix.com/ffvii_rebirth/character/"
+   }
+  ],
+  "source": "https://www.jp.square-enix.com/ffvii_rebirth/character/",
+  "source_name": "公式サイト"
  }
 }

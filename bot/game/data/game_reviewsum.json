@@ -70,10 +70,10 @@
   "checked": "2026-12-28"
  },
  "g-4521329460420": {
-  "count": 530,
+  "count": 480,
   "rating": 4.64,
   "rakuten": 363,
-  "yahoo": 167,
+  "yahoo": 117,
   "checked": "2026-12-28"
  },
  "g-4902370553574": {
@@ -84,17 +84,17 @@
   "checked": "2026-12-28"
  },
  "g-4902370554922": {
-  "count": 297,
+  "count": 295,
   "rating": 4.76,
-  "rakuten": 151,
+  "rakuten": 149,
   "yahoo": 146,
   "checked": "2026-12-28"
  },
  "g-4902370554359": {
-  "count": 252,
+  "count": 246,
   "rating": 4.68,
   "rakuten": 154,
-  "yahoo": 98,
+  "yahoo": 92,
   "checked": "2026-12-28"
  },
  "g-4902370553260": {
@@ -140,17 +140,17 @@
   "checked": "2026-12-28"
  },
  "g-4902370545319": {
-  "count": 6423,
+  "count": 6383,
   "rating": 4.71,
-  "rakuten": 2885,
-  "yahoo": 3538,
+  "rakuten": 2906,
+  "yahoo": 3477,
   "checked": "2026-12-28"
  },
  "g-4902370540734": {
-  "count": 3514,
+  "count": 3453,
   "rating": 4.72,
-  "rakuten": 1489,
-  "yahoo": 2025,
+  "rakuten": 1484,
+  "yahoo": 1969,
   "checked": "2026-12-28"
  },
  "g-4549576094113": {
@@ -161,9 +161,9 @@
   "checked": "2026-12-28"
  },
  "g-4902370550337": {
-  "count": 4510,
+  "count": 4509,
   "rating": 4.7,
-  "rakuten": 1671,
+  "rakuten": 1670,
   "yahoo": 2839,
   "checked": "2026-12-28"
  },
@@ -182,10 +182,10 @@
   "checked": "2026-12-28"
  },
  "g-4902370536485": {
-  "count": 3942,
+  "count": 3919,
   "rating": 4.76,
-  "rakuten": 967,
-  "yahoo": 2975,
+  "rakuten": 966,
+  "yahoo": 2953,
   "checked": "2026-12-28"
  },
  "g-4902370552430": {
@@ -196,9 +196,9 @@
   "checked": "2026-12-28"
  },
  "g-4902370551150": {
-  "count": 534,
+  "count": 536,
   "rating": 4.67,
-  "rakuten": 465,
+  "rakuten": 467,
   "yahoo": 69,
   "checked": "2026-12-28"
  },
@@ -217,17 +217,17 @@
   "checked": "2026-12-28"
  },
  "g-4902370554298": {
-  "count": 394,
-  "rating": 4.76,
+  "count": 400,
+  "rating": 4.77,
   "rakuten": 239,
-  "yahoo": 155,
+  "yahoo": 161,
   "checked": "2026-12-28"
  },
  "g-4902370553963": {
-  "count": 877,
-  "rating": 4.8,
-  "rakuten": 446,
-  "yahoo": 431,
+  "count": 937,
+  "rating": 4.81,
+  "rakuten": 456,
+  "yahoo": 481,
   "checked": "2026-12-28"
  },
  "g-4984995909691": {
@@ -329,10 +329,10 @@
   "checked": "2026-12-28"
  },
  "g-4902370553932": {
-  "count": 13,
+  "count": 21,
   "rating": 4.62,
-  "rakuten": 13,
-  "yahoo": 0,
+  "rakuten": 15,
+  "yahoo": 6,
   "checked": "2026-12-28"
  },
  "g-4988602180015": {
@@ -384,6 +384,20 @@
   "yahoo": 0,
   "checked": "2026-12-28"
  },
+ "g-4988602179910": {
+  "count": 31,
+  "rating": 4.71,
+  "rakuten": 17,
+  "yahoo": 14,
+  "checked": "2026-12-28"
+ },
+ "g-4902370554984": {
+  "count": 32,
+  "rating": 4.75,
+  "rakuten": 10,
+  "yahoo": 22,
+  "checked": "2026-12-28"
+ },
  "g-4580891498385": {
   "count": 4,
   "rating": 4.5,
@@ -403,6 +417,48 @@
   "rating": 4.67,
   "rakuten": 0,
   "yahoo": 3,
+  "checked": "2026-12-28"
+ },
+ "g-4938833024879": {
+  "count": 7,
+  "rating": 4.71,
+  "rakuten": 4,
+  "yahoo": 3,
+  "checked": "2026-12-28"
+ },
+ "g-4949776481018": {
+  "count": 13,
+  "rating": 4.15,
+  "rakuten": 4,
+  "yahoo": 9,
+  "checked": "2026-12-28"
+ },
+ "g-4976219137812": {
+  "count": 5,
+  "rating": 5.0,
+  "rakuten": 5,
+  "yahoo": 0,
+  "checked": "2026-12-28"
+ },
+ "g-4988601012119": {
+  "count": 20,
+  "rating": 3.95,
+  "rakuten": 10,
+  "yahoo": 10,
+  "checked": "2026-12-28"
+ },
+ "g-4988615217609": {
+  "count": 7,
+  "rating": 4.57,
+  "rakuten": 4,
+  "yahoo": 3,
+  "checked": "2026-12-28"
+ },
+ "g-4988615217708": {
+  "count": 7,
+  "rating": 5.0,
+  "rakuten": 3,
+  "yahoo": 4,
   "checked": "2026-12-28"
  }
 }
