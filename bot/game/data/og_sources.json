@@ -446,7 +446,7 @@
   "src": []
  },
  "manga/theme/free-now.html": {
-  "sig": "102a76e6c2af3f961a20594bf245f715",
+  "sig": "116bb4649090b19d06ebe0cc4f408521",
   "src": []
  },
  "manga/w/20206948.html": {
@@ -2235,6 +2235,24 @@
   "sig": "d42a0bd25bfd3e98a2e443ef69f07d5c",
   "src": [
    "https://totalyamanote.jp/img/posters/m-0308923.webp"
+  ]
+ },
+ "game/w/g-4988601012119.html": {
+  "sig": "977fdb91dc7a6b80c9a868e3c853b781",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2119/4988601012119.jpg"
+  ]
+ },
+ "game/w/g-4988615217609.html": {
+  "sig": "6e9cc116a40889c4aa1d2d1cdc2a8a00",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7609/4988615217609.jpg"
+  ]
+ },
+ "game/w/g-4988615217708.html": {
+  "sig": "76a6f2f4dbdb2543a8f0447d369b8541",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7708/4988615217708_1_2.jpg"
   ]
  }
 }

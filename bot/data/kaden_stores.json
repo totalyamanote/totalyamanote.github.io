@@ -2,19 +2,19 @@
  "kotatsu": [
   {
    "model": "PKC-70S",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "stores": []
   },
   {
    "model": "EKA-680AW",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "stores": []
   }
  ],
  "tv-makers": [
   {
    "model": "K-55XR70M2",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -60,7 +60,7 @@
      "store": "ケーズデンキ",
      "mall": "Yahoo!",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4548736177338.html",
-     "price": 349800,
+     "price": 354845,
      "title": "(長期無料保証/配送設置無料) SONY（ソニー） K-55XR70M2 55V型　4Kチューナー内蔵液晶テレビ　BRAVIA 7 II　XR70M2シリーズ（",
      "rate": 1,
      "postage": ""
@@ -78,7 +78,7 @@
   },
   {
    "model": "TV-55Z95C",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -124,12 +124,12 @@
   },
   {
    "model": "55Z870N",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "stores": []
   },
   {
    "model": "4T-C55FN2",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -145,7 +145,7 @@
   },
   {
    "model": "55U9S",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -202,7 +202,7 @@
  "drum-washer": [
   {
    "model": "NA-LX127FL",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -258,12 +258,12 @@
   },
   {
    "model": "BD-SG110KL",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "stores": []
   },
   {
    "model": "TW-127XP5L",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "stores": [
     {
      "store": "ソフマップ",
@@ -278,7 +278,7 @@
   },
   {
    "model": "AQW-DMS10A",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "stores": [
     {
      "store": "ヤマダ",
@@ -313,7 +313,7 @@
   },
   {
    "model": "FLK842",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "stores": [
     {
      "store": "ケーズデンキ",
@@ -331,7 +331,7 @@
  "humidifier": [
   {
    "model": "FE-KX07D",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -386,14 +386,14 @@
   },
   {
    "model": "KKS1-B25E",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "stores": []
   }
  ],
  "electric-shaver": [
   {
    "model": "ES-RT2N-K",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -468,7 +468,7 @@
   },
   {
    "model": "300s-B",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "stores": [
     {
      "store": "ヤマダ",
@@ -503,12 +503,12 @@
   },
   {
    "model": "S1133/41",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "stores": []
   },
   {
    "model": "RMH-F470B",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "stores": [
     {
      "store": "ジョーシン",
@@ -553,13 +553,13 @@
   },
   {
    "model": "IZF-V553W",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "stores": [
     {
      "store": "ビックカメラ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4906274014872%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F14428904%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 8151,
+     "price": 8076,
      "title": "IZUMI｜イズミ 往復式5枚刃シェーバー ソリッドモデル ブラウン IZF-V553W-T [5枚刃]",
      "rate": 2.0,
      "from": false,
@@ -618,9 +618,9 @@
     {
      "store": "ソフマップ",
      "mall": "Yahoo!",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4906274014865.html",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4906274014872.html",
      "price": 8076,
-     "title": "IZUMI 往復式5枚刃シェーバー ソリッドモデル  レッド IZF-V553W-R ［5枚刃］",
+     "title": "IZUMI 往復式5枚刃シェーバー ソリッドモデル  ブラウン IZF-V553W-T ［5枚刃］ [振込不可]",
      "rate": 1,
      "postage": ""
     }
@@ -630,14 +630,14 @@
  "hair-dryer": [
   {
    "model": "EH-NA0K",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "stores": [
     {
      "store": "ビックカメラ",
      "mall": "楽天",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4549980975022%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15191595%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4549980975039%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15191596%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
      "price": 34967,
-     "title": "【無料延長保証】 Panasonic｜パナソニック ヘアードライヤー nanocare（ナノケア） チャコールブラック EH-NA0K-K",
+     "title": "【無料延長保証】 Panasonic｜パナソニック ヘアードライヤー nanocare（ナノケア） さくらピンク EH-NA0K-P",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -685,9 +685,9 @@
     {
      "store": "ソフマップ",
      "mall": "Yahoo!",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4549980975022.html",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4549980975039.html",
      "price": 36649,
-     "title": "Panasonic(パナソニック) ヘアードライヤー nanocare（ナノケア） チャコールブラック EH-NA0K-K",
+     "title": "Panasonic(パナソニック) ヘアードライヤー nanocare（ナノケア） さくらピンク EH-NA0K-P",
      "rate": 1,
      "postage": ""
     }
@@ -695,7 +695,7 @@
   },
   {
    "model": "IB-RP7",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "stores": []
   }
  ]
