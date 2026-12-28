@@ -1013,5 +1013,208 @@
   "reviews": "60",
   "rating_src": "sum",
   "rating_date": "2026-12-25"
+ },
+ {
+  "title": "九条の大罪",
+  "aliases": [
+   "Sins of Kujo"
+  ],
+  "author": "真鍋昌平",
+  "magazine": "小学館（ビッグコミックスピリッツ）",
+  "period": "2020年から連載中",
+  "volumes": "18巻まで刊行",
+  "fact": "2026年4月にNetflixでドラマ化・2027年1月8日に映画公開",
+  "hook": "厄介な依頼ばかりを引き受ける弁護士の法廷の外の闘い⚖️ 5巻まで無料",
+  "synopsis": "弁護士の九条間人は、半グレやヤクザ、前科のある人など、厄介な依頼人の案件ばかりを引き受けています。世間から悪徳弁護士と呼ばれても、法律を武器に依頼人を守り抜きます。事務所で働く烏丸真司とともに、法とモラルの境目にある事件に向き合う社会派ドラマです。裏社会を扱う、大人向けの重い題材を含みます。",
+  "characters": [
+   [
+    "九条間人",
+    "厄介な依頼人ばかりを引き受ける弁護士",
+    "",
+    "img/chars/koboecce3c8310fe3e95876857463b1249fe_f1.webp",
+    "コミックナタリー掲載の単行本フェアの告知（©真鍋昌平／小学館）"
+   ],
+   [
+    "烏丸真司",
+    "九条の事務所で働く勤務弁護士",
+    "",
+    "img/chars/koboecce3c8310fe3e95876857463b1249fe_f2.webp",
+    "『九条の大罪』1巻の無料試し読み（©真鍋昌平／小学館）"
+   ]
+  ],
+  "tags": [
+   "青年マンガ",
+   "弁護士",
+   "社会派",
+   "ドラマ化",
+   "映画化"
+  ],
+  "free_until": "2027-01-31",
+  "free_note": "楽天Koboの無料お試し版1〜5巻の商品説明で「2026/12/25〜2027/01/31」の表示（12/28確認）。ebookjapanでも5冊無料・1/31までの表示。Kindleは未確認（Amazonが開けなかったため）。",
+  "note": "採用理由：ドラマ化・映画化（1/8公開）・18巻・まるごと5巻無料・期限1/31・検索が基準を大きく超える。",
+  "user_reviews": {
+   "tags": [
+    "続きが気になる",
+    "リアリティ",
+    "良い知識"
+   ],
+   "top": [
+    [
+     "言葉づかいの丁寧な弁護士",
+     "同じ作者の前作とは雰囲気が違い、主人公の丁寧な言葉づかいが面白いという声。",
+     6
+    ],
+    [
+     "今いちばんの楽しみ",
+     "事件に関わる人たちの駆け引きが面白く、続きを楽しみにしているという声。",
+     4
+    ],
+    [
+     "読むと知識が増える",
+     "法律の見方が変わる、リアルで勉強になるという声。",
+     0
+    ]
+   ],
+   "source": "ebookjapan",
+   "url": "https://ebookjapan.yahoo.co.jp/books/626713/",
+   "checked": "2026-12-28"
+  },
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3435/2000009423435.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/0058/2000009750058.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8268/2000010128268.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5564/2000010565564.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9341/2000010949341.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9091/2000011459091.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1472/2000012141472.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6133/2000012696133.jpg",
+   "9": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1792/2000013681792.jpg"
+  },
+  "title_id": "koboecce3c8310fe3e95876857463b1249fe",
+  "store": "kobo",
+  "free_store_name": "楽天Kobo",
+  "free_label": "5巻まで無料（楽天Kobo）",
+  "free_url": "https://hb.afl.rakuten.co.jp/hgc/57dc701b.77fbee9f.57dc701c.c4aa7bb8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fecce3c8310fe3e95876857463b1249fe%2F",
+  "release_on": "2027-01-05",
+  "free_ongoing": true,
+  "buy": {
+   "vol": 6,
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4o.dmbdn449.g00reb4o.dmbdo1b8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Ff63b2795a59c3f3fb8f5bfd03b53cc94%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00163214527.html"
+  },
+  "rating": "4.7",
+  "reviews": "90",
+  "rating_src": "sum",
+  "rating_date": "2026-12-28"
+ },
+ {
+  "title": "アオアシ",
+  "aliases": [
+   "Ao Ashi"
+  ],
+  "author": "小林有吾",
+  "magazine": "小学館（ビッグコミックスピリッツ）",
+  "period": "完結",
+  "volumes": "全40巻",
+  "fact": "テレビアニメ化",
+  "hook": "愛媛の少年が東京のユースチームへ⚽ 11冊無料",
+  "synopsis": "愛媛の中学生・青井葦人は、東京のJリーグクラブのユースチームを率いる福田達也と出会い、入団試験に挑みます。技術はまだ粗削りでも、負けん気と広い視野を武器に、仲間とぶつかりながら成長していくサッカー物語です。",
+  "characters": [
+   [
+    "青井葦人",
+    "愛媛から挑む主人公。負けん気と広い視野が武器",
+    "",
+    "img/chars/ebj316863_f1.webp",
+    "TVアニメ『アオアシ Season2』公式サイト"
+   ],
+   [
+    "大友栄作",
+    "同じ入団試験組。チームを明るくするミッドフィルダー",
+    "",
+    "img/chars/ebj316863_f2.webp",
+    "TVアニメ『アオアシ Season2』公式サイト"
+   ],
+   [
+    "橘総一朗",
+    "同じ入団試験組。責任感の強いフォワード",
+    "",
+    "img/chars/ebj316863_f3.webp",
+    "TVアニメ『アオアシ Season2』公式サイト"
+   ],
+   [
+    "冨樫慶司",
+    "情に厚いディフェンダー",
+    "",
+    "img/chars/ebj316863_f4.webp",
+    "TVアニメ『アオアシ Season2』公式サイト"
+   ]
+  ],
+  "tags": [
+   "青年マンガ",
+   "サッカー",
+   "青春",
+   "アニメ化"
+  ],
+  "free_until": "2027-01-11",
+  "free_note": "ebookjapanの作品ページで「11冊無料」、1巻に「無料で読む（1/11まで）」の表示（12/28確認）。楽天Koboの無料版は見つからず、Kindleは未確認（Amazonが開けなかったため）。",
+  "note": "採用理由：アニメ化・全40巻・11冊無料・期限1/11・検索が基準を大きく超える。",
+  "user_reviews": {
+   "tags": [
+    "熱い",
+    "続きが気になる",
+    "サッカー知識がなくても"
+   ],
+   "top": [
+    [
+     "サッカーを知らなくても",
+     "サッカーに詳しくなくても、純粋に面白く読めるという声。",
+     1
+    ],
+    [
+     "主人公の成長がいい",
+     "知識がなくても引き込まれ、知っている人はもっと楽しめるはずという声。",
+     11
+    ],
+    [
+     "高め合う関係",
+     "お互いの存在がお互いを高め合う関係がすてきという声。",
+     1
+    ]
+   ],
+   "source": "ebookjapan",
+   "url": "https://ebookjapan.yahoo.co.jp/books/316863/",
+   "checked": "2026-12-28"
+  },
+  "covers": {
+   "1": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8938/2000003188938.jpg",
+   "2": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6322/2000003446322.jpg",
+   "3": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8024/2000003798024.jpg",
+   "4": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9402/2000004029402.jpg",
+   "5": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1217/2000004271217.jpg",
+   "6": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/1813/2000004551813.jpg",
+   "7": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7938/2000004767938.jpg",
+   "8": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9096/2000004959096.jpg",
+   "9": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4993/2000005104993.jpg",
+   "10": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5443/2000005385443.jpg",
+   "11": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8550/2000005628550.jpg",
+   "12": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/6698/2000006056698.jpg",
+   "13": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4308/2000006444308.jpg"
+  },
+  "title_id": "ebj316863",
+  "store": "ebookjapan",
+  "free_store_name": "ebookjapan",
+  "free_label": "11冊無料（ebookjapan）",
+  "free_url": "https://ebookjapan.yahoo.co.jp/books/316863/",
+  "release_on": "2027-01-05",
+  "free_ongoing": true,
+  "buy": {
+   "vol": 12,
+   "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4o.dmbdn449.g00reb4o.dmbdo1b8/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F191e6634aea4393185dbd8cce53432e7%2F",
+   "ebj": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febookjapan%2Fb00160840922.html"
+  },
+  "rating": "4.6",
+  "reviews": "74",
+  "rating_src": "sum",
+  "rating_date": "2026-12-28"
  }
 ]
