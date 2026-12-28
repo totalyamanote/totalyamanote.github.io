@@ -1,16 +1,16 @@
 {
- "at": "2026/12/28 07:32",
+ "at": "2026/12/28 09:10",
  "items": {
   "nomine": {
    "y": {
-    "state": "ok",
-    "price": 16500
+    "state": "error",
+    "price": null
    }
   },
   "etoll": {
    "y": {
     "state": "ok",
-    "price": 9350
+    "price": 9900
    }
   },
   "java": {
