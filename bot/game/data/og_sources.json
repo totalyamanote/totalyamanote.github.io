@@ -438,7 +438,7 @@
   "src": []
  },
  "manga/theme/adapted.html": {
-  "sig": "8dc8877fab825f311ffdd8fb073e7547",
+  "sig": "f0e2c12f199a1e3dbf80fec86f82d671",
   "src": []
  },
  "manga/theme/always-free.html": {
@@ -446,7 +446,7 @@
   "src": []
  },
  "manga/theme/free-now.html": {
-  "sig": "116bb4649090b19d06ebe0cc4f408521",
+  "sig": "daf9aaac4f1d9f6edc2b9eaeac5a1ed0",
   "src": []
  },
  "manga/w/20206948.html": {
@@ -1955,11 +1955,11 @@
   ]
  },
  "articles/fukubukuro-2027.html": {
-  "sig": "991175a4914e80c58cbc62d1465debdf",
+  "sig": "98119654cb946dfc64b68a3bf91d68b4",
   "src": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/buono-buono/cabinet/samune/2027huku_thum4-6.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/you2han/cabinet/nyzai/09359430/100-2026-0001.jpg",
-   "https://thumbnail.image.rakuten.co.jp/@0_mall/bokuseisya/cabinet/sale4/3000-sin.jpg",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/bokuseisya/cabinet/rakuup/rakuup3/r2864_1229_0001.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/oimoya/cabinet/kago/miwaku_kago01b.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/nagasaki-kasutera/cabinet/27hb/26hb_cart_bgj9.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/a-cueb/cabinet/dermal/dermal100_sn.jpg",
@@ -2253,6 +2253,30 @@
   "sig": "76a6f2f4dbdb2543a8f0447d369b8541",
   "src": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7708/4988615217708_1_2.jpg"
+  ]
+ },
+ "manga/w/kB009PL86IS.html": {
+  "sig": "2ab2f4fdcfdb37f73d03ee2a0c5c2c8c",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9200/2000000219200.jpg"
+  ]
+ },
+ "manga/w/kB00C9DYZFC.html": {
+  "sig": "1405f0cb901bc3caf7235c3d39b0a388",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7498/2000000257498.jpg"
+  ]
+ },
+ "manga/w/kB00IYJ05XG.html": {
+  "sig": "08db27f31cb202fd3c84c4cb7c17fbcd",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4112/2000001894112.jpg"
+  ]
+ },
+ "manga/w/kobo555bda0be511379aa21fd63d59e55cc9.html": {
+  "sig": "4c3088e5fd19bfffc0dcd0b7aa659fbd",
+  "src": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2386/2000000142386.jpg"
   ]
  }
 }
