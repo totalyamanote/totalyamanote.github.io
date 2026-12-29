@@ -1,6 +1,6 @@
 {
  "_説明": "年末の言葉（おせち・クリスマスギフト・福袋・カレンダー）の買う枠の元データ。bot/yearend_top.py が価格・レビュー・リンクを取り直す。2026-12-18",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "pages": {
   "osechi": {
    "file": "articles/osechi.html",
@@ -90,7 +90,7 @@
       "query": "おせち 2027 2人前 年内配送 和風 常温 予約 重箱なし",
       "shop": "ヒダカラ商店",
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00tos2o.dmbdnc26.g00tos2o.dmbdo3f8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhidakara%2Fbox06%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhidakara%2Fi%2F10000189%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hidakara/cabinet/osechi/osechi_2027/promo/box06_12226.jpg?_ex=300x300",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hidakara/cabinet/osechi/osechi_2027/promo/box06_1229.jpg?_ex=300x300",
       "price": 6780,
       "reviews": 358,
       "avg": 4.53
@@ -258,7 +258,7 @@
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flindt%2F9800606.html",
       "image": "https://item-shopping.c.yimg.jp/i/n/lindt_9800606",
       "price": 2980,
-      "reviews": 1570,
+      "reviews": 1572,
       "avg": 4.77
      }
     },
@@ -357,7 +357,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00r39vo.dmbdn361.g00r39vo.dmbdo271/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbuono-buono%2Fbuono-huku%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbuono-buono%2Fi%2F10001877%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/buono-buono/cabinet/samune/2027huku_thum4-6.jpg?_ex=300x300",
       "price": 2027,
-      "reviews": 21057,
+      "reviews": 21063,
       "avg": 4.38
      },
      "yahoo": null
@@ -422,9 +422,9 @@
       "query": "乳製品福袋 2027",
       "shop": "牧場ギフト 飛騨の牛乳屋・牧成舎",
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00tgtyo.dmbdnf4c.g00tgtyo.dmbdo8cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbokuseisya%2Fmilk4000-3000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbokuseisya%2Fi%2F10000085%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bokuseisya/cabinet/sale4/3000-sin.jpg?_ex=300x300",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bokuseisya/cabinet/rakuup/rakuup3/r2864_1229_0001.jpg?_ex=300x300",
       "price": 4520,
-      "reviews": 5804,
+      "reviews": 5810,
       "avg": 4.73
      },
      "yahoo": null,
