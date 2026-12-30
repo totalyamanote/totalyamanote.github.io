@@ -446,7 +446,7 @@
   "src": []
  },
  "manga/theme/free-now.html": {
-  "sig": "daf9aaac4f1d9f6edc2b9eaeac5a1ed0",
+  "sig": "1cf04053cff4367042753a2e7a3ebf2b",
   "src": []
  },
  "manga/w/20206948.html": {
@@ -1955,12 +1955,12 @@
   ]
  },
  "articles/fukubukuro-2027.html": {
-  "sig": "98119654cb946dfc64b68a3bf91d68b4",
+  "sig": "d6f01e5c7806e207efb78cebf691e2d7",
   "src": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/buono-buono/cabinet/samune/2027huku_thum4-6.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/you2han/cabinet/nyzai/09359430/100-2026-0001.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/bokuseisya/cabinet/rakuup/rakuup3/r2864_1229_0001.jpg",
-   "https://thumbnail.image.rakuten.co.jp/@0_mall/oimoya/cabinet/kago/miwaku_kago01b.jpg",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/oimoya/cabinet/kago5/miwaku_kago01_on.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/nagasaki-kasutera/cabinet/27hb/26hb_cart_bgj9.jpg",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/a-cueb/cabinet/dermal/dermal100_sn.jpg",
    "https://item-shopping.c.yimg.jp/i/n/sawaicoffee_solandluna",
@@ -2277,6 +2277,18 @@
   "sig": "4c3088e5fd19bfffc0dcd0b7aa659fbd",
   "src": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2386/2000000142386.jpg"
+  ]
+ },
+ "video/w/d-0329067.html": {
+  "sig": "c4daa197be47f915d84452780b087710",
+  "src": [
+   "https://totalyamanote.jp/img/posters/d-0329067.webp"
+  ]
+ },
+ "video/w/m-0200963.html": {
+  "sig": "eee1a6c31e1b90ff0e5c32e0f393902b",
+  "src": [
+   "https://totalyamanote.jp/img/posters/m-0200963.webp"
   ]
  }
 }
