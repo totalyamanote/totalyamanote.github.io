@@ -1,5 +1,5 @@
 {
- "at": "2026/12/30 07:26",
+ "at": "2026/12/30 10:34",
  "items": {
   "letao": {
    "r": {
@@ -7,7 +7,7 @@
     "price": null
    },
    "y": {
-    "state": "none",
+    "state": "error",
     "price": null
    }
   },

@@ -1,5 +1,5 @@
 {
- "at": "2026/12/30 07:27",
+ "at": "2026/12/30 10:36",
  "items": {
   "nb530": {
    "r": {
@@ -33,14 +33,14 @@
     "price": 4230
    },
    "y": {
-    "state": "error",
-    "price": null
+    "state": "ok",
+    "price": 4230
    }
   },
   "xtwhisper": {
    "y": {
-    "state": "ok",
-    "price": 16170
+    "state": "error",
+    "price": null
    }
   }
  }
