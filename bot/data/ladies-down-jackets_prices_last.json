@@ -1,10 +1,10 @@
 {
- "at": "2026/12/30 10:36",
+ "at": "2026/12/31 07:26",
  "items": {
   "andhalf": {
    "y": {
-    "state": "ok",
-    "price": 12500
+    "state": "error",
+    "price": null
    }
   },
   "todayful": {

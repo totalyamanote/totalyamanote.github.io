@@ -1,6 +1,6 @@
 {
  "_説明": "年末の言葉（おせち・クリスマスギフト・福袋・カレンダー）の買う枠の元データ。bot/yearend_top.py が価格・レビュー・リンクを取り直す。2026-12-18",
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "pages": {
   "osechi": {
    "file": "articles/osechi.html",
@@ -224,7 +224,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00pjsxo.dmbdnab8.g00pjsxo.dmbdo66c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvanilla%2Fpch4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvanilla%2Fi%2F10001278%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/vanilla/cabinet/500/wintergift/uu/pch4-r_uu.jpg?_ex=300x300",
       "price": 1987,
-      "reviews": 6115,
+      "reviews": 6116,
       "avg": 4.57
      },
      "yahoo": {
@@ -258,7 +258,7 @@
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flindt%2F9800606.html",
       "image": "https://item-shopping.c.yimg.jp/i/n/lindt_9800606",
       "price": 2980,
-      "reviews": 1573,
+      "reviews": 1574,
       "avg": 4.77
      }
     },
@@ -357,7 +357,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00r39vo.dmbdn361.g00r39vo.dmbdo271/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbuono-buono%2Fbuono-huku%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbuono-buono%2Fi%2F10001877%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/buono-buono/cabinet/samune/2027huku_thum4-6.jpg?_ex=300x300",
       "price": 2027,
-      "reviews": 21063,
+      "reviews": 21065,
       "avg": 4.38
      },
      "yahoo": null
@@ -424,7 +424,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00tgtyo.dmbdnf4c.g00tgtyo.dmbdo8cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbokuseisya%2Fmilk4000-3000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbokuseisya%2Fi%2F10000085%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bokuseisya/cabinet/rakuup/rakuup3/r2864_1229_0001.jpg?_ex=300x300",
       "price": 4520,
-      "reviews": 5811,
+      "reviews": 5814,
       "avg": 4.73
      },
      "yahoo": null,
@@ -501,7 +501,7 @@
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784510&pid=892726197&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhachibeikan%2Fwo-fuku.html",
       "image": "https://item-shopping.c.yimg.jp/i/n/hachibeikan_wo-fuku",
       "price": 8888,
-      "reviews": 2714,
+      "reviews": 2719,
       "avg": 4.74
      },
      "group": "5,000〜9,800円"
@@ -515,7 +515,7 @@
       "query": "福袋 2027 食品 誕生日 プレゼント お祝い ギフト おいもや",
       "shop": "おいもや",
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00pt40o.dmbdn89e.g00pt40o.dmbdob8f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foimoya%2F50052%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foimoya%2Fi%2F10000111%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/oimoya/cabinet/kago/miwaku_kago01b.jpg?_ex=300x300",
+      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/oimoya/cabinet/kago5/miwaku_kago01_on.jpg?_ex=300x300",
       "price": 3480,
       "reviews": 2056,
       "avg": 4.34

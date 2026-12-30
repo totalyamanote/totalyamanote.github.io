@@ -1,14 +1,14 @@
 {
- "at": "2026/12/30 10:35",
+ "at": "2026/12/31 07:26",
  "items": {
   "sony": {
    "r": {
     "state": "ok",
-    "price": 265197
+    "price": 264973
    },
    "y": {
     "state": "ok",
-    "price": 263737
+    "price": 263517
    }
   },
   "panasonic": {
@@ -40,7 +40,7 @@
   "hisense": {
    "r": {
     "state": "ok",
-    "price": 221798
+    "price": 216800
    },
    "y": {
     "state": "ok",

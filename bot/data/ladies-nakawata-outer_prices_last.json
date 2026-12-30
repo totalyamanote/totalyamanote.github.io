@@ -1,5 +1,5 @@
 {
- "at": "2026/12/30 10:36",
+ "at": "2026/12/31 07:27",
  "items": {
   "nomine": {
    "y": {
@@ -16,19 +16,19 @@
   "java": {
    "y": {
     "state": "ok",
-    "price": 2999
+    "price": 3505
    }
   },
   "monomart": {
    "y": {
     "state": "ok",
-    "price": 1980
+    "price": 2998
    }
   },
   "emma": {
    "y": {
     "state": "ok",
-    "price": 15840
+    "price": 17820
    }
   }
  }
