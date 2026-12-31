@@ -24,6 +24,10 @@ PRODUCTS = {
     "humidifier": ["FE-KX07D", "KKS1-B25E"],
     "electric-shaver": ["ES-RT2N-K", "300s-B", "S1133/41", "RMH-F470B", "IZF-V553W"],
     "hair-dryer": ["EH-NA0K", "IB-RP7"],
+    # 違い型の記事の「買うならこの数点」（bot/cta_box.py の vs_picks。tools/kaden_stores.py と同じ内容に揃えた。2026-12-31：クラウドの写しに無く、12/23から3記事のブロックが消えていた）
+    "vs_oled-vs-lcd": ["K-55XR80M2", "TV-55Z95C", "K-55XR70M2"],
+    "vs_drum-vs-tategata": ["NA-LX127FL", "NA-FA10K6", "BW-V100P"],
+    "vs_ih-vs-micom-rice-cooker": ["SR-N210E", "SR-A110D", "NL-DT10"],
 }
 # お店（表示の名前, 楽天の店コード, Yahoo!の店コード）
 CHAINS = [("ビックカメラ", "biccamera", None), ("ヤマダ", "yamada-denki", "yamada-denki"), ("コジマ", "r-kojima", "y-kojima"),

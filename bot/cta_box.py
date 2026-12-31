@@ -54,7 +54,9 @@ def furusato():
     if not rak:
         return "ふるさと: 楽天リンクなし"
     st = "flex:1 1 150px;text-align:center;padding:12px 8px;border-radius:10px;text-decoration:none;font-weight:900;font-size:14px;color:#fff"
-    block = (f"<!--cta--><div style='{BOX}'><p style='margin:0 0 6px;font-weight:900;font-size:15px;line-height:1.5'>表で決めたら、返礼品を探す（今年分は12/31まで）</p>"
+    jst = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date()
+    tail = "（今年分は12/31まで）" if jst <= datetime.date(2026, 12, 31) else ""  # 年が明けたら期限の一言は外す（2026-12-31）
+    block = (f"<!--cta--><div style='{BOX}'><p style='margin:0 0 6px;font-weight:900;font-size:15px;line-height:1.5'>表で決めたら、返礼品を探す{tail}</p>"
              f"<div style='display:flex;gap:8px;flex-wrap:wrap'><a href='{rak.group(1)}' rel='sponsored nofollow noopener' target=_blank style='{st};background:#bf0000'>楽天ふるさと納税 ›</a>"
              f"<!--vc:2142798--><a href='https://furunavi.jp/' rel='noopener' target=_blank style='{st};background:#047a44'>ふるなび ›</a><!--/vc--></div>"
              f"<p style='margin:6px 0 0;font-size:12px'><a href='#sim'>寄付できる上限の目安はこちら ↓</a></p></div><!--/cta-->")
