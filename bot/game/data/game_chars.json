@@ -2798,5 +2798,73 @@
   ],
   "source": "https://www.jp.square-enix.com/ffvii_rebirth/character/",
   "source_name": "公式サイト"
+ },
+ "g-4976219137812": {
+  "characters": [
+   {
+    "name": "ディアナ",
+    "role": "月面施設で出会うアンドロイドの少女。ハッキングで敵の守りを開く。",
+    "img": "img/gchars/g-4976219137812_diana.webp",
+    "credit": "『PRAGMATA』ニンテンドーストア ©CAPCOM",
+    "page": "https://store-jp.nintendo.com/item/software/D70010000101667"
+   },
+   {
+    "name": "ヒュー・ウィリアムズ",
+    "role": "月面施設に降り立った調査員。銃を手に、ディアナと地球への帰還をめざす。",
+    "img": "img/gchars/g-4976219137812_hugh.webp",
+    "credit": "『PRAGMATA』ニンテンドーストア ©CAPCOM",
+    "page": "https://store-jp.nintendo.com/item/software/D70010000101667"
+   }
+  ],
+  "source": "https://store-jp.nintendo.com/item/software/D70010000101667",
+  "source_name": "ニンテンドーストア"
+ },
+ "g-4948872016865": {
+  "characters": [
+   {
+    "name": "ピーター・パーカー",
+    "role": "二人のスパイダーマンのひとり。シンビオートの力を持つ黒いスーツも使う。",
+    "img": "img/gchars/g-4948872016865_peter.webp",
+    "credit": "『Marvel's Spider-Man 2』PlayStation公式サイト © MARVEL © Sony Interactive Entertainment",
+    "page": "https://www.playstation.com/ja-jp/games/marvels-spider-man-2/"
+   },
+   {
+    "name": "マイルズ・モラレス",
+    "role": "もうひとりのスパイダーマン。電気の力で戦う。",
+    "img": "img/gchars/g-4948872016865_miles.webp",
+    "credit": "『Marvel's Spider-Man 2』PlayStation公式サイト © MARVEL © Sony Interactive Entertainment",
+    "page": "https://www.playstation.com/ja-jp/games/marvels-spider-man-2/"
+   },
+   {
+    "name": "ヴェノム",
+    "role": "ニューヨークを襲う、巨大で凶悪な敵。",
+    "img": "img/gchars/g-4948872016865_venom.webp",
+    "credit": "『Marvel's Spider-Man 2』PlayStation公式サイト © MARVEL © Sony Interactive Entertainment",
+    "page": "https://www.playstation.com/ja-jp/games/marvels-spider-man-2/"
+   },
+   {
+    "name": "クレイブン・ザ・ハンター",
+    "role": "ピーターとマイルズの前に立ちはだかる冷酷なヴィラン。",
+    "img": "img/gchars/g-4948872016865_kraven.webp",
+    "credit": "『Marvel's Spider-Man 2』PlayStation公式サイト © MARVEL © Sony Interactive Entertainment",
+    "page": "https://www.playstation.com/ja-jp/games/marvels-spider-man-2/"
+   },
+   {
+    "name": "リザード",
+    "role": "獰猛なヴィランのひとり。",
+    "img": "img/gchars/g-4948872016865_lizard.webp",
+    "credit": "『Marvel's Spider-Man 2』PlayStation公式サイト © MARVEL © Sony Interactive Entertainment",
+    "page": "https://www.playstation.com/ja-jp/games/marvels-spider-man-2/"
+   },
+   {
+    "name": "リオ・モラレス",
+    "role": "マイルズの母親で、ニューヨークの市議会議員。",
+    "img": "img/gchars/g-4948872016865_rio.webp",
+    "credit": "『Marvel's Spider-Man 2』PlayStation公式サイト © MARVEL © Sony Interactive Entertainment",
+    "page": "https://www.playstation.com/ja-jp/games/marvels-spider-man-2/"
+   }
+  ],
+  "source": "https://www.playstation.com/ja-jp/games/marvels-spider-man-2/",
+  "source_name": "PlayStation公式サイト"
  }
 }
