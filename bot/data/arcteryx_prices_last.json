@@ -1,5 +1,5 @@
 {
- "at": "2026/12/31 07:25",
+ "at": "2026/12/31 10:16",
  "items": {
   "beta": {
    "r": {
@@ -37,7 +37,7 @@
     "price": null
    },
    "y": {
-    "state": "none",
+    "state": "error",
     "price": null
    }
   },

@@ -1,5 +1,5 @@
 {
- "at": "2026/12/31 07:26",
+ "at": "2026/12/31 10:18",
  "items": {
   "nupse": {
    "r": {
@@ -23,8 +23,8 @@
   },
   "descente": {
    "y": {
-    "state": "ok",
-    "price": 143000
+    "state": "error",
+    "price": null
    }
   },
   "nanga": {
@@ -33,8 +33,8 @@
     "price": 49500
    },
    "y": {
-    "state": "ok",
-    "price": 44550
+    "state": "none",
+    "price": null
    }
   },
   "mammut": {
