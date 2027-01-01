@@ -14,7 +14,7 @@
   "articles/wearable-blanket.html": "6caadb341b0bd3fc5e5211302a45ec8e",
   "booklive-free.html": "7b2d4587c65c806c3e8c532337d7a8c0",
   "index.html": "7adad226e73f533bb3d36ec12c42e0a1",
-  "manga/index.html": "44025b2684c7b21fa658cb02bf6e79fb",
+  "manga/index.html": "4e67e9d3ef41adcb686c9f7d409748a6",
   "manga/theme/adapted.html": "8ab71bc481d8b6de0d65acab6d887f8d",
   "manga/theme/free-now.html": "c6efc5975d298de6f77d0453cbab1b94",
   "manga/w/20206940.html": "07fb35ef577e45c8ac0179e368ac6c93",
@@ -33,7 +33,7 @@
   "articles/booklive-guide.html": "aeb0d43ff683d836e94b8a49107924f7",
   "manga/faq.html": "0c65fbb3ea41584dbadc637b6bfe2730",
   "compare-method.html": "6b80a77429370cf9489f4a6841cb11fc",
-  "manga/new-releases.html": "ca6745f1bd44666ee9a32d5d968a76d9",
+  "manga/new-releases.html": "b772205b9b5ff959a8a2d9a0a6c8b60d",
   "manga/store-compare.html": "48b178f422a6cccdb612bf297529da0e",
   "manga/theme/always-free.html": "c79f3edbd23d3775d34249d4c8c0059a",
   "manga/w/ebj516901.html": "3ea8b653b8455c7fca6018df87a04bc9",
@@ -418,7 +418,7 @@
   "manga/w/kobo9c8b970d927c330b8191d2cca6098969.html": "896623283c770fbdce78ae7991198e61",
   "manga/w/kobob19b809dd06c3c5a8daf148eec2d3b60.html": "d3625166e2a4cbcb1bea2423da705ec1"
  },
- "last_ping": "2027-01-01T11:11:56",
+ "last_ping": "2027-01-01T20:00:22",
  "lastmod": {
   "about.html": [
    "aef8f893c4ae0caedb8f4cb6344ad1c9",
@@ -821,11 +821,11 @@
    "2027-01-01"
   ],
   "manga/index.html": [
-   "19192122c124b74b590714bfc2f90f74",
+   "1a1e9fe3cb35830e2dbbcdf1ab7386b8",
    "2027-01-01"
   ],
   "manga/new-releases.html": [
-   "46efd401862594efe1e11b6e23f9b23b",
+   "fa58e08ac9be56cba37e9e02c1c730ce",
    "2027-01-01"
   ],
   "manga/store-compare.html": [
