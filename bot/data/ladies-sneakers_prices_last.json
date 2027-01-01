@@ -1,5 +1,5 @@
 {
- "at": "2026/12/31 10:19",
+ "at": "2027/1/1 10:48",
  "items": {
   "nb530": {
    "r": {
@@ -13,8 +13,8 @@
   },
   "grandmule": {
    "r": {
-    "state": "none",
-    "price": null
+    "state": "ok",
+    "price": 7689
    },
    "y": {
     "state": "none",
@@ -39,8 +39,8 @@
   },
   "xtwhisper": {
    "y": {
-    "state": "none",
-    "price": null
+    "state": "ok",
+    "price": 13629
    }
   }
  }
