@@ -1,5 +1,5 @@
 {
- "at": "2027/1/1 10:48",
+ "at": "2027/1/2 10:33",
  "items": {
   "nb530": {
    "r": {
@@ -13,8 +13,8 @@
   },
   "grandmule": {
    "r": {
-    "state": "ok",
-    "price": 7689
+    "state": "none",
+    "price": null
    },
    "y": {
     "state": "none",
@@ -23,8 +23,8 @@
   },
   "mexico66": {
    "r": {
-    "state": "ok",
-    "price": 16500
+    "state": "none",
+    "price": null
    }
   },
   "revolution8": {
@@ -39,8 +39,8 @@
   },
   "xtwhisper": {
    "y": {
-    "state": "ok",
-    "price": 13629
+    "state": "none",
+    "price": null
    }
   }
  }

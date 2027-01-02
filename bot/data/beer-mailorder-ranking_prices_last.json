@@ -1,5 +1,5 @@
 {
- "at": "2027/1/1 10:48",
+ "at": "2027/1/2 10:33",
  "items": {
   "superdry": {
    "r": {
@@ -17,8 +17,8 @@
     "price": 4747
    },
    "y": {
-    "state": "ok",
-    "price": 5980
+    "state": "error",
+    "price": null
    }
   },
   "kuro": {

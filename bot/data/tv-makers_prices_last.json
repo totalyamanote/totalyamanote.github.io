@@ -1,14 +1,14 @@
 {
- "at": "2027/1/1 10:47",
+ "at": "2027/1/2 10:32",
  "items": {
   "sony": {
    "r": {
-    "state": "ok",
-    "price": 264973
+    "state": "none",
+    "price": null
    },
    "y": {
-    "state": "ok",
-    "price": 263517
+    "state": "none",
+    "price": null
    }
   },
   "panasonic": {

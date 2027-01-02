@@ -1,6 +1,6 @@
 {
  "_説明": "年末の言葉（おせち・クリスマスギフト・福袋・カレンダー）の買う枠の元データ。bot/yearend_top.py が価格・レビュー・リンクを取り直す。2026-12-18",
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "pages": {
   "osechi": {
    "file": "articles/osechi.html",
@@ -224,7 +224,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00pjsxo.dmbdnab8.g00pjsxo.dmbdo66c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvanilla%2Fpch4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvanilla%2Fi%2F10001278%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/vanilla/cabinet/500/wintergift/uu/pch4-r_uu.jpg?_ex=300x300",
       "price": 1987,
-      "reviews": 6116,
+      "reviews": 6117,
       "avg": 4.57
      },
      "yahoo": {
@@ -334,7 +334,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00ppggo.dmbdn8ec.g00ppggo.dmbdo2b2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkochouan%2Ftorokeru-016%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkochouan%2Fi%2F10000354%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kochouan/cabinet/torodaiset/shiawase08/shiawase26_sam.jpg?_ex=300x300",
       "price": 2980,
-      "reviews": 6865,
+      "reviews": 6867,
       "avg": 4.52
      },
      "yahoo": null
@@ -357,7 +357,7 @@
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00r39vo.dmbdn361.g00r39vo.dmbdo271/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbuono-buono%2Fbuono-huku%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbuono-buono%2Fi%2F10001877%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
       "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/buono-buono/cabinet/samune/2027huku_thum4-6.jpg?_ex=300x300",
       "price": 2027,
-      "reviews": 21067,
+      "reviews": 21071,
       "avg": 4.38
      },
      "yahoo": null

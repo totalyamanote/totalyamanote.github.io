@@ -1,5 +1,5 @@
 {
- "at": "2027/1/1 10:45",
+ "at": "2027/1/2 10:31",
  "items": {
   "curry": {
    "r": {
@@ -95,7 +95,7 @@
     "price": null
    },
    "y": {
-    "state": "error",
+    "state": "none",
     "price": null
    }
   }
