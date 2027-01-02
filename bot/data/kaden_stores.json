@@ -2,19 +2,19 @@
  "kotatsu": [
   {
    "model": "PKC-70S",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": []
   },
   {
    "model": "EKA-680AW",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": []
   }
  ],
  "tv-makers": [
   {
    "model": "K-55XR70M2",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -78,7 +78,7 @@
   },
   {
    "model": "TV-55Z95C",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -124,12 +124,12 @@
   },
   {
    "model": "55Z870N",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": []
   },
   {
    "model": "4T-C55FN2",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -145,7 +145,7 @@
   },
   {
    "model": "55U9S",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -171,7 +171,7 @@
      "store": "コジマ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4571637983883%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11750591%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 214754,
+     "price": 213940,
      "title": "ハイセンス　RGB MiniLED液晶テレビ U9S 55V型 4K対応 4Kチューナー内蔵 YouTube対応 Bluetooth対応　RGB 55U9S（標",
      "rate": 2.0,
      "from": false,
@@ -202,7 +202,7 @@
  "drum-washer": [
   {
    "model": "NA-LX127FL",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -258,12 +258,12 @@
   },
   {
    "model": "BD-SG110KL",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": []
   },
   {
    "model": "TW-127XP5L",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ソフマップ",
@@ -278,7 +278,7 @@
   },
   {
    "model": "AQW-DMS10A",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ヤマダ",
@@ -313,7 +313,7 @@
   },
   {
    "model": "FLK842",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ケーズデンキ",
@@ -331,7 +331,7 @@
  "humidifier": [
   {
    "model": "FE-KX07D",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -396,14 +396,14 @@
   },
   {
    "model": "KKS1-B25E",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": []
   }
  ],
  "electric-shaver": [
   {
    "model": "ES-RT2N-K",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -429,7 +429,7 @@
      "store": "コジマ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4549980676301%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11408780%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 6160,
+     "price": 5910,
      "title": "パナソニック　Panasonic　電気シェーバー エントリーシェーバー メンズ 3枚刃 AC100V-240V 充電・交流式 本体まるごと水洗い対応 黒　ES-",
      "rate": 2.0,
      "from": false,
@@ -478,7 +478,7 @@
   },
   {
    "model": "300s-B",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ヤマダ",
@@ -494,7 +494,7 @@
      "store": "コジマ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4210201163435%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F10878406%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 7050,
+     "price": 5980,
      "title": "ブラウン　BRAUN　電気シェーバー シリーズ3 メンズ 3枚刃 AC100V-240V 充電・交流式 まるごと水洗い対応 ブラック　300S-B",
      "rate": 2.0,
      "from": false,
@@ -513,12 +513,12 @@
   },
   {
    "model": "S1133/41",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": []
   },
   {
    "model": "RMH-F470B",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ジョーシン",
@@ -553,7 +553,7 @@
   },
   {
    "model": "IZF-V553W",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -579,7 +579,7 @@
      "store": "コジマ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4906274014872%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11441064%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 8162,
+     "price": 8076,
      "title": "IZUMI　電気シェーバー ソリッドモデル メンズ 往復式シェーバー 5枚刃 USB充電・交流式 本体丸洗い対応 ブラウン　IZF-V553W-T",
      "rate": 2.0,
      "from": false,
@@ -630,14 +630,14 @@
  "hair-dryer": [
   {
    "model": "EH-NA0K",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ビックカメラ",
      "mall": "楽天",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4549980975046%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15191597%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.dmbdnda2.g00r7ldo.dmbdoa72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4549980975039%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15191596%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
      "price": 34967,
-     "title": "【無料延長保証】 Panasonic｜パナソニック ヘアードライヤー nanocare（ナノケア） ミストグレー EH-NA0K-H",
+     "title": "【無料延長保証】 Panasonic｜パナソニック ヘアードライヤー nanocare（ナノケア） さくらピンク EH-NA0K-P",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -695,14 +695,14 @@
   },
   {
    "model": "IB-RP7",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": []
   }
  ],
  "vs_oled-vs-lcd": [
   {
    "model": "K-55XR80M2",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -756,7 +756,7 @@
   },
   {
    "model": "TV-55Z95C",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -802,7 +802,7 @@
   },
   {
    "model": "K-55XR70M2",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -868,7 +868,7 @@
  "vs_drum-vs-tategata": [
   {
    "model": "NA-LX127FL",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -924,7 +924,7 @@
   },
   {
    "model": "NA-FA10K6",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -939,9 +939,9 @@
     {
      "store": "ヤマダ",
      "mall": "楽天",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F404919021%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10683709%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.dmbdn9f8.g00t3jpo.dmbdo60a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F404919014%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10683705%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
      "price": 129800,
-     "title": "パナソニック 全自動洗濯機 洗濯：10kg 幅59.2cm ダウンジャケットコース スゴ落ち泡洗浄 パワフル立体水流 NA-FA10K6-W ホワイト系",
+     "title": "パナソニック 全自動洗濯機 洗濯：10kg 幅59.2cm ダウンジャケットコース スゴ落ち泡洗浄 パワフル立体水流 NA-FA10K6-C グレー系",
      "rate": 2.0,
      "from": false,
      "postage": ""
@@ -950,7 +950,7 @@
      "store": "コジマ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719154489%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11717833%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 131987,
+     "price": 120780,
      "title": "パナソニック　Panasonic　全自動洗濯機 洗濯10.0kg FAシリーズ 洗剤自動投入 スゴ落ち泡洗浄 次亜除菌コース ホワイト　NA-FA10K6-W（",
      "rate": 2.0,
      "from": false,
@@ -989,7 +989,7 @@
   },
   {
    "model": "BW-V100P",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ヤマダ",
@@ -1005,7 +1005,7 @@
      "store": "コジマ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4549873218632%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11714654%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 115891,
+     "price": 114780,
      "title": "日立　HITACHI　全自動洗濯機 洗濯10.0kg ビートウォッシュ ホワイト　BW-V100P-W（標準設置無料）",
      "rate": 2.0,
      "from": false,
@@ -1046,7 +1046,7 @@
  "vs_ih-vs-micom-rice-cooker": [
   {
    "model": "SR-N210E",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -1102,7 +1102,7 @@
   },
   {
    "model": "SR-A110D",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ビックカメラ",
@@ -1128,7 +1128,7 @@
      "store": "コジマ",
      "mall": "楽天",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.dmbdnc7e.g00r8mvo.dmbdoe5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4549980971635%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11601979%2F&rafcid=wsc_i_is_2c0652ba-a92b-409f-928c-e5c82b75a536",
-     "price": 11066,
+     "price": 11060,
      "title": "パナソニック　Panasonic　炊飯器 5.5合 マイコンジャー 黒角厚釜 ホワイト　SR-A110D-W",
      "rate": 2.0,
      "from": false,
@@ -1177,7 +1177,7 @@
   },
   {
    "model": "NL-DT10",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "stores": [
     {
      "store": "ビックカメラ",
